@@ -7960,7 +7960,14 @@
         "changed": "N",
         "article_key": "0284001",
         "images": [],
-        "provision_id": "law:상법#JO0284"
+        "provision_id": "law:상법#JO0284",
+        "scheduled": [
+          {
+            "enforcement_date": "20280301",
+            "change": "개정",
+            "content": "제284조(유한책임사원의 성년후견개시) 유한책임사원은 성년후견개시 결정을 받은 경우에도 퇴사되지 아니한다. <개정 2026.12.29>"
+          }
+        ]
       },
       {
         "article_no": "제285조",
@@ -63704,6 +63711,19 @@
       "source_version_uid": "001702:284143:20270101",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20270101"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "22164",
+      "addendum_key": "2026122922164",
+      "content": "부칙(가사소송법) <제22164호,2026.12.29>\n제1조(시행일) 이 법은 2028년 3월 1일부터 시행한다.\n제2조부터 제16조까지 생략\n제17조(다른 법률의 개정) ①부터 ⑭까지 생략\n⑮ 상법 일부를 다음과 같이 개정한다.\n제284조 중 \"심판\"을 \"결정\"으로 한다.\n<16>부터 <27>까지 생략\n제18조 생략",
+      "provision_id": "law:상법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293623",
+      "source_version_uid": "001702:293623:20280301",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20280301",
+      "enforcement_date": "20280301"
     }
   ],
   "appendices": [],
@@ -63740,9 +63760,10 @@
   "addendum_provision_id": "law:상법#ADDENDUM",
   "amendment_provision_id": "law:상법#AMENDMENT",
   "future_enforcement_dates": [
-    "20270101"
+    "20270101",
+    "20280301"
   ],
   "has_future": true,
-  "version_count": 2,
+  "version_count": 3,
   "git_path": "상법/법률/상법.json"
 }
