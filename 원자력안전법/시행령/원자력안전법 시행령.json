@@ -23838,6 +23838,11 @@
             "enforcement_date": "20270101",
             "change": "삭제",
             "content": ""
+          },
+          {
+            "enforcement_date": "20270220",
+            "change": "신설",
+            "content": "제148조의3 삭제 <2026.12.29>"
           }
         ]
       },
@@ -35539,9 +35544,10 @@
   "addendum_provision_id": "law:원자력안전법시행령#ADDENDUM",
   "amendment_provision_id": "law:원자력안전법시행령#AMENDMENT",
   "future_enforcement_dates": [
-    "20270101"
+    "20270101",
+    "20270220"
   ],
   "has_future": true,
-  "version_count": 2,
+  "version_count": 3,
   "git_path": "원자력안전법/시행령/원자력안전법 시행령.json"
 }
