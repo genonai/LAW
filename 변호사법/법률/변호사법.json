@@ -9067,7 +9067,14 @@
         "article_key": "0109001",
         "moved": "000000",
         "images": [],
-        "provision_id": "law:변호사법#JO0109"
+        "provision_id": "law:변호사법#JO0109",
+        "scheduled": [
+          {
+            "enforcement_date": "20280301",
+            "change": "개정",
+            "content": "제109조(벌칙) 다음 각 호의 어느 하나에 해당하는 자는 7년 이하의 징역 또는 5천만원 이하의 벌금에 처한다. 이 경우 벌금과 징역은 병과(倂科)할 수 있다. <개정 2026.8.4, 2026.12.29>\n1. 변호사가 아니면서 금품ㆍ향응 또는 그 밖의 이익을 받거나 받을 것을 약속하고 또는 제3자에게 이를 공여하게 하거나 공여하게 할 것을 약속하고 다음 각 목의 사건에 관하여 감정ㆍ대리ㆍ중재ㆍ화해ㆍ청탁ㆍ법률상담 또는 법률 관계 문서 작성, 그 밖의 법률사무를 취급하거나 이러한 행위를 알선한 자\n가. 소송 사건, 비송 사건, 가사 조정 또는 결정 사건\n나. 행정심판 또는 심사의 청구나 이의신청, 그 밖에 행정기관에 대한 불복신청 사건\n다. 공소청에서 취급 중인 형사사건\n라. 수사기관에서 취급 중인 수사 사건\n마. 법령에 따라 설치된 조사기관에서 취급 중인 조사 사건\n바. 그 밖에 일반의 법률사건\n2. 제33조 또는 제34조(제57조, 제58조의16 또는 제58조의30에 따라 준용되는 경우를 포함한다)를 위반한 자"
+          }
+        ]
       },
       {
         "article_no": "제110조",
@@ -11411,6 +11418,19 @@
       "source_version_uid": "001708:290789:20261002",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20261002"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "22164",
+      "addendum_key": "2026122922164",
+      "content": "부칙(가사소송법) <제22164호,2026.12.29>\n제1조(시행일) 이 법은 2028년 3월 1일부터 시행한다.\n제2조부터 제16조까지 생략\n제17조(다른 법률의 개정) ①부터 ⑪까지 생략\n⑫ 변호사법 일부를 다음과 같이 개정한다.\n제109조제1호가목 중 \"심판\"을 \"결정\"으로 한다.\n⑬부터 <27>까지 생략\n제18조 생략",
+      "provision_id": "law:변호사법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293617",
+      "source_version_uid": "001708:293617:20280301",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20280301",
+      "enforcement_date": "20280301"
     }
   ],
   "appendices": [],
@@ -11447,9 +11467,10 @@
   "addendum_provision_id": "law:변호사법#ADDENDUM",
   "amendment_provision_id": "law:변호사법#AMENDMENT",
   "future_enforcement_dates": [
-    "20270220"
+    "20270220",
+    "20280301"
   ],
   "has_future": true,
-  "version_count": 2,
+  "version_count": 3,
   "git_path": "변호사법/법률/변호사법.json"
 }
