@@ -4159,7 +4159,14 @@
         "changed": "N",
         "article_key": "0018031",
         "images": [],
-        "provision_id": "law:모자보건법시행규칙#JO0018_03"
+        "provision_id": "law:모자보건법시행규칙#JO0018_03",
+        "scheduled": [
+          {
+            "enforcement_date": "20270131",
+            "change": "개정",
+            "content": "제18조의3(폐업ㆍ휴업 및 재개의 신고)\n① 법 제15조의10에 따라 산후조리업 폐업ㆍ휴업 또는 재개(再開)의 신고를 하려는 자는 폐업ㆍ휴업 또는 재개를 하려는 날부터 30일 이전에 별지 제22호서식에 따른 신고서에 산후조리업 신고증을 첨부(폐업 또는 휴업하는 경우에만 제출한다)하여 관할 특별자치시장ㆍ특별자치도지사 또는 시장ㆍ군수ㆍ구청장에게 제출해야 한다. 이 경우 산후조리업 폐업 또는 휴업 신고를 하려는 자는 그 사실을 폐업 또는 휴업을 하려는 날부터 30일 이전에 해당 산후조리원을 이용하고 있거나 이용할 예정인 임산부에게 알리고, 해당 산후조리원을 이용하고 있는 임산부와 영유아를 미리 퇴원시키는 등 필요한 조치를 해야 한다. <개정 2015.1.6, 2020.1.16, 2026.12.30>\n② 제1항에도 불구하고 법 제15조의10에 따라 산후조리업의 폐업 또는 휴업 신고를 하려는 경우로서 감염병, 화재 또는 천재지변 등 부득이한 사유가 있는 경우에는 제1항에 따른 신고 및 고지를 폐업 또는 휴업을 하려는 날부터 30일 이전에 하지 않을 수 있다. <신설 2026.12.30>"
+          }
+        ]
       },
       {
         "article_no": "제19조",
@@ -4928,6 +4935,19 @@
       "source_version_uid": "007137:283857:20260304",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260304"
+    },
+    {
+      "promulgation_date": "20261230",
+      "promulgation_no": "01224",
+      "addendum_key": "2026123001224",
+      "content": "부칙 <제1224호,2026.12.30>\n제1조(시행일) 이 규칙은 공포한 날부터 1개월이 경과한 날부터 시행한다.\n제2조(산후조리업 폐업ㆍ휴업 및 재개의 신고에 관한 적용례) 제18조의3의 개정규정은 이 규칙 시행 이후 산후조리원 폐업ㆍ휴업 또는 재개의 신고를 하는 경우부터 적용한다.",
+      "provision_id": "law:모자보건법시행규칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293771",
+      "source_version_uid": "007137:293771:20270131",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270131",
+      "enforcement_date": "20270131"
     }
   ],
   "appendices": [
@@ -6327,8 +6347,10 @@
   "provision_id": "law:모자보건법시행규칙#DOC",
   "addendum_provision_id": "law:모자보건법시행규칙#ADDENDUM",
   "amendment_provision_id": "law:모자보건법시행규칙#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270131"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "모자보건법/시행규칙/모자보건법 시행규칙.json"
 }
