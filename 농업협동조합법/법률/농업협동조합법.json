@@ -2144,7 +2144,14 @@
         "changed": "N",
         "article_key": "0029001",
         "images": [],
-        "provision_id": "law:농업협동조합법#JO0029"
+        "provision_id": "law:농업협동조합법#JO0029",
+        "scheduled": [
+          {
+            "enforcement_date": "20280301",
+            "change": "개정",
+            "content": "제29조(탈퇴)\n① 조합원은 지역농협에 탈퇴 의사를 알리고 탈퇴할 수 있다.\n② 조합원이 다음 각 호의 어느 하나에 해당하면 당연히 탈퇴된다. <개정 2016.12.27, 2026.12.29>\n1. 조합원의 자격이 없는 경우\n2. 사망한 경우\n3. 파산한 경우\n4. 성년후견개시의 결정을 받은 경우\n5. 조합원인 법인이 해산한 경우\n③ 제43조에 따른 이사회는 조합원의 전부 또는 일부를 대상으로 제2항 각 호의 어느 하나에 해당하는지를 확인하여야 한다."
+          }
+        ]
       },
       {
         "article_no": "제30조",
@@ -31726,6 +31733,19 @@
       "source_version_uid": "001519:290695:20261002",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20261002"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "22164",
+      "addendum_key": "2026122922164",
+      "content": "부칙(가사소송법) <제22164호,2026.12.29>\n제1조(시행일) 이 법은 2028년 3월 1일부터 시행한다.\n제2조부터 제16조까지 생략\n제17조(다른 법률의 개정) ①부터 ⑤까지 생략\n⑥ 농업협동조합법 일부를 다음과 같이 개정한다.\n제29조제2항제4호 중 \"심판\"을 \"결정\"으로 한다.\n⑦부터 <27>까지 생략\n제18조 생략",
+      "provision_id": "law:농업협동조합법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293485",
+      "source_version_uid": "001519:293485:20280301",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20280301",
+      "enforcement_date": "20280301"
     }
   ],
   "appendices": [
@@ -31803,9 +31823,10 @@
   "addendum_provision_id": "law:농업협동조합법#ADDENDUM",
   "amendment_provision_id": "law:농업협동조합법#AMENDMENT",
   "future_enforcement_dates": [
-    "20270311"
+    "20270311",
+    "20280301"
   ],
   "has_future": true,
-  "version_count": 2,
+  "version_count": 3,
   "git_path": "농업협동조합법/법률/농업협동조합법.json"
 }
