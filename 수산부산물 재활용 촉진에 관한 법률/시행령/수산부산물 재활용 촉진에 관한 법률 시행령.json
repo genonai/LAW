@@ -120,7 +120,14 @@
         "changed": "N",
         "article_key": "0002001",
         "images": [],
-        "provision_id": "law:수산부산물재활용촉진에관한법률시행령#JO0002"
+        "provision_id": "law:수산부산물재활용촉진에관한법률시행령#JO0002",
+        "scheduled": [
+          {
+            "enforcement_date": "20271230",
+            "change": "개정",
+            "content": "제2조(적용대상 수산부산물의 종류) 「수산부산물 재활용 촉진에 관한 법률」(이하 \"법\"이라 한다) 제3조제4항에 따라 법의 적용대상이 되는 수산부산물의 종류는 패류(貝類) 껍데기로 한다. <개정 2026.12.29>\n1. 삭제<2026.12.29>\n2. 삭제<2026.12.29>\n3. 삭제<2026.12.29>\n4. 삭제<2026.12.29>\n5. 삭제<2026.12.29>\n6. 삭제<2026.12.29>"
+          }
+        ]
       },
       {
         "article_no": "제3조",
@@ -2179,6 +2186,19 @@
       "source_version_uid": "014311:273069:20250807",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20250807"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "37014",
+      "addendum_key": "2026122937014",
+      "content": "부칙 <제37014호,2026.12.29>\n제1조(시행일) 이 영은 공포 후 1년이 경과한 날부터 시행한다.\n제2조(수산부산물의 종류에 관한 적용례) 제2조의 개정규정은 이 영 시행 이후 수산부산물을 배출하는 경우부터 적용한다.",
+      "provision_id": "law:수산부산물재활용촉진에관한법률시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293509",
+      "source_version_uid": "014311:293509:20271230",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20271230",
+      "enforcement_date": "20271230"
     }
   ],
   "appendices": [
@@ -2487,8 +2507,10 @@
   "provision_id": "law:수산부산물재활용촉진에관한법률시행령#DOC",
   "addendum_provision_id": "law:수산부산물재활용촉진에관한법률시행령#ADDENDUM",
   "amendment_provision_id": "law:수산부산물재활용촉진에관한법률시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20271230"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "수산부산물 재활용 촉진에 관한 법률/시행령/수산부산물 재활용 촉진에 관한 법률 시행령.json"
 }
