@@ -235,7 +235,14 @@
         "changed": "Y",
         "article_key": "0008001",
         "images": [],
-        "provision_id": "law:부재선고에관한특별조치법#JO0008"
+        "provision_id": "law:부재선고에관한특별조치법#JO0008",
+        "scheduled": [
+          {
+            "enforcement_date": "20280301",
+            "change": "개정",
+            "content": "제8조(공시최고)\n① 부재선고를 할 때에는 공시최고(公示催告)를 하여야 하며, 그 기간은 1개월 이상으로 한다.\n② 공시최고에는 다음 각 호의 사항을 기재하여야 한다. <개정 2026.12.29>\n1. 결정 청구인의 성명 및 주소\n2. 잔류자의 성명, 생년월일, 등록기준지 및 원본적(原本籍)\n3. 잔류자는 공시최고일까지 군사분계선 이북 지역이 아닌 곳에 거주하고 있는 사실을 신고하여야 하며, 그 신고를 하지 아니하면 부재선고를 받는다는 것\n4. 잔류자가 국내 또는 군사분계선 이북 지역이 아닌 곳에 거주하고 있는 사실을 아는 사람은 공시최고일까지 그 사실을 신고할 것\n5. 공시최고일\n③ 제1항과 제2항에 따른 공시최고의 공고는 가정법원의 게시판에 게시하여야 한다."
+          }
+        ]
       },
       {
         "article_no": "제9조",
@@ -250,7 +257,14 @@
         "changed": "Y",
         "article_key": "0009001",
         "images": [],
-        "provision_id": "law:부재선고에관한특별조치법#JO0009"
+        "provision_id": "law:부재선고에관한특별조치법#JO0009",
+        "scheduled": [
+          {
+            "enforcement_date": "20280301",
+            "change": "개정",
+            "content": "제9조(준용규정) 이 법에 규정한 것 외에 부재선고 또는 그 취소의 결정절차에 관하여는 「가사소송법」 중 실종에 관한 규정을 준용한다. 다만, 부재선고와 그 취소의 공고는 하지 아니한다. <개정 2026.12.29>"
+          }
+        ]
       },
       {
         "article_no": "제10조",
@@ -485,6 +499,19 @@
       "source_version_uid": "001264:97990:20091229",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20091229"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "22164",
+      "addendum_key": "2026122922164",
+      "content": "부칙(가사소송법) <제22164호,2026.12.29>\n제1조(시행일) 이 법은 2028년 3월 1일부터 시행한다.\n제2조부터 제16조까지 생략\n제17조(다른 법률의 개정) ①부터 ⑫까지 생략\n⑬ 부재선고에 관한 특별조치법 일부를 다음과 같이 개정한다.\n제8조제2항제1호 중 \"심판\"을 \"결정\"으로 한다.\n제9조 본문 중 \"심판절차\"를 \"결정절차\"로 한다.\n⑭부터 <27>까지 생략\n제18조 생략",
+      "provision_id": "law:부재선고에관한특별조치법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293619",
+      "source_version_uid": "001264:293619:20280301",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20280301",
+      "enforcement_date": "20280301"
     }
   ],
   "appendices": [],
@@ -519,8 +546,10 @@
   "provision_id": "law:부재선고에관한특별조치법#DOC",
   "addendum_provision_id": "law:부재선고에관한특별조치법#ADDENDUM",
   "amendment_provision_id": "law:부재선고에관한특별조치법#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20280301"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json"
 }
