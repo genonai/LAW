@@ -1284,7 +1284,14 @@
         "changed": "N",
         "article_key": "0014001",
         "images": [],
-        "provision_id": "law:국제입양에관한법률#JO0014"
+        "provision_id": "law:국제입양에관한법률#JO0014",
+        "scheduled": [
+          {
+            "enforcement_date": "20280301",
+            "change": "개정",
+            "content": "제14조(입양의 효력발생)\n① 이 절에 따른 입양은 가정법원의 인용결정 확정으로 그 효력이 발생한다. 이 경우 양부모 또는 양자는 가정법원의 입양허가 재판서를 첨부하여 「가족관계의 등록 등에 관한 법률」에서 정하는 바에 따라 입양 신고 또는 친양자 입양 신고를 하여야 한다. <개정 2026.12.29>\n② 가정법원은 입양에 관한 결정이 확정된 경우 그 내용을 지체 없이 보건복지부장관 및 양자의 주소지를 관할하는 시장ㆍ군수ㆍ구청장(자치구의 구청장을 말한다. 이하 같다)에게 통지하여야 한다. <개정 2026.12.29>"
+          }
+        ]
       },
       {
         "article_no": "제15조",
@@ -1413,7 +1420,14 @@
         "changed": "N",
         "article_key": "0015001",
         "images": [],
-        "provision_id": "law:국제입양에관한법률#JO0015"
+        "provision_id": "law:국제입양에관한법률#JO0015",
+        "scheduled": [
+          {
+            "enforcement_date": "20280301",
+            "change": "개정",
+            "content": "제15조(아동의 인도)\n① 아동의 친생부모, 후견인 또는 그 외 적법한 절차에 따라 아동을 보호하고 있는 자는 제12조제1항에 따른 입양허가 인용결정 확정 후 양자가 된 아동을 양부모에게 직접 인도한다. 다만, 제7조제1항제2호에 따른 아동을 입양하려는 경우에는 그러하지 아니하다. <개정 2026.12.29>\n② 아동의 인도는 보건복지부령으로 정하는 특별한 사정이 없는 한 대한민국에서 이루어져야 한다."
+          }
+        ]
       },
       {
         "article_no": "제16조",
@@ -2952,6 +2966,19 @@
       "source_version_uid": "014473:279711:20260512",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260512"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "22164",
+      "addendum_key": "2026122922164",
+      "content": "부칙(가사소송법) <제22164호,2026.12.29>\n제1조(시행일) 이 법은 2028년 3월 1일부터 시행한다.\n제2조부터 제16조까지 생략\n제17조(다른 법률의 개정) ①부터 ③까지 생략\n④ 국제입양에 관한 법률 일부를 다음과 같이 개정한다.\n제14조제1항 전단 중 \"인용심판\"을 \"인용결정\"으로 하고, 같은 조 제2항 중 \"심판\"을 \"결정\"으로 한다.\n제15조제1항 본문 중 \"인용심판\"을 \"인용결정\"으로 한다.\n⑤부터 <27>까지 생략\n제18조 생략",
+      "provision_id": "law:국제입양에관한법률#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293481",
+      "source_version_uid": "014473:293481:20280301",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20280301",
+      "enforcement_date": "20280301"
     }
   ],
   "appendices": [],
@@ -2988,8 +3015,10 @@
   "provision_id": "law:국제입양에관한법률#DOC",
   "addendum_provision_id": "law:국제입양에관한법률#ADDENDUM",
   "amendment_provision_id": "law:국제입양에관한법률#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20280301"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "국제입양에 관한 법률/법률/국제입양에 관한 법률.json"
 }
