@@ -685,7 +685,14 @@
         "changed": "N",
         "article_key": "0013001",
         "images": [],
-        "provision_id": "law:전기공사공제조합법#JO0013"
+        "provision_id": "law:전기공사공제조합법#JO0013",
+        "scheduled": [
+          {
+            "enforcement_date": "20280301",
+            "change": "개정",
+            "content": "제13조(조합원의 탈퇴)\n① 조합원은 탈퇴일 30일 전에 탈퇴할 것을 예고하고, 탈퇴하거나 소유 지분 전부를 양도함으로써 임의탈퇴할 수 있다.\n② 조합원이 다음 각 호의 어느 하나에 해당할 때에는 당연히 탈퇴된다. <개정 2014.1.21, 2026.12.29>\n1. 조합원 자격을 상실하였을 때\n2. 성년후견개시의 결정 또는 파산 선고를 받았을 때\n3. 제명(除名)되었을 때"
+          }
+        ]
       },
       {
         "article_no": "제14조",
@@ -2310,6 +2317,19 @@
       "source_version_uid": "001858:280037:20260303",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260303"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "22164",
+      "addendum_key": "2026122922164",
+      "content": "부칙(가사소송법) <제22164호,2026.12.29>\n제1조(시행일) 이 법은 2028년 3월 1일부터 시행한다.\n제2조부터 제16조까지 생략\n제17조(다른 법률의 개정) ①부터 <20>까지 생략\n<21> 전기공사공제조합법 일부를 다음과 같이 개정한다.\n제13조제2항제2호 중 \"심판\"을 \"결정\"으로 한다.\n<22>부터 <27>까지 생략\n제18조 생략",
+      "provision_id": "law:전기공사공제조합법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293635",
+      "source_version_uid": "001858:293635:20280301",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20280301",
+      "enforcement_date": "20280301"
     }
   ],
   "appendices": [],
@@ -2345,8 +2365,10 @@
   "provision_id": "law:전기공사공제조합법#DOC",
   "addendum_provision_id": "law:전기공사공제조합법#ADDENDUM",
   "amendment_provision_id": "law:전기공사공제조합법#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20280301"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "전기공사공제조합법/법률/전기공사공제조합법.json"
 }
