@@ -1046,7 +1046,14 @@
         "changed": "N",
         "article_key": "0005001",
         "images": [],
-        "provision_id": "law:폐기물처리시설설치촉진및주변지역지원등에관한법률시행령#JO0005"
+        "provision_id": "law:폐기물처리시설설치촉진및주변지역지원등에관한법률시행령#JO0005",
+        "scheduled": [
+          {
+            "enforcement_date": "20270227",
+            "change": "개정",
+            "content": "제5조(폐기물처리수수료의 차등 적용 범위) 법 제8조에서 \"대통령령으로 정하는 범위\"란 폐기물처리수수료의 100분의 20을 말한다. <개정 2026.11.26>"
+          }
+        ]
       },
       {
         "article_no": "제6조",
@@ -8228,8 +8235,10 @@
   "provision_id": "law:폐기물처리시설설치촉진및주변지역지원등에관한법률시행령#DOC",
   "addendum_provision_id": "law:폐기물처리시설설치촉진및주변지역지원등에관한법률시행령#ADDENDUM",
   "amendment_provision_id": "law:폐기물처리시설설치촉진및주변지역지원등에관한법률시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270227"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "폐기물처리시설 설치촉진 및 주변지역지원 등에 관한 법률/시행령/폐기물처리시설 설치촉진 및 주변지역지원 등에 관한 법률 시행령.json"
 }
