@@ -41,7 +41,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "02-2110-3164",
-        "부서키": "210420",
+        "부서키": "438563",
         "부서명": "법무심의관실",
         "소관부처명": "법무부",
         "소관부처코드": "1270000"
@@ -70,7 +70,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0001001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0001"
       },
@@ -86,7 +85,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0002001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0002"
       },
@@ -102,7 +100,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0003001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0003"
       },
@@ -120,27 +117,6 @@
             "target_category": "법령",
             "source_article_no": "제4조",
             "source_clause": "제4조",
-            "link_text": "「민법」",
-            "line_text": "제4조(부재선고의 효과) 부재선고를 받은 사람은 가족관계등록부를 폐쇄한다. 이 경우 「민법」 제997조의 적용 및 혼인에 관하여는 실종선고를 받은 것으로 본다.",
-            "target_law_name": "민법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284415",
-            "target_url": "https://www.law.go.kr/법령/민법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:부재선고에관한특별조치법#JO0004",
-            "reference_id": "law:민법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
             "link_text": "제997조",
             "line_text": "제4조(부재선고의 효과) 부재선고를 받은 사람은 가족관계등록부를 폐쇄한다. 이 경우 「민법」 제997조의 적용 및 혼인에 관하여는 실종선고를 받은 것으로 본다.",
             "target_law_name": "민법",
@@ -152,16 +128,13 @@
             "source_provision_id": "law:부재선고에관한특별조치법#JO0004",
             "reference_id": "law:민법#JO0997",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "민법/법률/민법.json"
           }
         ],
         "note": "[전문개정 2009.12.29]",
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0004001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0004"
       },
@@ -179,27 +152,6 @@
             "target_category": "법령",
             "source_article_no": "제5조",
             "source_clause": "제5조",
-            "link_text": "「민법」",
-            "line_text": "② 부재선고 취소의 경우에는 「민법」 제29조제2항을 준용한다.",
-            "target_law_name": "민법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284415",
-            "target_url": "https://www.law.go.kr/법령/민법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:부재선고에관한특별조치법#JO0005",
-            "reference_id": "law:민법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
             "link_text": "제29조",
             "line_text": "② 부재선고 취소의 경우에는 「민법」 제29조제2항을 준용한다.",
             "target_law_name": "민법",
@@ -211,9 +163,7 @@
             "source_provision_id": "law:부재선고에관한특별조치법#JO0005",
             "reference_id": "law:민법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "민법/법률/민법.json"
           },
           {
             "relation_type": "citation",
@@ -232,16 +182,13 @@
             "source_provision_id": "law:부재선고에관한특별조치법#JO0005",
             "reference_id": "law:민법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "민법/법률/민법.json"
           }
         ],
         "note": "[전문개정 2009.12.29]",
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0005001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0005"
       },
@@ -257,7 +204,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0006001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0006"
       },
@@ -273,7 +219,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0007001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0007"
       },
@@ -289,7 +234,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0008001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0008"
       },
@@ -300,34 +244,11 @@
         "chapter_path": "",
         "content": "제9조(준용규정) 이 법에 규정한 것 외에 부재선고 또는 그 취소의 심판절차에 관하여는 「가사소송법」 중 실종에 관한 규정을 준용한다. 다만, 부재선고와 그 취소의 공고는 하지 아니한다.",
         "enforcement_date": "20091229",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조",
-            "source_clause": "제9조",
-            "link_text": "「가사소송법」",
-            "line_text": "제9조(준용규정) 이 법에 규정한 것 외에 부재선고 또는 그 취소의 심판절차에 관하여는 「가사소송법」 중 실종에 관한 규정을 준용한다. 다만, 부재선고와 그 취소의 공고는 하지 아니한다.",
-            "target_law_name": "가사소송법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265309",
-            "target_url": "https://www.law.go.kr/법령/가사소송법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:부재선고에관한특별조치법#JO0009",
-            "reference_id": "law:가사소송법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2009.12.29]",
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0009001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0009"
       },
@@ -338,34 +259,11 @@
         "chapter_path": "",
         "content": "제10조(부재선고 등의 신고) 부재선고 또는 부재선고 취소의 신고에 관하여는 「가족관계의 등록 등에 관한 법률」 중 실종에 관한 규정을 준용한다.",
         "enforcement_date": "20091229",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「가족관계의 등록 등에 관한 법률」",
-            "line_text": "제10조(부재선고 등의 신고) 부재선고 또는 부재선고 취소의 신고에 관하여는 「가족관계의 등록 등에 관한 법률」 중 실종에 관한 규정을 준용한다.",
-            "target_law_name": "가족관계의 등록 등에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "257203",
-            "target_url": "https://www.law.go.kr/법령/가족관계의 등록 등에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:부재선고에관한특별조치법#JO0010",
-            "reference_id": "law:가족관계의등록등에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "가족관계의 등록 등에 관한 법률/법률/가족관계의 등록 등에 관한 법률.json",
-            "target_git_path": "가족관계의 등록 등에 관한 법률/법률/가족관계의 등록 등에 관한 법률.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2009.12.29]",
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0010001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0010"
       },
@@ -380,7 +278,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0011001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0011"
       },
@@ -395,7 +292,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0012001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0012"
       },
@@ -410,7 +306,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0013001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0013"
       },
@@ -426,7 +321,6 @@
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0014001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0014"
       },
@@ -455,9 +349,7 @@
             "source_provision_id": "law:부재선고에관한특별조치법#JO0015",
             "reference_id": "law:부재선고에관한특별조치법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json",
-            "target_git_path": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -476,9 +368,7 @@
             "source_provision_id": "law:부재선고에관한특별조치법#JO0015",
             "reference_id": "law:부재선고에관한특별조치법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json",
-            "target_git_path": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -497,16 +387,13 @@
             "source_provision_id": "law:부재선고에관한특별조치법#JO0015",
             "reference_id": "law:부재선고에관한특별조치법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json",
-            "target_git_path": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json"
           }
         ],
         "note": "[전문개정 2009.12.29]",
         "revision_type": "일부개정",
         "changed": "Y",
         "article_key": "0015001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0015"
       },
@@ -521,7 +408,6 @@
         "revision_type": "일부개정",
         "changed": "N",
         "article_key": "0016001",
-        "moved": "000000",
         "images": [],
         "provision_id": "law:부재선고에관한특별조치법#JO0016"
       }
@@ -568,7 +454,7 @@
       "promulgation_date": "20050331",
       "promulgation_no": "07427",
       "addendum_key": "2005033107427",
-      "content": "부칙(민법) <제7427호,2005.3.31>\n제1조 (시행일) 이 법은 공포한 날부터 시행한다. 다만, ···<생략>··· 부칙 제7조(제2항 및 제29항을 제외한다)의 규정은 2008년 1월 1일부터 시행한다.\n제2조 내지 제6조 생략\n제7조 (다른 법률의 개정) ①내지 ⑮생략\n<16>부재선고등에관한특별조치법 일부를 다음과 같이 개정한다.\n제3조중 \"호주 또는 가족\"을 \"가족\"으로 한다.\n<17>내지 <29>생략",
+      "content": "부칙(민법) <제7427호,2005.3.31>\n제1조 (시행일) 이 법은 공포한 날부터 시행한다. 다만, ㆍㆍㆍ<생략>ㆍㆍㆍ 부칙 제7조(제2항 및 제29항을 제외한다)의 규정은 2008년 1월 1일부터 시행한다.\n제2조 내지 제6조 생략\n제7조 (다른 법률의 개정) ①내지 ⑮생략\n<16>부재선고등에관한특별조치법 일부를 다음과 같이 개정한다.\n제3조중 \"호주 또는 가족\"을 \"가족\"으로 한다.\n<17>내지 <29>생략",
       "provision_id": "law:부재선고에관한특별조치법#ADDENDUM",
       "is_future": false,
       "source_mst": "97990",
@@ -580,7 +466,7 @@
       "promulgation_date": "20070517",
       "promulgation_no": "08435",
       "addendum_key": "2007051708435",
-      "content": "부칙(가족관계의 등록 등에 관한 법률) <제8435호,2007.5.17>\n제1조 (시행일) 이 법은 2008년 1월 1일부터 시행한다. <단서 생략>\n제2조 부터 제7조까지 생략\n제8조 (다른 법률의 개정) ①부터 <38>까지 생략\n<39> 불재선고등에관한특별조치법 일부를 다음과 같이 개정한다.\n제1조 중 \"취적\"을 \"가족관계등록창설\"로, \"이중호적\"을 \"이중가족관계등록부\"로 한다.\n제2조제2항 중 \"호적\"을 \"가족관계등록부\"로 한다.\n제4조 전단 중 \"호적에서 제적\"을 \"가족관계등록부에서 말소\"로 한다.\n제6조 중 \"본적지\"를 \"등록기준지\"로 한다.\n제7조 중 \"호적등본\"을 \"가족관계등록부의 증명서\"로 한다.\n제8조제2항제2호 중 \"본적\"을 \"등록기준지\"로 한다.\n제10조 중 \"호적법\"을 \"「가족관계의 등록 등에 관한 법률」\"로 한다.\n제14조 중 \"이중호적말소\"를 \"이중가족관계등록부폐쇄\"로 한다.\n제9조 생략",
+      "content": "부칙(가족관계의 등록 등에 관한 법률) <제8435호,2007.5.17>\n제1조 (시행일) 이 법은 2008년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제7조까지 생략\n제8조 (다른 법률의 개정) ①부터 <38>까지 생략\n<39> 불재선고등에관한특별조치법 일부를 다음과 같이 개정한다.\n제1조 중 \"취적\"을 \"가족관계등록창설\"로, \"이중호적\"을 \"이중가족관계등록부\"로 한다.\n제2조제2항 중 \"호적\"을 \"가족관계등록부\"로 한다.\n제4조 전단 중 \"호적에서 제적\"을 \"가족관계등록부에서 말소\"로 한다.\n제6조 중 \"본적지\"를 \"등록기준지\"로 한다.\n제7조 중 \"호적등본\"을 \"가족관계등록부의 증명서\"로 한다.\n제8조제2항제2호 중 \"본적\"을 \"등록기준지\"로 한다.\n제10조 중 \"호적법\"을 \"「가족관계의 등록 등에 관한 법률」\"로 한다.\n제14조 중 \"이중호적말소\"를 \"이중가족관계등록부폐쇄\"로 한다.\n제9조 생략",
       "provision_id": "law:부재선고에관한특별조치법#ADDENDUM",
       "is_future": false,
       "source_mst": "97990",
@@ -604,16 +490,16 @@
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 10,
+    "relations_total": 6,
     "by_category": {
-      "법령": 10
+      "법령": 6
     },
     "by_relation_type": {
-      "citation": 7,
+      "citation": 3,
       "internal_ref": 3
     },
     "articles_total": 16,
-    "articles_with_relations": 5,
+    "articles_with_relations": 3,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -621,8 +507,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 6,
     "appendices_count": 0,
-    "pop_miss": 0,
-    "pop_miss_by_reason": {},
+    "pop_miss": 4,
+    "pop_miss_by_reason": {
+      "target_name_missing": 4
+    },
     "pop_skipped_addendum": 0
   },
   "source": {
@@ -634,6 +522,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "부재선고에 관한 특별조치법/법률/부재선고에 관한 특별조치법.json"
 }
