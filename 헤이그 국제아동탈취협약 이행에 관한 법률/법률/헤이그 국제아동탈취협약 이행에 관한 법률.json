@@ -40,8 +40,8 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "02-2110-4539",
-        "부서키": "236565",
-        "부서명": "국제법무과",
+        "부서키": "438599",
+        "부서명": "국제법무정책과",
         "소관부처명": "법무부",
         "소관부처코드": "1270000"
       }
@@ -97,9 +97,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0002",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -118,9 +116,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0002",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           }
         ],
         "revision_type": "제정",
@@ -184,6 +180,27 @@
         "enforcement_date": "20130301",
         "relations": [
           {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제6조",
+            "source_clause": "제6조",
+            "link_text": "정하는",
+            "line_text": "법무부장관은 아동탈취 등과 관련된 분쟁의 우호적 해결 또는 아동의 자발적 반환을 위하여 협약에서 정하는 바에 따라 필요한 조치를 할 수 있다",
+            "target_law_name": "헤이그 국제아동탈취협약 조정절차 운영지침",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "2100000287638",
+            "target_url": "https://www.law.go.kr/행정규칙/헤이그 국제아동탈취협약 조정절차 운영지침",
+            "resolve_method": "delegation",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙",
+            "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0006",
+            "reference_id": "admrul:헤이그국제아동탈취협약조정절차운영지침#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "헤이그 국제아동탈취협약 조정절차 운영지침/헤이그 국제아동탈취협약 조정절차 운영지침.json"
+          },
+          {
             "relation_type": "internal_ref",
             "delegation_type": null,
             "target_category": "법령",
@@ -200,9 +217,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0006",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -221,9 +236,26 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0006",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제6조",
+            "source_clause": "제6조",
+            "link_text": "정하는",
+            "line_text": "제6조(분쟁의 우호적 해결 등) 제5조제1항의 신청을 받은 법무부장관은 아동탈취 등과 관련된 분쟁의 우호적 해결 또는 아동의 자발적 반환을 위하여 협약에서 정하는 바에 따라 필요한 조치를 할 수 있다.",
+            "target_law_name": "헤이그 국제아동탈취협약 조정절차 운영지침",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/헤이그 국제아동탈취협약 조정절차 운영지침",
+            "resolve_method": "render",
+            "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0006",
+            "reference_id": "admrul:헤이그국제아동탈취협약조정절차운영지침#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "헤이그 국제아동탈취협약 조정절차 운영지침/헤이그 국제아동탈취협약 조정절차 운영지침.json"
           }
         ],
         "revision_type": "제정",
@@ -258,9 +290,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -279,9 +309,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -300,9 +328,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -321,9 +347,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -342,9 +366,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -363,9 +385,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -384,9 +404,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -405,9 +423,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -426,9 +442,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -447,9 +461,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "delegation",
@@ -468,9 +480,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한대법원규칙#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 대법원규칙/법률/헤이그 국제아동탈취협약 이행에 관한 대법원규칙.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 대법원규칙/법률/헤이그 국제아동탈취협약 이행에 관한 대법원규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 대법원규칙/법률/헤이그 국제아동탈취협약 이행에 관한 대법원규칙.json"
           }
         ],
         "revision_type": "제정",
@@ -520,9 +530,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0009",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -541,9 +549,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0009",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -562,30 +568,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0009",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조",
-            "source_clause": "제9조",
-            "link_text": "「공공기관의 운영에 관한 법률」",
-            "line_text": "제9조(관계 기관에 대한 협조요청) 법무부장관은 제5조제1항의 신청에 따른 지원, 제8조에 따른 지원 등 협약의 이행을 위하여 필요하면 관계 중앙행정기관, 지방자치단체, 공공기관(「공공기관의 운영에 관한 법률」에 따른 공공기관을 말한다) 또는 법원행정처의 장에게 아동의 출입국과 소재, 사회적 배경 등 아동 관련 자료 또는 정보의 제공, 그 밖에 협약 제7조에 따른 중앙당국의 역할을 수행하는 데 필요한 협조를 요청할 수 있다. 이 경우 그 요청을 받은 기관의 장은 특별한 사정이 없으면 그 요청에 따라야 한다.",
-            "target_law_name": "공공기관의 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276057",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 운영에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0009",
-            "reference_id": "law:공공기관의운영에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -604,9 +587,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0009",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
           }
         ],
         "revision_type": "제정",
@@ -660,48 +641,6 @@
             "target_category": "법령",
             "source_article_no": "제12조",
             "source_clause": "제12조",
-            "link_text": "「가사소송법」",
-            "line_text": "② 제1항에 따른 아동반환 청구에 관하여는 협약, 이 법 및 대법원규칙으로 정한 사항을 제외하고는 「가사소송법」에 따른 마류(類) 가사비송사건에 관한 규정을 준용한다.",
-            "target_law_name": "가사소송법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265309",
-            "target_url": "https://www.law.go.kr/법령/가사소송법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
-            "reference_id": "law:가사소송법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「가사소송법」",
-            "line_text": "② 제1항에 따른 아동반환 청구에 관하여는 협약, 이 법 및 대법원규칙으로 정한 사항을 제외하고는 「가사소송법」에 따른 마류(類) 가사비송사건에 관한 규정을 준용한다.",
-            "target_law_name": "가사소송법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265309",
-            "target_url": "https://www.law.go.kr/법령/가사소송법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
-            "reference_id": "law:가사소송법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
             "link_text": "제62조",
             "line_text": "③ 법원은 제1항의 청구 사건에 관하여 아동의 권익 보호 또는 아동의 추가적인 탈취나 은닉을 예방하기 위하여 「가사소송법」 제62조에 따른 사전처분 또는 같은 법 제63조에 따른 가처분을 할 수 있다.",
             "target_law_name": "가사소송법",
@@ -713,30 +652,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "reference_id": "law:가사소송법#JO0062",
             "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "같은 법",
-            "line_text": "③ 법원은 제1항의 청구 사건에 관하여 아동의 권익 보호 또는 아동의 추가적인 탈취나 은닉을 예방하기 위하여 「가사소송법」 제62조에 따른 사전처분 또는 같은 법 제63조에 따른 가처분을 할 수 있다.",
-            "target_law_name": "가사소송법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265309",
-            "target_url": "https://www.law.go.kr/법령/가사소송법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
-            "reference_id": "law:가사소송법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "가사소송법/법률/가사소송법.json"
           },
           {
             "relation_type": "citation",
@@ -755,9 +671,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "reference_id": "law:가사소송법#JO0063",
             "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "가사소송법/법률/가사소송법.json"
           },
           {
             "relation_type": "delegation",
@@ -776,9 +690,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한대법원규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 대법원규칙/법률/헤이그 국제아동탈취협약 이행에 관한 대법원규칙.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 대법원규칙/법률/헤이그 국제아동탈취협약 이행에 관한 대법원규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 대법원규칙/법률/헤이그 국제아동탈취협약 이행에 관한 대법원규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -797,9 +709,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0012",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한대법원규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 대법원규칙/법률/헤이그 국제아동탈취협약 이행에 관한 대법원규칙.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 대법원규칙/법률/헤이그 국제아동탈취협약 이행에 관한 대법원규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 대법원규칙/법률/헤이그 국제아동탈취협약 이행에 관한 대법원규칙.json"
           }
         ],
         "revision_type": "제정",
@@ -823,27 +733,6 @@
             "target_category": "법령",
             "source_article_no": "제13조",
             "source_clause": "제13조",
-            "link_text": "「가사소송법」",
-            "line_text": "④ 제1항부터 제3항까지의 규정에 따른 이행명령, 과태료 부과 및 감치 명령의 방식, 절차 등에 관하여는 「가사소송법」 제64조, 제67조제1항 및 제68조를 준용한다.",
-            "target_law_name": "가사소송법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265309",
-            "target_url": "https://www.law.go.kr/법령/가사소송법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0013",
-            "reference_id": "law:가사소송법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제13조",
-            "source_clause": "제13조",
             "link_text": "제64조",
             "line_text": "④ 제1항부터 제3항까지의 규정에 따른 이행명령, 과태료 부과 및 감치 명령의 방식, 절차 등에 관하여는 「가사소송법」 제64조, 제67조제1항 및 제68조를 준용한다.",
             "target_law_name": "가사소송법",
@@ -855,9 +744,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0013",
             "reference_id": "law:가사소송법#JO0064",
             "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "가사소송법/법률/가사소송법.json"
           },
           {
             "relation_type": "citation",
@@ -876,9 +763,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0013",
             "reference_id": "law:가사소송법#JO0067",
             "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "가사소송법/법률/가사소송법.json"
           },
           {
             "relation_type": "citation",
@@ -897,9 +782,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0013",
             "reference_id": "law:가사소송법#JO0067",
             "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "가사소송법/법률/가사소송법.json"
           },
           {
             "relation_type": "citation",
@@ -918,9 +801,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0013",
             "reference_id": "law:가사소송법#JO0068",
             "target_repo": "LAW",
-            "target_git_path_guess": "가사소송법/법률/가사소송법.json",
-            "target_git_path": "가사소송법/법률/가사소송법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "가사소송법/법률/가사소송법.json"
           }
         ],
         "revision_type": "제정",
@@ -952,29 +833,7 @@
         "chapter_path": "제4장 보칙",
         "content": "제15조(소송비용) 국가는 「법률구조법」에 따른 법률구조 등 법령에 따른 법률구조의 적용대상이 되는 경우를 제외하고는 변호사비용 등 소송비용의 지급의무를 부담하지 아니한다.",
         "enforcement_date": "20130301",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조",
-            "source_clause": "제15조",
-            "link_text": "「법률구조법」",
-            "line_text": "제15조(소송비용) 국가는 「법률구조법」에 따른 법률구조 등 법령에 따른 법률구조의 적용대상이 되는 경우를 제외하고는 변호사비용 등 소송비용의 지급의무를 부담하지 아니한다.",
-            "target_law_name": "법률구조법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "239375",
-            "target_url": "https://www.law.go.kr/법령/법률구조법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0015",
-            "reference_id": "law:법률구조법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "법률구조법/법률/법률구조법.json",
-            "target_git_path": "법률구조법/법률/법률구조법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "revision_type": "제정",
         "changed": "Y",
         "article_key": "0015001",
@@ -1022,9 +881,7 @@
             "source_provision_id": "law:헤이그국제아동탈취협약이행에관한법률#JO0017",
             "reference_id": "law:헤이그국제아동탈취협약이행에관한법률시행규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/시행규칙/헤이그 국제아동탈취협약 이행에 관한 법률 시행규칙.json",
-            "target_git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/시행규칙/헤이그 국제아동탈취협약 이행에 관한 법률 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "헤이그 국제아동탈취협약 이행에 관한 법률/시행규칙/헤이그 국제아동탈취협약 이행에 관한 법률 시행규칙.json"
           }
         ],
         "revision_type": "제정",
@@ -1053,17 +910,18 @@
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 34,
+    "relations_total": 30,
     "by_category": {
-      "법령": 34
+      "법령": 28,
+      "행정규칙": 2
     },
     "by_relation_type": {
       "internal_ref": 18,
-      "delegation": 4,
-      "citation": 12
+      "delegation": 6,
+      "citation": 6
     },
     "articles_total": 17,
-    "articles_with_relations": 8,
+    "articles_with_relations": 7,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -1071,9 +929,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 1,
     "appendices_count": 0,
-    "pop_miss": 1,
+    "pop_miss": 7,
     "pop_miss_by_reason": {
-      "target_article_missing": 1
+      "target_article_missing": 1,
+      "target_name_missing": 6
     },
     "pop_skipped_addendum": 0
   },
@@ -1086,6 +945,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "헤이그 국제아동탈취협약 이행에 관한 법률/법률/헤이그 국제아동탈취협약 이행에 관한 법률.json"
 }
