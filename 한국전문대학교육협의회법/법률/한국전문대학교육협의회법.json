@@ -4,7 +4,9 @@
   "version_uid": "000896:208436:20191024",
   "law_name": "한국전문대학교육협의회법",
   "law_abbr": "",
-  "name_aliases": [],
+  "name_aliases": [
+    "KOREAN COUNCIL FOR UNIVERSITY COLLEGE EDUCATION ACT"
+  ],
   "law_type": "법률",
   "promulgation_no": "16342",
   "promulgation_date": "20190423",
@@ -17,6 +19,7 @@
     "법령명_한글": "한국전문대학교육협의회법",
     "공포번호": "16342",
     "전화번호": "044-203-6416",
+    "법령명_영어": "KOREAN COUNCIL FOR UNIVERSITY COLLEGE EDUCATION ACT",
     "언어": "한글",
     "제개정구분": "일부개정",
     "법령ID": "000896",
@@ -35,7 +38,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-203-6416",
-        "부서키": "209159",
+        "부서키": "436907",
         "부서명": "전문대학지원과",
         "소관부처명": "교육부",
         "소관부처코드": "1342000"
@@ -93,9 +96,7 @@
             "source_provision_id": "law:한국전문대학교육협의회법#JO0002",
             "reference_id": "law:한국전문대학교육협의회법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json",
-            "target_git_path": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json"
           }
         ],
         "note": "[전문개정 2010.3.17]",
@@ -227,48 +228,6 @@
         "enforcement_date": "20191024",
         "relations": [
           {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「국유재산법」",
-            "line_text": "① 국가 또는 지방자치단체는 협의회의 육성을 위하여 필요하면 국유재산 또는 공유재산을 「국유재산법」 또는 「공유재산 및 물품 관리법」에도 불구하고 협의회에 무상으로 대부하거나 사용하게 할 수 있다.",
-            "target_law_name": "국유재산법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283349",
-            "target_url": "https://www.law.go.kr/법령/국유재산법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국전문대학교육협의회법#JO0010",
-            "reference_id": "law:국유재산법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국유재산법/법률/국유재산법.json",
-            "target_git_path": "국유재산법/법률/국유재산법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「공유재산 및 물품 관리법」",
-            "line_text": "① 국가 또는 지방자치단체는 협의회의 육성을 위하여 필요하면 국유재산 또는 공유재산을 「국유재산법」 또는 「공유재산 및 물품 관리법」에도 불구하고 협의회에 무상으로 대부하거나 사용하게 할 수 있다.",
-            "target_law_name": "공유재산 및 물품 관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "258477",
-            "target_url": "https://www.law.go.kr/법령/공유재산 및 물품 관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국전문대학교육협의회법#JO0010",
-            "reference_id": "law:공유재산및물품관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공유재산 및 물품 관리법/법률/공유재산 및 물품 관리법.json",
-            "target_git_path": "공유재산 및 물품 관리법/법률/공유재산 및 물품 관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
             "relation_type": "delegation",
             "delegation_type": "시행령",
             "target_category": "법령",
@@ -285,9 +244,7 @@
             "source_provision_id": "law:한국전문대학교육협의회법#JO0010",
             "reference_id": "law:국유재산법시행령#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "국유재산법/시행령/국유재산법 시행령.json",
-            "target_git_path": "국유재산법/시행령/국유재산법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국유재산법/시행령/국유재산법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -306,9 +263,7 @@
             "source_provision_id": "law:한국전문대학교육협의회법#JO0010",
             "reference_id": "law:국유재산법시행령#JO0075",
             "target_repo": "LAW",
-            "target_git_path_guess": "국유재산법/시행령/국유재산법 시행령.json",
-            "target_git_path": "국유재산법/시행령/국유재산법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국유재산법/시행령/국유재산법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.3.17]",
@@ -344,9 +299,7 @@
             "source_provision_id": "law:한국전문대학교육협의회법#JO0011",
             "reference_id": "law:한국전문대학교육협의회법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json",
-            "target_git_path": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json"
           }
         ],
         "note": "[전문개정 2010.3.17]",
@@ -456,15 +409,13 @@
             "target_law_name": "행정권한의 위임 및 위탁에 관한 규정",
             "target_article_no": "제45조",
             "target_article_title": "교육부 소관",
-            "target_mst": "287047",
+            "target_mst": "290519",
             "target_url": "https://www.law.go.kr/법령/행정권한의 위임 및 위탁에 관한 규정/제45조",
             "resolve_method": "delegation",
             "source_provision_id": "law:한국전문대학교육협의회법#JO0017",
             "reference_id": "law:행정권한의위임및위탁에관한규정#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "행정권한의 위임 및 위탁에 관한 규정/법률/행정권한의 위임 및 위탁에 관한 규정.json",
-            "target_git_path": "행정권한의 위임 및 위탁에 관한 규정/법률/행정권한의 위임 및 위탁에 관한 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "행정권한의 위임 및 위탁에 관한 규정/법률/행정권한의 위임 및 위탁에 관한 규정.json"
           }
         ],
         "note": "[전문개정 2010.3.17]",
@@ -513,29 +464,7 @@
         "chapter_path": "",
         "content": "제20조(「민법」의 준용) 협의회에 관하여 이 법에서 규정한 것 외에는 「민법」 중 사단법인에 관한 규정을 준용한다.",
         "enforcement_date": "20191024",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제20조",
-            "source_clause": "제20조",
-            "link_text": "「민법」",
-            "line_text": "제20조(「민법」의 준용) 협의회에 관하여 이 법에서 규정한 것 외에는 「민법」 중 사단법인에 관한 규정을 준용한다.",
-            "target_law_name": "민법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284415",
-            "target_url": "https://www.law.go.kr/법령/민법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국전문대학교육협의회법#JO0020",
-            "reference_id": "law:민법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2010.3.17]",
         "revision_type": "일부개정",
         "changed": "N",
@@ -569,9 +498,7 @@
             "source_provision_id": "law:한국전문대학교육협의회법#JO0021",
             "reference_id": "law:한국전문대학교육협의회법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json",
-            "target_git_path": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json"
           }
         ],
         "note": "[전문개정 2010.3.17]",
@@ -613,7 +540,7 @@
       "promulgation_date": "20080229",
       "promulgation_no": "08852",
       "addendum_key": "2008022908852",
-      "content": "부칙(정부조직법) <제8852호,2008.2.29>\n제1조 (시행일) 이 법은 공포한 날부터 시행한다. 다만,ㆍㆍㆍ<생략>… 부칙 제6조에 따라 개정되는 법률 중 이 법의 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n제2조 부터 제5조까지 생략\n제6조 (다른 법률의 개정) ① 부터 <115> 까지 생략\n<116> 한국전문대학교육협의회법 일부를 다음과 같이 개정한다.\n제3조제1항제9호ㆍ제2항, 제6조제2항 본문, 제8조제2항 전단, 제14조, 제15조, 제17조제1항 및 제18조제2항 중 \"교육인적자원부장관\"을 각각 \"교육과학기술부장관\"으로 한다.\n<117> 부터 <760> 까지 생략\n제7조 생략",
+      "content": "부칙(정부조직법) <제8852호,2008.2.29>\n제1조 (시행일) 이 법은 공포한 날부터 시행한다. 다만,ㆍㆍㆍ<생략>… 부칙 제6조에 따라 개정되는 법률 중 이 법의 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n제2조부터 제5조까지 생략\n제6조 (다른 법률의 개정) ① 부터 <115> 까지 생략\n<116> 한국전문대학교육협의회법 일부를 다음과 같이 개정한다.\n제3조제1항제9호ㆍ제2항, 제6조제2항 본문, 제8조제2항 전단, 제14조, 제15조, 제17조제1항 및 제18조제2항 중 \"교육인적자원부장관\"을 각각 \"교육과학기술부장관\"으로 한다.\n<117> 부터 <760> 까지 생략\n제7조 생략",
       "provision_id": "law:한국전문대학교육협의회법#ADDENDUM",
       "is_future": false,
       "source_mst": "208436",
@@ -649,7 +576,7 @@
       "promulgation_date": "20130323",
       "promulgation_no": "11690",
       "addendum_key": "2013032311690",
-      "content": "부칙(정부조직법) <제11690호,2013.3.23>\n제1조(시행일) ① 이 법은 공포한 날부터 시행한다.\n② 생략\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 <87>까지 생략\n<88> 한국전문대학교육협의회법 일부를 다음과 같이 개정한다.\n제3조제1항제9호, 같은 조 제2항, 제6조제2항 본문, 제8조제2항 전단, 제14조, 제15조, 제17조제1항, 제18조제2항 및 제21조제2항 중 \"교육과학기술부장관\"을 각각 \"교육부장관\"으로 한다.\n<89>부터 <710>까지 생략\n제7조 생략",
+      "content": "부칙(정부조직법) <제11690호,2013.3.23>\n제1조(시행일) ① 이 법은 공포한 날부터 시행한다.\n② 생략\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 <87>까지 생략\n<88> 한국전문대학교육협의회법 일부를 다음과 같이 개정한다.\n제3조제1항제9호, 같은 조 제2항, 제6조제2항 본문, 제8조제2항 전단, 제14조, 제15조, 제17조제1항, 제18조제2항 및 제21조제2항 중 \"교육과학기술부장관\"을 각각 \"교육부장관\"으로 한다.\n<89>부터 <710>까지 생략\n제7조 생략",
       "provision_id": "law:한국전문대학교육협의회법#ADDENDUM",
       "is_future": false,
       "source_mst": "208436",
@@ -685,17 +612,16 @@
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 9,
+    "relations_total": 6,
     "by_category": {
-      "법령": 9
+      "법령": 6
     },
     "by_relation_type": {
       "internal_ref": 3,
-      "delegation": 3,
-      "citation": 3
+      "delegation": 3
     },
     "articles_total": 21,
-    "articles_with_relations": 6,
+    "articles_with_relations": 5,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -703,8 +629,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 8,
     "appendices_count": 0,
-    "pop_miss": 0,
-    "pop_miss_by_reason": {},
+    "pop_miss": 3,
+    "pop_miss_by_reason": {
+      "target_name_missing": 3
+    },
     "pop_skipped_addendum": 0
   },
   "source": {
@@ -716,6 +644,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json"
 }
