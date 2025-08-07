@@ -37,7 +37,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "051-773-5637, 5638, 5684",
-        "부서키": "344757",
+        "부서키": "437053",
         "부서명": "양식산업과",
         "소관부처명": "해양수산부",
         "소관부처코드": "1192000"
@@ -94,9 +94,7 @@
             "source_provision_id": "law:내수면어업법#JO0002",
             "reference_id": "law:내수면어업법시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -161,9 +159,7 @@
             "source_provision_id": "law:내수면어업법#JO0005",
             "reference_id": "law:내수면어업법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -182,9 +178,7 @@
             "source_provision_id": "law:내수면어업법#JO0005",
             "reference_id": "law:내수면어업법시행규칙#JO0001_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -203,9 +197,7 @@
             "source_provision_id": "law:내수면어업법#JO0005",
             "reference_id": "law:내수면어업법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.5.17][제목개정 2015.2.3]",
@@ -240,9 +232,7 @@
             "source_provision_id": "law:내수면어업법#JO0006",
             "reference_id": "law:내수면어업법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -261,9 +251,7 @@
             "source_provision_id": "law:내수면어업법#JO0006",
             "reference_id": "law:내수면어업법시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -298,30 +286,7 @@
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「수산업법」",
-            "line_text": "① 제6조에 따라 어업의 면허를 받은 자는 「수산업법」 제17조제1항에 따른 어업권원부(漁業權原簿)에 등록함으로써 어업권을 취득한다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0007",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -334,15 +299,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제17조",
             "target_article_title": "어업권의 등록",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제17조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:수산업법#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -355,36 +318,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제17조",
             "target_article_title": "어업권의 등록",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제17조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:수산업법#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「수산업법」",
-            "line_text": "① 제6조에 따라 어업의 면허를 받은 자는 「수산업법」 제17조제1항에 따른 어업권원부(漁業權原簿)에 등록함으로써 어업권을 취득한다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0007",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -397,15 +337,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제16조",
             "target_article_title": "어업권의 취득과 성질",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제16조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:수산업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -418,15 +356,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제16조",
             "target_article_title": "어업권의 취득과 성질",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제16조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:수산업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -439,15 +375,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제16조",
             "target_article_title": "어업권의 취득과 성질",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제16조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:수산업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -466,30 +400,7 @@
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:내수면어업법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "1. 「농어촌정비법」 제2조제6호에 따른 농업생산기반시설",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276431",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0007",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -502,15 +413,13 @@
             "target_law_name": "농어촌정비법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "276431",
+            "target_mst": "283947",
             "target_url": "https://www.law.go.kr/법령/농어촌정비법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:농어촌정비법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -523,36 +432,13 @@
             "target_law_name": "농어촌정비법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "276431",
+            "target_mst": "283947",
             "target_url": "https://www.law.go.kr/법령/농어촌정비법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:농어촌정비법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「댐건설ㆍ관리 및 주변지역지원 등에 관한 법률」",
-            "line_text": "2. 「댐건설ㆍ관리 및 주변지역지원 등에 관한 법률」 제2조제2호에 따른 다목적댐",
-            "target_law_name": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276719",
-            "target_url": "https://www.law.go.kr/법령/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0007",
-            "reference_id": "law:댐건설관리및주변지역지원등에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_git_path": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -565,15 +451,13 @@
             "target_law_name": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "276719",
+            "target_mst": "284331",
             "target_url": "https://www.law.go.kr/법령/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:댐건설관리및주변지역지원등에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_git_path": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -586,36 +470,13 @@
             "target_law_name": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "276719",
+            "target_mst": "284331",
             "target_url": "https://www.law.go.kr/법령/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0007",
             "reference_id": "law:댐건설관리및주변지역지원등에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_git_path": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「행정대집행법」",
-            "line_text": "⑥ 제5항의 대집행에 관하여는 「행정대집행법」을 준용한다.",
-            "target_law_name": "행정대집행법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "170996",
-            "target_url": "https://www.law.go.kr/법령/행정대집행법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0007",
-            "reference_id": "law:행정대집행법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "행정대집행법/법률/행정대집행법.json",
-            "target_git_path": "행정대집행법/법률/행정대집행법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -650,51 +511,7 @@
             "source_provision_id": "law:내수면어업법#JO0008",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「수산업법」",
-            "line_text": "제8조(처분 시 권리ㆍ의무의 승계) 이 법 또는 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에 따른 명령ㆍ처분 또는 그 제한이나 조건에 의하여 어업권자에게 생긴 권리ㆍ의무는 어업권과 함께 이전된다. 하천에 관한 법령에 따라 어업권자에게 생긴 하천의 점용에 관한 권리ㆍ의무도 같다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0008",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "제8조(처분 시 권리ㆍ의무의 승계) 이 법 또는 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에 따른 명령ㆍ처분 또는 그 제한이나 조건에 의하여 어업권자에게 생긴 권리ㆍ의무는 어업권과 함께 이전된다. 하천에 관한 법령에 따라 어업권자에게 생긴 하천의 점용에 관한 권리ㆍ의무도 같다.",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0008",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -729,9 +546,7 @@
             "source_provision_id": "law:내수면어업법#JO0009",
             "reference_id": "law:내수면어업법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -750,9 +565,7 @@
             "source_provision_id": "law:내수면어업법#JO0009",
             "reference_id": "law:내수면어업법시행규칙#JO0006_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -771,9 +584,7 @@
             "source_provision_id": "law:내수면어업법#JO0009",
             "reference_id": "law:내수면어업법시행규칙#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -808,9 +619,7 @@
             "source_provision_id": "law:내수면어업법#JO0010",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -829,9 +638,7 @@
             "source_provision_id": "law:내수면어업법#JO0010",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -850,9 +657,7 @@
             "source_provision_id": "law:내수면어업법#JO0010",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -871,51 +676,7 @@
             "source_provision_id": "law:내수면어업법#JO0010",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 어업의 면허 및 허가를 받으려는 수면에서 이 법 또는 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에 따른 명령ㆍ처분 또는 그 제한이나 조건을 위반하여 행정처분을 받은 자",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0010",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "1. 어업의 면허 및 허가를 받으려는 수면에서 이 법 또는 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에 따른 명령ㆍ처분 또는 그 제한이나 조건을 위반하여 행정처분을 받은 자",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0010",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -934,9 +695,7 @@
             "source_provision_id": "law:내수면어업법#JO0010",
             "reference_id": "law:내수면어업법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -955,30 +714,7 @@
             "source_provision_id": "law:내수면어업법#JO0010",
             "reference_id": "law:내수면어업법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 어업의 면허 및 허가를 받으려는 수면에서 이 법 또는 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에 따른 명령ㆍ처분 또는 그 제한이나 조건을 위반하여 행정처분을 받은 자",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0010",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -991,15 +727,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제95조",
             "target_article_title": "수산조정위원회의 설치",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제95조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0010",
             "reference_id": "law:수산업법#JO0095",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -1034,9 +768,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1055,9 +787,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1076,9 +806,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1097,9 +825,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1118,9 +844,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1139,9 +863,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "delegation",
@@ -1160,9 +882,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1181,9 +901,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1202,9 +920,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1223,9 +939,7 @@
             "source_provision_id": "law:내수면어업법#JO0011",
             "reference_id": "law:내수면어업법시행규칙#JO0009_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -1260,9 +974,7 @@
             "source_provision_id": "law:내수면어업법#JO0012",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1281,9 +993,7 @@
             "source_provision_id": "law:내수면어업법#JO0012",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1302,9 +1012,7 @@
             "source_provision_id": "law:내수면어업법#JO0012",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1323,9 +1031,7 @@
             "source_provision_id": "law:내수면어업법#JO0012",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1344,9 +1050,7 @@
             "source_provision_id": "law:내수면어업법#JO0012",
             "reference_id": "law:내수면어업법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1365,9 +1069,7 @@
             "source_provision_id": "law:내수면어업법#JO0012",
             "reference_id": "law:내수면어업법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "delegation",
@@ -1386,9 +1088,7 @@
             "source_provision_id": "law:내수면어업법#JO0012",
             "reference_id": "law:내수면어업법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -1423,9 +1123,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1444,9 +1142,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1465,9 +1161,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1486,9 +1180,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1507,9 +1199,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1528,9 +1218,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1549,9 +1237,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1570,9 +1256,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1591,9 +1275,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1612,9 +1294,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1633,9 +1313,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1654,9 +1332,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1675,9 +1351,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "delegation",
@@ -1696,9 +1370,7 @@
             "source_provision_id": "law:내수면어업법#JO0013",
             "reference_id": "law:내수면어업법시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -1733,9 +1405,7 @@
             "source_provision_id": "law:내수면어업법#JO0014",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1754,9 +1424,7 @@
             "source_provision_id": "law:내수면어업법#JO0014",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1775,9 +1443,7 @@
             "source_provision_id": "law:내수면어업법#JO0014",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1796,9 +1462,7 @@
             "source_provision_id": "law:내수면어업법#JO0014",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1817,9 +1481,7 @@
             "source_provision_id": "law:내수면어업법#JO0014",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1838,9 +1500,7 @@
             "source_provision_id": "law:내수면어업법#JO0014",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -1875,9 +1535,7 @@
             "source_provision_id": "law:내수면어업법#JO0015",
             "reference_id": "law:내수면어업법시행규칙#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -1912,30 +1570,7 @@
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제16조",
-            "source_clause": "제16조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 제22조에 따라 준용되는 「수산업법」 제33조제1항제1호부터 제4호까지, 제8호 및 제9호의 어느 하나에 해당할 때",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0016",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1948,15 +1583,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -1969,15 +1602,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -1990,15 +1621,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2017,30 +1646,7 @@
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제16조",
-            "source_clause": "제16조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 제22조에 따라 준용되는 「수산업법」 제33조제1항제1호부터 제4호까지, 제8호 및 제9호의 어느 하나에 해당할 때",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0016",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -2053,15 +1659,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제34조",
             "target_article_title": "면허어업의 취소",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제34조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:수산업법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -2074,15 +1678,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제34조",
             "target_article_title": "면허어업의 취소",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제34조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:수산업법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2101,30 +1703,7 @@
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제16조",
-            "source_clause": "제16조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "4. 제22조에 따라 준용되는 「수산자원관리법」 제35조제1항제5호에 따른 수산자원의 이식(移植) 승인을 받지 아니하고 수산동식물을 내수면에서 양식하거나 방류하였을 때",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0016",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -2137,15 +1716,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제35조",
             "target_article_title": "수산자원의 회복을 위한 명령",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제35조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:수산자원관리법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -2158,15 +1735,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제35조",
             "target_article_title": "수산자원의 회복을 위한 명령",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제35조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:수산자원관리법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -2179,15 +1754,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제35조",
             "target_article_title": "수산자원의 회복을 위한 명령",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제35조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:수산자원관리법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "delegation",
@@ -2206,9 +1779,7 @@
             "source_provision_id": "law:내수면어업법#JO0016",
             "reference_id": "law:내수면어업법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -2243,9 +1814,7 @@
             "source_provision_id": "law:내수면어업법#JO0016_02",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2264,9 +1833,7 @@
             "source_provision_id": "law:내수면어업법#JO0016_02",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -2316,9 +1883,7 @@
             "source_provision_id": "law:내수면어업법#JO0018",
             "reference_id": "law:내수면어업법시행령#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -2358,41 +1923,18 @@
             "target_category": "법령",
             "source_article_no": "제19조의2",
             "source_clause": "제19조의2",
-            "link_text": "「하천법」",
-            "line_text": "③ 하천의 물흐름을 차단하는 인공구조물을 설치하려는 자는 해양수산부장관과 협의하여 하천의 일부를 개방하거나 어도를 설치하여야 한다. 다만, 「하천법」 제39조에 해당하는 댐 중 해양수산부령으로 정하는 일정 규모 이상의 댐을 설치하려는 자가 다음 각 호의 어느 하나에 해당하는 경우로서 해양수산부장관과 협의하여 어류산란장ㆍ번식시설의 설치, 치어 방류 등 어족자원의 번식 및 보호를 위한 조치를 한 경우에는 그러하지 아니하다. <개정 2013.3.23>",
-            "target_law_name": "하천법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276805",
-            "target_url": "https://www.law.go.kr/법령/하천법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0019_02",
-            "reference_id": "law:하천법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "하천법/법률/하천법.json",
-            "target_git_path": "하천법/법률/하천법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제19조의2",
-            "source_clause": "제19조의2",
             "link_text": "제39조",
             "line_text": "③ 하천의 물흐름을 차단하는 인공구조물을 설치하려는 자는 해양수산부장관과 협의하여 하천의 일부를 개방하거나 어도를 설치하여야 한다. 다만, 「하천법」 제39조에 해당하는 댐 중 해양수산부령으로 정하는 일정 규모 이상의 댐을 설치하려는 자가 다음 각 호의 어느 하나에 해당하는 경우로서 해양수산부장관과 협의하여 어류산란장ㆍ번식시설의 설치, 치어 방류 등 어족자원의 번식 및 보호를 위한 조치를 한 경우에는 그러하지 아니하다. <개정 2013.3.23>",
             "target_law_name": "하천법",
             "target_article_no": "제39조",
             "target_article_title": "댐등 설치자 또는 관리자의 재해방지시설의 설치 등",
-            "target_mst": "276805",
+            "target_mst": "284435",
             "target_url": "https://www.law.go.kr/법령/하천법/제39조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0019_02",
             "reference_id": "law:하천법#JO0039",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/법률/하천법.json",
-            "target_git_path": "하천법/법률/하천법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/법률/하천법.json"
           },
           {
             "relation_type": "delegation",
@@ -2411,9 +1953,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_02",
             "reference_id": "law:내수면어업법시행규칙#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -2432,9 +1972,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_02",
             "reference_id": "law:내수면어업법시행규칙#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -2453,9 +1991,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_02",
             "reference_id": "law:내수면어업법시행규칙#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -2474,9 +2010,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_02",
             "reference_id": "law:내수면어업법시행규칙#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -2495,9 +2029,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_02",
             "reference_id": "law:내수면어업법시행규칙#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -2532,9 +2064,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_03",
             "reference_id": "law:내수면어업법시행령#JO0015_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[본조신설 2012.5.23]",
@@ -2553,27 +2083,6 @@
         "enforcement_date": "20250807",
         "relations": [
           {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제19조의4",
-            "source_clause": "제19조의4",
-            "link_text": "「공공기관의 운영에 관한 법률」",
-            "line_text": "② 해양수산부장관 및 지방자치단체의 장은 제1항에 따른 실태조사를 위하여 필요한 때에는 관계 중앙행정기관의 장, 지방자치단체의 장 또는「공공기관의 운영에 관한 법률」에 따른 공공기관의 장, 제19조의2제3항에 따른 어도의 설치 의무자, 그 밖의 관련 법인ㆍ단체에 대하여 필요한 자료의 제출 또는 의견의 진술을 요청할 수 있다. 이 경우 관계 중앙행정기관의 장 등은 특별한 사유가 없으면 이에 따라야 한다. <개정 2013.3.23, 2020.2.18>",
-            "target_law_name": "공공기관의 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276057",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 운영에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0019_04",
-            "reference_id": "law:공공기관의운영에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
             "relation_type": "delegation",
             "delegation_type": "시행령",
             "target_category": "법령",
@@ -2590,9 +2099,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_04",
             "reference_id": "law:내수면어업법시행령#JO0015_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[본조신설 2012.5.23]",
@@ -2627,9 +2134,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_05",
             "reference_id": "law:내수면어업법#JO0019_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "delegation",
@@ -2648,9 +2153,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_05",
             "reference_id": "law:내수면어업법시행규칙#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           }
         ],
         "note": "[본조신설 2012.5.23]",
@@ -2685,9 +2188,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_06",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2706,9 +2207,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_06",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2727,9 +2226,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_06",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2748,9 +2245,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_06",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "delegation",
@@ -2769,9 +2264,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_06",
             "reference_id": "law:내수면어업법시행규칙#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           }
         ],
         "note": "[본조신설 2012.5.23]",
@@ -2806,9 +2299,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2827,9 +2318,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2848,9 +2337,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법#JO0019_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2869,9 +2356,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법#JO0019_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2890,9 +2375,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2911,9 +2394,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2932,9 +2413,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법#JO0019_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2953,9 +2432,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법#JO0019_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2974,9 +2451,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법#JO0019_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "delegation",
@@ -2995,9 +2470,7 @@
             "source_provision_id": "law:내수면어업법#JO0019_07",
             "reference_id": "law:내수면어업법시행령#JO0015_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[본조신설 2012.5.23]",
@@ -3032,9 +2505,7 @@
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3053,9 +2524,7 @@
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3074,30 +2543,7 @@
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제20조",
-            "source_clause": "제20조",
-            "link_text": "「하천법」",
-            "line_text": "1. 「하천법」 제6조에 따른 하천관리청과의 협의 또는 승인",
-            "target_law_name": "하천법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276805",
-            "target_url": "https://www.law.go.kr/법령/하천법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0020",
-            "reference_id": "law:하천법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "하천법/법률/하천법.json",
-            "target_git_path": "하천법/법률/하천법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -3110,36 +2556,13 @@
             "target_law_name": "하천법",
             "target_article_no": "제6조",
             "target_article_title": "다른 국가사업 등과의 관계",
-            "target_mst": "276805",
+            "target_mst": "284435",
             "target_url": "https://www.law.go.kr/법령/하천법/제6조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:하천법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/법률/하천법.json",
-            "target_git_path": "하천법/법률/하천법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제20조",
-            "source_clause": "제20조",
-            "link_text": "「하천법」",
-            "line_text": "1. 「하천법」 제6조에 따른 하천관리청과의 협의 또는 승인",
-            "target_law_name": "하천법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276805",
-            "target_url": "https://www.law.go.kr/법령/하천법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0020",
-            "reference_id": "law:하천법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "하천법/법률/하천법.json",
-            "target_git_path": "하천법/법률/하천법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/법률/하천법.json"
           },
           {
             "relation_type": "citation",
@@ -3152,36 +2575,13 @@
             "target_law_name": "하천법",
             "target_article_no": "제33조",
             "target_article_title": "하천의 점용허가 등",
-            "target_mst": "276805",
+            "target_mst": "284435",
             "target_url": "https://www.law.go.kr/법령/하천법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:하천법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/법률/하천법.json",
-            "target_git_path": "하천법/법률/하천법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제20조",
-            "source_clause": "제20조",
-            "link_text": "같은 법",
-            "line_text": "2. 「하천법」 제33조에 따른 하천의 점용허가 및 같은 법 제50조에 따른 하천수의 사용허가",
-            "target_law_name": "하천법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276805",
-            "target_url": "https://www.law.go.kr/법령/하천법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0020",
-            "reference_id": "law:하천법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "하천법/법률/하천법.json",
-            "target_git_path": "하천법/법률/하천법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/법률/하천법.json"
           },
           {
             "relation_type": "citation",
@@ -3194,36 +2594,13 @@
             "target_law_name": "하천법",
             "target_article_no": "제50조",
             "target_article_title": "하천수의 사용허가 등",
-            "target_mst": "276805",
+            "target_mst": "284435",
             "target_url": "https://www.law.go.kr/법령/하천법/제50조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:하천법#JO0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/법률/하천법.json",
-            "target_git_path": "하천법/법률/하천법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제20조",
-            "source_clause": "제20조",
-            "link_text": "「댐건설ㆍ관리 및 주변지역지원 등에 관한 법률」",
-            "line_text": "3. 「댐건설ㆍ관리 및 주변지역지원 등에 관한 법률」 제26조에 따른 점용허가 등",
-            "target_law_name": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276719",
-            "target_url": "https://www.law.go.kr/법령/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0020",
-            "reference_id": "law:댐건설관리및주변지역지원등에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_git_path": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/법률/하천법.json"
           },
           {
             "relation_type": "citation",
@@ -3236,36 +2613,13 @@
             "target_law_name": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률",
             "target_article_no": "제26조",
             "target_article_title": "특정용도를 위한 하천점용의 제한",
-            "target_mst": "276719",
+            "target_mst": "284331",
             "target_url": "https://www.law.go.kr/법령/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/제26조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:댐건설관리및주변지역지원등에관한법률#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_git_path": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제20조",
-            "source_clause": "제20조",
-            "link_text": "「공유수면 관리 및 매립에 관한 법률」",
-            "line_text": "4. 「공유수면 관리 및 매립에 관한 법률」 제8조에 따른 점용ㆍ사용허가",
-            "target_law_name": "공유수면 관리 및 매립에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259903",
-            "target_url": "https://www.law.go.kr/법령/공유수면 관리 및 매립에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0020",
-            "reference_id": "law:공유수면관리및매립에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공유수면 관리 및 매립에 관한 법률/법률/공유수면 관리 및 매립에 관한 법률.json",
-            "target_git_path": "공유수면 관리 및 매립에 관한 법률/법률/공유수면 관리 및 매립에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률/법률/댐건설ㆍ관리 및 주변지역지원 등에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3278,36 +2632,13 @@
             "target_law_name": "공유수면 관리 및 매립에 관한 법률",
             "target_article_no": "제8조",
             "target_article_title": "공유수면의 점용ㆍ사용허가",
-            "target_mst": "259903",
+            "target_mst": "284343",
             "target_url": "https://www.law.go.kr/법령/공유수면 관리 및 매립에 관한 법률/제8조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:공유수면관리및매립에관한법률#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "공유수면 관리 및 매립에 관한 법률/법률/공유수면 관리 및 매립에 관한 법률.json",
-            "target_git_path": "공유수면 관리 및 매립에 관한 법률/법률/공유수면 관리 및 매립에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제20조",
-            "source_clause": "제20조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "5. 「농어촌정비법」 제23조제1항에 따른 사용허가",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276431",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0020",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공유수면 관리 및 매립에 관한 법률/법률/공유수면 관리 및 매립에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3320,15 +2651,13 @@
             "target_law_name": "농어촌정비법",
             "target_article_no": "제23조",
             "target_article_title": "농업생산기반시설의 사용허가",
-            "target_mst": "276431",
+            "target_mst": "283947",
             "target_url": "https://www.law.go.kr/법령/농어촌정비법/제23조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:농어촌정비법#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -3341,15 +2670,13 @@
             "target_law_name": "농어촌정비법",
             "target_article_no": "제23조",
             "target_article_title": "농업생산기반시설의 사용허가",
-            "target_mst": "276431",
+            "target_mst": "283947",
             "target_url": "https://www.law.go.kr/법령/농어촌정비법/제23조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0020",
             "reference_id": "law:농어촌정비법#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -3384,9 +2711,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3405,9 +2730,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3426,30 +2749,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제21조",
-            "source_clause": "제21조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 제16조제1항제1호(「수산업법」 제33조제1항제1호부터 제4호까지에 해당하는 경우로 한정한다) 및 제2호에 해당하는 사유로 면허ㆍ허가 또는 신고한 어업에 대한 제한ㆍ정지 또는 취소의 처분을 받은 경우. 다만, 제16조제1항제1호(「수산업법」 제34조제1항제1호부터 제3호까지에 해당하는 경우로 한정한다)에 해당하는 사유로 허가 또는 신고한 어업이 제한되는 경우는 제외한다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0021",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -3462,15 +2762,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3483,15 +2781,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3504,15 +2800,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3531,9 +2825,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3552,9 +2844,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3573,30 +2863,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제21조",
-            "source_clause": "제21조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 제16조제1항제1호(「수산업법」 제33조제1항제1호부터 제4호까지에 해당하는 경우로 한정한다) 및 제2호에 해당하는 사유로 면허ㆍ허가 또는 신고한 어업에 대한 제한ㆍ정지 또는 취소의 처분을 받은 경우. 다만, 제16조제1항제1호(「수산업법」 제34조제1항제1호부터 제3호까지에 해당하는 경우로 한정한다)에 해당하는 사유로 허가 또는 신고한 어업이 제한되는 경우는 제외한다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0021",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -3609,15 +2876,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제34조",
             "target_article_title": "면허어업의 취소",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제34조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3630,15 +2895,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제34조",
             "target_article_title": "면허어업의 취소",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제34조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3651,15 +2914,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제34조",
             "target_article_title": "면허어업의 취소",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제34조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3678,9 +2939,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3699,9 +2958,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3720,30 +2977,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제21조",
-            "source_clause": "제21조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 제16조제1항제1호(「수산업법」 제33조제1항제1호부터 제4호까지에 해당하는 경우로 한정한다) 및 제2호에 해당하는 사유로 면허ㆍ허가 또는 신고한 어업에 대한 제한ㆍ정지 또는 취소의 처분을 받은 경우. 다만, 제16조제1항제1호(「수산업법」 제34조제1항제1호부터 제3호까지에 해당하는 경우로 한정한다)에 해당하는 사유로 허가 또는 신고한 어업이 제한되는 경우는 제외한다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0021",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -3756,15 +2990,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3777,15 +3009,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3798,36 +3028,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제21조",
-            "source_clause": "제21조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 제16조제1항제1호(「수산업법」 제33조제1항제1호부터 제4호까지에 해당하는 경우로 한정한다) 및 제2호에 해당하는 사유로 면허ㆍ허가 또는 신고한 어업에 대한 제한ㆍ정지 또는 취소의 처분을 받은 경우. 다만, 제16조제1항제1호(「수산업법」 제34조제1항제1호부터 제3호까지에 해당하는 경우로 한정한다)에 해당하는 사유로 허가 또는 신고한 어업이 제한되는 경우는 제외한다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0021",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3840,15 +3047,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3861,15 +3066,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3882,15 +3085,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제33조",
             "target_article_title": "공익의 필요에 의한 면허어업의 제한 등",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제33조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3909,9 +3110,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3930,30 +3129,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제21조",
-            "source_clause": "제21조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 제16조제1항제1호(「수산업법」 제33조제1항제1호부터 제4호까지에 해당하는 경우로 한정한다) 및 제2호에 해당하는 사유로 면허ㆍ허가 또는 신고한 어업에 대한 제한ㆍ정지 또는 취소의 처분을 받은 경우. 다만, 제16조제1항제1호(「수산업법」 제34조제1항제1호부터 제3호까지에 해당하는 경우로 한정한다)에 해당하는 사유로 허가 또는 신고한 어업이 제한되는 경우는 제외한다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0021",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -3966,15 +3142,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제69조",
             "target_article_title": "어업감독 공무원",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제69조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0069",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -3987,15 +3161,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제69조",
             "target_article_title": "어업감독 공무원",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제69조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0069",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4014,30 +3186,7 @@
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제21조",
-            "source_clause": "제21조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "4. 제22조에 따라 준용되는 「수산자원관리법」 제43조제2항에 따른 소하성어류(遡河性魚類)의 통로에 방해가 되는 인공구조물에 대한 제거명령을 받은 경우",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0021",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -4050,15 +3199,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제43조",
             "target_article_title": "소하성어류의 보호와 인공부화ㆍ방류",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제43조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산자원관리법#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -4071,36 +3218,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제43조",
             "target_article_title": "소하성어류의 보호와 인공부화ㆍ방류",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제43조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산자원관리법#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제21조",
-            "source_clause": "제21조",
-            "link_text": "「수산업법」",
-            "line_text": "1. 제16조제1항제1호(「수산업법」 제33조제1항제1호부터 제4호까지에 해당하는 경우로 한정한다) 및 제2호에 해당하는 사유로 면허ㆍ허가 또는 신고한 어업에 대한 제한ㆍ정지 또는 취소의 처분을 받은 경우. 다만, 제16조제1항제1호(「수산업법」 제34조제1항제1호부터 제3호까지에 해당하는 경우로 한정한다)에 해당하는 사유로 허가 또는 신고한 어업이 제한되는 경우는 제외한다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0021",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -4113,15 +3237,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제88조",
             "target_article_title": "보상",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제88조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0088",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -4134,15 +3256,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제88조",
             "target_article_title": "보상",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제88조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0021",
             "reference_id": "law:수산업법#JO0088",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -4177,9 +3297,7 @@
             "source_provision_id": "law:내수면어업법#JO0021_02",
             "reference_id": "law:내수면어업법시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[본조신설 2010.5.17]",
@@ -4196,50 +3314,7 @@
         "chapter_path": "",
         "content": "제22조(「수산업법」 및 「수산자원관리법」의 준용) 이 법에 규정한 것을 제외하고는 「수산업법」 및 「수산자원관리법」의 관련 규정을 준용한다.",
         "enforcement_date": "20250807",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제22조",
-            "source_clause": "제22조",
-            "link_text": "「수산업법」",
-            "line_text": "제22조(「수산업법」 및 「수산자원관리법」의 준용) 이 법에 규정한 것을 제외하고는 「수산업법」 및 「수산자원관리법」의 관련 규정을 준용한다.",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0022",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제22조",
-            "source_clause": "제22조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "제22조(「수산업법」 및 「수산자원관리법」의 준용) 이 법에 규정한 것을 제외하고는 「수산업법」 및 「수산자원관리법」의 관련 규정을 준용한다.",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0022",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2010.5.17]",
         "revision_type": "타법개정",
         "changed": "N",
@@ -4287,51 +3362,7 @@
             "source_provision_id": "law:내수면어업법#JO0024",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "「수산업법」",
-            "line_text": "① 이 법과 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에서 정하는 해양수산부장관의 권한은 그 일부를 대통령령으로 정하는 바에 따라 시ㆍ도지사에게 위임할 수 있다. <개정 2013.3.23>",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0024",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "① 이 법과 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에서 정하는 해양수산부장관의 권한은 그 일부를 대통령령으로 정하는 바에 따라 시ㆍ도지사에게 위임할 수 있다. <개정 2013.3.23>",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0024",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4350,51 +3381,7 @@
             "source_provision_id": "law:내수면어업법#JO0024",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "「수산업법」",
-            "line_text": "① 이 법과 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에서 정하는 해양수산부장관의 권한은 그 일부를 대통령령으로 정하는 바에 따라 시ㆍ도지사에게 위임할 수 있다. <개정 2013.3.23>",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0024",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "① 이 법과 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에서 정하는 해양수산부장관의 권한은 그 일부를 대통령령으로 정하는 바에 따라 시ㆍ도지사에게 위임할 수 있다. <개정 2013.3.23>",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0024",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4413,51 +3400,7 @@
             "source_provision_id": "law:내수면어업법#JO0024",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "① 이 법과 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에서 정하는 해양수산부장관의 권한은 그 일부를 대통령령으로 정하는 바에 따라 시ㆍ도지사에게 위임할 수 있다. <개정 2013.3.23>",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0024",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "① 이 법과 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에서 정하는 해양수산부장관의 권한은 그 일부를 대통령령으로 정하는 바에 따라 시ㆍ도지사에게 위임할 수 있다. <개정 2013.3.23>",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0024",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -4470,36 +3413,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제55조의2",
             "target_article_title": "한국수산자원공단",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제55조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0024",
             "reference_id": "law:수산자원관리법#JO0055_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "「한국농어촌공사 및 농지관리기금법」",
-            "line_text": "2. 「한국농어촌공사 및 농지관리기금법」 제3조에 따른 한국농어촌공사",
-            "target_law_name": "한국농어촌공사 및 농지관리기금법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "287807",
-            "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0024",
-            "reference_id": "law:한국농어촌공사및농지관리기금법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -4518,9 +3438,7 @@
             "source_provision_id": "law:내수면어업법#JO0024",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "delegation",
@@ -4539,9 +3457,7 @@
             "source_provision_id": "law:내수면어업법#JO0024",
             "reference_id": "law:수산자원관리법시행령#JO0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/시행령/수산자원관리법 시행령.json",
-            "target_git_path": "수산자원관리법/시행령/수산자원관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/시행령/수산자원관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -4560,8 +3476,7 @@
             "source_provision_id": "law:내수면어업법#JO0024",
             "reference_id": "law:수산자원관리법시행령#JO0074",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/시행령/수산자원관리법 시행령.json",
-            "target_missing_unit": true
+            "target_git_path_guess": "수산자원관리법/시행령/수산자원관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -4580,9 +3495,7 @@
             "source_provision_id": "law:내수면어업법#JO0024",
             "reference_id": "law:수산자원관리법시행령#JO0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/시행령/수산자원관리법 시행령.json",
-            "target_git_path": "수산자원관리법/시행령/수산자원관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/시행령/수산자원관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.5.17][제목개정 2016.5.29]",
@@ -4617,9 +3530,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4638,9 +3549,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4659,9 +3568,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4680,9 +3587,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4701,9 +3606,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4722,9 +3625,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4743,9 +3644,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4764,9 +3663,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4785,9 +3682,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4806,9 +3701,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4827,9 +3720,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4848,9 +3739,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4869,9 +3758,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4890,9 +3777,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4911,9 +3796,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4932,9 +3815,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4953,9 +3834,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4974,9 +3853,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0021_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4995,30 +3872,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제25조",
-            "source_clause": "제25조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "9. 제22조에 따라 준용되는 「수산자원관리법」 제17조를 위반하여 포획ㆍ채취한 수산자원이나 그 제품을 소지ㆍ유통ㆍ가공ㆍ보관 또는 판매한 자",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0025",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -5031,15 +3885,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제17조",
             "target_article_title": "불법어획물의 판매 등의 금지",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제17조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:수산자원관리법#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5058,30 +3910,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제25조",
-            "source_clause": "제25조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "9. 제22조에 따라 준용되는 「수산자원관리법」 제17조를 위반하여 포획ㆍ채취한 수산자원이나 그 제품을 소지ㆍ유통ㆍ가공ㆍ보관 또는 판매한 자",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0025",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -5094,15 +3923,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제47조",
             "target_article_title": "보호수면의 관리",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제47조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:수산자원관리법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -5115,15 +3942,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제47조",
             "target_article_title": "보호수면의 관리",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제47조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:수산자원관리법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -5136,15 +3961,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제47조",
             "target_article_title": "보호수면의 관리",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제47조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:수산자원관리법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -5157,15 +3980,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제47조",
             "target_article_title": "보호수면의 관리",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제47조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:수산자원관리법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5184,30 +4005,7 @@
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제25조",
-            "source_clause": "제25조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "9. 제22조에 따라 준용되는 「수산자원관리법」 제17조를 위반하여 포획ㆍ채취한 수산자원이나 그 제품을 소지ㆍ유통ㆍ가공ㆍ보관 또는 판매한 자",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0025",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -5220,15 +4018,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제52조",
             "target_article_title": "수산자원보호구역에서의 행위제한 등",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제52조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:수산자원관리법#JO0052",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -5241,15 +4037,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제52조",
             "target_article_title": "수산자원보호구역에서의 행위제한 등",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제52조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0025",
             "reference_id": "law:수산자원관리법#JO0052",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -5285,9 +4079,7 @@
             "source_provision_id": "law:내수면어업법#JO0026",
             "reference_id": "law:내수면어업법#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -5323,9 +4115,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5344,9 +4134,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5365,9 +4153,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5386,9 +4172,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0019_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5407,9 +4191,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0019_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5428,9 +4210,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0019_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5449,9 +4229,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5470,9 +4248,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0019_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5491,9 +4267,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0019_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5512,30 +4286,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제27조",
-            "source_clause": "제27조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "2. 제22조에 따라 준용되는「수산자원관리법」 제16조를 위반하여 명령을 이행하지 아니한 자",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법#JO0027",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -5548,15 +4299,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제16조",
             "target_article_title": "불법어획물의 방류명령",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제16조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:수산자원관리법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "delegation",
@@ -5575,9 +4324,7 @@
             "source_provision_id": "law:내수면어업법#JO0027",
             "reference_id": "law:내수면어업법시행령#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.5.17]",
@@ -6228,7 +4975,7 @@
         },
         {
           "target_law_name": "인제군 수수료 징수 조례",
-          "target_mst": "2030099",
+          "target_mst": "2165149",
           "target_url": "https://www.law.go.kr/자치법규/인제군 수수료 징수 조례"
         },
         {
@@ -6273,7 +5020,7 @@
         },
         {
           "target_law_name": "양산시 제증명 등 수수료 징수 조례",
-          "target_mst": "1884977",
+          "target_mst": "2165439",
           "target_url": "https://www.law.go.kr/자치법규/양산시 제증명 등 수수료 징수 조례"
         },
         {
@@ -6328,7 +5075,7 @@
         },
         {
           "target_law_name": "영암군 제증명등 수수료 징수 조례",
-          "target_mst": "2093643",
+          "target_mst": "2174183",
           "target_url": "https://www.law.go.kr/자치법규/영암군 제증명등 수수료 징수 조례"
         },
         {
@@ -6503,7 +5250,7 @@
         },
         {
           "target_law_name": "전남광주통합특별시 동구 제증명 등 수수료 징수 조례",
-          "target_mst": "2149395",
+          "target_mst": "2183327",
           "target_url": "https://www.law.go.kr/자치법규/전남광주통합특별시 동구 제증명 등 수수료 징수 조례"
         },
         {
@@ -6563,12 +5310,12 @@
         },
         {
           "target_law_name": "창녕군 제증명 등 수수료 징수 조례",
-          "target_mst": "1721831",
+          "target_mst": "2190167",
           "target_url": "https://www.law.go.kr/자치법규/창녕군 제증명 등 수수료 징수 조례"
         },
         {
           "target_law_name": "창원시 각종 증명 등 수수료 징수 조례",
-          "target_mst": "1995697",
+          "target_mst": "2179191",
           "target_url": "https://www.law.go.kr/자치법규/창원시 각종 증명 등 수수료 징수 조례"
         },
         {
@@ -6588,7 +5335,7 @@
         },
         {
           "target_law_name": "청양군 제증명 등 수수료 징수 조례",
-          "target_mst": "2026137",
+          "target_mst": "2186125",
           "target_url": "https://www.law.go.kr/자치법규/청양군 제증명 등 수수료 징수 조례"
         },
         {
@@ -6628,7 +5375,7 @@
         },
         {
           "target_law_name": "김제시 제증명 등 수수료 징수 조례",
-          "target_mst": "1652369",
+          "target_mst": "2186159",
           "target_url": "https://www.law.go.kr/자치법규/김제시 제증명 등 수수료 징수 조례"
         },
         {
@@ -6703,7 +5450,7 @@
         },
         {
           "target_law_name": "괴산군 제증명 등 수수료 징수 조례",
-          "target_mst": "2023259",
+          "target_mst": "2175047",
           "target_url": "https://www.law.go.kr/자치법규/괴산군 제증명 등 수수료 징수 조례"
         },
         {
@@ -6783,7 +5530,7 @@
         },
         {
           "target_law_name": "공주시 제증명 등 수수료 징수 조례",
-          "target_mst": "1967309",
+          "target_mst": "2194637",
           "target_url": "https://www.law.go.kr/자치법규/공주시 제증명 등 수수료 징수 조례"
         },
         {
@@ -6793,7 +5540,7 @@
         },
         {
           "target_law_name": "광명시 각종 증명 등 수수료 징수 조례",
-          "target_mst": "1876089",
+          "target_mst": "2177793",
           "target_url": "https://www.law.go.kr/자치법규/광명시 각종 증명 등 수수료 징수 조례"
         },
         {
@@ -6993,7 +5740,7 @@
         },
         {
           "target_law_name": "부산광역시 남구 수수료 징수 조례",
-          "target_mst": "1952087",
+          "target_mst": "2182071",
           "target_url": "https://www.law.go.kr/자치법규/부산광역시 남구 수수료 징수 조례"
         },
         {
@@ -7003,7 +5750,7 @@
         },
         {
           "target_law_name": "부산광역시 사상구 수수료 징수 조례",
-          "target_mst": "1890869",
+          "target_mst": "2180685",
           "target_url": "https://www.law.go.kr/자치법규/부산광역시 사상구 수수료 징수 조례"
         },
         {
@@ -7021,17 +5768,17 @@
     }
   ],
   "relation_stats": {
-    "relations_total": 237,
+    "relations_total": 196,
     "by_category": {
-      "법령": 237
+      "법령": 196
     },
     "by_relation_type": {
       "delegation": 33,
       "internal_ref": 109,
-      "citation": 95
+      "citation": 54
     },
     "articles_total": 35,
-    "articles_with_relations": 29,
+    "articles_with_relations": 28,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -7039,8 +5786,9 @@
     "ordinance_docs_total": 216,
     "addenda_count": 27,
     "appendices_count": 0,
-    "pop_miss": 2,
+    "pop_miss": 43,
     "pop_miss_by_reason": {
+      "target_name_missing": 41,
       "target_article_missing": 2
     },
     "pop_skipped_addendum": 0
@@ -7054,6 +5802,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "내수면어업법/법률/내수면어업법.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "내수면어업법/법률/내수면어업법.json"
 }
