@@ -34,7 +34,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-203-5223",
-        "부서키": "388039",
+        "부서키": "437291",
         "부서명": "석유산업과",
         "소관부처명": "산업통상부",
         "소관부처코드": "1451000"
@@ -106,11 +106,7 @@
             "source_provision_id": "law:한국석유공사법#JO0003",
             "reference_id": "SchlPubRul:(한국석유공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국석유공사) 정관/(한국석유공사) 정관.json",
-            "target_git_path": "(한국석유공사) 정관/(한국석유공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "(한국석유공사) 정관/(한국석유공사) 정관.json"
           },
           {
             "relation_type": "delegation",
@@ -123,22 +119,14 @@
             "target_law_name": "(한국석유공사) 정관",
             "target_article_no": "",
             "target_article_title": "",
-            "target_mst": "2200000131531",
+            "target_mst": "2200000086775",
             "target_url": "https://www.law.go.kr/학칙공단/(한국석유공사) 정관",
-            "resolve_method": "delegation+current",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관",
-            "superseded_target": {
-              "target_law_name": "(한국석유공사) 정관",
-              "target_mst": "2200000086775",
-              "target_url": "https://www.law.go.kr/학칙공단/(한국석유공사) 정관"
-            },
+            "resolve_method": "delegation",
+            "is_current_target": false,
             "source_provision_id": "law:한국석유공사법#JO0003",
             "reference_id": "SchlPubRul:(한국석유공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국석유공사) 정관/(한국석유공사) 정관.json",
-            "target_git_path": "(한국석유공사) 정관/(한국석유공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL"
+            "target_git_path_guess": "(한국석유공사) 정관/(한국석유공사) 정관.json"
           }
         ],
         "note": "[전문개정 2007.8.3]",
@@ -188,9 +176,7 @@
             "source_provision_id": "law:한국석유공사법#JO0005",
             "reference_id": "law:한국석유공사법시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -209,9 +195,7 @@
             "source_provision_id": "law:한국석유공사법#JO0005",
             "reference_id": "law:한국석유공사법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -230,9 +214,7 @@
             "source_provision_id": "law:한국석유공사법#JO0005",
             "reference_id": "law:한국석유공사법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -251,9 +233,7 @@
             "source_provision_id": "law:한국석유공사법#JO0005",
             "reference_id": "law:한국석유공사법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -272,9 +252,7 @@
             "source_provision_id": "law:한국석유공사법#JO0005",
             "reference_id": "law:한국석유공사법시행령#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -293,9 +271,7 @@
             "source_provision_id": "law:한국석유공사법#JO0005",
             "reference_id": "law:한국석유공사법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -314,9 +290,7 @@
             "source_provision_id": "law:한국석유공사법#JO0005",
             "reference_id": "law:한국석유공사법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           }
         ],
         "note": "[전문개정 2007.8.3]",
@@ -375,22 +349,14 @@
             "target_law_name": "(한국석유공사) 정관",
             "target_article_no": "",
             "target_article_title": "",
-            "target_mst": "2200000131531",
+            "target_mst": "2200000086775",
             "target_url": "https://www.law.go.kr/학칙공단/(한국석유공사) 정관",
-            "resolve_method": "delegation+current",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관",
-            "superseded_target": {
-              "target_law_name": "(한국석유공사) 정관",
-              "target_mst": "2200000086775",
-              "target_url": "https://www.law.go.kr/학칙공단/(한국석유공사) 정관"
-            },
+            "resolve_method": "delegation",
+            "is_current_target": false,
             "source_provision_id": "law:한국석유공사법#JO0008",
             "reference_id": "SchlPubRul:(한국석유공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국석유공사) 정관/(한국석유공사) 정관.json",
-            "target_git_path": "(한국석유공사) 정관/(한국석유공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL"
+            "target_git_path_guess": "(한국석유공사) 정관/(한국석유공사) 정관.json"
           },
           {
             "relation_type": "delegation",
@@ -409,11 +375,7 @@
             "source_provision_id": "law:한국석유공사법#JO0008",
             "reference_id": "SchlPubRul:(한국석유공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국석유공사) 정관/(한국석유공사) 정관.json",
-            "target_git_path": "(한국석유공사) 정관/(한국석유공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "(한국석유공사) 정관/(한국석유공사) 정관.json"
           }
         ],
         "note": "[전문개정 2007.8.3]",
@@ -463,9 +425,7 @@
             "source_provision_id": "law:한국석유공사법#JO0010",
             "reference_id": "law:한국석유공사법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/법률/한국석유공사법.json",
-            "target_git_path": "한국석유공사법/법률/한국석유공사법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/법률/한국석유공사법.json"
           },
           {
             "relation_type": "delegation",
@@ -484,9 +444,7 @@
             "source_provision_id": "law:한국석유공사법#JO0010",
             "reference_id": "law:한국석유공사법시행령#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           }
         ],
         "note": "[전문개정 2007.8.3]",
@@ -522,9 +480,7 @@
             "source_provision_id": "law:한국석유공사법#JO0010_02",
             "reference_id": "law:한국석유공사법시행령#JO0008_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -543,9 +499,7 @@
             "source_provision_id": "law:한국석유공사법#JO0010_02",
             "reference_id": "law:한국석유공사법시행령#JO0008_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -564,9 +518,7 @@
             "source_provision_id": "law:한국석유공사법#JO0010_02",
             "reference_id": "law:한국석유공사법시행령#JO0008_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           }
         ],
         "note": "[본조신설 2018.4.17]",
@@ -601,9 +553,7 @@
             "source_provision_id": "law:한국석유공사법#JO0011",
             "reference_id": "law:한국석유공사법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_git_path": "한국석유공사법/시행령/한국석유공사법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/시행령/한국석유공사법 시행령.json"
           }
         ],
         "note": "[전문개정 2007.8.3]",
@@ -703,62 +653,18 @@
             "target_category": "법령",
             "source_article_no": "제17조",
             "source_clause": "제17조",
-            "link_text": "「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」",
-            "line_text": "② 제1항에 따른 수용 또는 사용에 관하여는 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」을 적용한다. 이 경우 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제9조제1항ㆍ제38조제1항ㆍ제39조제1항 및 제51조제1항제1호를 적용할 때에는 공사를 국가로 보며, 같은 법 제9조제1항 및 제38조제1항 중 \"관계 중앙행정기관의 장\"은 각각 \"공사의 사장\"으로 본다.",
-            "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286903",
-            "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국석유공사법#JO0017",
-            "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제17조",
-            "source_clause": "제17조",
-            "link_text": "「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」",
-            "line_text": "② 제1항에 따른 수용 또는 사용에 관하여는 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」을 적용한다. 이 경우 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제9조제1항ㆍ제38조제1항ㆍ제39조제1항 및 제51조제1항제1호를 적용할 때에는 공사를 국가로 보며, 같은 법 제9조제1항 및 제38조제1항 중 \"관계 중앙행정기관의 장\"은 각각 \"공사의 사장\"으로 본다.",
-            "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286903",
-            "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국석유공사법#JO0017",
-            "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제17조",
-            "source_clause": "제17조",
             "link_text": "제9조",
             "line_text": "② 제1항에 따른 수용 또는 사용에 관하여는 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」을 적용한다. 이 경우 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제9조제1항ㆍ제38조제1항ㆍ제39조제1항 및 제51조제1항제1호를 적용할 때에는 공사를 국가로 보며, 같은 법 제9조제1항 및 제38조제1항 중 \"관계 중앙행정기관의 장\"은 각각 \"공사의 사장\"으로 본다.",
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제9조",
             "target_article_title": "사업 준비를 위한 출입의 허가 등",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -771,15 +677,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제9조",
             "target_article_title": "사업 준비를 위한 출입의 허가 등",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -792,15 +696,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제38조",
             "target_article_title": "천재지변 시의 토지의 사용",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제38조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -813,15 +715,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제38조",
             "target_article_title": "천재지변 시의 토지의 사용",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제38조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -834,15 +734,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제39조",
             "target_article_title": "시급한 토지 사용에 대한 허가",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제39조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0039",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -855,15 +753,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제39조",
             "target_article_title": "시급한 토지 사용에 대한 허가",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제39조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0039",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -876,15 +772,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제51조",
             "target_article_title": "관할",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제51조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0051",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -897,15 +791,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제51조",
             "target_article_title": "관할",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제51조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0051",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -918,36 +810,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제51조",
             "target_article_title": "관할",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제51조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0051",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제17조",
-            "source_clause": "제17조",
-            "link_text": "같은 법",
-            "line_text": "② 제1항에 따른 수용 또는 사용에 관하여는 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」을 적용한다. 이 경우 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제9조제1항ㆍ제38조제1항ㆍ제39조제1항 및 제51조제1항제1호를 적용할 때에는 공사를 국가로 보며, 같은 법 제9조제1항 및 제38조제1항 중 \"관계 중앙행정기관의 장\"은 각각 \"공사의 사장\"으로 본다.",
-            "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286903",
-            "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국석유공사법#JO0017",
-            "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -960,15 +829,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제9조",
             "target_article_title": "사업 준비를 위한 출입의 허가 등",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -981,15 +848,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제9조",
             "target_article_title": "사업 준비를 위한 출입의 허가 등",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1002,15 +867,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제38조",
             "target_article_title": "천재지변 시의 토지의 사용",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제38조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1023,15 +886,13 @@
             "target_law_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
             "target_article_no": "제38조",
             "target_article_title": "천재지변 시의 토지의 사용",
-            "target_mst": "286903",
+            "target_mst": "286797",
             "target_url": "https://www.law.go.kr/법령/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/제38조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국석유공사법#JO0017",
             "reference_id": "law:공익사업을위한토지등의취득및보상에관한법률#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_git_path": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률/법률/공익사업을 위한 토지 등의 취득 및 보상에 관한 법률.json"
           }
         ],
         "note": "[전문개정 2007.8.3]",
@@ -1048,29 +909,7 @@
         "chapter_path": "",
         "content": "제18조(다른 법률과의 관계) 이 법에 규정하지 아니한 공사의 조직 및 경영 등에 관한 사항은 「공공기관의 운영에 관한 법률」에 따른다.",
         "enforcement_date": "20251001",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제18조",
-            "source_clause": "제18조",
-            "link_text": "「공공기관의 운영에 관한 법률」",
-            "line_text": "제18조(다른 법률과의 관계) 이 법에 규정하지 아니한 공사의 조직 및 경영 등에 관한 사항은 「공공기관의 운영에 관한 법률」에 따른다.",
-            "target_law_name": "공공기관의 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276057",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 운영에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국석유공사법#JO0018",
-            "reference_id": "law:공공기관의운영에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2007.8.3]",
         "revision_type": "타법개정",
         "changed": "N",
@@ -1103,9 +942,7 @@
             "source_provision_id": "law:한국석유공사법#JO0019",
             "reference_id": "law:한국석유공사법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/법률/한국석유공사법.json",
-            "target_git_path": "한국석유공사법/법률/한국석유공사법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/법률/한국석유공사법.json"
           }
         ],
         "note": "[전문개정 2007.8.3]",
@@ -1140,9 +977,7 @@
             "source_provision_id": "law:한국석유공사법#JO0020",
             "reference_id": "law:한국석유공사법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국석유공사법/법률/한국석유공사법.json",
-            "target_git_path": "한국석유공사법/법률/한국석유공사법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국석유공사법/법률/한국석유공사법.json"
           }
         ],
         "note": "[전문개정 2007.8.3]",
@@ -1244,7 +1079,7 @@
       "promulgation_date": "20080229",
       "promulgation_no": "08852",
       "addendum_key": "2008022908852",
-      "content": "부칙(정부조직법) <제8852호,2008.2.29>\n제1조 (시행일) 이 법은 공포한 날부터 시행한다. 다만,ㆍㆍㆍ<생략>ㆍㆍㆍ, 부칙 제6조에 따라 개정되는 법률 중 이 법의 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n제2조 부터 제5조까지 생략\n제6조 (다른 법률의 개정) ① 부터 <407> 까지 생략\n<408> 한국석유공사법 일부를 다음과 같이 개정한다.\n제10조제3항, 제16조, 제20조제2항ㆍ제3항ㆍ제4항 중 \"산업자원부장관\"을 각각 \"지식경제부장관\"으로 한다.\n<409> 부터 <760>까지 생략\n제7조 생략",
+      "content": "부칙(정부조직법) <제8852호,2008.2.29>\n제1조 (시행일) 이 법은 공포한 날부터 시행한다. 다만,ㆍㆍㆍ<생략>ㆍㆍㆍ, 부칙 제6조에 따라 개정되는 법률 중 이 법의 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n제2조부터 제5조까지 생략\n제6조 (다른 법률의 개정) ① 부터 <407> 까지 생략\n<408> 한국석유공사법 일부를 다음과 같이 개정한다.\n제10조제3항, 제16조, 제20조제2항ㆍ제3항ㆍ제4항 중 \"산업자원부장관\"을 각각 \"지식경제부장관\"으로 한다.\n<409> 부터 <760>까지 생략\n제7조 생략",
       "provision_id": "law:한국석유공사법#ADDENDUM",
       "is_future": false,
       "source_mst": "276629",
@@ -1292,7 +1127,7 @@
       "promulgation_date": "20130323",
       "promulgation_no": "11690",
       "addendum_key": "2013032311690",
-      "content": "부칙(정부조직법) <제11690호,2013.3.23>\n제1조(시행일) ① 이 법은 공포한 날부터 시행한다.\n② 생략\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 <435>까지 생략\n<436> 한국석유공사법 일부를 다음과 같이 개정한다.\n제10조제3항, 제16조 각 호 외의 부분, 같은 조 제6호 및 제20조제2항 중 \"지식경제부장관\"을 각각 \"산업통상자원부장관\"으로 한다.\n<437>부터 <710>까지 생략\n제7조 생략",
+      "content": "부칙(정부조직법) <제11690호,2013.3.23>\n제1조(시행일) ① 이 법은 공포한 날부터 시행한다.\n② 생략\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 <435>까지 생략\n<436> 한국석유공사법 일부를 다음과 같이 개정한다.\n제10조제3항, 제16조 각 호 외의 부분, 같은 조 제6호 및 제20조제2항 중 \"지식경제부장관\"을 각각 \"산업통상자원부장관\"으로 한다.\n<437>부터 <710>까지 생략\n제7조 생략",
       "provision_id": "law:한국석유공사법#ADDENDUM",
       "is_future": false,
       "source_mst": "276629",
@@ -1340,7 +1175,7 @@
       "promulgation_date": "20190827",
       "promulgation_no": "16568",
       "addendum_key": "2019082716568",
-      "content": "부칙(양식산업발전법) <제16568호,2019.8.27>\n제1조(시행일) 이 법은 공포 후 1년이 경과한 날부터 시행한다.\n제2조 부터 제14조까지 생략\n제15조(다른 법률의 개정) ①부터 <53>까지 생략\n<54> 한국석유공사법 일부를 다음과 같이 개정한다.\n제17조제1항 중 \"어업권\"을 \"어업권, 양식업권\"으로 한다.\n<55>부터 <61>까지 생략\n제16조 생략",
+      "content": "부칙(양식산업발전법) <제16568호,2019.8.27>\n제1조(시행일) 이 법은 공포 후 1년이 경과한 날부터 시행한다.\n제2조부터 제14조까지 생략\n제15조(다른 법률의 개정) ①부터 <53>까지 생략\n<54> 한국석유공사법 일부를 다음과 같이 개정한다.\n제17조제1항 중 \"어업권\"을 \"어업권, 양식업권\"으로 한다.\n<55>부터 <61>까지 생략\n제16조 생략",
       "provision_id": "law:한국석유공사법#ADDENDUM",
       "is_future": false,
       "source_mst": "276629",
@@ -1364,7 +1199,7 @@
       "promulgation_date": "20251001",
       "promulgation_no": "21065",
       "addendum_key": "2025100121065",
-      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터ㆍㆍㆍ<생략>ㆍㆍㆍ 시행한다.\n1. 및 2. 생략\n제2조 부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 <289>까지 생략\n<290> 한국석유공사법 일부를 다음과 같이 개정한다.\n제10조제3항, 제16조 각 호 외의 부분, 같은 조 제6호 및 제20조제2항 중 \"산업통상자원부장관\"을 각각 \"산업통상부장관\"으로 한다.\n<291>부터 <626>까지 생략\n제8조 생략",
+      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터ㆍㆍㆍ<생략>ㆍㆍㆍ 시행한다.\n1. 및 2. 생략\n제2조부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 <289>까지 생략\n<290> 한국석유공사법 일부를 다음과 같이 개정한다.\n제10조제3항, 제16조 각 호 외의 부분, 같은 조 제6호 및 제20조제2항 중 \"산업통상자원부장관\"을 각각 \"산업통상부장관\"으로 한다.\n<291>부터 <626>까지 생략\n제8조 생략",
       "provision_id": "law:한국석유공사법#ADDENDUM",
       "is_future": false,
       "source_mst": "276629",
@@ -1376,18 +1211,18 @@
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 36,
+    "relations_total": 32,
     "by_category": {
       "학칙공단": 4,
-      "법령": 32
+      "법령": 28
     },
     "by_relation_type": {
       "delegation": 16,
       "internal_ref": 3,
-      "citation": 17
+      "citation": 13
     },
     "articles_total": 21,
-    "articles_with_relations": 10,
+    "articles_with_relations": 9,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -1395,8 +1230,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 18,
     "appendices_count": 0,
-    "pop_miss": 0,
-    "pop_miss_by_reason": {},
+    "pop_miss": 4,
+    "pop_miss_by_reason": {
+      "target_name_missing": 4
+    },
     "pop_skipped_addendum": 0
   },
   "source": {
@@ -1408,6 +1245,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "한국석유공사법/법률/한국석유공사법.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "한국석유공사법/법률/한국석유공사법.json"
 }
