@@ -38,7 +38,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-203-3923",
-        "부서키": "396847",
+        "부서키": "436863",
         "부서명": "분산에너지과",
         "소관부처명": "기후에너지환경부",
         "소관부처코드": "1482000"
@@ -88,15 +88,13 @@
             "target_law_name": "지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙",
             "target_article_no": "제2조",
             "target_article_title": "지능형전력망 기술",
-            "target_mst": "279005",
+            "target_mst": "289269",
             "target_url": "https://www.law.go.kr/법령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙/제2조",
             "resolve_method": "delegation",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0002",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -126,29 +124,7 @@
         "chapter_path": "제1장 총칙",
         "content": "제4조(다른 법률과의 관계) 지능형전력망의 구축ㆍ이용, 지능형전력망 정보의 수집ㆍ활용 및 보호에 관하여는 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 등 다른 법률에 특별한 규정이 있는 경우를 제외하고는 이 법에서 정하는 바에 따른다.",
         "enforcement_date": "20260101",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「정보통신망 이용촉진 및 정보보호 등에 관한 법률」",
-            "line_text": "제4조(다른 법률과의 관계) 지능형전력망의 구축ㆍ이용, 지능형전력망 정보의 수집ㆍ활용 및 보호에 관하여는 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 등 다른 법률에 특별한 규정이 있는 경우를 제외하고는 이 법에서 정하는 바에 따른다.",
-            "target_law_name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282481",
-            "target_url": "https://www.law.go.kr/법령/정보통신망 이용촉진 및 정보보호 등에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0004",
-            "reference_id": "law:정보통신망이용촉진및정보보호등에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json",
-            "target_git_path": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "revision_type": "타법개정",
         "changed": "N",
         "article_key": "0004001",
@@ -169,41 +145,18 @@
             "target_category": "법령",
             "source_article_no": "제5조",
             "source_clause": "제5조",
-            "link_text": "「기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법」",
-            "line_text": "③ 정부는 기본계획을 수립하거나 변경하려는 경우에는 「기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법」 제15조제1항에 따른 국가기후위기대응위원회의 심의를 거쳐야 한다. 다만, 대통령령으로 정하는 경미한 사항을 변경하려는 경우에는 그러하지 아니하다. <개정 2021.9.24, 2025.11.11>",
-            "target_law_name": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286535",
-            "target_url": "https://www.law.go.kr/법령/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0005",
-            "reference_id": "law:기후위기대응을위한탄소중립녹색성장기본법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/법률/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법.json",
-            "target_git_path": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/법률/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
             "link_text": "제15조",
             "line_text": "③ 정부는 기본계획을 수립하거나 변경하려는 경우에는 「기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법」 제15조제1항에 따른 국가기후위기대응위원회의 심의를 거쳐야 한다. 다만, 대통령령으로 정하는 경미한 사항을 변경하려는 경우에는 그러하지 아니하다. <개정 2021.9.24, 2025.11.11>",
             "target_law_name": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법",
             "target_article_no": "제15조",
             "target_article_title": "국가기후위기대응위원회의 설치",
-            "target_mst": "286535",
+            "target_mst": "279771",
             "target_url": "https://www.law.go.kr/법령/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/제15조",
             "resolve_method": "pop",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0005",
             "reference_id": "law:기후위기대응을위한탄소중립녹색성장기본법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/법률/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법.json",
-            "target_git_path": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/법률/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/법률/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -216,15 +169,13 @@
             "target_law_name": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법",
             "target_article_no": "제15조",
             "target_article_title": "국가기후위기대응위원회의 설치",
-            "target_mst": "286535",
+            "target_mst": "279771",
             "target_url": "https://www.law.go.kr/법령/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/제15조",
             "resolve_method": "pop",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0005",
             "reference_id": "law:기후위기대응을위한탄소중립녹색성장기본법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/법률/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법.json",
-            "target_git_path": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/법률/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법/법률/기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법.json"
           },
           {
             "relation_type": "delegation",
@@ -243,9 +194,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0005",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -264,9 +213,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0005",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -301,9 +248,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0006",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -337,9 +282,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0007",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -362,27 +305,6 @@
             "target_category": "법령",
             "source_article_no": "제8조",
             "source_clause": "제8조",
-            "link_text": "「공공기관의 정보공개에 관한 법률」",
-            "line_text": "② 기후에너지환경부장관은 지능형전력망의 이용을 촉진하기 위하여 제1항에 따른 통계를 공개하여야 한다. 다만, 「공공기관의 정보공개에 관한 법률」 제9조에 따른 비공개대상정보는 그러하지 아니하다. <개정 2013.3.23, 2025.10.1>",
-            "target_law_name": "공공기관의 정보공개에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "251019",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 정보공개에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0008",
-            "reference_id": "law:공공기관의정보공개에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
-            "target_git_path": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
             "link_text": "제9조",
             "line_text": "② 기후에너지환경부장관은 지능형전력망의 이용을 촉진하기 위하여 제1항에 따른 통계를 공개하여야 한다. 다만, 「공공기관의 정보공개에 관한 법률」 제9조에 따른 비공개대상정보는 그러하지 아니하다. <개정 2013.3.23, 2025.10.1>",
             "target_law_name": "공공기관의 정보공개에 관한 법률",
@@ -394,9 +316,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0008",
             "reference_id": "law:공공기관의정보공개에관한법률#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
-            "target_git_path": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json"
           }
         ],
         "revision_type": "타법개정",
@@ -419,41 +339,18 @@
             "target_category": "법령",
             "source_article_no": "제9조",
             "source_clause": "제9조",
-            "link_text": "「전기사업법」",
-            "line_text": "② 기후에너지환경부장관은 전환계획에 따라 「전기사업법」 제2조제16호의 전기설비 및 「전기용품 및 생활용품 안전관리법」 제2조제1호의 전기용품에 관한 제도 개선에 노력하여야 한다. <개정 2013.3.23, 2016.1.27, 2025.10.1>",
-            "target_law_name": "전기사업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283981",
-            "target_url": "https://www.law.go.kr/법령/전기사업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0009",
-            "reference_id": "law:전기사업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "전기사업법/법률/전기사업법.json",
-            "target_git_path": "전기사업법/법률/전기사업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조",
-            "source_clause": "제9조",
             "link_text": "제2조",
             "line_text": "② 기후에너지환경부장관은 전환계획에 따라 「전기사업법」 제2조제16호의 전기설비 및 「전기용품 및 생활용품 안전관리법」 제2조제1호의 전기용품에 관한 제도 개선에 노력하여야 한다. <개정 2013.3.23, 2016.1.27, 2025.10.1>",
             "target_law_name": "전기사업법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "283981",
+            "target_mst": "289751",
             "target_url": "https://www.law.go.kr/법령/전기사업법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0009",
             "reference_id": "law:전기사업법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전기사업법/법률/전기사업법.json",
-            "target_git_path": "전기사업법/법률/전기사업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "전기사업법/법률/전기사업법.json"
           },
           {
             "relation_type": "citation",
@@ -466,36 +363,13 @@
             "target_law_name": "전기사업법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "283981",
+            "target_mst": "289751",
             "target_url": "https://www.law.go.kr/법령/전기사업법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0009",
             "reference_id": "law:전기사업법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전기사업법/법률/전기사업법.json",
-            "target_git_path": "전기사업법/법률/전기사업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조",
-            "source_clause": "제9조",
-            "link_text": "「전기용품 및 생활용품 안전관리법」",
-            "line_text": "② 기후에너지환경부장관은 전환계획에 따라 「전기사업법」 제2조제16호의 전기설비 및 「전기용품 및 생활용품 안전관리법」 제2조제1호의 전기용품에 관한 제도 개선에 노력하여야 한다. <개정 2013.3.23, 2016.1.27, 2025.10.1>",
-            "target_law_name": "전기용품 및 생활용품 안전관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276591",
-            "target_url": "https://www.law.go.kr/법령/전기용품 및 생활용품 안전관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0009",
-            "reference_id": "law:전기용품및생활용품안전관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "전기용품 및 생활용품 안전관리법/법률/전기용품 및 생활용품 안전관리법.json",
-            "target_git_path": "전기용품 및 생활용품 안전관리법/법률/전기용품 및 생활용품 안전관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "전기사업법/법률/전기사업법.json"
           },
           {
             "relation_type": "citation",
@@ -514,9 +388,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0009",
             "reference_id": "law:전기용품및생활용품안전관리법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전기용품 및 생활용품 안전관리법/법률/전기용품 및 생활용품 안전관리법.json",
-            "target_git_path": "전기용품 및 생활용품 안전관리법/법률/전기용품 및 생활용품 안전관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "전기용품 및 생활용품 안전관리법/법률/전기용품 및 생활용품 안전관리법.json"
           },
           {
             "relation_type": "citation",
@@ -535,9 +407,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0009",
             "reference_id": "law:전기용품및생활용품안전관리법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전기용품 및 생활용품 안전관리법/법률/전기용품 및 생활용품 안전관리법.json",
-            "target_git_path": "전기용품 및 생활용품 안전관리법/법률/전기용품 및 생활용품 안전관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "전기용품 및 생활용품 안전관리법/법률/전기용품 및 생활용품 안전관리법.json"
           },
           {
             "relation_type": "delegation",
@@ -556,9 +426,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0009",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -592,9 +460,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0010",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -642,9 +508,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -663,9 +527,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -684,9 +546,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -705,9 +565,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -741,9 +599,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0013",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -762,9 +618,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0013",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -783,9 +637,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0013",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -804,9 +656,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0013",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -825,9 +675,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0013",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -846,9 +694,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0013",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           }
         ],
         "revision_type": "타법개정",
@@ -882,9 +728,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0014",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -903,30 +747,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0014",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제14조",
-            "source_clause": "제14조",
-            "link_text": "「전기사업법」",
-            "line_text": "1. 「전기사업법」 제48조에 따른 전력산업기반기금",
-            "target_law_name": "전기사업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283981",
-            "target_url": "https://www.law.go.kr/법령/전기사업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0014",
-            "reference_id": "law:전기사업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "전기사업법/법률/전기사업법.json",
-            "target_git_path": "전기사업법/법률/전기사업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -939,36 +760,13 @@
             "target_law_name": "전기사업법",
             "target_article_no": "제48조",
             "target_article_title": "기금의 설치",
-            "target_mst": "283981",
+            "target_mst": "289751",
             "target_url": "https://www.law.go.kr/법령/전기사업법/제48조",
             "resolve_method": "pop",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0014",
             "reference_id": "law:전기사업법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "전기사업법/법률/전기사업법.json",
-            "target_git_path": "전기사업법/법률/전기사업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제14조",
-            "source_clause": "제14조",
-            "link_text": "「정보통신산업 진흥법」",
-            "line_text": "2. 「정보통신산업 진흥법」 제41조에 따른 정보통신진흥기금",
-            "target_law_name": "정보통신산업 진흥법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280045",
-            "target_url": "https://www.law.go.kr/법령/정보통신산업 진흥법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0014",
-            "reference_id": "law:정보통신산업진흥법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "정보통신산업 진흥법/법률/정보통신산업 진흥법.json",
-            "target_git_path": "정보통신산업 진흥법/법률/정보통신산업 진흥법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "전기사업법/법률/전기사업법.json"
           },
           {
             "relation_type": "citation",
@@ -987,30 +785,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0014",
             "reference_id": "law:정보통신산업진흥법#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "정보통신산업 진흥법/법률/정보통신산업 진흥법.json",
-            "target_git_path": "정보통신산업 진흥법/법률/정보통신산업 진흥법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제14조",
-            "source_clause": "제14조",
-            "link_text": "「에너지 및 자원사업 특별회계법」",
-            "line_text": "3. 「에너지 및 자원사업 특별회계법」에 따른 에너지 및 자원사업 특별회계",
-            "target_law_name": "에너지 및 자원사업 특별회계법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276553",
-            "target_url": "https://www.law.go.kr/법령/에너지 및 자원사업 특별회계법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0014",
-            "reference_id": "law:에너지및자원사업특별회계법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "에너지 및 자원사업 특별회계법/법률/에너지 및 자원사업 특별회계법.json",
-            "target_git_path": "에너지 및 자원사업 특별회계법/법률/에너지 및 자원사업 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "정보통신산업 진흥법/법률/정보통신산업 진흥법.json"
           },
           {
             "relation_type": "delegation",
@@ -1029,9 +804,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0014",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1059,15 +832,13 @@
             "target_law_name": "지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙",
             "target_article_no": "제4조",
             "target_article_title": "인증신청 등",
-            "target_mst": "279005",
+            "target_mst": "289269",
             "target_url": "https://www.law.go.kr/법령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙/제4조",
             "resolve_method": "delegation",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1086,9 +857,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1101,15 +870,13 @@
             "target_law_name": "지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙",
             "target_article_no": "제4조",
             "target_article_title": "인증신청 등",
-            "target_mst": "279005",
+            "target_mst": "289269",
             "target_url": "https://www.law.go.kr/법령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙/제4조",
             "resolve_method": "delegation",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1143,9 +910,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0016",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1164,9 +929,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0016",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "delegation",
@@ -1185,9 +948,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0016",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1200,15 +961,13 @@
             "target_law_name": "지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙",
             "target_article_no": "제5조",
             "target_article_title": "인증기관 지정신청 등",
-            "target_mst": "279005",
+            "target_mst": "289269",
             "target_url": "https://www.law.go.kr/법령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙/제5조",
             "resolve_method": "delegation",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0016",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행규칙#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1256,9 +1015,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0018",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1292,9 +1049,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0019",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1307,15 +1062,13 @@
             "target_law_name": "지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙",
             "target_article_no": "제6조",
             "target_article_title": "지원기관의 지정신청 등",
-            "target_mst": "279005",
+            "target_mst": "289269",
             "target_url": "https://www.law.go.kr/법령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙/제6조",
             "resolve_method": "delegation",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0019",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행규칙#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행규칙/지능형전력망의 구축 및 이용촉진에 관한 법률 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1331,29 +1084,7 @@
         "chapter_path": "제3장 지능형전력망의 기반 조성 및 이용촉진",
         "content": "제20조(지능형전력망 협회)\n① 지능형전력망 사업자는 지능형전력망 산업의 건전한 발전과 지능형전력망 사업자의 공동 이익을 위하여 기후에너지환경부장관의 인가를 받아 지능형전력망 협회(이하 \"협회\"라 한다)를 설립할 수 있다. <개정 2013.3.23, 2025.10.1>\n② 협회는 법인으로 한다.\n③ 협회는 주된 사무소 소재지에서 설립등기를 함으로써 성립한다.\n④ 협회에 관하여 이 법에서 정한 것을 제외하고는 「민법」 중 사단법인에 관한 규정을 준용한다.",
         "enforcement_date": "20260101",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제20조",
-            "source_clause": "제20조",
-            "link_text": "「민법」",
-            "line_text": "④ 협회에 관하여 이 법에서 정한 것을 제외하고는 「민법」 중 사단법인에 관한 규정을 준용한다.",
-            "target_law_name": "민법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284415",
-            "target_url": "https://www.law.go.kr/법령/민법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0020",
-            "reference_id": "law:민법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "revision_type": "타법개정",
         "changed": "N",
         "article_key": "0020001",
@@ -1413,9 +1144,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0023",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1466,27 +1195,6 @@
             "target_category": "법령",
             "source_article_no": "제26조",
             "source_clause": "제26조",
-            "link_text": "「정보통신기반 보호법」",
-            "line_text": "1. 「정보통신기반 보호법」 제2조제2호에 따른 전자적 침해행위의 방지 및 대응을 위한 정보보호시스템의 설치ㆍ운영 등 기술적ㆍ물리적 보호조치",
-            "target_law_name": "정보통신기반 보호법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259005",
-            "target_url": "https://www.law.go.kr/법령/정보통신기반 보호법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0026",
-            "reference_id": "law:정보통신기반보호법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "정보통신기반 보호법/법률/정보통신기반 보호법.json",
-            "target_git_path": "정보통신기반 보호법/법률/정보통신기반 보호법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제26조",
-            "source_clause": "제26조",
             "link_text": "제2조",
             "line_text": "1. 「정보통신기반 보호법」 제2조제2호에 따른 전자적 침해행위의 방지 및 대응을 위한 정보보호시스템의 설치ㆍ운영 등 기술적ㆍ물리적 보호조치",
             "target_law_name": "정보통신기반 보호법",
@@ -1498,9 +1206,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0026",
             "reference_id": "law:정보통신기반보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "정보통신기반 보호법/법률/정보통신기반 보호법.json",
-            "target_git_path": "정보통신기반 보호법/법률/정보통신기반 보호법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "정보통신기반 보호법/법률/정보통신기반 보호법.json"
           },
           {
             "relation_type": "citation",
@@ -1519,9 +1225,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0026",
             "reference_id": "law:정보통신기반보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "정보통신기반 보호법/법률/정보통신기반 보호법.json",
-            "target_git_path": "정보통신기반 보호법/법률/정보통신기반 보호법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "정보통신기반 보호법/법률/정보통신기반 보호법.json"
           },
           {
             "relation_type": "delegation",
@@ -1540,11 +1244,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0026",
             "reference_id": "admrul:지능형전력망정보의보호조치에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지능형전력망 정보의 보호조치에 관한 지침/지능형전력망 정보의 보호조치에 관한 지침.json",
-            "target_git_path": "지능형전력망 정보의 보호조치에 관한 지침/지능형전력망 정보의 보호조치에 관한 지침.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "지능형전력망 정보의 보호조치에 관한 지침/지능형전력망 정보의 보호조치에 관한 지침.json"
           },
           {
             "relation_type": "delegation",
@@ -1570,9 +1270,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0026",
             "reference_id": "admrul:지능형전력망정보의보호조치에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지능형전력망 정보의 보호조치에 관한 지침/지능형전력망 정보의 보호조치에 관한 지침.json",
-            "target_git_path": "지능형전력망 정보의 보호조치에 관한 지침/지능형전력망 정보의 보호조치에 관한 지침.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "지능형전력망 정보의 보호조치에 관한 지침/지능형전력망 정보의 보호조치에 관한 지침.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1606,9 +1304,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0027",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1627,9 +1323,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0027",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "delegation",
@@ -1648,9 +1342,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0027",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1669,9 +1361,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0027",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1761,9 +1451,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0032",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1782,9 +1470,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0032",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1818,9 +1504,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0033",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1839,9 +1523,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0033",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1860,9 +1542,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0033",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1881,9 +1561,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0033",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1902,9 +1580,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0033",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1952,9 +1628,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0035",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1977,41 +1651,18 @@
             "target_category": "법령",
             "source_article_no": "제36조",
             "source_clause": "제36조",
-            "link_text": "「형법」",
-            "line_text": "제36조(벌칙 적용 시의 공무원 의제) 다음 각 호의 어느 하나에 해당하는 자는 「형법」 제129조부터 제132조까지의 규정에 따른 벌칙을 적용할 때에는 공무원으로 본다. <개정 2013.3.23, 2025.10.1>",
-            "target_law_name": "형법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284025",
-            "target_url": "https://www.law.go.kr/법령/형법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0036",
-            "reference_id": "law:형법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "형법/법률/형법.json",
-            "target_git_path": "형법/법률/형법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제36조",
-            "source_clause": "제36조",
             "link_text": "제129조부터 제132조",
             "line_text": "제36조(벌칙 적용 시의 공무원 의제) 다음 각 호의 어느 하나에 해당하는 자는 「형법」 제129조부터 제132조까지의 규정에 따른 벌칙을 적용할 때에는 공무원으로 본다. <개정 2013.3.23, 2025.10.1>",
             "target_law_name": "형법",
             "target_article_no": "제129조",
             "target_article_title": "수뢰, 사전수뢰",
-            "target_mst": "284025",
+            "target_mst": "290185",
             "target_url": "https://www.law.go.kr/법령/형법/제129조",
             "resolve_method": "pop",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0036",
             "reference_id": "law:형법#JO0129",
             "target_repo": "LAW",
-            "target_git_path_guess": "형법/법률/형법.json",
-            "target_git_path": "형법/법률/형법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "형법/법률/형법.json"
           },
           {
             "relation_type": "citation",
@@ -2024,15 +1675,13 @@
             "target_law_name": "형법",
             "target_article_no": "제130조",
             "target_article_title": "",
-            "target_mst": "284025",
+            "target_mst": "290185",
             "target_url": "https://www.law.go.kr/법령/형법/제130조",
             "resolve_method": "pop",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0036",
             "reference_id": "law:형법#JO0130",
             "target_repo": "LAW",
-            "target_git_path_guess": "형법/법률/형법.json",
-            "target_git_path": "형법/법률/형법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "형법/법률/형법.json"
           },
           {
             "relation_type": "citation",
@@ -2045,15 +1694,13 @@
             "target_law_name": "형법",
             "target_article_no": "제131조",
             "target_article_title": "",
-            "target_mst": "284025",
+            "target_mst": "290185",
             "target_url": "https://www.law.go.kr/법령/형법/제131조",
             "resolve_method": "pop",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0036",
             "reference_id": "law:형법#JO0131",
             "target_repo": "LAW",
-            "target_git_path_guess": "형법/법률/형법.json",
-            "target_git_path": "형법/법률/형법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "형법/법률/형법.json"
           },
           {
             "relation_type": "citation",
@@ -2066,15 +1713,13 @@
             "target_law_name": "형법",
             "target_article_no": "제132조",
             "target_article_title": "",
-            "target_mst": "284025",
+            "target_mst": "290185",
             "target_url": "https://www.law.go.kr/법령/형법/제132조",
             "resolve_method": "pop",
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0036",
             "reference_id": "law:형법#JO0132",
             "target_repo": "LAW",
-            "target_git_path_guess": "형법/법률/형법.json",
-            "target_git_path": "형법/법률/형법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "형법/법률/형법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2093,9 +1738,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0036",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           }
         ],
         "revision_type": "타법개정",
@@ -2129,9 +1772,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0037",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2150,9 +1791,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0037",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           }
         ],
         "revision_type": "타법개정",
@@ -2186,9 +1825,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2207,9 +1844,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2228,9 +1863,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2249,9 +1882,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2270,9 +1901,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2291,9 +1920,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2312,9 +1939,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2333,9 +1958,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2354,9 +1977,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2375,9 +1996,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2396,9 +2015,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2417,9 +2034,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2438,9 +2053,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2459,9 +2072,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0038",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           }
         ],
         "revision_type": "타법개정",
@@ -2495,9 +2106,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2516,9 +2125,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2537,9 +2144,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2558,9 +2163,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2579,9 +2182,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2600,9 +2201,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2621,9 +2220,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2642,9 +2239,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2663,9 +2258,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2684,9 +2277,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
           },
           {
             "relation_type": "delegation",
@@ -2705,9 +2296,7 @@
             "source_provision_id": "law:지능형전력망의구축및이용촉진에관한법률#JO0039",
             "reference_id": "law:지능형전력망의구축및이용촉진에관한법률시행령#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지능형전력망의 구축 및 이용촉진에 관한 법률/시행령/지능형전력망의 구축 및 이용촉진에 관한 법률 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -2735,7 +2324,7 @@
       "promulgation_date": "20130323",
       "promulgation_no": "11690",
       "addendum_key": "2013032311690",
-      "content": "부칙(정부조직법) <제11690호,2013.3.23>\n제1조(시행일) ① 이 법은 공포한 날부터 시행한다.\n② 생략\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 <428>까지 생략\n<429> 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제2조제4호, 제15조제1항 각 호 외의 부분, 같은 조 제4항, 제16조제3항 및 제19조제4항 중 \"지식경제부령\"을 각각 \"산업통상자원부령\"으로 한다.\n제6조제1항, 제7조, 제8조제1항, 같은 조 제2항 본문, 제9조제1항부터 제4항까지, 제11조제1항ㆍ제2항, 제12조제1항 각 호 외의 부분, 제13조 각 호 외의 부분 본문, 제15조제1항 각 호 외의 부분, 제3항 각 호 외의 부분, 제16조제1항, 같은 조 제2항 각 호 외의 부분 본문, 제17조제1항ㆍ제2항, 제18조제1항ㆍ제3항, 같은 조 제4항 각 호 외의 부분 본문, 제19조제1항 각 호 외의 부분, 같은 조 제2항, 같은 조 제3항 각 호 외의 부분 본문, 제20조제1항, 제21조, 제23조제5항, 제24조제1항, 같은 조 제2항 각 호 외의 부분, 제25조제1항ㆍ제2항, 제26조제3항, 제27조제1항 각 호 외의 부분, 같은 조 제2항ㆍ제3항, 제28조 각 호 외의 부분, 제31조, 제33조 각 호 외의 부분, 제34조, 제35조, 제36조제2호 및 제39조제4항 중 \"지식경제부장관\"을 각각 \"산업통상자원부장관\"으로 한다.\n<430>부터 <710>까지 생략\n제7조 생략",
+      "content": "부칙(정부조직법) <제11690호,2013.3.23>\n제1조(시행일) ① 이 법은 공포한 날부터 시행한다.\n② 생략\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 <428>까지 생략\n<429> 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제2조제4호, 제15조제1항 각 호 외의 부분, 같은 조 제4항, 제16조제3항 및 제19조제4항 중 \"지식경제부령\"을 각각 \"산업통상자원부령\"으로 한다.\n제6조제1항, 제7조, 제8조제1항, 같은 조 제2항 본문, 제9조제1항부터 제4항까지, 제11조제1항ㆍ제2항, 제12조제1항 각 호 외의 부분, 제13조 각 호 외의 부분 본문, 제15조제1항 각 호 외의 부분, 제3항 각 호 외의 부분, 제16조제1항, 같은 조 제2항 각 호 외의 부분 본문, 제17조제1항ㆍ제2항, 제18조제1항ㆍ제3항, 같은 조 제4항 각 호 외의 부분 본문, 제19조제1항 각 호 외의 부분, 같은 조 제2항, 같은 조 제3항 각 호 외의 부분 본문, 제20조제1항, 제21조, 제23조제5항, 제24조제1항, 같은 조 제2항 각 호 외의 부분, 제25조제1항ㆍ제2항, 제26조제3항, 제27조제1항 각 호 외의 부분, 같은 조 제2항ㆍ제3항, 제28조 각 호 외의 부분, 제31조, 제33조 각 호 외의 부분, 제34조, 제35조, 제36조제2호 및 제39조제4항 중 \"지식경제부장관\"을 각각 \"산업통상자원부장관\"으로 한다.\n<430>부터 <710>까지 생략\n제7조 생략",
       "provision_id": "law:지능형전력망의구축및이용촉진에관한법률#ADDENDUM",
       "is_future": false,
       "source_mst": "279783",
@@ -2759,7 +2348,7 @@
       "promulgation_date": "20160127",
       "promulgation_no": "13859",
       "addendum_key": "2016012713859",
-      "content": "부칙(전기용품 및 생활용품 안전관리법) <제13859호,2016.1.27>\n제1조(시행일) 이 법은 공포 후 1년이 경과한 날부터 시행한다.\n제2조 부터 제17조까지 생략\n제18조(다른 법률의 개정) ①부터 ④까지 생략\n⑤ 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제9조제2항 중 \"「전기용품안전 관리법」 제2조제1호의 전기용품에 관한 제도\"를 \"「전기용품 및 생활용품 안전관리법」 제2조제1호의 전기용품에 관한 제도\"로 한다.\n⑥ 생략\n제19조 생략",
+      "content": "부칙(전기용품 및 생활용품 안전관리법) <제13859호,2016.1.27>\n제1조(시행일) 이 법은 공포 후 1년이 경과한 날부터 시행한다.\n제2조부터 제17조까지 생략\n제18조(다른 법률의 개정) ①부터 ④까지 생략\n⑤ 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제9조제2항 중 \"「전기용품안전 관리법」 제2조제1호의 전기용품에 관한 제도\"를 \"「전기용품 및 생활용품 안전관리법」 제2조제1호의 전기용품에 관한 제도\"로 한다.\n⑥ 생략\n제19조 생략",
       "provision_id": "law:지능형전력망의구축및이용촉진에관한법률#ADDENDUM",
       "is_future": false,
       "source_mst": "279783",
@@ -2783,7 +2372,7 @@
       "promulgation_date": "20210924",
       "promulgation_no": "18469",
       "addendum_key": "2021092418469",
-      "content": "부칙(기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법) <제18469호,2021.9.24>\n제1조(시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다. <단서 생략>\n제2조 부터 제8조까지 생략\n제9조(다른 법률의 개정) ①부터 ⑩까지 생략\n⑪ 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제5조제3항 본문 중 \"「저탄소 녹색성장 기본법」 제14조에 따른 녹색성장위원회\"를 \"「기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법」 제15조제1항에 따른 2050 탄소중립녹색성장위원회\"로 한다.\n⑫부터 <19>까지 생략\n제10조 생략",
+      "content": "부칙(기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법) <제18469호,2021.9.24>\n제1조(시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다. <단서 생략>\n제2조부터 제8조까지 생략\n제9조(다른 법률의 개정) ①부터 ⑩까지 생략\n⑪ 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제5조제3항 본문 중 \"「저탄소 녹색성장 기본법」 제14조에 따른 녹색성장위원회\"를 \"「기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법」 제15조제1항에 따른 2050 탄소중립녹색성장위원회\"로 한다.\n⑫부터 <19>까지 생략\n제10조 생략",
       "provision_id": "law:지능형전력망의구축및이용촉진에관한법률#ADDENDUM",
       "is_future": false,
       "source_mst": "279783",
@@ -2795,7 +2384,7 @@
       "promulgation_date": "20251001",
       "promulgation_no": "21065",
       "addendum_key": "2025100121065",
-      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터ㆍㆍㆍ<생략>ㆍㆍㆍ 시행한다.\n1. 및 2. 생략\n제2조 부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 <279>까지 생략\n<280> 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제2조제4호, 제15조제1항 각 호 외의 부분, 같은 조 제4항, 제16조제3항 및 제19조제4항 중 \"산업통상자원부령\"을 각각 \"기후에너지환경부령\"으로 한다.\n제6조제1항, 제7조, 제8조제1항, 같은 조 제2항 본문, 제9조제1항부터 제4항까지, 제11조제1항ㆍ제2항, 제12조제1항 각 호 외의 부분, 제13조 각 호 외의 부분 본문, 제15조제1항 각 호 외의 부분, 같은 조 제3항 각 호 외의 부분, 제16조제1항, 같은 조 제2항 각 호 외의 부분 본문, 제17조제1항ㆍ제2항, 제18조제1항ㆍ제3항, 같은 조 제4항 각 호 외의 부분 본문, 제19조제1항 각 호 외의 부분, 같은 조 제2항, 같은 조 제3항 각 호 외의 부분 본문, 제20조제1항, 제21조, 제23조제5항, 제24조제1항, 같은 조 제2항 각 호 외의 부분, 제25조제1항ㆍ제2항, 제26조제3항, 제27조제1항 각 호 외의 부분, 같은 조 제2항ㆍ제3항, 제28조 각 호 외의 부분, 제31조, 제33조 각 호 외의 부분, 제34조, 제35조, 제36조제2호 및 제39조제4항 중 \"산업통상자원부장관\"을 각각 \"기후에너지환경부장관\"으로 한다.\n제8조제1항 중 \"통계청장\"을 \"국가데이터처장\"으로 한다.\n<281>부터 <626>까지 생략\n제8조 생략",
+      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터ㆍㆍㆍ<생략>ㆍㆍㆍ 시행한다.\n1. 및 2. 생략\n제2조부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 <279>까지 생략\n<280> 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제2조제4호, 제15조제1항 각 호 외의 부분, 같은 조 제4항, 제16조제3항 및 제19조제4항 중 \"산업통상자원부령\"을 각각 \"기후에너지환경부령\"으로 한다.\n제6조제1항, 제7조, 제8조제1항, 같은 조 제2항 본문, 제9조제1항부터 제4항까지, 제11조제1항ㆍ제2항, 제12조제1항 각 호 외의 부분, 제13조 각 호 외의 부분 본문, 제15조제1항 각 호 외의 부분, 같은 조 제3항 각 호 외의 부분, 제16조제1항, 같은 조 제2항 각 호 외의 부분 본문, 제17조제1항ㆍ제2항, 제18조제1항ㆍ제3항, 같은 조 제4항 각 호 외의 부분 본문, 제19조제1항 각 호 외의 부분, 같은 조 제2항, 같은 조 제3항 각 호 외의 부분 본문, 제20조제1항, 제21조, 제23조제5항, 제24조제1항, 같은 조 제2항 각 호 외의 부분, 제25조제1항ㆍ제2항, 제26조제3항, 제27조제1항 각 호 외의 부분, 같은 조 제2항ㆍ제3항, 제28조 각 호 외의 부분, 제31조, 제33조 각 호 외의 부분, 제34조, 제35조, 제36조제2호 및 제39조제4항 중 \"산업통상자원부장관\"을 각각 \"기후에너지환경부장관\"으로 한다.\n제8조제1항 중 \"통계청장\"을 \"국가데이터처장\"으로 한다.\n<281>부터 <626>까지 생략\n제8조 생략",
       "provision_id": "law:지능형전력망의구축및이용촉진에관한법률#ADDENDUM",
       "is_future": false,
       "source_mst": "279783",
@@ -2807,7 +2396,7 @@
       "promulgation_date": "20251111",
       "promulgation_no": "21122",
       "addendum_key": "2025111121122",
-      "content": "부칙(기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법) <제21122호,2025.11.11>\n제1조(시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다. 다만, 다음 각 호의 개정규정은 해당 각 호의 구분에 따른 날부터 시행한다.\n1. 및 2. 생략\n3. 부칙 제6조에 따라 개정되는 법률: 2026년 1월 1일\n4. 생략\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 ⑤까지 생략\n⑥ 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제5조제3항 본문 중 \"2050 탄소중립녹색성장위원회\"를 \"국가기후위기대응위원회\"로 한다.",
+      "content": "부칙(기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법) <제21122호,2025.11.11>\n제1조(시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다. 다만, 다음 각 호의 개정규정은 해당 각 호의 구분에 따른 날부터 시행한다.\n1. 및 2. 생략\n3. 부칙 제6조에 따라 개정되는 법률: 2026년 1월 1일\n4. 생략\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 ⑤까지 생략\n⑥ 지능형전력망의 구축 및 이용촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제5조제3항 본문 중 \"2050 탄소중립녹색성장위원회\"를 \"국가기후위기대응위원회\"로 한다.",
       "provision_id": "law:지능형전력망의구축및이용촉진에관한법률#ADDENDUM",
       "is_future": false,
       "source_mst": "279783",
@@ -2819,18 +2408,18 @@
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 99,
+    "relations_total": 88,
     "by_category": {
-      "법령": 97,
+      "법령": 86,
       "행정규칙": 2
     },
     "by_relation_type": {
       "delegation": 28,
-      "citation": 26,
+      "citation": 15,
       "internal_ref": 45
     },
     "articles_total": 39,
-    "articles_with_relations": 26,
+    "articles_with_relations": 24,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -2838,8 +2427,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 8,
     "appendices_count": 0,
-    "pop_miss": 0,
-    "pop_miss_by_reason": {},
+    "pop_miss": 11,
+    "pop_miss_by_reason": {
+      "target_name_missing": 11
+    },
     "pop_skipped_addendum": 0
   },
   "source": {
@@ -2851,6 +2442,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "지능형전력망의 구축 및 이용촉진에 관한 법률/법률/지능형전력망의 구축 및 이용촉진에 관한 법률.json"
 }
