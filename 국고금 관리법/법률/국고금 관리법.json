@@ -34,7 +34,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-215-5112",
-        "부서키": "406785",
+        "부서키": "440347",
         "부서명": "국고총괄과",
         "소관부처명": "재정경제부",
         "소관부처코드": "1053000"
@@ -91,9 +91,7 @@
             "source_provision_id": "law:국고금관리법#JO0002",
             "reference_id": "law:국고금관리법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -112,9 +110,7 @@
             "source_provision_id": "law:국고금관리법#JO0002",
             "reference_id": "law:국고금관리법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -133,30 +129,7 @@
             "source_provision_id": "law:국고금관리법#JO0002",
             "reference_id": "law:국고금관리법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「지방세법」",
-            "line_text": "나. 「지방세법」 제68조에 따라 국가가 징수한 지방소비세를 같은 법 제71조에 따라 지방세입으로 납입하기 전까지 일시적으로 보유한 현금등",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0002",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "citation",
@@ -169,36 +142,13 @@
             "target_law_name": "지방세법",
             "target_article_no": "제68조",
             "target_article_title": "특별징수의무자",
-            "target_mst": "282559",
+            "target_mst": "294261",
             "target_url": "https://www.law.go.kr/법령/지방세법/제68조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0002",
             "reference_id": "law:지방세법#JO0068",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "같은 법",
-            "line_text": "나. 「지방세법」 제68조에 따라 국가가 징수한 지방소비세를 같은 법 제71조에 따라 지방세입으로 납입하기 전까지 일시적으로 보유한 현금등",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0002",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "citation",
@@ -211,15 +161,13 @@
             "target_law_name": "지방세법",
             "target_article_no": "제71조",
             "target_article_title": "납입",
-            "target_mst": "282559",
+            "target_mst": "294261",
             "target_url": "https://www.law.go.kr/법령/지방세법/제71조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0002",
             "reference_id": "law:지방세법#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -238,9 +186,7 @@
             "source_provision_id": "law:국고금관리법#JO0002",
             "reference_id": "law:국고금관리법#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -259,51 +205,7 @@
             "source_provision_id": "law:국고금관리법#JO0002",
             "reference_id": "law:국고금관리법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「국가재정법」",
-            "line_text": "3. \"지출\"이란 세출예산 및 「국가재정법」에 따른 기금운용계획(이하 \"기금운용계획\"이라 한다)의 집행에 따라 국고에서 현금등이 지급되는 것을 말한다.",
-            "target_law_name": "국가재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288569",
-            "target_url": "https://www.law.go.kr/법령/국가재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0002",
-            "reference_id": "law:국가재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「국가재정법」",
-            "line_text": "3. \"지출\"이란 세출예산 및 「국가재정법」에 따른 기금운용계획(이하 \"기금운용계획\"이라 한다)의 집행에 따라 국고에서 현금등이 지급되는 것을 말한다.",
-            "target_law_name": "국가재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288569",
-            "target_url": "https://www.law.go.kr/법령/국가재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0002",
-            "reference_id": "law:국가재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "citation",
@@ -316,15 +218,13 @@
             "target_law_name": "국가재정법",
             "target_article_no": "제6조",
             "target_article_title": "독립기관 및 중앙관서",
-            "target_mst": "288569",
+            "target_mst": "292761",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제6조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0002",
             "reference_id": "law:국가재정법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           },
           {
             "relation_type": "delegation",
@@ -343,9 +243,7 @@
             "source_provision_id": "law:국고금관리법#JO0002",
             "reference_id": "law:국고금관리법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -353,14 +251,7 @@
         "changed": "N",
         "article_key": "0002001",
         "images": [],
-        "provision_id": "law:국고금관리법#JO0002",
-        "scheduled": [
-          {
-            "enforcement_date": "20270701",
-            "change": "개정",
-            "content": "제2조(정의) 이 법에서 사용하는 용어의 뜻은 다음과 같다. <개정 2026.2.19>\n1. \"국고금\"이란 다음 각 목의 자산을 말한다.\n가. 법령 또는 계약 등에 따라 국가의 세입으로 납입되거나 기금(제3조제1항제2호에 따른 기금을 말한다. 이하 같다)에 납입된 모든 현금 및 현금과 같은 가치를 가지는 것으로서 대통령령으로 정하는 것(이하 \"현금등\"이라 한다)\n나. 「지방세법」 제60조제5항ㆍ제6항, 제68조 및 제152조제2항에 따라 국가가 징수한 담배소비세, 지방소비세 및 지방교육세를 같은 법 제60조제7항, 제71조 및 제152조제2항에 따라 지방세입으로 납입하기 전까지 일시적으로 보유한 현금등\n다. 제32조에 따라 조달하는 현금등\n라. 제34조에 따라 국고금의 운용 목적으로 취득한 금융자산\n2. \"수입\"이란 조세 등 제1호가목에 따른 국고금이 세입으로 납입되거나 기금에 납입되는 것을 말한다.\n3. \"지출\"이란 세출예산 및 「국가재정법」에 따른 기금운용계획(이하 \"기금운용계획\"이라 한다)의 집행에 따라 국고에서 현금등이 지급되는 것을 말한다.\n4. \"중앙관서의 장\"이란 「국가재정법」 제6조에 따른 중앙관서의 장을 말한다."
-          }
-        ]
+        "provision_id": "law:국고금관리법#JO0002"
       },
       {
         "article_no": "제3조",
@@ -376,62 +267,18 @@
             "target_category": "법령",
             "source_article_no": "제3조",
             "source_clause": "제3조",
-            "link_text": "「국가재정법」",
-            "line_text": "1. 「국가재정법」 제4조에 따른 일반회계 및 특별회계",
-            "target_law_name": "국가재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288569",
-            "target_url": "https://www.law.go.kr/법령/국가재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0003",
-            "reference_id": "law:국가재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
             "link_text": "제4조",
             "line_text": "1. 「국가재정법」 제4조에 따른 일반회계 및 특별회계",
             "target_law_name": "국가재정법",
             "target_article_no": "제4조",
             "target_article_title": "회계구분",
-            "target_mst": "288569",
+            "target_mst": "292761",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제4조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국가재정법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
-            "link_text": "「국가재정법」",
-            "line_text": "1. 「국가재정법」 제4조에 따른 일반회계 및 특별회계",
-            "target_law_name": "국가재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288569",
-            "target_url": "https://www.law.go.kr/법령/국가재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0003",
-            "reference_id": "law:국가재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           },
           {
             "relation_type": "citation",
@@ -444,15 +291,13 @@
             "target_law_name": "국가재정법",
             "target_article_no": "제5조",
             "target_article_title": "기금의 설치",
-            "target_mst": "288569",
+            "target_mst": "292761",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제5조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국가재정법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           },
           {
             "relation_type": "citation",
@@ -465,15 +310,13 @@
             "target_law_name": "국가재정법",
             "target_article_no": "제5조",
             "target_article_title": "기금의 설치",
-            "target_mst": "288569",
+            "target_mst": "292761",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제5조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국가재정법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -492,9 +335,7 @@
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국고금관리법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -513,9 +354,7 @@
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국고금관리법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -534,9 +373,7 @@
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국고금관리법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -555,9 +392,7 @@
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국고금관리법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -576,9 +411,7 @@
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국고금관리법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -597,9 +430,7 @@
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국고금관리법#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -618,30 +449,7 @@
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국고금관리법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
-            "link_text": "「공공자금관리기금법」",
-            "line_text": "② 기금에 대하여는 제7조, 제18조, 제28조, 제30조부터 제33조까지의 규정을 적용하지 아니한다. 다만, 「공공자금관리기금법」 제2조에 따른 공공자금관리기금에 대하여는 제31조를 적용한다.",
-            "target_law_name": "공공자금관리기금법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276059",
-            "target_url": "https://www.law.go.kr/법령/공공자금관리기금법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0003",
-            "reference_id": "law:공공자금관리기금법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_git_path": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "citation",
@@ -660,9 +468,7 @@
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:공공자금관리기금법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_git_path": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -681,9 +487,7 @@
             "source_provision_id": "law:국고금관리법#JO0003",
             "reference_id": "law:국고금관리법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -733,9 +537,7 @@
             "source_provision_id": "law:국고금관리법#JO0004_02",
             "reference_id": "law:국고금관리법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -819,41 +621,18 @@
             "target_category": "법령",
             "source_article_no": "제8조",
             "source_clause": "제8조",
-            "link_text": "「국가재정법」",
-            "line_text": "① 중앙관서의 장은 「국가재정법」 제53조제1항에 따른 수입대체경비는 그 수입이 확보되는 범위에서 지출할 수 있다.",
-            "target_law_name": "국가재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288569",
-            "target_url": "https://www.law.go.kr/법령/국가재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0008",
-            "reference_id": "law:국가재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
             "link_text": "제53조",
             "line_text": "① 중앙관서의 장은 「국가재정법」 제53조제1항에 따른 수입대체경비는 그 수입이 확보되는 범위에서 지출할 수 있다.",
             "target_law_name": "국가재정법",
             "target_article_no": "제53조",
             "target_article_title": "예산총계주의 원칙의 예외",
-            "target_mst": "288569",
+            "target_mst": "292761",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제53조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0008",
             "reference_id": "law:국가재정법#JO0053",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           },
           {
             "relation_type": "citation",
@@ -866,15 +645,13 @@
             "target_law_name": "국가재정법",
             "target_article_no": "제53조",
             "target_article_title": "예산총계주의 원칙의 예외",
-            "target_mst": "288569",
+            "target_mst": "292761",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제53조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0008",
             "reference_id": "law:국가재정법#JO0053",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -909,9 +686,7 @@
             "source_provision_id": "law:국고금관리법#JO0009",
             "reference_id": "law:국고금관리법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -961,9 +736,7 @@
             "source_provision_id": "law:국고금관리법#JO0011",
             "reference_id": "law:국고금관리법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -982,9 +755,7 @@
             "source_provision_id": "law:국고금관리법#JO0011",
             "reference_id": "law:국고금관리법시행규칙#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행규칙/국고금 관리법 시행규칙.json",
-            "target_git_path": "국고금 관리법/시행규칙/국고금 관리법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행규칙/국고금 관리법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1003,9 +774,7 @@
             "source_provision_id": "law:국고금관리법#JO0011",
             "reference_id": "law:국고금관리법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1024,9 +793,7 @@
             "source_provision_id": "law:국고금관리법#JO0011",
             "reference_id": "law:국고금관리법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1051,48 +818,6 @@
             "target_category": "법령",
             "source_article_no": "제12조",
             "source_clause": "제12조",
-            "link_text": "「한국은행법」",
-            "line_text": "① 수입금은 이를 수납하는 출납공무원(이하 \"수입금출납공무원\"이라 한다)이 아니면 수납할 수 없다. 다만, 「한국은행법」에 따른 한국은행(이하 \"한국은행\"이라 한다) 또는 금고은행(중앙관서의 장이 「정부기업예산법」 제3조에 따른 특별회계 또는 기금의 출납사무를 대통령령으로 정하는 금융회사 등에 취급하게 한 경우에는 그 기관을 말한다. 이하 같다)에 수납사무를 취급하게 하는 경우에는 그러하지 아니하다.",
-            "target_law_name": "한국은행법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276153",
-            "target_url": "https://www.law.go.kr/법령/한국은행법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0012",
-            "reference_id": "law:한국은행법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "한국은행법/법률/한국은행법.json",
-            "target_git_path": "한국은행법/법률/한국은행법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「정부기업예산법」",
-            "line_text": "① 수입금은 이를 수납하는 출납공무원(이하 \"수입금출납공무원\"이라 한다)이 아니면 수납할 수 없다. 다만, 「한국은행법」에 따른 한국은행(이하 \"한국은행\"이라 한다) 또는 금고은행(중앙관서의 장이 「정부기업예산법」 제3조에 따른 특별회계 또는 기금의 출납사무를 대통령령으로 정하는 금융회사 등에 취급하게 한 경우에는 그 기관을 말한다. 이하 같다)에 수납사무를 취급하게 하는 경우에는 그러하지 아니하다.",
-            "target_law_name": "정부기업예산법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276143",
-            "target_url": "https://www.law.go.kr/법령/정부기업예산법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0012",
-            "reference_id": "law:정부기업예산법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "정부기업예산법/법률/정부기업예산법.json",
-            "target_git_path": "정부기업예산법/법률/정부기업예산법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
             "link_text": "제3조",
             "line_text": "① 수입금은 이를 수납하는 출납공무원(이하 \"수입금출납공무원\"이라 한다)이 아니면 수납할 수 없다. 다만, 「한국은행법」에 따른 한국은행(이하 \"한국은행\"이라 한다) 또는 금고은행(중앙관서의 장이 「정부기업예산법」 제3조에 따른 특별회계 또는 기금의 출납사무를 대통령령으로 정하는 금융회사 등에 취급하게 한 경우에는 그 기관을 말한다. 이하 같다)에 수납사무를 취급하게 하는 경우에는 그러하지 아니하다.",
             "target_law_name": "정부기업예산법",
@@ -1104,9 +829,7 @@
             "source_provision_id": "law:국고금관리법#JO0012",
             "reference_id": "law:정부기업예산법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부기업예산법/법률/정부기업예산법.json",
-            "target_git_path": "정부기업예산법/법률/정부기업예산법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "정부기업예산법/법률/정부기업예산법.json"
           },
           {
             "relation_type": "delegation",
@@ -1125,9 +848,7 @@
             "source_provision_id": "law:국고금관리법#JO0012",
             "reference_id": "law:국고금관리법시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1162,9 +883,7 @@
             "source_provision_id": "law:국고금관리법#JO0013",
             "reference_id": "law:국고금관리법시행령#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1213,9 +932,7 @@
             "source_provision_id": "law:국고금관리법#JO0015",
             "reference_id": "law:국고금관리법시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1234,9 +951,7 @@
             "source_provision_id": "law:국고금관리법#JO0015",
             "reference_id": "law:국고금관리법시행령#JO0017_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1271,9 +986,7 @@
             "source_provision_id": "law:국고금관리법#JO0016",
             "reference_id": "law:국고금관리법시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1308,30 +1021,7 @@
             "source_provision_id": "law:국고금관리법#JO0016_02",
             "reference_id": "law:국고금관리법시행령#JO0018_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제16조의2",
-            "source_clause": "제16조의2",
-            "link_text": "「지방세법」",
-            "line_text": "제16조의2(국가가 징수한 지방소비세의 납입) 「지방세법」 제68조에 따라 국가가 징수한 지방소비세를 같은 법 제71조에 따라 지방세입으로 납입할 경우에는 세출예산과 관계없이 대통령령으로 정하는 바에 따라 납입하여야 한다.",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0016_02",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1344,36 +1034,13 @@
             "target_law_name": "지방세법",
             "target_article_no": "제68조",
             "target_article_title": "특별징수의무자",
-            "target_mst": "282559",
+            "target_mst": "294261",
             "target_url": "https://www.law.go.kr/법령/지방세법/제68조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0016_02",
             "reference_id": "law:지방세법#JO0068",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제16조의2",
-            "source_clause": "제16조의2",
-            "link_text": "같은 법",
-            "line_text": "제16조의2(국가가 징수한 지방소비세의 납입) 「지방세법」 제68조에 따라 국가가 징수한 지방소비세를 같은 법 제71조에 따라 지방세입으로 납입할 경우에는 세출예산과 관계없이 대통령령으로 정하는 바에 따라 납입하여야 한다.",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0016_02",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "citation",
@@ -1386,15 +1053,13 @@
             "target_law_name": "지방세법",
             "target_article_no": "제71조",
             "target_article_title": "납입",
-            "target_mst": "282559",
+            "target_mst": "294261",
             "target_url": "https://www.law.go.kr/법령/지방세법/제71조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0016_02",
             "reference_id": "law:지방세법#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1402,14 +1067,7 @@
         "changed": "N",
         "article_key": "0016021",
         "images": [],
-        "provision_id": "law:국고금관리법#JO0016_02",
-        "scheduled": [
-          {
-            "enforcement_date": "20270701",
-            "change": "개정",
-            "content": "제16조의2(국가가 징수한 지방소비세 등의 납입) 「지방세법」 제60조제5항ㆍ제6항, 제68조 및 제152조제2항에 따라 국가가 징수한 담배소비세, 지방소비세 및 지방교육세를 같은 법 제60조제7항, 제71조 및 제152조제2항에 따라 지방세입으로 납입할 경우에는 세출예산과 관계없이 대통령령으로 정하는 바에 따라 납입하여야 한다. <개정 2026.2.19>"
-          }
-        ]
+        "provision_id": "law:국고금관리법#JO0016_02"
       },
       {
         "article_no": "제17조",
@@ -1436,9 +1094,7 @@
             "source_provision_id": "law:국고금관리법#JO0017",
             "reference_id": "law:국고금관리법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1463,27 +1119,6 @@
             "target_category": "법령",
             "source_article_no": "제18조",
             "source_clause": "제18조",
-            "link_text": "「정부기업예산법」",
-            "line_text": "① 「정부기업예산법」 제3조에 따른 특별회계는 제7조 및 제12조제2항에도 불구하고 수입금을 선사용자금(국고에 납입하기 전에 미리 사용하고 지출금으로 대체납입하는 자금을 말한다. 이하 같다)으로 운용할 수 있다.",
-            "target_law_name": "정부기업예산법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276143",
-            "target_url": "https://www.law.go.kr/법령/정부기업예산법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0018",
-            "reference_id": "law:정부기업예산법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "정부기업예산법/법률/정부기업예산법.json",
-            "target_git_path": "정부기업예산법/법률/정부기업예산법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제18조",
-            "source_clause": "제18조",
             "link_text": "제3조",
             "line_text": "① 「정부기업예산법」 제3조에 따른 특별회계는 제7조 및 제12조제2항에도 불구하고 수입금을 선사용자금(국고에 납입하기 전에 미리 사용하고 지출금으로 대체납입하는 자금을 말한다. 이하 같다)으로 운용할 수 있다.",
             "target_law_name": "정부기업예산법",
@@ -1495,9 +1130,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:정부기업예산법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "정부기업예산법/법률/정부기업예산법.json",
-            "target_git_path": "정부기업예산법/법률/정부기업예산법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "정부기업예산법/법률/정부기업예산법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1516,9 +1149,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:국고금관리법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1537,9 +1168,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:국고금관리법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1558,9 +1187,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:국고금관리법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "delegation",
@@ -1579,9 +1206,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:국고금관리법시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1600,9 +1225,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:국고금관리법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1621,9 +1244,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:국고금관리법시행령#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1642,9 +1263,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:국고금관리법시행령#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1663,9 +1282,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:국고금관리법시행령#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1684,9 +1301,7 @@
             "source_provision_id": "law:국고금관리법#JO0018",
             "reference_id": "law:국고금관리법시행령#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1726,41 +1341,18 @@
             "target_category": "법령",
             "source_article_no": "제20조",
             "source_clause": "제20조",
-            "link_text": "「국가재정법」",
-            "line_text": "제20조(지출원인행위의 준칙) 지출원인행위는 중앙관서의 장이 법령이나 「국가재정법」 제43조에 따라 배정된 예산 또는 기금운용계획의 금액 범위에서 하여야 한다.",
-            "target_law_name": "국가재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288569",
-            "target_url": "https://www.law.go.kr/법령/국가재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0020",
-            "reference_id": "law:국가재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제20조",
-            "source_clause": "제20조",
             "link_text": "제43조",
             "line_text": "제20조(지출원인행위의 준칙) 지출원인행위는 중앙관서의 장이 법령이나 「국가재정법」 제43조에 따라 배정된 예산 또는 기금운용계획의 금액 범위에서 하여야 한다.",
             "target_law_name": "국가재정법",
             "target_article_no": "제43조",
             "target_article_title": "예산의 배정",
-            "target_mst": "288569",
+            "target_mst": "292761",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제43조",
             "resolve_method": "pop",
             "source_provision_id": "law:국고금관리법#JO0020",
             "reference_id": "law:국가재정법#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1795,9 +1387,7 @@
             "source_provision_id": "law:국고금관리법#JO0021",
             "reference_id": "law:국고금관리법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1816,9 +1406,7 @@
             "source_provision_id": "law:국고금관리법#JO0021",
             "reference_id": "law:국고금관리법시행령#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -1853,9 +1441,7 @@
             "source_provision_id": "law:국고금관리법#JO0022",
             "reference_id": "law:국고금관리법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1874,9 +1460,7 @@
             "source_provision_id": "law:국고금관리법#JO0022",
             "reference_id": "law:국고금관리법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1895,9 +1479,7 @@
             "source_provision_id": "law:국고금관리법#JO0022",
             "reference_id": "law:국고금관리법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "delegation",
@@ -1916,9 +1498,7 @@
             "source_provision_id": "law:국고금관리법#JO0022",
             "reference_id": "law:국고금관리법시행령#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1937,9 +1517,7 @@
             "source_provision_id": "law:국고금관리법#JO0022",
             "reference_id": "law:국고금관리법시행령#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1958,9 +1536,7 @@
             "source_provision_id": "law:국고금관리법#JO0022",
             "reference_id": "law:국고금관리법시행령#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -2010,30 +1586,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "「여신전문금융업법」",
-            "line_text": "⑤ 관서운영경비출납공무원이 관서운영경비를 지급하려는 경우에는 정부구매카드(「여신전문금융업법」 제2조제3호 및 제6호에 따른 신용카드ㆍ직불카드 또는 「전자금융거래법」 제2조제13호에 따른 직불전자지급수단으로서 대통령령으로 정하는 바에 따라 관서운영경비를 지급하기 위하여 사용되는 것을 말한다. 이하 같다)를 사용하여야 한다. 다만, 경비의 성질상 정부구매카드를 사용할 수 없는 경우에는 대통령령으로 정하는 바에 따라 현금지급 등의 방법으로 지급할 수 있다. <개정 2016.12.27>",
-            "target_law_name": "여신전문금융업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "277267",
-            "target_url": "https://www.law.go.kr/법령/여신전문금융업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0024",
-            "reference_id": "law:여신전문금융업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "여신전문금융업법/법률/여신전문금융업법.json",
-            "target_git_path": "여신전문금융업법/법률/여신전문금융업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "citation",
@@ -2052,9 +1605,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:여신전문금융업법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "여신전문금융업법/법률/여신전문금융업법.json",
-            "target_git_path": "여신전문금융업법/법률/여신전문금융업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "여신전문금융업법/법률/여신전문금융업법.json"
           },
           {
             "relation_type": "citation",
@@ -2073,9 +1624,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:여신전문금융업법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "여신전문금융업법/법률/여신전문금융업법.json",
-            "target_git_path": "여신전문금융업법/법률/여신전문금융업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "여신전문금융업법/법률/여신전문금융업법.json"
           },
           {
             "relation_type": "citation",
@@ -2094,30 +1643,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:여신전문금융업법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "여신전문금융업법/법률/여신전문금융업법.json",
-            "target_git_path": "여신전문금융업법/법률/여신전문금융업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "「전자금융거래법」",
-            "line_text": "⑤ 관서운영경비출납공무원이 관서운영경비를 지급하려는 경우에는 정부구매카드(「여신전문금융업법」 제2조제3호 및 제6호에 따른 신용카드ㆍ직불카드 또는 「전자금융거래법」 제2조제13호에 따른 직불전자지급수단으로서 대통령령으로 정하는 바에 따라 관서운영경비를 지급하기 위하여 사용되는 것을 말한다. 이하 같다)를 사용하여야 한다. 다만, 경비의 성질상 정부구매카드를 사용할 수 없는 경우에는 대통령령으로 정하는 바에 따라 현금지급 등의 방법으로 지급할 수 있다. <개정 2016.12.27>",
-            "target_law_name": "전자금융거래법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280277",
-            "target_url": "https://www.law.go.kr/법령/전자금융거래법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0024",
-            "reference_id": "law:전자금융거래법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "전자금융거래법/법률/전자금융거래법.json",
-            "target_git_path": "전자금융거래법/법률/전자금융거래법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "여신전문금융업법/법률/여신전문금융업법.json"
           },
           {
             "relation_type": "citation",
@@ -2136,9 +1662,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:전자금융거래법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자금융거래법/법률/전자금융거래법.json",
-            "target_git_path": "전자금융거래법/법률/전자금융거래법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "전자금융거래법/법률/전자금융거래법.json"
           },
           {
             "relation_type": "citation",
@@ -2157,9 +1681,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:전자금융거래법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자금융거래법/법률/전자금융거래법.json",
-            "target_git_path": "전자금융거래법/법률/전자금융거래법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "전자금융거래법/법률/전자금융거래법.json"
           },
           {
             "relation_type": "delegation",
@@ -2178,9 +1700,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2199,9 +1719,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0033_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2220,9 +1738,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2241,9 +1757,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2262,9 +1776,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2283,9 +1795,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2304,9 +1814,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2325,9 +1833,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0033_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2346,9 +1852,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2367,9 +1871,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2388,9 +1890,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2409,9 +1909,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2430,9 +1928,7 @@
             "source_provision_id": "law:국고금관리법#JO0024",
             "reference_id": "law:국고금관리법시행령#JO0039",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -2467,9 +1963,7 @@
             "source_provision_id": "law:국고금관리법#JO0025",
             "reference_id": "law:국고금관리법시행령#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -2505,9 +1999,7 @@
             "source_provision_id": "law:국고금관리법#JO0026",
             "reference_id": "law:국고금관리법시행령#JO0040",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2526,9 +2018,7 @@
             "source_provision_id": "law:국고금관리법#JO0026",
             "reference_id": "law:국고금관리법시행령#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -2563,9 +2053,7 @@
             "source_provision_id": "law:국고금관리법#JO0027",
             "reference_id": "law:국고금관리법시행령#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -2600,9 +2088,7 @@
             "source_provision_id": "law:국고금관리법#JO0028",
             "reference_id": "law:국고금관리법시행령#JO0042",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -2637,9 +2123,7 @@
             "source_provision_id": "law:국고금관리법#JO0029",
             "reference_id": "law:국고금관리법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2658,9 +2142,7 @@
             "source_provision_id": "law:국고금관리법#JO0029",
             "reference_id": "law:국고금관리법시행령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -2695,9 +2177,7 @@
             "source_provision_id": "law:국고금관리법#JO0030",
             "reference_id": "law:국고금관리법시행령#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2716,9 +2196,7 @@
             "source_provision_id": "law:국고금관리법#JO0030",
             "reference_id": "law:국고금관리법시행령#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2737,9 +2215,7 @@
             "source_provision_id": "law:국고금관리법#JO0030",
             "reference_id": "law:국고금관리법시행령#JO0049",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2758,9 +2234,7 @@
             "source_provision_id": "law:국고금관리법#JO0030",
             "reference_id": "law:국고금관리법시행령#JO0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -2785,27 +2259,6 @@
             "target_category": "법령",
             "source_article_no": "제31조",
             "source_clause": "제31조",
-            "link_text": "「공공자금관리기금법」",
-            "line_text": "③ 재정경제부장관은 국고금의 수급을 위하여 필요하다고 인정할 때에는 예산 또는 기금운용계획의 집행에 지장을 주지 아니하는 범위에서 제1항에 따른 통합관리를 하지 아니하는 회계ㆍ계정, 제2항에 따른 통합계정(이하 \"통합계정\"이라 한다) 및 「공공자금관리기금법」 제2조에 따른 공공자금관리기금의 자금을 세입세출예산 또는 기금운용계획 외로 상호 예탁할 수 있다. 이 경우 그 예탁금을 해당 회계연도의 세입으로 상환하여야 한다. <개정 2020.6.9, 2025.10.1>",
-            "target_law_name": "공공자금관리기금법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276059",
-            "target_url": "https://www.law.go.kr/법령/공공자금관리기금법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0031",
-            "reference_id": "law:공공자금관리기금법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_git_path": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제31조",
-            "source_clause": "제31조",
             "link_text": "제2조",
             "line_text": "③ 재정경제부장관은 국고금의 수급을 위하여 필요하다고 인정할 때에는 예산 또는 기금운용계획의 집행에 지장을 주지 아니하는 범위에서 제1항에 따른 통합관리를 하지 아니하는 회계ㆍ계정, 제2항에 따른 통합계정(이하 \"통합계정\"이라 한다) 및 「공공자금관리기금법」 제2조에 따른 공공자금관리기금의 자금을 세입세출예산 또는 기금운용계획 외로 상호 예탁할 수 있다. 이 경우 그 예탁금을 해당 회계연도의 세입으로 상환하여야 한다. <개정 2020.6.9, 2025.10.1>",
             "target_law_name": "공공자금관리기금법",
@@ -2817,9 +2270,7 @@
             "source_provision_id": "law:국고금관리법#JO0031",
             "reference_id": "law:공공자금관리기금법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_git_path": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json"
           },
           {
             "relation_type": "delegation",
@@ -2838,9 +2289,7 @@
             "source_provision_id": "law:국고금관리법#JO0031",
             "reference_id": "law:국고금관리법시행령#JO0050_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2859,9 +2308,7 @@
             "source_provision_id": "law:국고금관리법#JO0031",
             "reference_id": "law:국고금관리법시행령#JO0050_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2880,9 +2327,7 @@
             "source_provision_id": "law:국고금관리법#JO0031",
             "reference_id": "law:국고금관리법시행령#JO0051",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -2918,9 +2363,7 @@
             "source_provision_id": "law:국고금관리법#JO0032",
             "reference_id": "law:국고금관리법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2939,9 +2382,7 @@
             "source_provision_id": "law:국고금관리법#JO0032",
             "reference_id": "law:국고금관리법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2960,9 +2401,7 @@
             "source_provision_id": "law:국고금관리법#JO0032",
             "reference_id": "law:국고금관리법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2981,9 +2420,7 @@
             "source_provision_id": "law:국고금관리법#JO0032",
             "reference_id": "law:국고금관리법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "delegation",
@@ -3002,9 +2439,7 @@
             "source_provision_id": "law:국고금관리법#JO0032",
             "reference_id": "law:국고금관리법시행령#JO0051",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -3040,9 +2475,7 @@
             "source_provision_id": "law:국고금관리법#JO0033",
             "reference_id": "law:국고금관리법시행령#JO0053",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3061,9 +2494,7 @@
             "source_provision_id": "law:국고금관리법#JO0033",
             "reference_id": "law:국고금관리법시행령#JO0054",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3082,9 +2513,7 @@
             "source_provision_id": "law:국고금관리법#JO0033",
             "reference_id": "law:국고금관리법시행령#JO0055",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3103,9 +2532,7 @@
             "source_provision_id": "law:국고금관리법#JO0033",
             "reference_id": "law:국고금관리법시행령#JO0056",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3124,9 +2551,7 @@
             "source_provision_id": "law:국고금관리법#JO0033",
             "reference_id": "law:국고금관리법시행령#JO0057",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -3146,48 +2571,6 @@
         "enforcement_date": "20260102",
         "relations": [
           {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제34조",
-            "source_clause": "제34조",
-            "link_text": "「한국은행 통화안정증권법」",
-            "line_text": "1. 국공채 및 「한국은행 통화안정증권법」에 따라 발행되는 통화안정증권의 매매",
-            "target_law_name": "한국은행 통화안정증권법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "181386",
-            "target_url": "https://www.law.go.kr/법령/한국은행 통화안정증권법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0034",
-            "reference_id": "law:한국은행통화안정증권법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "한국은행 통화안정증권법/법률/한국은행 통화안정증권법.json",
-            "target_git_path": "한국은행 통화안정증권법/법률/한국은행 통화안정증권법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제34조",
-            "source_clause": "제34조",
-            "link_text": "「자본시장과 금융투자업에 관한 법률」",
-            "line_text": "3. 「자본시장과 금융투자업에 관한 법률」에 따른 증권금융회사 또는 종합금융회사가 발행하는 채무증서의 매매",
-            "target_law_name": "자본시장과 금융투자업에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283193",
-            "target_url": "https://www.law.go.kr/법령/자본시장과 금융투자업에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0034",
-            "reference_id": "law:자본시장과금융투자업에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_git_path": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
             "relation_type": "internal_ref",
             "delegation_type": null,
             "target_category": "법령",
@@ -3204,9 +2587,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3225,9 +2606,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "delegation",
@@ -3246,9 +2625,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3267,9 +2644,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3288,9 +2663,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0072",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3309,9 +2682,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0073",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3330,9 +2701,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0074",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3351,9 +2720,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0075",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3372,9 +2739,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0076",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3393,9 +2758,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0077",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3414,9 +2777,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0078",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3435,9 +2796,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0079",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3456,9 +2815,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0080",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3477,9 +2834,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0081",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3498,9 +2853,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0082",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3519,9 +2872,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0083",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3540,9 +2891,7 @@
             "source_provision_id": "law:국고금관리법#JO0034",
             "reference_id": "law:국고금관리법시행령#JO0084",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -3577,48 +2926,6 @@
         "enforcement_date": "20260102",
         "relations": [
           {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제36조",
-            "source_clause": "제36조",
-            "link_text": "「민법」",
-            "line_text": "⑤ 한국은행등과 제2항에 따라 한국은행등을 대리하는 금융회사등이 국고금의 출납ㆍ보관에 관하여 국가에 손해를 끼친 경우 배상책임에 관하여는 「민법」과 「상법」을 적용한다.",
-            "target_law_name": "민법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284415",
-            "target_url": "https://www.law.go.kr/법령/민법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0036",
-            "reference_id": "law:민법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제36조",
-            "source_clause": "제36조",
-            "link_text": "「상법」",
-            "line_text": "⑤ 한국은행등과 제2항에 따라 한국은행등을 대리하는 금융회사등이 국고금의 출납ㆍ보관에 관하여 국가에 손해를 끼친 경우 배상책임에 관하여는 「민법」과 「상법」을 적용한다.",
-            "target_law_name": "상법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "272919",
-            "target_url": "https://www.law.go.kr/법령/상법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0036",
-            "reference_id": "law:상법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "상법/법률/상법.json",
-            "target_git_path": "상법/법률/상법.json",
-            "target_source_repository": "LAW"
-          },
-          {
             "relation_type": "delegation",
             "delegation_type": "시행령",
             "target_category": "법령",
@@ -3635,9 +2942,7 @@
             "source_provision_id": "law:국고금관리법#JO0036",
             "reference_id": "law:국고금관리법시행령#JO0086",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3656,9 +2961,7 @@
             "source_provision_id": "law:국고금관리법#JO0036",
             "reference_id": "law:국고금관리법시행규칙#JO0092",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행규칙/국고금 관리법 시행규칙.json",
-            "target_git_path": "국고금 관리법/시행규칙/국고금 관리법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행규칙/국고금 관리법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -3677,9 +2980,7 @@
             "source_provision_id": "law:국고금관리법#JO0036",
             "reference_id": "law:국고금관리법시행령#JO0086",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -3715,9 +3016,7 @@
             "source_provision_id": "law:국고금관리법#JO0037",
             "reference_id": "law:국고금관리법시행령#JO0092",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3736,9 +3035,7 @@
             "source_provision_id": "law:국고금관리법#JO0037",
             "reference_id": "law:국고금관리법시행령#JO0095",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3757,9 +3054,7 @@
             "source_provision_id": "law:국고금관리법#JO0037",
             "reference_id": "law:국고금관리법시행령#JO0096",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3778,9 +3073,7 @@
             "source_provision_id": "law:국고금관리법#JO0037",
             "reference_id": "law:국고금관리법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3799,9 +3092,7 @@
             "source_provision_id": "law:국고금관리법#JO0037",
             "reference_id": "law:국고금관리법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -3836,9 +3127,7 @@
             "source_provision_id": "law:국고금관리법#JO0038",
             "reference_id": "law:국고금관리법시행령#JO0097",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3857,9 +3146,7 @@
             "source_provision_id": "law:국고금관리법#JO0038",
             "reference_id": "law:국고금관리법시행령#JO0098",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3878,9 +3165,7 @@
             "source_provision_id": "law:국고금관리법#JO0038",
             "reference_id": "law:국고금관리법시행령#JO0097",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3899,9 +3184,7 @@
             "source_provision_id": "law:국고금관리법#JO0038",
             "reference_id": "law:국고금관리법시행령#JO0097",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3920,9 +3203,7 @@
             "source_provision_id": "law:국고금관리법#JO0038",
             "reference_id": "law:국고금관리법시행령#JO0098",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3941,9 +3222,7 @@
             "source_provision_id": "law:국고금관리법#JO0038",
             "reference_id": "law:국고금관리법시행령#JO0098",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3962,9 +3241,7 @@
             "source_provision_id": "law:국고금관리법#JO0038",
             "reference_id": "law:국고금관리법시행령#JO0097",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3983,9 +3260,7 @@
             "source_provision_id": "law:국고금관리법#JO0038",
             "reference_id": "law:국고금관리법시행령#JO0098",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -4037,9 +3312,7 @@
             "source_provision_id": "law:국고금관리법#JO0040",
             "reference_id": "law:국고금관리법시행령#JO0105",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -4058,9 +3331,7 @@
             "source_provision_id": "law:국고금관리법#JO0040",
             "reference_id": "law:국고금관리법시행령#JO0105",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -4095,9 +3366,7 @@
             "source_provision_id": "law:국고금관리법#JO0041",
             "reference_id": "law:국고금관리법시행령#JO0107",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -4116,27 +3385,6 @@
         "enforcement_date": "20260102",
         "relations": [
           {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제42조",
-            "source_clause": "제42조",
-            "link_text": "「공공기관의 운영에 관한 법률」",
-            "line_text": "① 국가는 대통령령으로 정하는 바에 따라 국고금 관리에 관한 사무를 지방자치단체의 공무원, 「공공기관의 운영에 관한 법률」에 따른 공공기관(이하 \"공공기관\" 이라 한다) 또는 금융회사등의 임직원으로 하여금 취급하게 할 수 있다.",
-            "target_law_name": "공공기관의 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276057",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 운영에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0042",
-            "reference_id": "law:공공기관의운영에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
             "relation_type": "delegation",
             "delegation_type": "시행령",
             "target_category": "법령",
@@ -4153,9 +3401,7 @@
             "source_provision_id": "law:국고금관리법#JO0042",
             "reference_id": "law:국고금관리법시행령#JO0108",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -4206,9 +3452,7 @@
             "source_provision_id": "law:국고금관리법#JO0044",
             "reference_id": "law:국고금관리법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4227,9 +3471,7 @@
             "source_provision_id": "law:국고금관리법#JO0044",
             "reference_id": "law:국고금관리법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json",
-            "target_git_path": "국고금 관리법/법률/국고금 관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/법률/국고금 관리법.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -4265,9 +3507,7 @@
             "source_provision_id": "law:국고금관리법#JO0045",
             "reference_id": "law:국고금관리법시행령#JO0109",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -4302,9 +3542,7 @@
             "source_provision_id": "law:국고금관리법#JO0046",
             "reference_id": "law:국고금관리법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -4324,27 +3562,6 @@
         "enforcement_date": "20260102",
         "relations": [
           {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제47조",
-            "source_clause": "제47조",
-            "link_text": "「한국산업은행법」",
-            "line_text": "③ 지방자치단체, 그 밖에 대통령령으로 정하는 공공단체와 공공기관의 경우에는 제1항 및 제2항을 준용할 수 있다. 다만, 「한국산업은행법」에 따른 한국산업은행 등 대통령령으로 정하는 공공기관의 경우에는 그러하지 아니하다.",
-            "target_law_name": "한국산업은행법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "277271",
-            "target_url": "https://www.law.go.kr/법령/한국산업은행법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국고금관리법#JO0047",
-            "reference_id": "law:한국산업은행법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "한국산업은행법/법률/한국산업은행법.json",
-            "target_git_path": "한국산업은행법/법률/한국산업은행법.json",
-            "target_source_repository": "LAW"
-          },
-          {
             "relation_type": "delegation",
             "delegation_type": "시행령",
             "target_category": "법령",
@@ -4361,9 +3578,7 @@
             "source_provision_id": "law:국고금관리법#JO0047",
             "reference_id": "law:국고금관리법시행령#JO0109_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -4382,9 +3597,7 @@
             "source_provision_id": "law:국고금관리법#JO0047",
             "reference_id": "law:국고금관리법시행령#JO0109_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_git_path": "국고금 관리법/시행령/국고금 관리법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국고금 관리법/시행령/국고금 관리법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.4.4]",
@@ -4449,7 +3662,7 @@
       "promulgation_date": "20070803",
       "promulgation_no": "08635",
       "addendum_key": "2007080308635",
-      "content": "부칙(자본시장과 금융투자업에 관한 법률) <제8635호,2007.8.3>\n제1조 (시행일) 이 법은 공포 후 1년 6개월이 경과한 날부터 시행한다. <단서 생략>\n제2조 부터 제41조까지 생략\n제42조 (다른 법률의 개정) ① 부터 <20> 까지 생략\n<21> 국고금관리법 일부를 다음과 같이 개정한다.\n제34조제1항제3호 중 \"증권거래법에 따른 증권금융회사 또는 종합금융회사에관한법률에 따른 종합금융회사\"를 \"「자본시장과 금융투자업에 관한 법률」에 따른 증권금융회사 또는 종합금융회사\"로 한다.\n<22> 부터 <67> 까지 생략\n제43조 및 제44조 생략",
+      "content": "부칙(자본시장과 금융투자업에 관한 법률) <제8635호,2007.8.3>\n제1조 (시행일) 이 법은 공포 후 1년 6개월이 경과한 날부터 시행한다. <단서 생략>\n제2조부터 제41조까지 생략\n제42조 (다른 법률의 개정) ① 부터 <20> 까지 생략\n<21> 국고금관리법 일부를 다음과 같이 개정한다.\n제34조제1항제3호 중 \"증권거래법에 따른 증권금융회사 또는 종합금융회사에관한법률에 따른 종합금융회사\"를 \"「자본시장과 금융투자업에 관한 법률」에 따른 증권금융회사 또는 종합금융회사\"로 한다.\n<22> 부터 <67> 까지 생략\n제43조 및 제44조 생략",
       "provision_id": "law:국고금관리법#ADDENDUM",
       "is_future": false,
       "source_mst": "276079",
@@ -4461,7 +3674,7 @@
       "promulgation_date": "20080229",
       "promulgation_no": "08852",
       "addendum_key": "2008022908852",
-      "content": "부칙(정부조직법) <제8852호,2008.2.29>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, … <생략> …, 부칙 제6조에 따라 개정되는 법률 중 이 법의 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ① 부터 ⑪ 까지 생략\n⑫ 국고금관리법 일부를 다음과 같이 개정한다.\n제6조, 제11조제2항ㆍ제4항부터 제6항까지, 제17조, 제19조, 제25조제2항, 제30조제1항부터 제5항까지, 제31조제1항ㆍ제3항, 제32조제4항, 제33조제1항ㆍ제3항, 제34조제1항 각 호 외의 부분, 같은 조 제2항 각 호 외의 부분, 같은 조 제8항, 제38조제1항ㆍ제2항ㆍ제4항, 제39조, 제43조제2항, 제44조 및 제46조제1항ㆍ제2항 중 \"재정경제부장관\"을 각각 \"기획재정부장관\"으로 한다.\n제11조제5항 및 제36조제2항 중 \"재정경제부령\"을 각각 \"기획재정부령\"으로 한다.\n⑬ 부터 <760> 까지 생략\n제7조 생략",
+      "content": "부칙(정부조직법) <제8852호,2008.2.29>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, … <생략> …, 부칙 제6조에 따라 개정되는 법률 중 이 법의 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ① 부터 ⑪ 까지 생략\n⑫ 국고금관리법 일부를 다음과 같이 개정한다.\n제6조, 제11조제2항ㆍ제4항부터 제6항까지, 제17조, 제19조, 제25조제2항, 제30조제1항부터 제5항까지, 제31조제1항ㆍ제3항, 제32조제4항, 제33조제1항ㆍ제3항, 제34조제1항 각 호 외의 부분, 같은 조 제2항 각 호 외의 부분, 같은 조 제8항, 제38조제1항ㆍ제2항ㆍ제4항, 제39조, 제43조제2항, 제44조 및 제46조제1항ㆍ제2항 중 \"재정경제부장관\"을 각각 \"기획재정부장관\"으로 한다.\n제11조제5항 및 제36조제2항 중 \"재정경제부령\"을 각각 \"기획재정부령\"으로 한다.\n⑬ 부터 <760> 까지 생략\n제7조 생략",
       "provision_id": "law:국고금관리법#ADDENDUM",
       "is_future": false,
       "source_mst": "276079",
@@ -4473,7 +3686,7 @@
       "promulgation_date": "20081231",
       "promulgation_no": "09280",
       "addendum_key": "2008123109280",
-      "content": "부칙(정부기업예산법) <제9280호,2008.12.31>\n제1조(시행일) 이 법은 2009년 1월 1일부터 시행한다.\n제2조 부터 제4조까지 생략\n제5조(다른 법률의 개정) ① 및 ② 생략\n③ 국고금관리법 일부를 다음과 같이 개정한다.\n제12조제1항 단서 및 제18조제1항 중 \"기업예산회계법\"을 각각 \"「정부기업예산법」\"으로 한다.\n④ 부터 ⑨ 까지 생략\n제6조 생략",
+      "content": "부칙(정부기업예산법) <제9280호,2008.12.31>\n제1조(시행일) 이 법은 2009년 1월 1일부터 시행한다.\n제2조부터 제4조까지 생략\n제5조(다른 법률의 개정) ① 및 ② 생략\n③ 국고금관리법 일부를 다음과 같이 개정한다.\n제12조제1항 단서 및 제18조제1항 중 \"기업예산회계법\"을 각각 \"「정부기업예산법」\"으로 한다.\n④ 부터 ⑨ 까지 생략\n제6조 생략",
       "provision_id": "law:국고금관리법#ADDENDUM",
       "is_future": false,
       "source_mst": "276079",
@@ -4545,39 +3758,26 @@
       "promulgation_date": "20251001",
       "promulgation_no": "21065",
       "addendum_key": "2025100121065",
-      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행하고, 다음 각 호의 개정규정은 해당 호에서 정하는 날부터 시행한다.\n1. 다음 각 목의 개정규정은 2026년 1월 2일부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다) 중 본문에 따른 시행일 전에 공포되었으나 본문에 따른 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n가. 제19조제4항, 제23조, 제29조제1항제1호 및 제30조의 개정규정\n나. 제12조제2항, 제19조제3항, 제22조 및 제29조제2항 단서의 개정규정(재정경제부장관 및 재정경제부에 관한 부분으로 한정한다)\n다. 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다)\n2. 생략\n제2조 부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 ⑭까지 생략\n⑮ 국고금 관리법 일부를 다음과 같이 개정한다.\n제6조, 제11조제2항, 같은 조 제4항부터 제6항까지, 제17조, 제19조, 제25조제2항, 제30조제1항부터 제4항까지, 같은 조 제5항 전단ㆍ후단, 제31조제1항 전단, 같은 조 제3항 전단, 제32조제4항 본문, 같은 조 제5항, 제33조제1항ㆍ제3항, 제34조제1항 각 호 외의 부분, 같은 조 제2항 각 호 외의 부분, 같은 조 제8항, 제38조제1항ㆍ제2항ㆍ제4항, 제39조, 제43조제2항, 제44조, 제46조제1항 및 같은 조 제2항 후단 중 \"기획재정부장관\"을 각각 \"재정경제부장관\"으로 한다.\n제11조제5항 및 제36조제2항 중 \"기획재정부령\"을 각각 \"재정경제부령\"으로 한다.\n<16>부터 <626>까지 생략\n제8조 생략",
+      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행하고, 다음 각 호의 개정규정은 해당 호에서 정하는 날부터 시행한다.\n1. 다음 각 목의 개정규정은 2026년 1월 2일부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다) 중 본문에 따른 시행일 전에 공포되었으나 본문에 따른 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n가. 제19조제4항, 제23조, 제29조제1항제1호 및 제30조의 개정규정\n나. 제12조제2항, 제19조제3항, 제22조 및 제29조제2항 단서의 개정규정(재정경제부장관 및 재정경제부에 관한 부분으로 한정한다)\n다. 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다)\n2. 생략\n제2조부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 ⑭까지 생략\n⑮ 국고금 관리법 일부를 다음과 같이 개정한다.\n제6조, 제11조제2항, 같은 조 제4항부터 제6항까지, 제17조, 제19조, 제25조제2항, 제30조제1항부터 제4항까지, 같은 조 제5항 전단ㆍ후단, 제31조제1항 전단, 같은 조 제3항 전단, 제32조제4항 본문, 같은 조 제5항, 제33조제1항ㆍ제3항, 제34조제1항 각 호 외의 부분, 같은 조 제2항 각 호 외의 부분, 같은 조 제8항, 제38조제1항ㆍ제2항ㆍ제4항, 제39조, 제43조제2항, 제44조, 제46조제1항 및 같은 조 제2항 후단 중 \"기획재정부장관\"을 각각 \"재정경제부장관\"으로 한다.\n제11조제5항 및 제36조제2항 중 \"기획재정부령\"을 각각 \"재정경제부령\"으로 한다.\n<16>부터 <626>까지 생략\n제8조 생략",
       "provision_id": "law:국고금관리법#ADDENDUM",
       "is_future": false,
       "source_mst": "276079",
       "source_version_uid": "009409:276079:20260102",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260102"
-    },
-    {
-      "promulgation_date": "20260219",
-      "promulgation_no": "21343",
-      "addendum_key": "2026021921343",
-      "content": "부칙 <제21343호,2026.2.19>\n이 법은 2027년 7월 1일부터 시행한다.",
-      "provision_id": "law:국고금관리법#ADDENDUM",
-      "is_future": true,
-      "source_mst": "283409",
-      "source_version_uid": "009409:283409:20270701",
-      "source_revision_type": "일부개정",
-      "version_enforcement_date": "20270701",
-      "enforcement_date": "20270701"
     }
   ],
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 168,
+    "relations_total": 145,
     "by_category": {
-      "법령": 168
+      "법령": 145
     },
     "by_relation_type": {
       "delegation": 95,
       "internal_ref": 30,
-      "citation": 43
+      "citation": 20
     },
     "articles_total": 50,
     "articles_with_relations": 37,
@@ -4588,8 +3788,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 13,
     "appendices_count": 0,
-    "pop_miss": 0,
-    "pop_miss_by_reason": {},
+    "pop_miss": 23,
+    "pop_miss_by_reason": {
+      "target_name_missing": 23
+    },
     "pop_skipped_addendum": 0
   },
   "source": {
@@ -4598,11 +3800,8 @@
   "provision_id": "law:국고금관리법#DOC",
   "addendum_provision_id": "law:국고금관리법#ADDENDUM",
   "amendment_provision_id": "law:국고금관리법#AMENDMENT",
-  "future_enforcement_dates": [
-    "20270701"
-  ],
-  "has_future": true,
-  "version_count": 2,
-  "git_path": "국고금 관리법/법률/국고금 관리법.json",
-  "_schlpub_id_suffix": "법률"
+  "future_enforcement_dates": [],
+  "has_future": false,
+  "version_count": 1,
+  "git_path": "국고금 관리법/법률/국고금 관리법.json"
 }
