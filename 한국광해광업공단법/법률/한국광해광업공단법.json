@@ -34,7 +34,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-203-5263",
-        "부서키": "399853",
+        "부서키": "437289",
         "부서명": "석탄산업과",
         "소관부처명": "산업통상부",
         "소관부처코드": "1451000"
@@ -104,11 +104,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0003",
             "reference_id": "SchlPubRul:한국광해광업공단정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국광해광업공단 정관/한국광해광업공단 정관.json",
-            "target_git_path": "한국광해광업공단 정관/한국광해광업공단 정관.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국광해광업공단 정관/한국광해광업공단 정관.json"
           },
           {
             "relation_type": "delegation",
@@ -121,22 +117,14 @@
             "target_law_name": "한국광해광업공단 정관",
             "target_article_no": "",
             "target_article_title": "",
-            "target_mst": "2200000157869",
+            "target_mst": "2200000118327",
             "target_url": "https://www.law.go.kr/학칙공단/한국광해광업공단 정관",
-            "resolve_method": "delegation+current",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관",
-            "superseded_target": {
-              "target_law_name": "한국광해광업공단 정관",
-              "target_mst": "2200000118327",
-              "target_url": "https://www.law.go.kr/학칙공단/한국광해광업공단 정관"
-            },
+            "resolve_method": "delegation",
+            "is_current_target": false,
             "source_provision_id": "law:한국광해광업공단법#JO0003",
             "reference_id": "SchlPubRul:한국광해광업공단정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국광해광업공단 정관/한국광해광업공단 정관.json",
-            "target_git_path": "한국광해광업공단 정관/한국광해광업공단 정관.json",
-            "target_source_repository": "SCHLPUBRUL"
+            "target_git_path_guess": "한국광해광업공단 정관/한국광해광업공단 정관.json"
           }
         ],
         "revision_type": "타법개정",
@@ -184,9 +172,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0005",
             "reference_id": "law:한국광해광업공단법시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -205,9 +191,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0005",
             "reference_id": "law:한국광해광업공단법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -226,9 +210,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0005",
             "reference_id": "law:한국광해광업공단법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -247,9 +229,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0005",
             "reference_id": "law:한국광해광업공단법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -268,9 +248,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0005",
             "reference_id": "law:한국광해광업공단법시행령#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -289,9 +267,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0005",
             "reference_id": "law:한국광해광업공단법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -310,9 +286,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0005",
             "reference_id": "law:한국광해광업공단법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -328,29 +302,7 @@
         "chapter_path": "",
         "content": "제6조(사장의 대표권 제한) 공단의 이익과 사장(社長)의 이익이 상반되는 사항에 대하여는 사장이 공단을 대표하지 못하며, 감사(「공공기관의 운영에 관한 법률」에 따라 감사위원회를 설치한 경우에는 감사위원회를 말한다)가 공단을 대표한다.",
         "enforcement_date": "20260331",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제6조",
-            "source_clause": "제6조",
-            "link_text": "「공공기관의 운영에 관한 법률」",
-            "line_text": "제6조(사장의 대표권 제한) 공단의 이익과 사장(社長)의 이익이 상반되는 사항에 대하여는 사장이 공단을 대표하지 못하며, 감사(「공공기관의 운영에 관한 법률」에 따라 감사위원회를 설치한 경우에는 감사위원회를 말한다)가 공단을 대표한다.",
-            "target_law_name": "공공기관의 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276057",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 운영에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0006",
-            "reference_id": "law:공공기관의운영에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "revision_type": "타법개정",
         "changed": "N",
         "article_key": "0006001",
@@ -376,22 +328,14 @@
             "target_law_name": "한국광해광업공단 정관",
             "target_article_no": "",
             "target_article_title": "",
-            "target_mst": "2200000157869",
+            "target_mst": "2200000118327",
             "target_url": "https://www.law.go.kr/학칙공단/한국광해광업공단 정관",
-            "resolve_method": "delegation+current",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관",
-            "superseded_target": {
-              "target_law_name": "한국광해광업공단 정관",
-              "target_mst": "2200000118327",
-              "target_url": "https://www.law.go.kr/학칙공단/한국광해광업공단 정관"
-            },
+            "resolve_method": "delegation",
+            "is_current_target": false,
             "source_provision_id": "law:한국광해광업공단법#JO0007",
             "reference_id": "SchlPubRul:한국광해광업공단정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국광해광업공단 정관/한국광해광업공단 정관.json",
-            "target_git_path": "한국광해광업공단 정관/한국광해광업공단 정관.json",
-            "target_source_repository": "SCHLPUBRUL"
+            "target_git_path_guess": "한국광해광업공단 정관/한국광해광업공단 정관.json"
           },
           {
             "relation_type": "delegation",
@@ -410,11 +354,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0007",
             "reference_id": "SchlPubRul:한국광해광업공단정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국광해광업공단 정관/한국광해광업공단 정관.json",
-            "target_git_path": "한국광해광업공단 정관/한국광해광업공단 정관.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국광해광업공단 정관/한국광해광업공단 정관.json"
           }
         ],
         "revision_type": "타법개정",
@@ -448,30 +388,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0008",
             "reference_id": "law:한국광해광업공단법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「광산피해의 방지 및 복구에 관한 법률」",
-            "line_text": "1. 「광산피해의 방지 및 복구에 관한 법률」 제11조에 따른 광해방지사업",
-            "target_law_name": "광산피해의 방지 및 복구에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276467",
-            "target_url": "https://www.law.go.kr/법령/광산피해의 방지 및 복구에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0008",
-            "reference_id": "law:광산피해의방지및복구에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "citation",
@@ -490,30 +407,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0008",
             "reference_id": "law:광산피해의방지및복구에관한법률#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「석탄산업법」",
-            "line_text": "7. 「석탄산업법」 제29조제1호부터 제8호까지의 규정에 의한 사업의 지원",
-            "target_law_name": "석탄산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276537",
-            "target_url": "https://www.law.go.kr/법령/석탄산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0008",
-            "reference_id": "law:석탄산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "석탄산업법/법률/석탄산업법.json",
-            "target_git_path": "석탄산업법/법률/석탄산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -532,9 +426,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0008",
             "reference_id": "law:석탄산업법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "석탄산업법/법률/석탄산업법.json",
-            "target_git_path": "석탄산업법/법률/석탄산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "석탄산업법/법률/석탄산업법.json"
           },
           {
             "relation_type": "citation",
@@ -553,30 +445,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0008",
             "reference_id": "law:석탄산업법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "석탄산업법/법률/석탄산업법.json",
-            "target_git_path": "석탄산업법/법률/석탄산업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「석탄산업전환지역 개발 지원에 관한 특별법」",
-            "line_text": "8. 「석탄산업전환지역 개발 지원에 관한 특별법」 제3조에 따른 석탄산업전환지역진흥지구의 지역경제 활성화를 위한 사업 및 대체산업 육성을 위한 융자 사업",
-            "target_law_name": "석탄산업전환지역 개발 지원에 관한 특별법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "281897",
-            "target_url": "https://www.law.go.kr/법령/석탄산업전환지역 개발 지원에 관한 특별법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0008",
-            "reference_id": "law:석탄산업전환지역개발지원에관한특별법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "석탄산업전환지역 개발 지원에 관한 특별법/법률/석탄산업전환지역 개발 지원에 관한 특별법.json",
-            "target_git_path": "석탄산업전환지역 개발 지원에 관한 특별법/법률/석탄산업전환지역 개발 지원에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "석탄산업법/법률/석탄산업법.json"
           },
           {
             "relation_type": "citation",
@@ -595,9 +464,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0008",
             "reference_id": "law:석탄산업전환지역개발지원에관한특별법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "석탄산업전환지역 개발 지원에 관한 특별법/법률/석탄산업전환지역 개발 지원에 관한 특별법.json",
-            "target_git_path": "석탄산업전환지역 개발 지원에 관한 특별법/법률/석탄산업전환지역 개발 지원에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "석탄산업전환지역 개발 지원에 관한 특별법/법률/석탄산업전환지역 개발 지원에 관한 특별법.json"
           }
         ],
         "revision_type": "타법개정",
@@ -632,9 +499,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0009",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -653,9 +518,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0009",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -674,9 +537,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0009",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "delegation",
@@ -695,9 +556,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0009",
             "reference_id": "law:한국광해광업공단법시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -731,30 +590,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0010",
             "reference_id": "law:한국광해광업공단법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「광산피해의 방지 및 복구에 관한 법률」",
-            "line_text": "4. 「광산피해의 방지 및 복구에 관한 법률」 제22조에 따른 광해방지사업금",
-            "target_law_name": "광산피해의 방지 및 복구에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276467",
-            "target_url": "https://www.law.go.kr/법령/광산피해의 방지 및 복구에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0010",
-            "reference_id": "law:광산피해의방지및복구에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "citation",
@@ -773,9 +609,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0010",
             "reference_id": "law:광산피해의방지및복구에관한법률#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -794,9 +628,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0010",
             "reference_id": "law:한국광해광업공단법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -815,9 +647,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0010",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -836,9 +666,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0010",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -857,9 +685,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0010",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "delegation",
@@ -878,9 +704,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0010",
             "reference_id": "law:한국광해광업공단법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -914,9 +738,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -935,9 +757,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -956,9 +776,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -977,9 +795,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -998,9 +814,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1019,9 +833,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1040,9 +852,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1061,9 +871,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1082,9 +890,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1103,9 +909,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1124,9 +928,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1145,9 +947,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0011",
             "reference_id": "law:한국광해광업공단법시행령#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1181,9 +981,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0012",
             "reference_id": "law:한국광해광업공단법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1217,9 +1015,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0013",
             "reference_id": "law:한국광해광업공단법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "delegation",
@@ -1238,9 +1034,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0013",
             "reference_id": "law:한국광해광업공단법시행령#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_git_path": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/시행령/한국광해광업공단법 시행령.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1279,27 +1073,6 @@
             "target_category": "법령",
             "source_article_no": "제15조",
             "source_clause": "제15조",
-            "link_text": "「광산피해의 방지 및 복구에 관한 법률」",
-            "line_text": "3. 「광산피해의 방지 및 복구에 관한 법률」 제8조의 광해방지실시계획에 따른 가행광산ㆍ휴지광산 및 폐광산에 관한 광해방지사업의 시행에 필요한 비용의 일부",
-            "target_law_name": "광산피해의 방지 및 복구에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276467",
-            "target_url": "https://www.law.go.kr/법령/광산피해의 방지 및 복구에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0015",
-            "reference_id": "law:광산피해의방지및복구에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조",
-            "source_clause": "제15조",
             "link_text": "제8조",
             "line_text": "3. 「광산피해의 방지 및 복구에 관한 법률」 제8조의 광해방지실시계획에 따른 가행광산ㆍ휴지광산 및 폐광산에 관한 광해방지사업의 시행에 필요한 비용의 일부",
             "target_law_name": "광산피해의 방지 및 복구에 관한 법률",
@@ -1311,30 +1084,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0015",
             "reference_id": "law:광산피해의방지및복구에관한법률#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조",
-            "source_clause": "제15조",
-            "link_text": "「석탄산업법」",
-            "line_text": "가. 「석탄산업법」 제39조의2에 따라 폐광하는 석탄산업합리화탄광",
-            "target_law_name": "석탄산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276537",
-            "target_url": "https://www.law.go.kr/법령/석탄산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0015",
-            "reference_id": "law:석탄산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "석탄산업법/법률/석탄산업법.json",
-            "target_git_path": "석탄산업법/법률/석탄산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1353,30 +1103,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0015",
             "reference_id": "law:석탄산업법#JO0039_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "석탄산업법/법률/석탄산업법.json",
-            "target_git_path": "석탄산업법/법률/석탄산업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조",
-            "source_clause": "제15조",
-            "link_text": "「광산피해의 방지 및 복구에 관한 법률」",
-            "line_text": "3. 「광산피해의 방지 및 복구에 관한 법률」 제8조의 광해방지실시계획에 따른 가행광산ㆍ휴지광산 및 폐광산에 관한 광해방지사업의 시행에 필요한 비용의 일부",
-            "target_law_name": "광산피해의 방지 및 복구에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276467",
-            "target_url": "https://www.law.go.kr/법령/광산피해의 방지 및 복구에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0015",
-            "reference_id": "law:광산피해의방지및복구에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "석탄산업법/법률/석탄산업법.json"
           },
           {
             "relation_type": "citation",
@@ -1395,30 +1122,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0015",
             "reference_id": "law:광산피해의방지및복구에관한법률#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조",
-            "source_clause": "제15조",
-            "link_text": "「광산피해의 방지 및 복구에 관한 법률」",
-            "line_text": "3. 「광산피해의 방지 및 복구에 관한 법률」 제8조의 광해방지실시계획에 따른 가행광산ㆍ휴지광산 및 폐광산에 관한 광해방지사업의 시행에 필요한 비용의 일부",
-            "target_law_name": "광산피해의 방지 및 복구에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276467",
-            "target_url": "https://www.law.go.kr/법령/광산피해의 방지 및 복구에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0015",
-            "reference_id": "law:광산피해의방지및복구에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1437,30 +1141,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0015",
             "reference_id": "law:광산피해의방지및복구에관한법률#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조",
-            "source_clause": "제15조",
-            "link_text": "「광산피해의 방지 및 복구에 관한 법률」",
-            "line_text": "3. 「광산피해의 방지 및 복구에 관한 법률」 제8조의 광해방지실시계획에 따른 가행광산ㆍ휴지광산 및 폐광산에 관한 광해방지사업의 시행에 필요한 비용의 일부",
-            "target_law_name": "광산피해의 방지 및 복구에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276467",
-            "target_url": "https://www.law.go.kr/법령/광산피해의 방지 및 복구에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0015",
-            "reference_id": "law:광산피해의방지및복구에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1479,9 +1160,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0015",
             "reference_id": "law:광산피해의방지및복구에관한법률#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1500,9 +1179,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0015",
             "reference_id": "law:광산피해의방지및복구에관한법률#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_git_path": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "광산피해의 방지 및 복구에 관한 법률/법률/광산피해의 방지 및 복구에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1521,9 +1198,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0015",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1542,9 +1217,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0015",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1563,9 +1236,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0015",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1613,9 +1284,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0017",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1634,9 +1303,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0017",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1698,9 +1365,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0020",
             "reference_id": "law:한국광해광업공단법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1719,9 +1384,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0020",
             "reference_id": "law:한국광해광업공단법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1737,29 +1400,7 @@
         "chapter_path": "",
         "content": "제21조(다른 법률과의 관계) 이 법에서 규정하지 아니한 공단의 조직 및 경영 등에 관한 사항은 「공공기관의 운영에 관한 법률」에 따른다.",
         "enforcement_date": "20260331",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제21조",
-            "source_clause": "제21조",
-            "link_text": "「공공기관의 운영에 관한 법률」",
-            "line_text": "제21조(다른 법률과의 관계) 이 법에서 규정하지 아니한 공단의 조직 및 경영 등에 관한 사항은 「공공기관의 운영에 관한 법률」에 따른다.",
-            "target_law_name": "공공기관의 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276057",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 운영에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국광해광업공단법#JO0021",
-            "reference_id": "law:공공기관의운영에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "revision_type": "타법개정",
         "changed": "N",
         "article_key": "0021001",
@@ -1791,9 +1432,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0022",
             "reference_id": "law:한국광해광업공단법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1827,9 +1466,7 @@
             "source_provision_id": "law:한국광해광업공단법#JO0023",
             "reference_id": "law:한국광해광업공단법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국광해광업공단법/법률/한국광해광업공단법.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1857,7 +1494,7 @@
       "promulgation_date": "20251001",
       "promulgation_no": "21065",
       "addendum_key": "2025100121065",
-      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행하고, 다음 각 호의 개정규정은 해당 호에서 정하는 날부터 시행한다.\n1. 다음 각 목의 개정규정은 2026년 1월 2일부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다) 중 본문에 따른 시행일 전에 공포되었으나 본문에 따른 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n가. 제19조제4항, 제23조, 제29조제1항제1호 및 제30조의 개정규정\n나. 제12조제2항, 제19조제3항, 제22조 및 제29조제2항 단서의 개정규정(재정경제부장관 및 재정경제부에 관한 부분으로 한정한다)\n다. 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다)\n2. 생략\n제2조 부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 <288>까지 생략\n<289> 한국광해광업공단법 일부를 다음과 같이 개정한다.\n제8조제2항 중 \"기획재정부장관\"을 \"재정경제부장관\"으로 한다.\n제8조제2항, 제9조제2항, 제20조 각 호 외의 부분, 같은 조 제2호, 제23조제2항 및 부칙 제10조제3항제1호ㆍ제2호 중 \"산업통상자원부장관\"을 각각 \"산업통상부장관\"으로 한다.\n부칙 제10조제2항ㆍ제7항 중 \"산업통상자원부\"를 각각 \"산업통상부\"로 한다.\n<290>부터 <626>까지 생략\n제8조 생략",
+      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행하고, 다음 각 호의 개정규정은 해당 호에서 정하는 날부터 시행한다.\n1. 다음 각 목의 개정규정은 2026년 1월 2일부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다) 중 본문에 따른 시행일 전에 공포되었으나 본문에 따른 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n가. 제19조제4항, 제23조, 제29조제1항제1호 및 제30조의 개정규정\n나. 제12조제2항, 제19조제3항, 제22조 및 제29조제2항 단서의 개정규정(재정경제부장관 및 재정경제부에 관한 부분으로 한정한다)\n다. 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다)\n2. 생략\n제2조부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 <288>까지 생략\n<289> 한국광해광업공단법 일부를 다음과 같이 개정한다.\n제8조제2항 중 \"기획재정부장관\"을 \"재정경제부장관\"으로 한다.\n제8조제2항, 제9조제2항, 제20조 각 호 외의 부분, 같은 조 제2호, 제23조제2항 및 부칙 제10조제3항제1호ㆍ제2호 중 \"산업통상자원부장관\"을 각각 \"산업통상부장관\"으로 한다.\n부칙 제10조제2항ㆍ제7항 중 \"산업통상자원부\"를 각각 \"산업통상부\"로 한다.\n<290>부터 <626>까지 생략\n제8조 생략",
       "provision_id": "law:한국광해광업공단법#ADDENDUM",
       "is_future": false,
       "source_mst": "281913",
@@ -1881,18 +1518,18 @@
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 68,
+    "relations_total": 57,
     "by_category": {
       "학칙공단": 4,
-      "법령": 64
+      "법령": 53
     },
     "by_relation_type": {
       "delegation": 27,
-      "citation": 22,
-      "internal_ref": 19
+      "internal_ref": 19,
+      "citation": 11
     },
     "articles_total": 23,
-    "articles_with_relations": 16,
+    "articles_with_relations": 14,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -1900,8 +1537,9 @@
     "ordinance_docs_total": 0,
     "addenda_count": 3,
     "appendices_count": 0,
-    "pop_miss": 1,
+    "pop_miss": 12,
     "pop_miss_by_reason": {
+      "target_name_missing": 11,
       "pop_resolve_failed": 1
     },
     "pop_skipped_addendum": 0
@@ -1915,6 +1553,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "한국광해광업공단법/법률/한국광해광업공단법.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "한국광해광업공단법/법률/한국광해광업공단법.json"
 }
