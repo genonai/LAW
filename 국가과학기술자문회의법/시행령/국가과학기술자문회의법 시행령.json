@@ -4,7 +4,9 @@
   "version_uid": "002646:285283:20260407",
   "law_name": "국가과학기술자문회의법 시행령",
   "law_abbr": "",
-  "name_aliases": [],
+  "name_aliases": [
+    "ENFORCEMENT DECREE OF THE PRESIDENTIAL ADVISORY COUNCIL ON SCIENCE AND TECHNOLOGY ACT"
+  ],
   "law_type": "대통령령",
   "promulgation_no": "36238",
   "promulgation_date": "20260407",
@@ -17,6 +19,7 @@
     "법령명_한글": "국가과학기술자문회의법 시행령",
     "공포번호": "36238",
     "전화번호": "044-202-6746, 6744",
+    "법령명_영어": "ENFORCEMENT DECREE OF THE PRESIDENTIAL ADVISORY COUNCIL ON SCIENCE AND TECHNOLOGY ACT",
     "언어": "한글",
     "제개정구분": "일부개정",
     "법령ID": "002646",
@@ -34,7 +37,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-202-6746, 6744",
-        "부서키": "415637",
+        "부서키": "434605",
         "부서명": "과학기술정책조정과",
         "소관부처명": "과학기술정보통신부",
         "소관부처코드": "1721000"
@@ -58,29 +61,7 @@
         "chapter_path": "",
         "content": "제1조(목적) 이 영은 「국가과학기술자문회의법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
         "enforcement_date": "20260407",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제1조",
-            "source_clause": "제1조",
-            "link_text": "「국가과학기술자문회의법」",
-            "line_text": "제1조(목적) 이 영은 「국가과학기술자문회의법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0001",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "revision_type": "일부개정",
         "changed": "N",
         "article_key": "0001001",
@@ -101,27 +82,6 @@
             "target_category": "법령",
             "source_article_no": "제2조",
             "source_clause": "제2조",
-            "link_text": "「국가과학기술자문회의법」",
-            "line_text": "제2조(구성) 「국가과학기술자문회의법」(이하 \"법\"이라 한다) 제3조제3항제2호에서 \"대통령령으로 정하는 중앙행정기관의 장 및 정무직 공무원\"이란 다음 각 호의 사람을 말한다. <개정 2025.10.1, 2025.12.30>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0002",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
             "link_text": "제3조",
             "line_text": "제2조(구성) 「국가과학기술자문회의법」(이하 \"법\"이라 한다) 제3조제3항제2호에서 \"대통령령으로 정하는 중앙행정기관의 장 및 정무직 공무원\"이란 다음 각 호의 사람을 말한다. <개정 2025.10.1, 2025.12.30>",
             "target_law_name": "국가과학기술자문회의법",
@@ -133,9 +93,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0002",
             "reference_id": "law:국가과학기술자문회의법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -154,9 +112,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0002",
             "reference_id": "law:국가과학기술자문회의법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -175,9 +131,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0002",
             "reference_id": "law:국가과학기술자문회의법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           }
         ],
         "revision_type": "일부개정",
@@ -200,27 +154,6 @@
             "target_category": "법령",
             "source_article_no": "제3조",
             "source_clause": "제3조",
-            "link_text": "법",
-            "line_text": "① 의장은 법 제5조제2항에 따른 전원회의(이하 \"전원회의\"라 한다), 같은 조 제3항에 따른 자문회의(이하 \"자문회의\"라 한다) 또는 같은 조 제4항에 따른 심의회의(이하 \"심의회의\"라 한다)를 소집하는 경우에는 회의 개최 7일 전까지 해당 회의의 위원과 같은 조 제6항에 따라 출석ㆍ발언하는 사람에게 회의의 안건을 배부하고 회의 개최 일시와 장소를 통보하여야 한다. 다만, 긴급한 사정이나 그 밖의 부득이한 사유가 있는 경우에는 그러하지 아니하다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0003",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
             "link_text": "제5조",
             "line_text": "① 의장은 법 제5조제2항에 따른 전원회의(이하 \"전원회의\"라 한다), 같은 조 제3항에 따른 자문회의(이하 \"자문회의\"라 한다) 또는 같은 조 제4항에 따른 심의회의(이하 \"심의회의\"라 한다)를 소집하는 경우에는 회의 개최 7일 전까지 해당 회의의 위원과 같은 조 제6항에 따라 출석ㆍ발언하는 사람에게 회의의 안건을 배부하고 회의 개최 일시와 장소를 통보하여야 한다. 다만, 긴급한 사정이나 그 밖의 부득이한 사유가 있는 경우에는 그러하지 아니하다.",
             "target_law_name": "국가과학기술자문회의법",
@@ -232,9 +165,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0003",
             "reference_id": "law:국가과학기술자문회의법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -253,9 +184,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0003",
             "reference_id": "law:국가과학기술자문회의법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -274,9 +203,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0003",
             "reference_id": "law:국가과학기술자문회의법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -295,30 +222,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0003",
             "reference_id": "law:국가과학기술자문회의법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
-            "link_text": "법",
-            "line_text": "① 의장은 법 제5조제2항에 따른 전원회의(이하 \"전원회의\"라 한다), 같은 조 제3항에 따른 자문회의(이하 \"자문회의\"라 한다) 또는 같은 조 제4항에 따른 심의회의(이하 \"심의회의\"라 한다)를 소집하는 경우에는 회의 개최 7일 전까지 해당 회의의 위원과 같은 조 제6항에 따라 출석ㆍ발언하는 사람에게 회의의 안건을 배부하고 회의 개최 일시와 장소를 통보하여야 한다. 다만, 긴급한 사정이나 그 밖의 부득이한 사유가 있는 경우에는 그러하지 아니하다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0003",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -337,9 +241,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0003",
             "reference_id": "law:국가과학기술자문회의법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -358,9 +260,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0003",
             "reference_id": "law:국가과학기술자문회의법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           }
         ],
         "revision_type": "일부개정",
@@ -383,27 +283,6 @@
             "target_category": "법령",
             "source_article_no": "제4조",
             "source_clause": "제4조",
-            "link_text": "법",
-            "line_text": "① 법 제6조제1항에 따라 자문회의에 두는 소위원회는 다음 각 호와 같다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0004",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
             "link_text": "제6조",
             "line_text": "① 법 제6조제1항에 따라 자문회의에 두는 소위원회는 다음 각 호와 같다.",
             "target_law_name": "국가과학기술자문회의법",
@@ -415,9 +294,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0004",
             "reference_id": "law:국가과학기술자문회의법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -436,30 +313,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0004",
             "reference_id": "law:국가과학기술자문회의법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "법",
-            "line_text": "① 법 제6조제1항에 따라 자문회의에 두는 소위원회는 다음 각 호와 같다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0004",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -478,9 +332,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0004",
             "reference_id": "law:국가과학기술자문회의법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -499,30 +351,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0004",
             "reference_id": "law:국가과학기술자문회의법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "법",
-            "line_text": "① 법 제6조제1항에 따라 자문회의에 두는 소위원회는 다음 각 호와 같다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0004",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -541,9 +370,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0004",
             "reference_id": "law:국가과학기술자문회의법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -562,9 +389,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0004",
             "reference_id": "law:국가과학기술자문회의법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           }
         ],
         "revision_type": "일부개정",
@@ -615,27 +440,6 @@
             "target_category": "법령",
             "source_article_no": "제7조",
             "source_clause": "제7조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제1항에 따른 운영위원회(이하 \"운영위원회\"라 한다)는 위원장 1명을 포함한 35명 이내의 위원으로 구성한다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
             "link_text": "제7조",
             "line_text": "제7조(운영위원회의 구성 및 운영)",
             "target_law_name": "국가과학기술자문회의법",
@@ -647,9 +451,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -668,30 +470,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제1항에 따른 운영위원회(이하 \"운영위원회\"라 한다)는 위원장 1명을 포함한 35명 이내의 위원으로 구성한다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -710,9 +489,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -731,30 +508,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제1항에 따른 운영위원회(이하 \"운영위원회\"라 한다)는 위원장 1명을 포함한 35명 이내의 위원으로 구성한다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -773,9 +527,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -794,9 +546,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -815,9 +565,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -836,9 +584,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -857,9 +603,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -878,9 +622,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -899,30 +641,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제1항에 따른 운영위원회(이하 \"운영위원회\"라 한다)는 위원장 1명을 포함한 35명 이내의 위원으로 구성한다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -941,9 +660,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -962,9 +679,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -983,9 +698,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1004,9 +717,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0007",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           }
         ],
         "revision_type": "일부개정",
@@ -1029,27 +740,6 @@
             "target_category": "법령",
             "source_article_no": "제8조",
             "source_clause": "제8조",
-            "link_text": "법",
-            "line_text": "제8조(운영위원회에 대한 위임 안건) 법 제7조제1항에 따라 심의회의가 운영위원회에 그 심의를 위임하는 안건은 다음 각 호의 사항에 관한 안건으로 한다. <개정 2021.10.14, 2022.6.28>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
             "link_text": "제7조",
             "line_text": "제8조(운영위원회에 대한 위임 안건) 법 제7조제1항에 따라 심의회의가 운영위원회에 그 심의를 위임하는 안건은 다음 각 호의 사항에 관한 안건으로 한다. <개정 2021.10.14, 2022.6.28>",
             "target_law_name": "국가과학기술자문회의법",
@@ -1061,9 +751,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1082,30 +770,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "법",
-            "line_text": "제8조(운영위원회에 대한 위임 안건) 법 제7조제1항에 따라 심의회의가 운영위원회에 그 심의를 위임하는 안건은 다음 각 호의 사항에 관한 안건으로 한다. <개정 2021.10.14, 2022.6.28>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1124,9 +789,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1145,9 +808,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1166,30 +827,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "법",
-            "line_text": "제8조(운영위원회에 대한 위임 안건) 법 제7조제1항에 따라 심의회의가 운영위원회에 그 심의를 위임하는 안건은 다음 각 호의 사항에 관한 안건으로 한다. <개정 2021.10.14, 2022.6.28>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1208,9 +846,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1229,9 +865,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1250,30 +884,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "법",
-            "line_text": "제8조(운영위원회에 대한 위임 안건) 법 제7조제1항에 따라 심의회의가 운영위원회에 그 심의를 위임하는 안건은 다음 각 호의 사항에 관한 안건으로 한다. <개정 2021.10.14, 2022.6.28>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1292,9 +903,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1313,9 +922,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1334,30 +941,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가과학기술자문회의법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술기본법」",
-            "line_text": "4. 「과학기술기본법」 제12조의2제3항에 따른 정부연구개발투자의 방향과 기준에 관한 사항",
-            "target_law_name": "과학기술기본법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285191",
-            "target_url": "https://www.law.go.kr/법령/과학기술기본법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술기본법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json",
-            "target_git_path": "과학기술기본법/법률/과학기술기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -1376,9 +960,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법#JO0012_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json",
-            "target_git_path": "과학기술기본법/법률/과학기술기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1397,30 +979,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법#JO0012_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json",
-            "target_git_path": "과학기술기본법/법률/과학기술기본법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술기본법」",
-            "line_text": "4. 「과학기술기본법」 제12조의2제3항에 따른 정부연구개발투자의 방향과 기준에 관한 사항",
-            "target_law_name": "과학기술기본법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285191",
-            "target_url": "https://www.law.go.kr/법령/과학기술기본법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술기본법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json",
-            "target_git_path": "과학기술기본법/법률/과학기술기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1439,9 +998,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json",
-            "target_git_path": "과학기술기본법/법률/과학기술기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1460,30 +1017,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json",
-            "target_git_path": "과학기술기본법/법률/과학기술기본법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률」",
-            "line_text": "6. 「과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률」 제29조제2항에 따른 연구회 및 연구기관의 사업ㆍ예산의 감독에 관하여 과학기술정보통신부장관에게 제시할 의견에 관한 사항",
-            "target_law_name": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288691",
-            "target_url": "https://www.law.go.kr/법령/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술분야정부출연연구기관등의설립운영및육성에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/법률/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률.json",
-            "target_git_path": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/법률/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/법률/과학기술기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1496,15 +1030,13 @@
             "target_law_name": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률",
             "target_article_no": "제29조",
             "target_article_title": "감독관청 등",
-            "target_mst": "288691",
+            "target_mst": "290749",
             "target_url": "https://www.law.go.kr/법령/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/제29조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술분야정부출연연구기관등의설립운영및육성에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/법률/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률.json",
-            "target_git_path": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/법률/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/법률/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1517,36 +1049,13 @@
             "target_law_name": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률",
             "target_article_no": "제29조",
             "target_article_title": "감독관청 등",
-            "target_mst": "288691",
+            "target_mst": "290749",
             "target_url": "https://www.law.go.kr/법령/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/제29조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술분야정부출연연구기관등의설립운영및육성에관한법률#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/법률/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률.json",
-            "target_git_path": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/법률/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률」",
-            "line_text": "7. 「국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률」 제8조에 따른 특정평가 및 같은 법 제11조에 따른 연구기관에 대한 상위평가의 결과에 관한 사항",
-            "target_law_name": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "255639",
-            "target_url": "https://www.law.go.kr/법령/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가연구개발사업등의성과평가및성과관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json",
-            "target_git_path": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률/법률/과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1565,30 +1074,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발사업등의성과평가및성과관리에관한법률#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json",
-            "target_git_path": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "같은 법",
-            "line_text": "7. 「국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률」 제8조에 따른 특정평가 및 같은 법 제11조에 따른 연구기관에 대한 상위평가의 결과에 관한 사항",
-            "target_law_name": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "255639",
-            "target_url": "https://www.law.go.kr/법령/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가연구개발사업등의성과평가및성과관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json",
-            "target_git_path": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1607,30 +1093,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발사업등의성과평가및성과관리에관한법률#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json",
-            "target_git_path": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「기초연구진흥 및 기술개발지원에 관한 법률」",
-            "line_text": "8. 「기초연구진흥 및 기술개발지원에 관한 법률」 제13조제2항에 따른 기초연구에의 투자 권장 대상 공공기관 및 투자규모의 결정에 관한 사항",
-            "target_law_name": "기초연구진흥 및 기술개발지원에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "268777",
-            "target_url": "https://www.law.go.kr/법령/기초연구진흥 및 기술개발지원에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:기초연구진흥및기술개발지원에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "기초연구진흥 및 기술개발지원에 관한 법률/법률/기초연구진흥 및 기술개발지원에 관한 법률.json",
-            "target_git_path": "기초연구진흥 및 기술개발지원에 관한 법률/법률/기초연구진흥 및 기술개발지원에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률/법률/국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1649,9 +1112,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:기초연구진흥및기술개발지원에관한법률#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "기초연구진흥 및 기술개발지원에 관한 법률/법률/기초연구진흥 및 기술개발지원에 관한 법률.json",
-            "target_git_path": "기초연구진흥 및 기술개발지원에 관한 법률/법률/기초연구진흥 및 기술개발지원에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기초연구진흥 및 기술개발지원에 관한 법률/법률/기초연구진흥 및 기술개발지원에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1670,30 +1131,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:기초연구진흥및기술개발지원에관한법률#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "기초연구진흥 및 기술개발지원에 관한 법률/법률/기초연구진흥 및 기술개발지원에 관한 법률.json",
-            "target_git_path": "기초연구진흥 및 기술개발지원에 관한 법률/법률/기초연구진흥 및 기술개발지원에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「국가연구개발혁신법」",
-            "line_text": "9. 「국가연구개발혁신법」 제27조제3항에 따른 같은 법의 해석 및 국가연구개발행정제도의 운영에 관한 사항",
-            "target_law_name": "국가연구개발혁신법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283413",
-            "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가연구개발혁신법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "기초연구진흥 및 기술개발지원에 관한 법률/법률/기초연구진흥 및 기술개발지원에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1706,15 +1144,13 @@
             "target_law_name": "국가연구개발혁신법",
             "target_article_no": "제27조",
             "target_article_title": "국가연구개발행정제도 운영 등",
-            "target_mst": "283413",
+            "target_mst": "290757",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법/제27조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
           },
           {
             "relation_type": "citation",
@@ -1727,57 +1163,13 @@
             "target_law_name": "국가연구개발혁신법",
             "target_article_no": "제27조",
             "target_article_title": "국가연구개발행정제도 운영 등",
-            "target_mst": "283413",
+            "target_mst": "290757",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법/제27조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "같은 법",
-            "line_text": "7. 「국가연구개발사업 등의 성과평가 및 성과관리에 관한 법률」 제8조에 따른 특정평가 및 같은 법 제11조에 따른 연구기관에 대한 상위평가의 결과에 관한 사항",
-            "target_law_name": "국가연구개발혁신법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283413",
-            "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가연구개발혁신법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「국가연구개발혁신법」",
-            "line_text": "9. 「국가연구개발혁신법」 제27조제3항에 따른 같은 법의 해석 및 국가연구개발행정제도의 운영에 관한 사항",
-            "target_law_name": "국가연구개발혁신법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283413",
-            "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가연구개발혁신법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
           },
           {
             "relation_type": "citation",
@@ -1790,15 +1182,13 @@
             "target_law_name": "국가연구개발혁신법",
             "target_article_no": "제29조",
             "target_article_title": "국가연구개발행정제도 개선의 체계화",
-            "target_mst": "283413",
+            "target_mst": "290757",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법/제29조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
           },
           {
             "relation_type": "citation",
@@ -1811,36 +1201,13 @@
             "target_law_name": "국가연구개발혁신법",
             "target_article_no": "제29조",
             "target_article_title": "국가연구개발행정제도 개선의 체계화",
-            "target_mst": "283413",
+            "target_mst": "290757",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법/제29조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「국가연구개발혁신법」",
-            "line_text": "9. 「국가연구개발혁신법」 제27조제3항에 따른 같은 법의 해석 및 국가연구개발행정제도의 운영에 관한 사항",
-            "target_law_name": "국가연구개발혁신법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283413",
-            "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가연구개발혁신법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
           },
           {
             "relation_type": "citation",
@@ -1853,15 +1220,13 @@
             "target_law_name": "국가연구개발혁신법",
             "target_article_no": "제30조",
             "target_article_title": "연구개발기관 등에 대한 제도 개선의 권고",
-            "target_mst": "283413",
+            "target_mst": "290757",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법/제30조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
           },
           {
             "relation_type": "citation",
@@ -1874,36 +1239,13 @@
             "target_law_name": "국가연구개발혁신법",
             "target_article_no": "제30조",
             "target_article_title": "연구개발기관 등에 대한 제도 개선의 권고",
-            "target_mst": "283413",
+            "target_mst": "290757",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법/제30조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「국가연구개발혁신법」",
-            "line_text": "9. 「국가연구개발혁신법」 제27조제3항에 따른 같은 법의 해석 및 국가연구개발행정제도의 운영에 관한 사항",
-            "target_law_name": "국가연구개발혁신법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283413",
-            "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가연구개발혁신법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
           },
           {
             "relation_type": "citation",
@@ -1916,15 +1258,13 @@
             "target_law_name": "국가연구개발혁신법",
             "target_article_no": "제30조",
             "target_article_title": "연구개발기관 등에 대한 제도 개선의 권고",
-            "target_mst": "283413",
+            "target_mst": "290757",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법/제30조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
           },
           {
             "relation_type": "citation",
@@ -1937,36 +1277,13 @@
             "target_law_name": "국가연구개발혁신법",
             "target_article_no": "제30조",
             "target_article_title": "연구개발기관 등에 대한 제도 개선의 권고",
-            "target_mst": "283413",
+            "target_mst": "290757",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법/제30조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_git_path": "국가연구개발혁신법/법률/국가연구개발혁신법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술기본법 시행령」",
-            "line_text": "13. 「과학기술기본법 시행령」 제20조제1항에 따른 국가연구개발사업에 대한 조사ㆍ분석계획과 같은 조 제4항에 따른 조사ㆍ분석의 결과에 관한 사항",
-            "target_law_name": "과학기술기본법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285895",
-            "target_url": "https://www.law.go.kr/법령/과학기술기본법 시행령",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술기본법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/법률/국가연구개발혁신법.json"
           },
           {
             "relation_type": "citation",
@@ -1985,9 +1302,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2006,9 +1321,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2027,9 +1340,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2048,30 +1359,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술기본법 시행령」",
-            "line_text": "13. 「과학기술기본법 시행령」 제20조제1항에 따른 국가연구개발사업에 대한 조사ㆍ분석계획과 같은 조 제4항에 따른 조사ㆍ분석의 결과에 관한 사항",
-            "target_law_name": "과학기술기본법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285895",
-            "target_url": "https://www.law.go.kr/법령/과학기술기본법 시행령",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술기본법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2090,9 +1378,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2111,30 +1397,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술기본법 시행령」",
-            "line_text": "13. 「과학기술기본법 시행령」 제20조제1항에 따른 국가연구개발사업에 대한 조사ㆍ분석계획과 같은 조 제4항에 따른 조사ㆍ분석의 결과에 관한 사항",
-            "target_law_name": "과학기술기본법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285895",
-            "target_url": "https://www.law.go.kr/법령/과학기술기본법 시행령",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술기본법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2153,9 +1416,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2174,30 +1435,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술기본법 시행령」",
-            "line_text": "13. 「과학기술기본법 시행령」 제20조제1항에 따른 국가연구개발사업에 대한 조사ㆍ분석계획과 같은 조 제4항에 따른 조사ㆍ분석의 결과에 관한 사항",
-            "target_law_name": "과학기술기본법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285895",
-            "target_url": "https://www.law.go.kr/법령/과학기술기본법 시행령",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술기본법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2216,9 +1454,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2237,30 +1473,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술기본법 시행령」",
-            "line_text": "13. 「과학기술기본법 시행령」 제20조제1항에 따른 국가연구개발사업에 대한 조사ㆍ분석계획과 같은 조 제4항에 따른 조사ㆍ분석의 결과에 관한 사항",
-            "target_law_name": "과학기술기본법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285895",
-            "target_url": "https://www.law.go.kr/법령/과학기술기본법 시행령",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술기본법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2279,9 +1492,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2300,30 +1511,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술기본법 시행령」",
-            "line_text": "13. 「과학기술기본법 시행령」 제20조제1항에 따른 국가연구개발사업에 대한 조사ㆍ분석계획과 같은 조 제4항에 따른 조사ㆍ분석의 결과에 관한 사항",
-            "target_law_name": "과학기술기본법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285895",
-            "target_url": "https://www.law.go.kr/법령/과학기술기본법 시행령",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술기본법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2342,9 +1530,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0042",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2363,9 +1549,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0042",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2384,30 +1568,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0042",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「과학기술기본법 시행령」",
-            "line_text": "13. 「과학기술기본법 시행령」 제20조제1항에 따른 국가연구개발사업에 대한 조사ㆍ분석계획과 같은 조 제4항에 따른 조사ㆍ분석의 결과에 관한 사항",
-            "target_law_name": "과학기술기본법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285895",
-            "target_url": "https://www.law.go.kr/법령/과학기술기본법 시행령",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:과학기술기본법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2426,9 +1587,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2447,30 +1606,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:과학기술기본법시행령#JO0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_git_path": "과학기술기본법/시행령/과학기술기본법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「국가연구개발혁신법 시행령」",
-            "line_text": "20. 「국가연구개발혁신법 시행령」 제55조제3항에 따른 이행 실태의 확인ㆍ점검 결과 보고에 관한 사항",
-            "target_law_name": "국가연구개발혁신법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288773",
-            "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법 시행령",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가연구개발혁신법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "과학기술기본법/시행령/과학기술기본법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2483,15 +1619,13 @@
             "target_law_name": "국가연구개발혁신법 시행령",
             "target_article_no": "제55조",
             "target_article_title": "연구개발기관 등에 대한 제도 개선의 권고",
-            "target_mst": "288773",
+            "target_mst": "288335",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법 시행령/제55조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법시행령#JO0055",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2504,36 +1638,13 @@
             "target_law_name": "국가연구개발혁신법 시행령",
             "target_article_no": "제55조",
             "target_article_title": "연구개발기관 등에 대한 제도 개선의 권고",
-            "target_mst": "288773",
+            "target_mst": "288335",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법 시행령/제55조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법시행령#JO0055",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "「국가연구개발혁신법 시행령」",
-            "line_text": "20. 「국가연구개발혁신법 시행령」 제55조제3항에 따른 이행 실태의 확인ㆍ점검 결과 보고에 관한 사항",
-            "target_law_name": "국가연구개발혁신법 시행령",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288773",
-            "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법 시행령",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
-            "reference_id": "law:국가연구개발혁신법시행령#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2546,15 +1657,13 @@
             "target_law_name": "국가연구개발혁신법 시행령",
             "target_article_no": "제64조",
             "target_article_title": "연구개발과제 수의 제한",
-            "target_mst": "288773",
+            "target_mst": "288335",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법 시행령/제64조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법시행령#JO0064",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2567,15 +1676,13 @@
             "target_law_name": "국가연구개발혁신법 시행령",
             "target_article_no": "제64조",
             "target_article_title": "연구개발과제 수의 제한",
-            "target_mst": "288773",
+            "target_mst": "288335",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법 시행령/제64조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법시행령#JO0064",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2588,15 +1695,13 @@
             "target_law_name": "국가연구개발혁신법 시행령",
             "target_article_no": "제64조",
             "target_article_title": "연구개발과제 수의 제한",
-            "target_mst": "288773",
+            "target_mst": "288335",
             "target_url": "https://www.law.go.kr/법령/국가연구개발혁신법 시행령/제64조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0008",
             "reference_id": "law:국가연구개발혁신법시행령#JO0064",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_git_path": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가연구개발혁신법/시행령/국가연구개발혁신법 시행령.json"
           }
         ],
         "revision_type": "일부개정",
@@ -2633,27 +1738,6 @@
             "target_category": "법령",
             "source_article_no": "제10조",
             "source_clause": "제10조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제3항에 따른 특별위원회(이하 \"특별위원회\"라 한다)는 위원장을 포함한 25명 이내의 위원으로 성별을 고려하여 구성한다. <개정 2021.10.14>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0010",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
             "link_text": "제7조",
             "line_text": "① 법 제7조제3항에 따른 특별위원회(이하 \"특별위원회\"라 한다)는 위원장을 포함한 25명 이내의 위원으로 성별을 고려하여 구성한다. <개정 2021.10.14>",
             "target_law_name": "국가과학기술자문회의법",
@@ -2665,9 +1749,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0010",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -2686,30 +1768,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0010",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제3항에 따른 특별위원회(이하 \"특별위원회\"라 한다)는 위원장을 포함한 25명 이내의 위원으로 성별을 고려하여 구성한다. <개정 2021.10.14>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0010",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -2728,9 +1787,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0010",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -2749,9 +1806,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0010",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2770,9 +1825,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0010",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2791,9 +1844,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0010",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           }
         ],
         "revision_type": "일부개정",
@@ -2816,27 +1867,6 @@
             "target_category": "법령",
             "source_article_no": "제11조",
             "source_clause": "제11조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제4항에 따른 지방과학기술진흥협의회(이하 \"지방협의회\"라 한다)는 위원장을 포함한 30명 이내의 위원으로 성별을 고려하여 구성한다. <개정 2021.10.14>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조",
-            "source_clause": "제11조",
             "link_text": "제7조",
             "line_text": "① 법 제7조제4항에 따른 지방과학기술진흥협의회(이하 \"지방협의회\"라 한다)는 위원장을 포함한 30명 이내의 위원으로 성별을 고려하여 구성한다. <개정 2021.10.14>",
             "target_law_name": "국가과학기술자문회의법",
@@ -2848,9 +1878,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -2869,9 +1897,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -2879,16 +1905,16 @@
             "target_category": "법령",
             "source_article_no": "제11조",
             "source_clause": "제11조",
-            "link_text": "「지방자치분권 및 지역균형발전에 관한 특별법」",
+            "link_text": "제62조",
             "line_text": "② 지방협의회의 위원장은 과학기술정보통신부장관과 「지방자치분권 및 지역균형발전에 관한 특별법」 제62조에 따른 지방시대위원회의 위원장이 공동으로 되고, 위원은 다음 각 호의 사람이 된다. 이 경우 과학기술정보통신부장관 및 지방시대위원회 위원장(이하 \"지방협의회의 위원장\"이라 한다)은 제1호의 위원을 위촉할 때 관계 중앙행정기관의 장 및 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ도지사ㆍ특별자치도지사와 지방과학기술진흥 관련 연구기관ㆍ단체의 추천을 받을 수 있다. <개정 2023.7.7, 2026.4.7>",
             "target_law_name": "지방자치분권 및 지역균형발전에 관한 특별법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284105",
-            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 지역균형발전에 관한 특별법",
+            "target_article_no": "제62조",
+            "target_article_title": "지방시대위원회의 설치 및 존속기한",
+            "target_mst": "285293",
+            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 지역균형발전에 관한 특별법/제62조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
-            "reference_id": "law:지방자치분권및지역균형발전에관한특별법#DOC",
+            "reference_id": "law:지방자치분권및지역균형발전에관한특별법#JO0062",
             "target_repo": "LAW",
             "target_git_path_guess": "지방자치분권 및 지역균형발전에 관한 특별법/법률/지방자치분권 및 지역균형발전에 관한 특별법.json"
           },
@@ -2903,72 +1929,13 @@
             "target_law_name": "지방자치분권 및 지역균형발전에 관한 특별법",
             "target_article_no": "제62조",
             "target_article_title": "지방시대위원회의 설치 및 존속기한",
-            "target_mst": "284105",
+            "target_mst": "285293",
             "target_url": "https://www.law.go.kr/법령/지방자치분권 및 지역균형발전에 관한 특별법/제62조",
             "resolve_method": "pop",
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
             "reference_id": "law:지방자치분권및지역균형발전에관한특별법#JO0062",
             "target_repo": "LAW",
             "target_git_path_guess": "지방자치분권 및 지역균형발전에 관한 특별법/법률/지방자치분권 및 지역균형발전에 관한 특별법.json"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조",
-            "source_clause": "제11조",
-            "link_text": "「지방자치분권 및 지역균형발전에 관한 특별법」",
-            "line_text": "② 지방협의회의 위원장은 과학기술정보통신부장관과 「지방자치분권 및 지역균형발전에 관한 특별법」 제62조에 따른 지방시대위원회의 위원장이 공동으로 되고, 위원은 다음 각 호의 사람이 된다. 이 경우 과학기술정보통신부장관 및 지방시대위원회 위원장(이하 \"지방협의회의 위원장\"이라 한다)은 제1호의 위원을 위촉할 때 관계 중앙행정기관의 장 및 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ도지사ㆍ특별자치도지사와 지방과학기술진흥 관련 연구기관ㆍ단체의 추천을 받을 수 있다. <개정 2023.7.7, 2026.4.7>",
-            "target_law_name": "지방자치분권 및 지역균형발전에 관한 특별법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284105",
-            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 지역균형발전에 관한 특별법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
-            "reference_id": "law:지방자치분권및지역균형발전에관한특별법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치분권 및 지역균형발전에 관한 특별법/법률/지방자치분권 및 지역균형발전에 관한 특별법.json"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조",
-            "source_clause": "제11조",
-            "link_text": "제62조",
-            "line_text": "② 지방협의회의 위원장은 과학기술정보통신부장관과 「지방자치분권 및 지역균형발전에 관한 특별법」 제62조에 따른 지방시대위원회의 위원장이 공동으로 되고, 위원은 다음 각 호의 사람이 된다. 이 경우 과학기술정보통신부장관 및 지방시대위원회 위원장(이하 \"지방협의회의 위원장\"이라 한다)은 제1호의 위원을 위촉할 때 관계 중앙행정기관의 장 및 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ도지사ㆍ특별자치도지사와 지방과학기술진흥 관련 연구기관ㆍ단체의 추천을 받을 수 있다. <개정 2023.7.7, 2026.4.7>",
-            "target_law_name": "지방자치분권 및 지역균형발전에 관한 특별법",
-            "target_article_no": "제62조",
-            "target_article_title": "지방시대위원회의 설치 및 존속기한",
-            "target_mst": "284105",
-            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 지역균형발전에 관한 특별법/제62조",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
-            "reference_id": "law:지방자치분권및지역균형발전에관한특별법#JO0062",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치분권 및 지역균형발전에 관한 특별법/법률/지방자치분권 및 지역균형발전에 관한 특별법.json"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조",
-            "source_clause": "제11조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제4항에 따른 지방과학기술진흥협의회(이하 \"지방협의회\"라 한다)는 위원장을 포함한 30명 이내의 위원으로 성별을 고려하여 구성한다. <개정 2021.10.14>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2987,9 +1954,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -3008,9 +1973,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3029,9 +1992,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3050,9 +2011,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0011",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           }
         ],
         "revision_type": "일부개정",
@@ -3076,27 +2035,6 @@
             "target_category": "법령",
             "source_article_no": "제12조",
             "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제5항에 따른 기초연구진흥협의회(이하 \"기초연구협의회\"라 한다)는 위원장을 포함한 30명 이내의 위원으로 성별을 고려하여 구성한다. <개정 2021.10.14>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0012",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
             "link_text": "제7조",
             "line_text": "① 법 제7조제5항에 따른 기초연구진흥협의회(이하 \"기초연구협의회\"라 한다)는 위원장을 포함한 30명 이내의 위원으로 성별을 고려하여 구성한다. <개정 2021.10.14>",
             "target_law_name": "국가과학기술자문회의법",
@@ -3108,9 +2046,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0012",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -3129,30 +2065,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0012",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제5항에 따른 기초연구진흥협의회(이하 \"기초연구협의회\"라 한다)는 위원장을 포함한 30명 이내의 위원으로 성별을 고려하여 구성한다. <개정 2021.10.14>",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0012",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -3171,9 +2084,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0012",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -3192,9 +2103,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0012",
             "reference_id": "law:국가과학기술자문회의법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3213,9 +2122,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0012",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3234,9 +2141,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0012",
             "reference_id": "law:국가과학기술자문회의법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
           }
         ],
         "revision_type": "일부개정",
@@ -3259,27 +2164,6 @@
             "target_category": "법령",
             "source_article_no": "제13조",
             "source_clause": "제13조",
-            "link_text": "법",
-            "line_text": "제13조(간사위원) 법 제9조제1항에 따른 간사위원은 과학기술정보통신부장관 또는 대통령비서실의 과학기술에 관한 업무를 담당하는 보좌관 중에서 의장이 지명한다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0013",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제13조",
-            "source_clause": "제13조",
             "link_text": "제9조",
             "line_text": "제13조(간사위원) 법 제9조제1항에 따른 간사위원은 과학기술정보통신부장관 또는 대통령비서실의 과학기술에 관한 업무를 담당하는 보좌관 중에서 의장이 지명한다.",
             "target_law_name": "국가과학기술자문회의법",
@@ -3291,9 +2175,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0013",
             "reference_id": "law:국가과학기술자문회의법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -3312,9 +2194,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0013",
             "reference_id": "law:국가과학기술자문회의법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           }
         ],
         "revision_type": "일부개정",
@@ -3337,27 +2217,6 @@
             "target_category": "법령",
             "source_article_no": "제14조",
             "source_clause": "제14조",
-            "link_text": "법",
-            "line_text": "① 법 제9조제2항에 따른 사무기구로 국가과학기술자문회의지원단(이하 \"지원단\"이라 한다)을 두며, 지원단은 다음 각 호의 업무를 수행한다.",
-            "target_law_name": "국가과학기술자문회의법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265809",
-            "target_url": "https://www.law.go.kr/법령/국가과학기술자문회의법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:국가과학기술자문회의법시행령#JO0014",
-            "reference_id": "law:국가과학기술자문회의법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제14조",
-            "source_clause": "제14조",
             "link_text": "제9조",
             "line_text": "① 법 제9조제2항에 따른 사무기구로 국가과학기술자문회의지원단(이하 \"지원단\"이라 한다)을 두며, 지원단은 다음 각 호의 업무를 수행한다.",
             "target_law_name": "국가과학기술자문회의법",
@@ -3369,9 +2228,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0014",
             "reference_id": "law:국가과학기술자문회의법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           },
           {
             "relation_type": "citation",
@@ -3390,9 +2247,7 @@
             "source_provision_id": "law:국가과학기술자문회의법시행령#JO0014",
             "reference_id": "law:국가과학기술자문회의법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_git_path": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가과학기술자문회의법/법률/국가과학기술자문회의법.json"
           }
         ],
         "revision_type": "일부개정",
@@ -3512,7 +2367,7 @@
       "promulgation_date": "20230707",
       "promulgation_no": "33621",
       "addendum_key": "2023070733621",
-      "content": "부칙(지방자치분권 및 지역균형발전에 관한 특별법 시행령) <제33621호,2023.7.7>\n제1조(시행일) 이 영은 2023년 7월 10일부터 시행한다.\n제2조 부터 제11조까지 생략\n제12조(다른 법령의 개정) ①부터 ③까지 생략\n④ 국가과학기술자문회의법 시행령 일부를 다음과 같이 개정한다.\n제11조제2항제2호나목 중 \"「국가균형발전 특별법」 제22조제1항에 따른 국가균형발전위원회\"를 \"「지방자치분권 및 지역균형발전에 관한 특별법」 제62조제1항에 따른 지방시대위원회\"로 한다.\n⑤부터 <39>까지 생략\n제13조 및 제14조 생략",
+      "content": "부칙(지방자치분권 및 지역균형발전에 관한 특별법 시행령) <제33621호,2023.7.7>\n제1조(시행일) 이 영은 2023년 7월 10일부터 시행한다.\n제2조부터 제11조까지 생략\n제12조(다른 법령의 개정) ①부터 ③까지 생략\n④ 국가과학기술자문회의법 시행령 일부를 다음과 같이 개정한다.\n제11조제2항제2호나목 중 \"「국가균형발전 특별법」 제22조제1항에 따른 국가균형발전위원회\"를 \"「지방자치분권 및 지역균형발전에 관한 특별법」 제62조제1항에 따른 지방시대위원회\"로 한다.\n⑤부터 <39>까지 생략\n제13조 및 제14조 생략",
       "provision_id": "law:국가과학기술자문회의법시행령#ADDENDUM",
       "is_future": false,
       "source_mst": "285283",
@@ -3536,7 +2391,7 @@
       "promulgation_date": "20251230",
       "promulgation_no": "35947",
       "addendum_key": "2025123035947",
-      "content": "부칙(재정경제부 직제) <제35947호,2025.12.30>\n제1조(시행일) 이 영은 2026년 1월 2일부터 시행한다. 다만, 부칙 제6조에 따라 개정되는 대통령령 중 이 영 시행 전에 공포되었으나 시행일이 도래하지 않은 대통령령을 개정한 부분은 각각 해당 대통령령의 시행일부터 시행한다.\n제2조 부터 제5조까지 생략\n제6조(다른 법령의 개정) ①부터 <74>까지 생략\n<75> 국가과학기술자문회의법 시행령 일부를 다음과 같이 개정한다.\n제2조제1호 중 \"기획재정부장관\"을 \"재정경제부장관\"으로, \"중소벤처기업부장관\"을 \"중소벤처기업부장관, 기획예산처장관\"으로 한다.\n제7조제2항제1호 중 \"기획재정부\"를 \"재정경제부\"로, \"중소벤처기업부\"를 \"중소벤처기업부, 기획예산처\"로 한다.\n<76>부터 <313>까지 생략",
+      "content": "부칙(재정경제부 직제) <제35947호,2025.12.30>\n제1조(시행일) 이 영은 2026년 1월 2일부터 시행한다. 다만, 부칙 제6조에 따라 개정되는 대통령령 중 이 영 시행 전에 공포되었으나 시행일이 도래하지 않은 대통령령을 개정한 부분은 각각 해당 대통령령의 시행일부터 시행한다.\n제2조부터 제5조까지 생략\n제6조(다른 법령의 개정) ①부터 <74>까지 생략\n<75> 국가과학기술자문회의법 시행령 일부를 다음과 같이 개정한다.\n제2조제1호 중 \"기획재정부장관\"을 \"재정경제부장관\"으로, \"중소벤처기업부장관\"을 \"중소벤처기업부장관, 기획예산처장관\"으로 한다.\n제7조제2항제1호 중 \"기획재정부\"를 \"재정경제부\"로, \"중소벤처기업부\"를 \"중소벤처기업부, 기획예산처\"로 한다.\n<76>부터 <313>까지 생략",
       "provision_id": "law:국가과학기술자문회의법시행령#ADDENDUM",
       "is_future": false,
       "source_mst": "285283",
@@ -3560,16 +2415,16 @@
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 150,
+    "relations_total": 105,
     "by_category": {
-      "법령": 150
+      "법령": 105
     },
     "by_relation_type": {
-      "citation": 137,
+      "citation": 92,
       "internal_ref": 13
     },
     "articles_total": 18,
-    "articles_with_relations": 11,
+    "articles_with_relations": 10,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -3577,8 +2432,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 8,
     "appendices_count": 0,
-    "pop_miss": 0,
-    "pop_miss_by_reason": {},
+    "pop_miss": 45,
+    "pop_miss_by_reason": {
+      "target_name_missing": 45
+    },
     "pop_skipped_addendum": 0
   },
   "source": {
@@ -3590,6 +2447,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json",
-  "_schlpub_id_suffix": "시행령"
+  "git_path": "국가과학기술자문회의법/시행령/국가과학기술자문회의법 시행령.json"
 }
