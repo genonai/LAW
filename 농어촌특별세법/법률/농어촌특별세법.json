@@ -4,7 +4,9 @@
   "version_uid": "001569:285905:20260512",
   "law_name": "농어촌특별세법",
   "law_abbr": "",
-  "name_aliases": [],
+  "name_aliases": [
+    "ACT ON SPECIAL RURAL DEVELOPMENT TAX"
+  ],
   "law_type": "법률",
   "promulgation_no": "21611",
   "promulgation_date": "20260512",
@@ -17,6 +19,7 @@
     "법령명_한글": "농어촌특별세법",
     "공포번호": "21611",
     "전화번호": "044-215-4133",
+    "법령명_영어": "ACT ON SPECIAL RURAL DEVELOPMENT TAX",
     "언어": "한글",
     "제개정구분": "일부개정",
     "법령ID": "001569",
@@ -34,7 +37,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-215-4133",
-        "부서키": "417303",
+        "부서키": "436919",
         "부서명": "조세특례제도과",
         "소관부처명": "재정경제부",
         "소관부처코드": "1053000"
@@ -80,125 +83,18 @@
             "target_category": "법령",
             "source_article_no": "제2조",
             "source_clause": "제2조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "① 이 법에서 \"감면\"이란 「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 또는 「지방세특례제한법」에 따라 소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세가 부과되지 아니하거나 경감되는 경우로서 다음 각 호의 어느 하나에 해당하는 것을 말한다. <개정 2010.12.30, 2021.12.21, 2024.12.31>",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0002",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「관세법」",
-            "line_text": "① 이 법에서 \"감면\"이란 「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 또는 「지방세특례제한법」에 따라 소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세가 부과되지 아니하거나 경감되는 경우로서 다음 각 호의 어느 하나에 해당하는 것을 말한다. <개정 2010.12.30, 2021.12.21, 2024.12.31>",
-            "target_law_name": "관세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288689",
-            "target_url": "https://www.law.go.kr/법령/관세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0002",
-            "reference_id": "law:관세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "관세법/법률/관세법.json",
-            "target_git_path": "관세법/법률/관세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「지방세법」",
-            "line_text": "① 이 법에서 \"감면\"이란 「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 또는 「지방세특례제한법」에 따라 소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세가 부과되지 아니하거나 경감되는 경우로서 다음 각 호의 어느 하나에 해당하는 것을 말한다. <개정 2010.12.30, 2021.12.21, 2024.12.31>",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0002",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「지방세특례제한법」",
-            "line_text": "① 이 법에서 \"감면\"이란 「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 또는 「지방세특례제한법」에 따라 소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세가 부과되지 아니하거나 경감되는 경우로서 다음 각 호의 어느 하나에 해당하는 것을 말한다. <개정 2010.12.30, 2021.12.21, 2024.12.31>",
-            "target_law_name": "지방세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286607",
-            "target_url": "https://www.law.go.kr/법령/지방세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0002",
-            "reference_id": "law:지방세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "① 이 법에서 \"감면\"이란 「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 또는 「지방세특례제한법」에 따라 소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세가 부과되지 아니하거나 경감되는 경우로서 다음 각 호의 어느 하나에 해당하는 것을 말한다. <개정 2010.12.30, 2021.12.21, 2024.12.31>",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0002",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
             "link_text": "제72조",
             "line_text": "2. 「조세특례제한법」 제72조제1항에 따른 조합법인 등에 대한 법인세 특례세율의 적용 또는 같은 법 제89조제1항 및 제89조의3에 따른 이자소득ㆍ배당소득에 대한 소득세 특례세율의 적용",
             "target_law_name": "조세특례제한법",
             "target_article_no": "제72조",
             "target_article_title": "조합법인 등에 대한 법인세 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제72조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:조세특례제한법#JO0072",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -211,36 +107,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제72조",
             "target_article_title": "조합법인 등에 대한 법인세 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제72조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:조세특례제한법#JO0072",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "같은 법",
-            "line_text": "2. 「조세특례제한법」 제72조제1항에 따른 조합법인 등에 대한 법인세 특례세율의 적용 또는 같은 법 제89조제1항 및 제89조의3에 따른 이자소득ㆍ배당소득에 대한 소득세 특례세율의 적용",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0002",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -253,15 +126,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제89조",
             "target_article_title": "세금우대종합저축에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제89조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:조세특례제한법#JO0089",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -274,15 +145,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제89조",
             "target_article_title": "세금우대종합저축에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제89조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:조세특례제한법#JO0089",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -295,36 +164,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제89조의3",
             "target_article_title": "조합등예탁금에 대한 저율과세 등",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제89조의3",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:조세특례제한법#JO0089_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「지방세법」",
-            "line_text": "① 이 법에서 \"감면\"이란 「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 또는 「지방세특례제한법」에 따라 소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세가 부과되지 아니하거나 경감되는 경우로서 다음 각 호의 어느 하나에 해당하는 것을 말한다. <개정 2010.12.30, 2021.12.21, 2024.12.31>",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0002",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -343,9 +189,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:지방세법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "citation",
@@ -364,9 +208,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:지방세법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -385,9 +227,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -406,9 +246,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -427,9 +265,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -448,9 +284,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -469,9 +303,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -490,9 +322,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -511,9 +341,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -532,9 +360,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -553,9 +379,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -574,9 +398,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -595,9 +417,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -616,9 +436,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -637,9 +455,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -658,9 +474,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -679,9 +493,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -700,9 +512,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -721,9 +531,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -742,9 +550,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -763,9 +569,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -784,9 +588,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -805,9 +607,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0002",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           }
         ],
         "note": "[제목개정 2010.12.30]",
@@ -842,9 +642,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0003",
             "reference_id": "law:농어촌특별세법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -863,30 +661,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0003",
             "reference_id": "law:농어촌특별세법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
-            "link_text": "「개별소비세법」",
-            "line_text": "3. 「개별소비세법」 제1조제2항의 물품 중 같은 항 제1호가목ㆍ나목, 같은 항 제2호나목1)ㆍ2)의 물품 또는 같은 조 제3항제4호의 입장행위에 대한 개별소비세 납세의무자",
-            "target_law_name": "개별소비세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280345",
-            "target_url": "https://www.law.go.kr/법령/개별소비세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0003",
-            "reference_id": "law:개별소비세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json",
-            "target_git_path": "개별소비세법/법률/개별소비세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "citation",
@@ -905,9 +680,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0003",
             "reference_id": "law:개별소비세법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json",
-            "target_git_path": "개별소비세법/법률/개별소비세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json"
           },
           {
             "relation_type": "citation",
@@ -926,9 +699,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0003",
             "reference_id": "law:개별소비세법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json",
-            "target_git_path": "개별소비세법/법률/개별소비세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json"
           },
           {
             "relation_type": "citation",
@@ -947,9 +718,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0003",
             "reference_id": "law:개별소비세법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json",
-            "target_git_path": "개별소비세법/법률/개별소비세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json"
           },
           {
             "relation_type": "citation",
@@ -968,9 +737,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0003",
             "reference_id": "law:개별소비세법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json",
-            "target_git_path": "개별소비세법/법률/개별소비세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json"
           },
           {
             "relation_type": "citation",
@@ -989,30 +756,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0003",
             "reference_id": "law:개별소비세법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json",
-            "target_git_path": "개별소비세법/법률/개별소비세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
-            "link_text": "「증권거래세법」",
-            "line_text": "4. 「증권거래세법」 제3조제1호에 규정된 증권거래세 납세의무자",
-            "target_law_name": "증권거래세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "239245",
-            "target_url": "https://www.law.go.kr/법령/증권거래세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0003",
-            "reference_id": "law:증권거래세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "개별소비세법/법률/개별소비세법.json"
           },
           {
             "relation_type": "citation",
@@ -1031,9 +775,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0003",
             "reference_id": "law:증권거래세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json"
           },
           {
             "relation_type": "citation",
@@ -1052,51 +794,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0003",
             "reference_id": "law:증권거래세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
-            "link_text": "「지방세법」",
-            "line_text": "5. 「지방세법」에 따른 취득세 또는 레저세의 납세의무자",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0003",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
-            "link_text": "「종합부동산세법」",
-            "line_text": "6. 「종합부동산세법」에 따른 종합부동산세의 납세의무자",
-            "target_law_name": "종합부동산세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280417",
-            "target_url": "https://www.law.go.kr/법령/종합부동산세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0003",
-            "reference_id": "law:종합부동산세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "종합부동산세법/법률/종합부동산세법.json",
-            "target_git_path": "종합부동산세법/법률/종합부동산세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json"
           }
         ],
         "note": "[제목개정 2010.12.30]",
@@ -1120,27 +818,6 @@
             "target_category": "법령",
             "source_article_no": "제4조",
             "source_clause": "제4조",
-            "link_text": "「농업ㆍ농촌 및 식품산업 기본법」",
-            "line_text": "2. 농어업인(「농업ㆍ농촌 및 식품산업 기본법」 제3조제2호의 농업인과 「수산업ㆍ어촌 발전 기본법」 제3조제3호의 어업인을 말한다. 이하 같다) 또는 농어업인을 조합원으로 하는 단체(「농어업경영체 육성 및 지원에 관한 법률」에 따른 영농조합법인, 농업회사법인 및 영어조합법인를 포함한다)에 대한 감면으로서 대통령령으로 정하는 것",
-            "target_law_name": "농업ㆍ농촌 및 식품산업 기본법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "281879",
-            "target_url": "https://www.law.go.kr/법령/농업ㆍ농촌 및 식품산업 기본법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:농업농촌및식품산업기본법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_git_path": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
             "link_text": "제3조",
             "line_text": "2. 농어업인(「농업ㆍ농촌 및 식품산업 기본법」 제3조제2호의 농업인과 「수산업ㆍ어촌 발전 기본법」 제3조제3호의 어업인을 말한다. 이하 같다) 또는 농어업인을 조합원으로 하는 단체(「농어업경영체 육성 및 지원에 관한 법률」에 따른 영농조합법인, 농업회사법인 및 영어조합법인를 포함한다)에 대한 감면으로서 대통령령으로 정하는 것",
             "target_law_name": "농업ㆍ농촌 및 식품산업 기본법",
@@ -1152,9 +829,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:농업농촌및식품산업기본법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_git_path": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1173,30 +848,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:농업농촌및식품산업기본법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_git_path": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「수산업ㆍ어촌 발전 기본법」",
-            "line_text": "2. 농어업인(「농업ㆍ농촌 및 식품산업 기본법」 제3조제2호의 농업인과 「수산업ㆍ어촌 발전 기본법」 제3조제3호의 어업인을 말한다. 이하 같다) 또는 농어업인을 조합원으로 하는 단체(「농어업경영체 육성 및 지원에 관한 법률」에 따른 영농조합법인, 농업회사법인 및 영어조합법인를 포함한다)에 대한 감면으로서 대통령령으로 정하는 것",
-            "target_law_name": "수산업ㆍ어촌 발전 기본법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "273689",
-            "target_url": "https://www.law.go.kr/법령/수산업ㆍ어촌 발전 기본법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:수산업어촌발전기본법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업ㆍ어촌 발전 기본법/법률/수산업ㆍ어촌 발전 기본법.json",
-            "target_git_path": "수산업ㆍ어촌 발전 기본법/법률/수산업ㆍ어촌 발전 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1215,9 +867,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:수산업어촌발전기본법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업ㆍ어촌 발전 기본법/법률/수산업ㆍ어촌 발전 기본법.json",
-            "target_git_path": "수산업ㆍ어촌 발전 기본법/법률/수산업ㆍ어촌 발전 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업ㆍ어촌 발전 기본법/법률/수산업ㆍ어촌 발전 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1236,51 +886,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:수산업어촌발전기본법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업ㆍ어촌 발전 기본법/법률/수산업ㆍ어촌 발전 기본법.json",
-            "target_git_path": "수산업ㆍ어촌 발전 기본법/법률/수산업ㆍ어촌 발전 기본법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「농어업경영체 육성 및 지원에 관한 법률」",
-            "line_text": "2. 농어업인(「농업ㆍ농촌 및 식품산업 기본법」 제3조제2호의 농업인과 「수산업ㆍ어촌 발전 기본법」 제3조제3호의 어업인을 말한다. 이하 같다) 또는 농어업인을 조합원으로 하는 단체(「농어업경영체 육성 및 지원에 관한 법률」에 따른 영농조합법인, 농업회사법인 및 영어조합법인를 포함한다)에 대한 감면으로서 대통령령으로 정하는 것",
-            "target_law_name": "농어업경영체 육성 및 지원에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276419",
-            "target_url": "https://www.law.go.kr/법령/농어업경영체 육성 및 지원에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:농어업경영체육성및지원에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어업경영체 육성 및 지원에 관한 법률/법률/농어업경영체 육성 및 지원에 관한 법률.json",
-            "target_git_path": "농어업경영체 육성 및 지원에 관한 법률/법률/농어업경영체 육성 및 지원에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업ㆍ어촌 발전 기본법/법률/수산업ㆍ어촌 발전 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1293,15 +899,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제6조",
             "target_article_title": "창업중소기업 등에 대한 세액감면",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제6조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1314,36 +918,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제7조",
             "target_article_title": "중소기업에 대한 특별세액감면",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제7조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1356,15 +937,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제40조",
             "target_article_title": "주주등의 자산양도에 관한 법인세 등 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제40조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0040",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1377,15 +956,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의26",
             "target_article_title": "국내시장복귀계좌를 통한 투자에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의26",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_26",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1398,15 +975,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의27",
             "target_article_title": "환율변동위험회피상품에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의27",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_27",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1419,15 +994,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의27",
             "target_article_title": "환율변동위험회피상품에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의27",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_27",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1440,15 +1013,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의27",
             "target_article_title": "환율변동위험회피상품에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의27",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_27",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1461,36 +1032,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의2",
             "target_article_title": "집합투자기구에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1503,36 +1051,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제16조",
             "target_article_title": "벤처투자조합 출자 등에 대한 소득공제",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제16조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1545,15 +1070,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제86조의3",
             "target_article_title": "소기업ㆍ소상공인 공제부금에 대한 소득공제 등",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제86조의3",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0086_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1566,15 +1089,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제86조의4",
             "target_article_title": "연금계좌세액공제 등",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제86조의4",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0086_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1587,15 +1108,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제87조",
             "target_article_title": "주택청약종합저축 등에 대한 소득공제 등",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제87조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0087",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1608,15 +1127,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제87조의2",
             "target_article_title": "농어가목돈마련저축에 대한 비과세",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제87조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0087_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1629,15 +1146,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제87조의5",
             "target_article_title": "선박투자회사의 주주에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제87조의5",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0087_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1650,15 +1165,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제88조의2",
             "target_article_title": "비과세종합저축에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제88조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0088_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1671,15 +1184,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제88조의4",
             "target_article_title": "우리사주조합원 등에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제88조의4",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0088_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1692,15 +1203,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제88조의5",
             "target_article_title": "조합 등 출자금 등에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제88조의5",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0088_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1713,15 +1222,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의14",
             "target_article_title": "재형저축에 대한 비과세",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의14",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_14",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1734,15 +1241,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의16",
             "target_article_title": "장기집합투자증권저축에 대한 소득공제",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의16",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_16",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1755,15 +1260,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의17",
             "target_article_title": "",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의17",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_17",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1776,15 +1279,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의18",
             "target_article_title": "",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의18",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_18",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1797,15 +1298,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의19",
             "target_article_title": "",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의19",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_19",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1818,15 +1317,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의20",
             "target_article_title": "",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의20",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_20",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1839,15 +1336,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의21",
             "target_article_title": "",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의21",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_21",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1860,15 +1355,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의22",
             "target_article_title": "",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의22",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_22",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1881,15 +1374,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의25",
             "target_article_title": "청년미래적금에 대한 비과세",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의25",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_25",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1902,36 +1393,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제91조의28",
             "target_article_title": "국민참여형 국민성장집합투자증권저축에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제91조의28",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0091_28",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「지방세특례제한법」",
-            "line_text": "4의2. 「지방세특례제한법」 제58조의3제1항제1호 및 같은 조 제2항제1호에 따른 취득세의 감면",
-            "target_law_name": "지방세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286607",
-            "target_url": "https://www.law.go.kr/법령/지방세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:지방세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1950,9 +1418,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0058_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1971,9 +1437,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0058_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -1992,9 +1456,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0058_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2013,9 +1475,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0058_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2034,9 +1494,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0058_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2055,30 +1513,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0058_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「지방세특례제한법」",
-            "line_text": "4의2. 「지방세특례제한법」 제58조의3제1항제1호 및 같은 조 제2항제1호에 따른 취득세의 감면",
-            "target_law_name": "지방세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286607",
-            "target_url": "https://www.law.go.kr/법령/지방세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:지방세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2097,9 +1532,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0058_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2118,30 +1551,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0058_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2154,36 +1564,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제21조",
             "target_article_title": "국제금융거래에 따른 이자소득 등에 대한 법인세 등의 면제",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제21조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「증권거래세법」",
-            "line_text": "7. 「증권거래세법」 제6조에 따라 증권거래세가 부과되지 아니하거나 같은 법 제8조제2항에 따라 영의 세율이 적용되는 경우. 다만, 「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서 대통령령으로 정하는 증권시장에서 양도되는 증권의 양도가액에 대하여 영의 세율이 적용되는 경우는 제외한다.",
-            "target_law_name": "증권거래세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "239245",
-            "target_url": "https://www.law.go.kr/법령/증권거래세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:증권거래세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2202,30 +1589,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:증권거래세법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "같은 법",
-            "line_text": "7. 「증권거래세법」 제6조에 따라 증권거래세가 부과되지 아니하거나 같은 법 제8조제2항에 따라 영의 세율이 적용되는 경우. 다만, 「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서 대통령령으로 정하는 증권시장에서 양도되는 증권의 양도가액에 대하여 영의 세율이 적용되는 경우는 제외한다.",
-            "target_law_name": "증권거래세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "239245",
-            "target_url": "https://www.law.go.kr/법령/증권거래세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:증권거래세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json"
           },
           {
             "relation_type": "citation",
@@ -2244,9 +1608,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:증권거래세법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json"
           },
           {
             "relation_type": "citation",
@@ -2265,51 +1627,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:증권거래세법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「자본시장과 금융투자업에 관한 법률」",
-            "line_text": "7. 「증권거래세법」 제6조에 따라 증권거래세가 부과되지 아니하거나 같은 법 제8조제2항에 따라 영의 세율이 적용되는 경우. 다만, 「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서 대통령령으로 정하는 증권시장에서 양도되는 증권의 양도가액에 대하여 영의 세율이 적용되는 경우는 제외한다.",
-            "target_law_name": "자본시장과 금융투자업에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283193",
-            "target_url": "https://www.law.go.kr/법령/자본시장과 금융투자업에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:자본시장과금융투자업에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_git_path": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json"
           },
           {
             "relation_type": "citation",
@@ -2322,15 +1640,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제117조",
             "target_article_title": "증권거래세의 면제",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제117조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0117",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2343,15 +1659,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제117조",
             "target_article_title": "증권거래세의 면제",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제117조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0117",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2364,78 +1678,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제117조",
             "target_article_title": "증권거래세의 면제",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제117조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0117",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「지방세법」",
-            "line_text": "8. 「지방세법」과 「지방세특례제한법」에 따른 형식적인 소유권의 취득, 단순한 표시변경 등기 또는 등록, 임시건축물의 취득, 천재지변 등으로 인한 대체취득 등에 대한 취득세 및 등록면허세의 감면으로서 대통령령으로 정하는 것",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「지방세특례제한법」",
-            "line_text": "4의2. 「지방세특례제한법」 제58조의3제1항제1호 및 같은 조 제2항제1호에 따른 취득세의 감면",
-            "target_law_name": "지방세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286607",
-            "target_url": "https://www.law.go.kr/법령/지방세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:지방세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「지방세특례제한법」",
-            "line_text": "4의2. 「지방세특례제한법」 제58조의3제1항제1호 및 같은 조 제2항제1호에 따른 취득세의 감면",
-            "target_law_name": "지방세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286607",
-            "target_url": "https://www.law.go.kr/법령/지방세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:지방세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2454,9 +1703,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2475,30 +1722,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「지방세법」",
-            "line_text": "8. 「지방세법」과 「지방세특례제한법」에 따른 형식적인 소유권의 취득, 단순한 표시변경 등기 또는 등록, 임시건축물의 취득, 천재지변 등으로 인한 대체취득 등에 대한 취득세 및 등록면허세의 감면으로서 대통령령으로 정하는 것",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2517,30 +1741,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세법#JO0124",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「지방세특례제한법」",
-            "line_text": "4의2. 「지방세특례제한법」 제58조의3제1항제1호 및 같은 조 제2항제1호에 따른 취득세의 감면",
-            "target_law_name": "지방세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286607",
-            "target_url": "https://www.law.go.kr/법령/지방세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:지방세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "citation",
@@ -2559,9 +1760,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2580,30 +1779,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「지방세법」",
-            "line_text": "8. 「지방세법」과 「지방세특례제한법」에 따른 형식적인 소유권의 취득, 단순한 표시변경 등기 또는 등록, 임시건축물의 취득, 천재지변 등으로 인한 대체취득 등에 대한 취득세 및 등록면허세의 감면으로서 대통령령으로 정하는 것",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2622,9 +1798,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "citation",
@@ -2643,9 +1817,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "citation",
@@ -2664,30 +1836,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「지방세특례제한법」",
-            "line_text": "4의2. 「지방세특례제한법」 제58조의3제1항제1호 및 같은 조 제2항제1호에 따른 취득세의 감면",
-            "target_law_name": "지방세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286607",
-            "target_url": "https://www.law.go.kr/법령/지방세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:지방세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "citation",
@@ -2706,9 +1855,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2727,30 +1874,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:지방세특례제한법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_git_path": "지방세특례제한법/법률/지방세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세특례제한법/법률/지방세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2763,15 +1887,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제20조",
             "target_article_title": "공공차관 도입에 따른 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제20조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2784,15 +1906,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제100조",
             "target_article_title": "근로자의 주거안정 지원을 위한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제100조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0100",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2805,15 +1925,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제140조",
             "target_article_title": "해저광물자원개발을 위한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제140조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0140",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2826,36 +1944,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제141조",
             "target_article_title": "부동산실권리자 명의등기에 대한 조세부과의 특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제141조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0141",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2868,15 +1963,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제30조의2",
             "target_article_title": "",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제30조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0030_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2889,36 +1982,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제30조의4",
             "target_article_title": "중소기업 사회보험료 세액공제",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제30조의4",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0030_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0004",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -2931,15 +2001,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제121조의24",
             "target_article_title": "공적자금 회수를 위한 합병 및 분할 등에 대한 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제121조의24",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:조세특례제한법#JO0121_24",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "delegation",
@@ -2958,9 +2026,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:농어촌특별세법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2979,9 +2045,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:농어촌특별세법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3000,9 +2064,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:농어촌특별세법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3021,9 +2083,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:농어촌특별세법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3042,9 +2102,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:농어촌특별세법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3063,9 +2121,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:농어촌특별세법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3084,9 +2140,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0004",
             "reference_id": "law:농어촌특별세법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           }
         ],
         "note": "[제목개정 2010.12.30]",
@@ -3102,30 +2156,9 @@
         "article_title": "과세표준과 세율",
         "chapter": "",
         "chapter_path": "",
-        "content": "제5조(과세표준과 세율)\n①농어촌특별세는 다음 각 호의 과세표준에 대한 세율을 곱하여 계산한 금액을 그 세액으로 한다. <개정 1994.12.22, 1998.12.28, 1999.12.28, 2000.12.29, 2001.12.29, 2005.1.5, 2007.12.31, 2010.12.30, 2013.5.28, 2021.12.21, 2024.12.31>[그림]┌──┬───────────────────────────────┬─────┐│호별│과세표준                                                      │세율      │├──┼───────────────────────────────┼─────┤│1   │「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 및               │100분의 20││    │「지방세특례제한법」에 따라 감면을 받는                       │          ││    │소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세의    │          ││    │감면세액(제2호의 경우는 제외한다)                             │          ││    │                                                              │          ││2   │「조세특례제한법」에 따라 감면받은 이자소득ㆍ배당소득에 대한  │100분의 10││    │소득세의 감면세액                                             │          ││    │                                                              │          ││3   │삭제 <2010.12.30>                                             │          ││    │                                                              │          ││4   │「개별소비세법」에 따라 납부하여야 할 개별소비세액            │          ││    │                                                              │          ││    │가. 「개별소비세법」 제1조제3항제4호의 경우                   │100분의 30││    │                                                              │          ││    │나. 가목 외의 경우                                            │100분의 10││    │                                                              │          ││5   │「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서   │1만분의 15││    │대통령령으로 정하는 증권시장에서 거래된 증권의 양도가액       │          ││    │                                                              │          ││6   │「지방세법」 제11조 및 제12조의 표준세율을 100분의 2로        │100분의 10││    │적용하여 「지방세법」, 「지방세특례제한법」 및                │          ││    │「조세특례제한법」에 따라 산출한 취득세액                     │          ││    │                                                              │          ││7   │「지방세법」에 따라 납부하여야 할 레저세액                    │100분의 20││    │                                                              │          ││8   │「종합부동산세법」에 따라 납부하여야 할 종합부동산세액        │100분의 20│└──┴───────────────────────────────┴─────┘\n② 「조세특례제한법」 제72조제1항에 따른 조합법인 등의 경우에는 제1호에 규정된 세액에서 제2호에 규정된 세액을 차감한 금액을 감면을 받는 세액으로 보아 제1항제1호를 적용한다. <개정 2010.12.30>\n1. 해당 법인의 각 사업연도 과세표준금액에 「법인세법」 제55조제1항에 규정된 세율을 적용하여 계산한 법인세액\n2. 해당 법인의 각 사업연도 과세표준금액에 「조세특례제한법」 제72조제1항에 규정된 세율을 적용하여 계산한 법인세액\n③ 비과세 및 소득공제를 받는 경우에는 대통령령으로 정하는 계산방법에 의하여 계산한 금액을 감면을 받는 세액으로 보아 제1항제1호를 적용한다. <개정 2010.12.30>\n④ 「조세특례제한법」에 따라 이자소득 및 배당소득에 대한 소득세가 부과되지 아니하거나 소득세특례세율이 적용되는 경우에는 제1호에 규정된 세액에서 제2호에 규정된 세액을 차감한 금액을 감면을 받는 세액으로 보아 제1항제2호를 적용한다. <개정 2010.12.30, 2021.12.21, 2024.12.31>\n1. 이자소득 및 배당소득에 다음 각 목의 율을 곱하여 계산한 금액\n가. 이자소득의 경우에는 100분의 14\n나. 배당소득의 경우에는 100분의 14\n다. 삭제 <2024.12.31>\n2. 「조세특례제한법」에 따라 납부하는 소득세액(소득세가 부과되지 아니하는 경우에는 영으로 한다)\n⑤ 제1항제6호에도 불구하고 「지방세법」 제15조제2항에 해당하는 경우에는 같은 항에 따라 계산한 취득세액을 제1항제6호의 과세표준으로 본다. <신설 2010.12.30>",
+        "content": "제5조(과세표준과 세율)\n①농어촌특별세는 다음 각 호의 과세표준에 대한 세율을 곱하여 계산한 금액을 그 세액으로 한다. <개정 1994.12.22, 1998.12.28, 1999.12.28, 2000.12.29, 2001.12.29, 2005.1.5, 2007.12.31, 2010.12.30, 2013.5.28, 2021.12.21, 2024.12.31>[그림]\n┌──┬───────────────────────────────┬─────┐\n│호별│과세표준                                                      │세율      │\n├──┼───────────────────────────────┼─────┤\n│1   │「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 및               │100분의 20│\n│    │「지방세특례제한법」에 따라 감면을 받는                       │          │\n│    │소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세의    │          │\n│    │감면세액(제2호의 경우는 제외한다)                             │          │\n│    │                                                              │          │\n│2   │「조세특례제한법」에 따라 감면받은 이자소득ㆍ배당소득에 대한  │100분의 10│\n│    │소득세의 감면세액                                             │          │\n│    │                                                              │          │\n│3   │삭제 <2010.12.30>                                             │          │\n│    │                                                              │          │\n│4   │「개별소비세법」에 따라 납부하여야 할 개별소비세액            │          │\n│    │                                                              │          │\n│    │가. 「개별소비세법」 제1조제3항제4호의 경우                   │100분의 30│\n│    │                                                              │          │\n│    │나. 가목 외의 경우                                            │100분의 10│\n│    │                                                              │          │\n│5   │「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서   │1만분의 15│\n│    │대통령령으로 정하는 증권시장에서 거래된 증권의 양도가액       │          │\n│    │                                                              │          │\n│6   │「지방세법」 제11조 및 제12조의 표준세율을 100분의 2로        │100분의 10│\n│    │적용하여 「지방세법」, 「지방세특례제한법」 및                │          │\n│    │「조세특례제한법」에 따라 산출한 취득세액                     │          │\n│    │                                                              │          │\n│7   │「지방세법」에 따라 납부하여야 할 레저세액                    │100분의 20│\n│    │                                                              │          │\n│8   │「종합부동산세법」에 따라 납부하여야 할 종합부동산세액        │100분의 20│\n└──┴───────────────────────────────┴─────┘\n\n② 「조세특례제한법」 제72조제1항에 따른 조합법인 등의 경우에는 제1호에 규정된 세액에서 제2호에 규정된 세액을 차감한 금액을 감면을 받는 세액으로 보아 제1항제1호를 적용한다. <개정 2010.12.30>\n1. 해당 법인의 각 사업연도 과세표준금액에 「법인세법」 제55조제1항에 규정된 세율을 적용하여 계산한 법인세액\n2. 해당 법인의 각 사업연도 과세표준금액에 「조세특례제한법」 제72조제1항에 규정된 세율을 적용하여 계산한 법인세액\n③ 비과세 및 소득공제를 받는 경우에는 대통령령으로 정하는 계산방법에 의하여 계산한 금액을 감면을 받는 세액으로 보아 제1항제1호를 적용한다. <개정 2010.12.30>\n④ 「조세특례제한법」에 따라 이자소득 및 배당소득에 대한 소득세가 부과되지 아니하거나 소득세특례세율이 적용되는 경우에는 제1호에 규정된 세액에서 제2호에 규정된 세액을 차감한 금액을 감면을 받는 세액으로 보아 제1항제2호를 적용한다. <개정 2010.12.30, 2021.12.21, 2024.12.31>\n1. 이자소득 및 배당소득에 다음 각 목의 율을 곱하여 계산한 금액\n가. 이자소득의 경우에는 100분의 14\n나. 배당소득의 경우에는 100분의 14\n다. 삭제 <2024.12.31>\n2. 「조세특례제한법」에 따라 납부하는 소득세액(소득세가 부과되지 아니하는 경우에는 영으로 한다)\n⑤ 제1항제6호에도 불구하고 「지방세법」 제15조제2항에 해당하는 경우에는 같은 항에 따라 계산한 취득세액을 제1항제6호의 과세표준으로 본다. <신설 2010.12.30>",
         "enforcement_date": "20260512",
         "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "①농어촌특별세는 다음 각 호의 과세표준에 대한 세율을 곱하여 계산한 금액을 그 세액으로 한다. <개정 1994.12.22, 1998.12.28, 1999.12.28, 2000.12.29, 2001.12.29, 2005.1.5, 2007.12.31, 2010.12.30, 2013.5.28, 2021.12.21, 2024.12.31>[그림]┌──┬───────────────────────────────┬─────┐│호별│과세표준                                                      │세율      │├──┼───────────────────────────────┼─────┤│1   │「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 및               │100분의 20││    │「지방세특례제한법」에 따라 감면을 받는                       │          ││    │소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세의    │          ││    │감면세액(제2호의 경우는 제외한다)                             │          ││    │                                                              │          ││2   │「조세특례제한법」에 따라 감면받은 이자소득ㆍ배당소득에 대한  │100분의 10││    │소득세의 감면세액                                             │          ││    │                                                              │          ││3   │삭제 <2010.12.30>                                             │          ││    │                                                              │          ││4   │「개별소비세법」에 따라 납부하여야 할 개별소비세액            │          ││    │                                                              │          ││    │가. 「개별소비세법」 제1조제3항제4호의 경우                   │100분의 30││    │                                                              │          ││    │나. 가목 외의 경우                                            │100분의 10││    │                                                              │          ││5   │「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서   │1만분의 15││    │대통령령으로 정하는 증권시장에서 거래된 증권의 양도가액       │          ││    │                                                              │          ││6   │「지방세법」 제11조 및 제12조의 표준세율을 100분의 2로        │100분의 10││    │적용하여 「지방세법」, 「지방세특례제한법」 및                │          ││    │「조세특례제한법」에 따라 산출한 취득세액                     │          ││    │                                                              │          ││7   │「지방세법」에 따라 납부하여야 할 레저세액                    │100분의 20││    │                                                              │          ││8   │「종합부동산세법」에 따라 납부하여야 할 종합부동산세액        │100분의 20│└──┴───────────────────────────────┴─────┘",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0005",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
           {
             "relation_type": "citation",
             "delegation_type": null,
@@ -3137,15 +2170,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제72조",
             "target_article_title": "조합법인 등에 대한 법인세 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제72조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:조세특례제한법#JO0072",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -3158,36 +2189,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제72조",
             "target_article_title": "조합법인 등에 대한 법인세 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제72조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:조세특례제한법#JO0072",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「법인세법」",
-            "line_text": "1. 해당 법인의 각 사업연도 과세표준금액에 「법인세법」 제55조제1항에 규정된 세율을 적용하여 계산한 법인세액",
-            "target_law_name": "법인세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280349",
-            "target_url": "https://www.law.go.kr/법령/법인세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0005",
-            "reference_id": "law:법인세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -3206,9 +2214,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:법인세법#JO0055",
             "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "법인세법/법률/법인세법.json"
           },
           {
             "relation_type": "citation",
@@ -3227,30 +2233,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:법인세법#JO0055",
             "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "①농어촌특별세는 다음 각 호의 과세표준에 대한 세율을 곱하여 계산한 금액을 그 세액으로 한다. <개정 1994.12.22, 1998.12.28, 1999.12.28, 2000.12.29, 2001.12.29, 2005.1.5, 2007.12.31, 2010.12.30, 2013.5.28, 2021.12.21, 2024.12.31>[그림]┌──┬───────────────────────────────┬─────┐│호별│과세표준                                                      │세율      │├──┼───────────────────────────────┼─────┤│1   │「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 및               │100분의 20││    │「지방세특례제한법」에 따라 감면을 받는                       │          ││    │소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세의    │          ││    │감면세액(제2호의 경우는 제외한다)                             │          ││    │                                                              │          ││2   │「조세특례제한법」에 따라 감면받은 이자소득ㆍ배당소득에 대한  │100분의 10││    │소득세의 감면세액                                             │          ││    │                                                              │          ││3   │삭제 <2010.12.30>                                             │          ││    │                                                              │          ││4   │「개별소비세법」에 따라 납부하여야 할 개별소비세액            │          ││    │                                                              │          ││    │가. 「개별소비세법」 제1조제3항제4호의 경우                   │100분의 30││    │                                                              │          ││    │나. 가목 외의 경우                                            │100분의 10││    │                                                              │          ││5   │「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서   │1만분의 15││    │대통령령으로 정하는 증권시장에서 거래된 증권의 양도가액       │          ││    │                                                              │          ││6   │「지방세법」 제11조 및 제12조의 표준세율을 100분의 2로        │100분의 10││    │적용하여 「지방세법」, 「지방세특례제한법」 및                │          ││    │「조세특례제한법」에 따라 산출한 취득세액                     │          ││    │                                                              │          ││7   │「지방세법」에 따라 납부하여야 할 레저세액                    │100분의 20││    │                                                              │          ││8   │「종합부동산세법」에 따라 납부하여야 할 종합부동산세액        │100분의 20│└──┴───────────────────────────────┴─────┘",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0005",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "법인세법/법률/법인세법.json"
           },
           {
             "relation_type": "citation",
@@ -3263,15 +2246,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제72조",
             "target_article_title": "조합법인 등에 대한 법인세 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제72조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:조세특례제한법#JO0072",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -3284,78 +2265,13 @@
             "target_law_name": "조세특례제한법",
             "target_article_no": "제72조",
             "target_article_title": "조합법인 등에 대한 법인세 과세특례",
-            "target_mst": "280409",
+            "target_mst": "284389",
             "target_url": "https://www.law.go.kr/법령/조세특례제한법/제72조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:조세특례제한법#JO0072",
             "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "①농어촌특별세는 다음 각 호의 과세표준에 대한 세율을 곱하여 계산한 금액을 그 세액으로 한다. <개정 1994.12.22, 1998.12.28, 1999.12.28, 2000.12.29, 2001.12.29, 2005.1.5, 2007.12.31, 2010.12.30, 2013.5.28, 2021.12.21, 2024.12.31>[그림]┌──┬───────────────────────────────┬─────┐│호별│과세표준                                                      │세율      │├──┼───────────────────────────────┼─────┤│1   │「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 및               │100분의 20││    │「지방세특례제한법」에 따라 감면을 받는                       │          ││    │소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세의    │          ││    │감면세액(제2호의 경우는 제외한다)                             │          ││    │                                                              │          ││2   │「조세특례제한법」에 따라 감면받은 이자소득ㆍ배당소득에 대한  │100분의 10││    │소득세의 감면세액                                             │          ││    │                                                              │          ││3   │삭제 <2010.12.30>                                             │          ││    │                                                              │          ││4   │「개별소비세법」에 따라 납부하여야 할 개별소비세액            │          ││    │                                                              │          ││    │가. 「개별소비세법」 제1조제3항제4호의 경우                   │100분의 30││    │                                                              │          ││    │나. 가목 외의 경우                                            │100분의 10││    │                                                              │          ││5   │「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서   │1만분의 15││    │대통령령으로 정하는 증권시장에서 거래된 증권의 양도가액       │          ││    │                                                              │          ││6   │「지방세법」 제11조 및 제12조의 표준세율을 100분의 2로        │100분의 10││    │적용하여 「지방세법」, 「지방세특례제한법」 및                │          ││    │「조세특례제한법」에 따라 산출한 취득세액                     │          ││    │                                                              │          ││7   │「지방세법」에 따라 납부하여야 할 레저세액                    │100분의 20││    │                                                              │          ││8   │「종합부동산세법」에 따라 납부하여야 할 종합부동산세액        │100분의 20│└──┴───────────────────────────────┴─────┘",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0005",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「조세특례제한법」",
-            "line_text": "①농어촌특별세는 다음 각 호의 과세표준에 대한 세율을 곱하여 계산한 금액을 그 세액으로 한다. <개정 1994.12.22, 1998.12.28, 1999.12.28, 2000.12.29, 2001.12.29, 2005.1.5, 2007.12.31, 2010.12.30, 2013.5.28, 2021.12.21, 2024.12.31>[그림]┌──┬───────────────────────────────┬─────┐│호별│과세표준                                                      │세율      │├──┼───────────────────────────────┼─────┤│1   │「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 및               │100분의 20││    │「지방세특례제한법」에 따라 감면을 받는                       │          ││    │소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세의    │          ││    │감면세액(제2호의 경우는 제외한다)                             │          ││    │                                                              │          ││2   │「조세특례제한법」에 따라 감면받은 이자소득ㆍ배당소득에 대한  │100분의 10││    │소득세의 감면세액                                             │          ││    │                                                              │          ││3   │삭제 <2010.12.30>                                             │          ││    │                                                              │          ││4   │「개별소비세법」에 따라 납부하여야 할 개별소비세액            │          ││    │                                                              │          ││    │가. 「개별소비세법」 제1조제3항제4호의 경우                   │100분의 30││    │                                                              │          ││    │나. 가목 외의 경우                                            │100분의 10││    │                                                              │          ││5   │「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서   │1만분의 15││    │대통령령으로 정하는 증권시장에서 거래된 증권의 양도가액       │          ││    │                                                              │          ││6   │「지방세법」 제11조 및 제12조의 표준세율을 100분의 2로        │100분의 10││    │적용하여 「지방세법」, 「지방세특례제한법」 및                │          ││    │「조세특례제한법」에 따라 산출한 취득세액                     │          ││    │                                                              │          ││7   │「지방세법」에 따라 납부하여야 할 레저세액                    │100분의 20││    │                                                              │          ││8   │「종합부동산세법」에 따라 납부하여야 할 종합부동산세액        │100분의 20│└──┴───────────────────────────────┴─────┘",
-            "target_law_name": "조세특례제한법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280409",
-            "target_url": "https://www.law.go.kr/법령/조세특례제한법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0005",
-            "reference_id": "law:조세특례제한법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json",
-            "target_git_path": "조세특례제한법/법률/조세특례제한법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「지방세법」",
-            "line_text": "①농어촌특별세는 다음 각 호의 과세표준에 대한 세율을 곱하여 계산한 금액을 그 세액으로 한다. <개정 1994.12.22, 1998.12.28, 1999.12.28, 2000.12.29, 2001.12.29, 2005.1.5, 2007.12.31, 2010.12.30, 2013.5.28, 2021.12.21, 2024.12.31>[그림]┌──┬───────────────────────────────┬─────┐│호별│과세표준                                                      │세율      │├──┼───────────────────────────────┼─────┤│1   │「조세특례제한법」ㆍ「관세법」ㆍ「지방세법」 및               │100분의 20││    │「지방세특례제한법」에 따라 감면을 받는                       │          ││    │소득세ㆍ법인세ㆍ관세ㆍ취득세 또는 등록에 대한 등록면허세의    │          ││    │감면세액(제2호의 경우는 제외한다)                             │          ││    │                                                              │          ││2   │「조세특례제한법」에 따라 감면받은 이자소득ㆍ배당소득에 대한  │100분의 10││    │소득세의 감면세액                                             │          ││    │                                                              │          ││3   │삭제 <2010.12.30>                                             │          ││    │                                                              │          ││4   │「개별소비세법」에 따라 납부하여야 할 개별소비세액            │          ││    │                                                              │          ││    │가. 「개별소비세법」 제1조제3항제4호의 경우                   │100분의 30││    │                                                              │          ││    │나. 가목 외의 경우                                            │100분의 10││    │                                                              │          ││5   │「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서   │1만분의 15││    │대통령령으로 정하는 증권시장에서 거래된 증권의 양도가액       │          ││    │                                                              │          ││6   │「지방세법」 제11조 및 제12조의 표준세율을 100분의 2로        │100분의 10││    │적용하여 「지방세법」, 「지방세특례제한법」 및                │          ││    │「조세특례제한법」에 따라 산출한 취득세액                     │          ││    │                                                              │          ││7   │「지방세법」에 따라 납부하여야 할 레저세액                    │100분의 20││    │                                                              │          ││8   │「종합부동산세법」에 따라 납부하여야 할 종합부동산세액        │100분의 20│└──┴───────────────────────────────┴─────┘",
-            "target_law_name": "지방세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282559",
-            "target_url": "https://www.law.go.kr/법령/지방세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0005",
-            "reference_id": "law:지방세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "조세특례제한법/법률/조세특례제한법.json"
           },
           {
             "relation_type": "citation",
@@ -3374,9 +2290,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:지방세법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "citation",
@@ -3395,9 +2309,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:지방세법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방세법/법률/지방세법.json",
-            "target_git_path": "지방세법/법률/지방세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방세법/법률/지방세법.json"
           },
           {
             "relation_type": "delegation",
@@ -3416,9 +2328,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:농어촌특별세법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3437,9 +2347,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0005",
             "reference_id": "law:농어촌특별세법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           }
         ],
         "revision_type": "일부개정",
@@ -3498,9 +2406,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3519,9 +2425,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3540,51 +2444,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「법인세법」",
-            "line_text": "② 제1항에도 불구하고 「법인세법」에 따른 연결납세방식을 적용받는 법인의 경우에는 같은 법 제1조제9호에 따른 연결모법인이 신고ㆍ납부하여야 한다. 이 경우 그 납부의무에 관하여는 「법인세법」 제3조제3항을 준용한다. <신설 2011.12.31, 2018.12.24>",
-            "target_law_name": "법인세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280349",
-            "target_url": "https://www.law.go.kr/법령/법인세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0007",
-            "reference_id": "law:법인세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "같은 법",
-            "line_text": "② 제1항에도 불구하고 「법인세법」에 따른 연결납세방식을 적용받는 법인의 경우에는 같은 법 제1조제9호에 따른 연결모법인이 신고ㆍ납부하여야 한다. 이 경우 그 납부의무에 관하여는 「법인세법」 제3조제3항을 준용한다. <신설 2011.12.31, 2018.12.24>",
-            "target_law_name": "법인세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280349",
-            "target_url": "https://www.law.go.kr/법령/법인세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0007",
-            "reference_id": "law:법인세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "citation",
@@ -3603,9 +2463,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:법인세법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "법인세법/법률/법인세법.json"
           },
           {
             "relation_type": "citation",
@@ -3624,30 +2482,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:법인세법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「법인세법」",
-            "line_text": "② 제1항에도 불구하고 「법인세법」에 따른 연결납세방식을 적용받는 법인의 경우에는 같은 법 제1조제9호에 따른 연결모법인이 신고ㆍ납부하여야 한다. 이 경우 그 납부의무에 관하여는 「법인세법」 제3조제3항을 준용한다. <신설 2011.12.31, 2018.12.24>",
-            "target_law_name": "법인세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280349",
-            "target_url": "https://www.law.go.kr/법령/법인세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0007",
-            "reference_id": "law:법인세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "법인세법/법률/법인세법.json"
           },
           {
             "relation_type": "citation",
@@ -3666,9 +2501,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:법인세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "법인세법/법률/법인세법.json"
           },
           {
             "relation_type": "citation",
@@ -3687,30 +2520,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:법인세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「소득세법」",
-            "line_text": "③ 「소득세법」에 따른 원천징수의무자가 제5조제1항제1호 또는 제2호를 적용받는 소득금액을 지급하는 때에는 「소득세법」의 원천징수의 예에 따라 농어촌특별세를 징수하여 신고ㆍ납부하여야 한다. <개정 2010.12.30>",
-            "target_law_name": "소득세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280405",
-            "target_url": "https://www.law.go.kr/법령/소득세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0007",
-            "reference_id": "law:소득세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "소득세법/법률/소득세법.json",
-            "target_git_path": "소득세법/법률/소득세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "법인세법/법률/법인세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3729,9 +2539,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3750,9 +2558,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3771,9 +2577,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3792,30 +2596,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「소득세법」",
-            "line_text": "③ 「소득세법」에 따른 원천징수의무자가 제5조제1항제1호 또는 제2호를 적용받는 소득금액을 지급하는 때에는 「소득세법」의 원천징수의 예에 따라 농어촌특별세를 징수하여 신고ㆍ납부하여야 한다. <개정 2010.12.30>",
-            "target_law_name": "소득세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280405",
-            "target_url": "https://www.law.go.kr/법령/소득세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0007",
-            "reference_id": "law:소득세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "소득세법/법률/소득세법.json",
-            "target_git_path": "소득세법/법률/소득세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3834,9 +2615,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3855,9 +2634,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3876,30 +2653,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「증권거래세법」",
-            "line_text": "④ 제5조제1항제4호부터 제8호까지의 규정에 따른 농어촌특별세는 해당 본세를 신고ㆍ납부하거나 거래징수(「증권거래세법」 제9조에 따른 거래징수를 말한다. 이하 같다)하여 납부하는 때에 그에 대한 농어촌특별세도 함께 신고ㆍ납부하여야 한다. <개정 2010.12.30>",
-            "target_law_name": "증권거래세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "239245",
-            "target_url": "https://www.law.go.kr/법령/증권거래세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0007",
-            "reference_id": "law:증권거래세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "citation",
@@ -3918,9 +2672,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:증권거래세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json",
-            "target_git_path": "증권거래세법/법률/증권거래세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "증권거래세법/법률/증권거래세법.json"
           },
           {
             "relation_type": "delegation",
@@ -3939,9 +2691,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0007",
             "reference_id": "law:농어촌특별세법시행령#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           }
         ],
         "note": "[제목개정 2010.12.30]",
@@ -3976,9 +2726,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3997,9 +2745,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4018,9 +2764,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4039,9 +2783,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4060,9 +2802,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4081,9 +2821,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4102,9 +2840,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4123,9 +2859,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4144,9 +2878,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4165,9 +2897,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4186,9 +2916,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4207,9 +2935,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4228,9 +2954,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4249,9 +2973,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4270,9 +2992,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0008",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           }
         ],
         "note": "[제목개정 2010.12.30]",
@@ -4307,9 +3027,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0009",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "delegation",
@@ -4328,9 +3046,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0009",
             "reference_id": "law:농어촌특별세법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -4365,9 +3081,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0009_02",
             "reference_id": "law:농어촌특별세법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           }
         ],
         "note": "[본조신설 2026.1.27]",
@@ -4402,9 +3116,7 @@
             "source_provision_id": "law:농어촌특별세법#JO0010",
             "reference_id": "law:농어촌특별세법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_git_path": "농어촌특별세법/시행령/농어촌특별세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/시행령/농어촌특별세법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -4421,29 +3133,7 @@
         "chapter_path": "",
         "content": "제11조(불복) 지방세를 본세로 하는 농어촌특별세에 대한 이의신청, 심사청구 및 심판청구에 대해서는 「지방세기본법」의 예에 따른다.",
         "enforcement_date": "20260512",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조",
-            "source_clause": "제11조",
-            "link_text": "「지방세기본법」",
-            "line_text": "제11조(불복) 지방세를 본세로 하는 농어촌특별세에 대한 이의신청, 심사청구 및 심판청구에 대해서는 「지방세기본법」의 예에 따른다.",
-            "target_law_name": "지방세기본법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283257",
-            "target_url": "https://www.law.go.kr/법령/지방세기본법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0011",
-            "reference_id": "law:지방세기본법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방세기본법/법률/지방세기본법.json",
-            "target_git_path": "지방세기본법/법률/지방세기본법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[본조신설 2014.1.1]",
         "revision_type": "일부개정",
         "changed": "N",
@@ -4473,92 +3163,7 @@
         "chapter_path": "",
         "content": "제13조(필요경비 또는 손금불산입) 「소득세법」 또는 「법인세법」에 따라 필요경비 또는 손금에 산입되지 아니하는 본세에 대한 농어촌특별세는 「소득세법」 또는 「법인세법」에 따른 소득금액계산에 있어서 필요경비 또는 손금에 산입하지 아니한다.",
         "enforcement_date": "20260512",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제13조",
-            "source_clause": "제13조",
-            "link_text": "「소득세법」",
-            "line_text": "제13조(필요경비 또는 손금불산입) 「소득세법」 또는 「법인세법」에 따라 필요경비 또는 손금에 산입되지 아니하는 본세에 대한 농어촌특별세는 「소득세법」 또는 「법인세법」에 따른 소득금액계산에 있어서 필요경비 또는 손금에 산입하지 아니한다.",
-            "target_law_name": "소득세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280405",
-            "target_url": "https://www.law.go.kr/법령/소득세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0013",
-            "reference_id": "law:소득세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "소득세법/법률/소득세법.json",
-            "target_git_path": "소득세법/법률/소득세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제13조",
-            "source_clause": "제13조",
-            "link_text": "「법인세법」",
-            "line_text": "제13조(필요경비 또는 손금불산입) 「소득세법」 또는 「법인세법」에 따라 필요경비 또는 손금에 산입되지 아니하는 본세에 대한 농어촌특별세는 「소득세법」 또는 「법인세법」에 따른 소득금액계산에 있어서 필요경비 또는 손금에 산입하지 아니한다.",
-            "target_law_name": "법인세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280349",
-            "target_url": "https://www.law.go.kr/법령/법인세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0013",
-            "reference_id": "law:법인세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제13조",
-            "source_clause": "제13조",
-            "link_text": "「소득세법」",
-            "line_text": "제13조(필요경비 또는 손금불산입) 「소득세법」 또는 「법인세법」에 따라 필요경비 또는 손금에 산입되지 아니하는 본세에 대한 농어촌특별세는 「소득세법」 또는 「법인세법」에 따른 소득금액계산에 있어서 필요경비 또는 손금에 산입하지 아니한다.",
-            "target_law_name": "소득세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280405",
-            "target_url": "https://www.law.go.kr/법령/소득세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0013",
-            "reference_id": "law:소득세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "소득세법/법률/소득세법.json",
-            "target_git_path": "소득세법/법률/소득세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제13조",
-            "source_clause": "제13조",
-            "link_text": "「법인세법」",
-            "line_text": "제13조(필요경비 또는 손금불산입) 「소득세법」 또는 「법인세법」에 따라 필요경비 또는 손금에 산입되지 아니하는 본세에 대한 농어촌특별세는 「소득세법」 또는 「법인세법」에 따른 소득금액계산에 있어서 필요경비 또는 손금에 산입하지 아니한다.",
-            "target_law_name": "법인세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280349",
-            "target_url": "https://www.law.go.kr/법령/법인세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌특별세법#JO0013",
-            "reference_id": "law:법인세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "법인세법/법률/법인세법.json",
-            "target_git_path": "법인세법/법률/법인세법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2010.12.30]",
         "revision_type": "일부개정",
         "changed": "N",
@@ -4897,7 +3502,7 @@
       "promulgation_date": "20071231",
       "promulgation_no": "08829",
       "addendum_key": "2007123108829",
-      "content": "부칙(개별소비세법) <제8829호,2007.12.31>\n제1조 (시행일) 이 법은 2008년 1월 1일부터 시행한다.\n제2조 부터 제10조까지 생략\n제11조 (다른 법률의 개정) ① 부터 ④ 까지 생략\n⑤ 농어촌특별세법 일부를 다음과 같이 개정한다.\n제2조제2항제4호 중 \"특별소비세\"를 \"개별소비세\"로 한다.\n제3조제3호 중 \"특별소비세법\"을 \"「개별소비세법」\"으로, \"특별소비세\"를 \"개별소비세\"로 한다.\n제5조제1항제4호 중 과세표준란의 \"특별소비세법\"을 \"「개별소비세법」\"으로, \"특별소비세액\"을 \"개별소비세액\"으로 한다.\n⑥ 부터 ⑬ 까지 생략\n제12조 생략",
+      "content": "부칙(개별소비세법) <제8829호,2007.12.31>\n제1조 (시행일) 이 법은 2008년 1월 1일부터 시행한다.\n제2조부터 제10조까지 생략\n제11조 (다른 법률의 개정) ① 부터 ④ 까지 생략\n⑤ 농어촌특별세법 일부를 다음과 같이 개정한다.\n제2조제2항제4호 중 \"특별소비세\"를 \"개별소비세\"로 한다.\n제3조제3호 중 \"특별소비세법\"을 \"「개별소비세법」\"으로, \"특별소비세\"를 \"개별소비세\"로 한다.\n제5조제1항제4호 중 과세표준란의 \"특별소비세법\"을 \"「개별소비세법」\"으로, \"특별소비세액\"을 \"개별소비세액\"으로 한다.\n⑥ 부터 ⑬ 까지 생략\n제12조 생략",
       "provision_id": "law:농어촌특별세법#ADDENDUM",
       "is_future": false,
       "source_mst": "285905",
@@ -4921,7 +3526,7 @@
       "promulgation_date": "20090401",
       "promulgation_no": "09620",
       "addendum_key": "2009040109620",
-      "content": "부칙(농어업경영체 육성 및 지원에 관한 법률) <제9620호,2009.4.1>\n제1조(시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다.\n제2조 부터 제4조까지 생략\n제5조(다른 법률의 개정) ① 부터 ③ 까지 생략\n④ 농어촌특별세법 일부를 다음과 같이 개정한다.\n제4조제2호 중 \"농업ㆍ농촌기본법에 의한 영농조합법인 및 농업회사법인과 수산업법에 의한 영어조합법인\"을 \"「농어업경영체 육성 및 지원에 관한 법률」에 따른 영농조합법인, 농업회사법인 및 영어조합법인\"으로 한다.\n⑤ 부터 ⑭ 까지 생략\n제6조 생략",
+      "content": "부칙(농어업경영체 육성 및 지원에 관한 법률) <제9620호,2009.4.1>\n제1조(시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다.\n제2조부터 제4조까지 생략\n제5조(다른 법률의 개정) ① 부터 ③ 까지 생략\n④ 농어촌특별세법 일부를 다음과 같이 개정한다.\n제4조제2호 중 \"농업ㆍ농촌기본법에 의한 영농조합법인 및 농업회사법인과 수산업법에 의한 영어조합법인\"을 \"「농어업경영체 육성 및 지원에 관한 법률」에 따른 영농조합법인, 농업회사법인 및 영어조합법인\"으로 한다.\n⑤ 부터 ⑭ 까지 생략\n제6조 생략",
       "provision_id": "law:농어촌특별세법#ADDENDUM",
       "is_future": false,
       "source_mst": "285905",
@@ -4933,7 +3538,7 @@
       "promulgation_date": "20100101",
       "promulgation_no": "09909",
       "addendum_key": "2010010109909",
-      "content": "부칙(개별소비세법) <제9909호,2010.1.1>\n제1조(시행일) 이 법은 2010년 1월 1일부터 시행한다. <단서 생략>\n제2조 부터 제8조까지 생략\n제9조(다른 법률의 개정) 「농어촌특별세법」 제3조제3호를 다음과 같이 개정한다.\n3. 「개별소비세법」 제1조제2항의 물품 중 제1호 가목 1)ㆍ2), 제1호 다목, 제2호 나목 1)ㆍ2)의 물품 또는 같은 조 제3항제4호의 입장행위에 대한 개별소비세 납세의무자",
+      "content": "부칙(개별소비세법) <제9909호,2010.1.1>\n제1조(시행일) 이 법은 2010년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제8조까지 생략\n제9조(다른 법률의 개정) 「농어촌특별세법」 제3조제3호를 다음과 같이 개정한다.\n3. 「개별소비세법」 제1조제2항의 물품 중 제1호 가목 1)ㆍ2), 제1호 다목, 제2호 나목 1)ㆍ2)의 물품 또는 같은 조 제3항제4호의 입장행위에 대한 개별소비세 납세의무자",
       "provision_id": "law:농어촌특별세법#ADDENDUM",
       "is_future": false,
       "source_mst": "285905",
@@ -4957,7 +3562,7 @@
       "promulgation_date": "20100331",
       "promulgation_no": "10221",
       "addendum_key": "2010033110221",
-      "content": "부칙(지방세법) <제10221호,2010.3.31>\n제1조(시행일) 이 법은 2011년 1월 1일부터 시행한다.\n제2조 부터 제6조까지 생략\n제7조(다른 법률의 개정) ① 및 ② 생략\n③ 농어촌특별세법 일부를 다음과 같이 개정한다.\n제2조제1항 각 호 외의 부분 중 \"관세법 또는 지방세법에 의하여\"를 \"「관세법」ㆍ「지방세법」 또는 「지방세특례제한법」에 따라\"로, \"등록세\"를 \"등록에 대한 등록면허세\"로 하고, 같은 조 제2항제1호 중 \"등록세\"를 \"등록에 대한 등록면허세\"로 한다.\n제3조제1호 중 \"등록세\"를 \"등록에 대한 등록면허세\"로 한다.\n제4조제8호를 다음과 같이 한다.\n8. 「지방세법」과 「지방세특례제한법」에 따른 형식적인 소유권의 취득, 단순한 표시변경 등기 또는 등록, 임시건축물의 취득, 천재지변 등으로 인한 대체취득 등에 대한 취득세 및 등록면허세의 감면으로서 대통령령으로 정하는 것\n제4조제8호의2 및 제9호 중 \"등록세\"를 각각 \"등록에 대한 등록면허세\"로 하고, 같은 조 제10호의2 중 \"지방세법 제196조의2의 규정에 의한\"을 \"「지방세법」 제124조에 따른\"으로 한다.\n제4조에 제10호의4를 다음과 같이 신설한다.\n10의4. 「지방세법」 제15조제1항제1호부터 제3호까지의 규정에 따른 취득세\n④ 부터 <23> 까지 생략\n제8조 생략",
+      "content": "부칙(지방세법) <제10221호,2010.3.31>\n제1조(시행일) 이 법은 2011년 1월 1일부터 시행한다.\n제2조부터 제6조까지 생략\n제7조(다른 법률의 개정) ① 및 ② 생략\n③ 농어촌특별세법 일부를 다음과 같이 개정한다.\n제2조제1항 각 호 외의 부분 중 \"관세법 또는 지방세법에 의하여\"를 \"「관세법」ㆍ「지방세법」 또는 「지방세특례제한법」에 따라\"로, \"등록세\"를 \"등록에 대한 등록면허세\"로 하고, 같은 조 제2항제1호 중 \"등록세\"를 \"등록에 대한 등록면허세\"로 한다.\n제3조제1호 중 \"등록세\"를 \"등록에 대한 등록면허세\"로 한다.\n제4조제8호를 다음과 같이 한다.\n8. 「지방세법」과 「지방세특례제한법」에 따른 형식적인 소유권의 취득, 단순한 표시변경 등기 또는 등록, 임시건축물의 취득, 천재지변 등으로 인한 대체취득 등에 대한 취득세 및 등록면허세의 감면으로서 대통령령으로 정하는 것\n제4조제8호의2 및 제9호 중 \"등록세\"를 각각 \"등록에 대한 등록면허세\"로 하고, 같은 조 제10호의2 중 \"지방세법 제196조의2의 규정에 의한\"을 \"「지방세법」 제124조에 따른\"으로 한다.\n제4조에 제10호의4를 다음과 같이 신설한다.\n10의4. 「지방세법」 제15조제1항제1호부터 제3호까지의 규정에 따른 취득세\n④ 부터 <23> 까지 생략\n제8조 생략",
       "provision_id": "law:농어촌특별세법#ADDENDUM",
       "is_future": false,
       "source_mst": "285905",
@@ -4993,7 +3598,7 @@
       "promulgation_date": "20130528",
       "promulgation_no": "11845",
       "addendum_key": "2013052811845",
-      "content": "부칙(자본시장과 금융투자업에 관한 법률) <제11845호,2013.5.28>\n제1조(시행일) 이 법은 공포 후 3개월이 경과한 날부터 시행한다. <단서 생략>\n제2조 부터 제15조까지 생략\n제16조(다른 법률의 개정) ①부터 ⑧까지 생략\n⑨ 농어촌특별세법 일부를 다음과 같이 개정한다.\n제5조제1항제5호의 과세표준란 중 \"「자본시장과 금융투자업에 관한 법률」 제9조제13항제1호에 따른 유가증권시장\"을 \"「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서 대통령령으로 정하는 증권시장\"으로 한다.\n⑩부터 <23>까지 생략\n제17조 생략",
+      "content": "부칙(자본시장과 금융투자업에 관한 법률) <제11845호,2013.5.28>\n제1조(시행일) 이 법은 공포 후 3개월이 경과한 날부터 시행한다. <단서 생략>\n제2조부터 제15조까지 생략\n제16조(다른 법률의 개정) ①부터 ⑧까지 생략\n⑨ 농어촌특별세법 일부를 다음과 같이 개정한다.\n제5조제1항제5호의 과세표준란 중 \"「자본시장과 금융투자업에 관한 법률」 제9조제13항제1호에 따른 유가증권시장\"을 \"「자본시장과 금융투자업에 관한 법률」에 따른 증권시장으로서 대통령령으로 정하는 증권시장\"으로 한다.\n⑩부터 <23>까지 생략\n제17조 생략",
       "provision_id": "law:농어촌특별세법#ADDENDUM",
       "is_future": false,
       "source_mst": "285905",
@@ -5029,7 +3634,7 @@
       "promulgation_date": "20141231",
       "promulgation_no": "12955",
       "addendum_key": "2014123112955",
-      "content": "부칙(지방세특례제한법) <제12955호,2014.12.31>\n제1조(시행일) 이 법은 2015년 1월 1일부터 시행한다. <단서 생략>\n제2조 부터 제25조까지 생략\n제26조(다른 법률의 개정) 농어촌특별세법 일부를 다음과 같이 개정한다.\n제4조제3호를 다음과 같이 하고, 같은 조 제8호의2를 삭제한다.\n3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면 및 「지방세특례제한법」 제58조의3제1항ㆍ제3항에 따른 세액감면",
+      "content": "부칙(지방세특례제한법) <제12955호,2014.12.31>\n제1조(시행일) 이 법은 2015년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제25조까지 생략\n제26조(다른 법률의 개정) 농어촌특별세법 일부를 다음과 같이 개정한다.\n제4조제3호를 다음과 같이 하고, 같은 조 제8호의2를 삭제한다.\n3. 「조세특례제한법」 제6조ㆍ제7조에 따른 중소기업에 대한 세액감면ㆍ특별세액감면 및 「지방세특례제한법」 제58조의3제1항ㆍ제3항에 따른 세액감면",
       "provision_id": "law:농어촌특별세법#ADDENDUM",
       "is_future": false,
       "source_mst": "285905",
@@ -5077,7 +3682,7 @@
       "promulgation_date": "20181224",
       "promulgation_no": "16008",
       "addendum_key": "2018122416008",
-      "content": "부칙(법인세법) <제16008호,2018.12.24>\n제1조(시행일) 이 법은 2019년 1월 1일부터 시행한다. <단서 생략>\n제2조 부터 제14조까지 생략\n제15조(다른 법률의 개정) ① 생략\n② 농어촌특별세법 일부를 다음과 같이 개정한다.\n제7조제2항 후단 중 \"「법인세법」 제2조제4항\"을 \"「법인세법」 제3조제3항\"으로 한다.\n③부터 ⑥까지 생략",
+      "content": "부칙(법인세법) <제16008호,2018.12.24>\n제1조(시행일) 이 법은 2019년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제14조까지 생략\n제15조(다른 법률의 개정) ① 생략\n② 농어촌특별세법 일부를 다음과 같이 개정한다.\n제7조제2항 후단 중 \"「법인세법」 제2조제4항\"을 \"「법인세법」 제3조제3항\"으로 한다.\n③부터 ⑥까지 생략",
       "provision_id": "law:농어촌특별세법#ADDENDUM",
       "is_future": false,
       "source_mst": "285905",
@@ -5137,7 +3742,7 @@
       "promulgation_date": "20221231",
       "promulgation_no": "19196",
       "addendum_key": "2022123119196",
-      "content": "부칙(소득세법) <제19196호,2022.12.31>\n제1조(시행일) 이 법은 2023년 1월 1일부터 시행한다. <단서 생략>\n제2조 부터 제22조까지 생략\n제23조(다른 법률의 개정) 농어촌특별세법 일부를 다음과 같이 개정한다.\n법률 제18589호 농어촌특별세법 일부개정법률 부칙 제1조 단서 중 \"시행한다\"를 \"시행하고, 제2조제1항제2호, 제4조제3호의2ㆍ제4호(「조세특례제한법」 제91조의20 및 제91조의21의 개정부분은 제외한다), 제5조제1항제2호 및 같은 조 제4항의 개정규정은 2025년 1월 1일부터 시행한다\"로 한다.",
+      "content": "부칙(소득세법) <제19196호,2022.12.31>\n제1조(시행일) 이 법은 2023년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제22조까지 생략\n제23조(다른 법률의 개정) 농어촌특별세법 일부를 다음과 같이 개정한다.\n법률 제18589호 농어촌특별세법 일부개정법률 부칙 제1조 단서 중 \"시행한다\"를 \"시행하고, 제2조제1항제2호, 제4조제3호의2ㆍ제4호(「조세특례제한법」 제91조의20 및 제91조의21의 개정부분은 제외한다), 제5조제1항제2호 및 같은 조 제4항의 개정규정은 2025년 1월 1일부터 시행한다\"로 한다.",
       "provision_id": "law:농어촌특별세법#ADDENDUM",
       "is_future": false,
       "source_mst": "285905",
@@ -5161,7 +3766,7 @@
       "promulgation_date": "20241231",
       "promulgation_no": "20615",
       "addendum_key": "2024123120615",
-      "content": "부칙(소득세법) <제20615호,2024.12.31>\n제1조(시행일) 이 법은 2025년 1월 1일부터 시행한다. <단서 생략>\n제2조 부터 제15조까지 생략\n제16조(다른 법률의 개정) ① 생략\n② 법률 제18589호 농어촌특별세법 일부개정법률 일부를 다음과 같이 개정한다.\n제2조제1항제2호 중 \"이자소득ㆍ배당소득ㆍ금융투자소득\"을 \"이자소득ㆍ배당소득\"으로 한다.\n제4조제3호의2 중 \"양도소득세 또는 금융투자소득세\"를 \"양도소득세\"로 하고, 같은 조 제4호 중 \"이자소득, 배당소득 및 금융투자소득\"을 \"이자소득 및 배당소득\"으로 한다.\n제5조제1항제2호의 과세표준란 중 \"배당소득ㆍ금융투자소득\"을 \"배당소득\"으로 하고, 같은 조 제4항 각 호 외의 부분 및 같은 항 제1호 각 목 외의 부분 중 \"이자소득ㆍ배당소득ㆍ금융투자소득\"을 각각 \"이자소득 및 배당소득\"으로 하며, 같은 호 다목을 삭제한다.",
+      "content": "부칙(소득세법) <제20615호,2024.12.31>\n제1조(시행일) 이 법은 2025년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제15조까지 생략\n제16조(다른 법률의 개정) ① 생략\n② 법률 제18589호 농어촌특별세법 일부개정법률 일부를 다음과 같이 개정한다.\n제2조제1항제2호 중 \"이자소득ㆍ배당소득ㆍ금융투자소득\"을 \"이자소득ㆍ배당소득\"으로 한다.\n제4조제3호의2 중 \"양도소득세 또는 금융투자소득세\"를 \"양도소득세\"로 하고, 같은 조 제4호 중 \"이자소득, 배당소득 및 금융투자소득\"을 \"이자소득 및 배당소득\"으로 한다.\n제5조제1항제2호의 과세표준란 중 \"배당소득ㆍ금융투자소득\"을 \"배당소득\"으로 하고, 같은 조 제4항 각 호 외의 부분 및 같은 항 제1호 각 목 외의 부분 중 \"이자소득ㆍ배당소득ㆍ금융투자소득\"을 각각 \"이자소득 및 배당소득\"으로 하며, 같은 호 다목을 삭제한다.",
       "provision_id": "law:농어촌특별세법#ADDENDUM",
       "is_future": false,
       "source_mst": "285905",
@@ -5209,17 +3814,17 @@
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 204,
+    "relations_total": 152,
     "by_category": {
-      "법령": 204
+      "법령": 152
     },
     "by_relation_type": {
-      "citation": 142,
+      "citation": 90,
       "internal_ref": 50,
       "delegation": 12
     },
     "articles_total": 14,
-    "articles_with_relations": 11,
+    "articles_with_relations": 9,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -5227,8 +3832,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 53,
     "appendices_count": 0,
-    "pop_miss": 0,
-    "pop_miss_by_reason": {},
+    "pop_miss": 52,
+    "pop_miss_by_reason": {
+      "target_name_missing": 52
+    },
     "pop_skipped_addendum": 0
   },
   "source": {
@@ -5240,6 +3847,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "농어촌특별세법/법률/농어촌특별세법.json"
 }
