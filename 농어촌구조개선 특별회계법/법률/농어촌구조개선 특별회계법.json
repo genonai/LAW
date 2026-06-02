@@ -5,7 +5,8 @@
   "law_name": "농어촌구조개선 특별회계법",
   "law_abbr": "농어촌회계법",
   "name_aliases": [
-    "농어촌회계법"
+    "농어촌회계법",
+    "ACT ON THE AGRICULTURE AND FISHERIES STRUCTURE ADJUSTMENT SPECIAL ACCOUNT"
   ],
   "law_type": "법률",
   "promulgation_no": "21738",
@@ -19,6 +20,7 @@
     "법령명_한글": "농어촌구조개선 특별회계법",
     "공포번호": "21738",
     "전화번호": "044-201-1324, 1325, 1326",
+    "법령명_영어": "ACT ON THE AGRICULTURE AND FISHERIES STRUCTURE ADJUSTMENT SPECIAL ACCOUNT",
     "언어": "한글",
     "제개정구분": "타법개정",
     "법령ID": "000448",
@@ -36,7 +38,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-201-1324, 1325, 1326",
-        "부서키": "419227",
+        "부서키": "437069",
         "부서명": "기획재정담당관실",
         "소관부처명": "농림축산식품부",
         "소관부처코드": "1543000"
@@ -123,9 +125,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004",
             "reference_id": "law:농어촌구조개선특별회계법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           },
           {
             "relation_type": "citation",
@@ -133,20 +133,18 @@
             "target_category": "법령",
             "source_article_no": "제4조",
             "source_clause": "제4조",
-            "link_text": "「공공자금관리기금법」",
-            "line_text": "5. 「공공자금관리기금법」에 따른 공공자금관리기금 또는 다른 기금으로부터 받은 전입금ㆍ예수금",
-            "target_law_name": "공공자금관리기금법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276059",
-            "target_url": "https://www.law.go.kr/법령/공공자금관리기금법",
+            "link_text": "제78조",
+            "line_text": "4. 제1호에 따른 사업 중 「지방자치분권 및 균형성장에 관한 특별법」 제78조제2항에 따른 사업에 대한 지역균형발전특별회계의 지역자율계정으로의 전출금",
+            "target_law_name": "지방자치분권 및 균형성장에 관한 특별법",
+            "target_article_no": "제78조",
+            "target_article_title": "지역자율계정의 세입과 세출",
+            "target_mst": "286503",
+            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 균형성장에 관한 특별법/제78조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004",
-            "reference_id": "law:공공자금관리기금법#DOC",
+            "reference_id": "law:지방자치분권및균형성장에관한특별법#JO0078",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_git_path": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치분권 및 균형성장에 관한 특별법/법률/지방자치분권 및 균형성장에 관한 특별법.json"
           },
           {
             "relation_type": "citation",
@@ -154,20 +152,18 @@
             "target_category": "법령",
             "source_article_no": "제4조",
             "source_clause": "제4조",
-            "link_text": "「자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법」",
-            "line_text": "5. 「자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법」 제14조제3항제7호에 따른 자유무역협정 이행지원기금으로의 전출금",
-            "target_law_name": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285547",
-            "target_url": "https://www.law.go.kr/법령/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법",
+            "link_text": "제2항",
+            "line_text": "4. 제2항제1호에 따른 융자금의 원리금(元利金)",
+            "target_law_name": "지방자치분권 및 균형성장에 관한 특별법",
+            "target_article_no": "제78조",
+            "target_article_title": "지역자율계정의 세입과 세출",
+            "target_mst": "286503",
+            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 균형성장에 관한 특별법/제78조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004",
-            "reference_id": "law:자유무역협정체결에따른농어업인등의지원에관한특별법#DOC",
+            "reference_id": "law:지방자치분권및균형성장에관한특별법#JO0078",
             "target_repo": "LAW",
-            "target_git_path_guess": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json",
-            "target_git_path": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치분권 및 균형성장에 관한 특별법/법률/지방자치분권 및 균형성장에 관한 특별법.json"
           },
           {
             "relation_type": "citation",
@@ -186,9 +182,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004",
             "reference_id": "law:자유무역협정체결에따른농어업인등의지원에관한특별법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json",
-            "target_git_path": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json"
           },
           {
             "relation_type": "citation",
@@ -207,9 +201,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004",
             "reference_id": "law:자유무역협정체결에따른농어업인등의지원에관한특별법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json",
-            "target_git_path": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json"
           },
           {
             "relation_type": "citation",
@@ -228,9 +220,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004",
             "reference_id": "law:자유무역협정체결에따른농어업인등의지원에관한특별법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json",
-            "target_git_path": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법/법률/자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법.json"
           }
         ],
         "note": "[전문개정 2014.3.11]",
@@ -255,62 +245,18 @@
             "target_category": "법령",
             "source_article_no": "제4조의2",
             "source_clause": "제4조의2",
-            "link_text": "「산지관리법」",
-            "line_text": "1. 「산지관리법」 제19조에 따른 대체산림자원조성비 및 「산림자원의 조성 및 관리에 관한 법률」 제41조에 따른 수입이익금",
-            "target_law_name": "산지관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283757",
-            "target_url": "https://www.law.go.kr/법령/산지관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
-            "reference_id": "law:산지관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "산지관리법/법률/산지관리법.json",
-            "target_git_path": "산지관리법/법률/산지관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조의2",
-            "source_clause": "제4조의2",
             "link_text": "제19조",
             "line_text": "1. 「산지관리법」 제19조에 따른 대체산림자원조성비 및 「산림자원의 조성 및 관리에 관한 법률」 제41조에 따른 수입이익금",
             "target_law_name": "산지관리법",
             "target_article_no": "제19조",
             "target_article_title": "대체산림자원조성비",
-            "target_mst": "283757",
+            "target_mst": "289913",
             "target_url": "https://www.law.go.kr/법령/산지관리법/제19조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
             "reference_id": "law:산지관리법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "산지관리법/법률/산지관리법.json",
-            "target_git_path": "산지관리법/법률/산지관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조의2",
-            "source_clause": "제4조의2",
-            "link_text": "「산림자원의 조성 및 관리에 관한 법률」",
-            "line_text": "1. 「산지관리법」 제19조에 따른 대체산림자원조성비 및 「산림자원의 조성 및 관리에 관한 법률」 제41조에 따른 수입이익금",
-            "target_law_name": "산림자원의 조성 및 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285139",
-            "target_url": "https://www.law.go.kr/법령/산림자원의 조성 및 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
-            "reference_id": "law:산림자원의조성및관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "산림자원의 조성 및 관리에 관한 법률/법률/산림자원의 조성 및 관리에 관한 법률.json",
-            "target_git_path": "산림자원의 조성 및 관리에 관한 법률/법률/산림자원의 조성 및 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "산지관리법/법률/산지관리법.json"
           },
           {
             "relation_type": "citation",
@@ -323,36 +269,13 @@
             "target_law_name": "산림자원의 조성 및 관리에 관한 법률",
             "target_article_no": "제41조",
             "target_article_title": "임산물의 수입 추천 등",
-            "target_mst": "285139",
+            "target_mst": "286919",
             "target_url": "https://www.law.go.kr/법령/산림자원의 조성 및 관리에 관한 법률/제41조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
             "reference_id": "law:산림자원의조성및관리에관한법률#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "산림자원의 조성 및 관리에 관한 법률/법률/산림자원의 조성 및 관리에 관한 법률.json",
-            "target_git_path": "산림자원의 조성 및 관리에 관한 법률/법률/산림자원의 조성 및 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조의2",
-            "source_clause": "제4조의2",
-            "link_text": "「야생생물 보호 및 관리에 관한 법률」",
-            "line_text": "2. 「야생생물 보호 및 관리에 관한 법률」 제50조제3항에 따른 수렵장 사용료 등 수입금",
-            "target_law_name": "야생생물 보호 및 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "279791",
-            "target_url": "https://www.law.go.kr/법령/야생생물 보호 및 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
-            "reference_id": "law:야생생물보호및관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json",
-            "target_git_path": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "산림자원의 조성 및 관리에 관한 법률/법률/산림자원의 조성 및 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -365,15 +288,13 @@
             "target_law_name": "야생생물 보호 및 관리에 관한 법률",
             "target_article_no": "제50조",
             "target_article_title": "수렵승인 등",
-            "target_mst": "279791",
+            "target_mst": "286743",
             "target_url": "https://www.law.go.kr/법령/야생생물 보호 및 관리에 관한 법률/제50조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
             "reference_id": "law:야생생물보호및관리에관한법률#JO0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json",
-            "target_git_path": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -386,15 +307,13 @@
             "target_law_name": "야생생물 보호 및 관리에 관한 법률",
             "target_article_no": "제50조",
             "target_article_title": "수렵승인 등",
-            "target_mst": "279791",
+            "target_mst": "286743",
             "target_url": "https://www.law.go.kr/법령/야생생물 보호 및 관리에 관한 법률/제50조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
             "reference_id": "law:야생생물보호및관리에관한법률#JO0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json",
-            "target_git_path": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -413,9 +332,45 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
             "reference_id": "law:농어촌구조개선특별회계법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
+          },
+          {
+            "relation_type": "citation",
+            "delegation_type": null,
+            "target_category": "법령",
+            "source_article_no": "제4조의2",
+            "source_clause": "제4조의2",
+            "link_text": "제78조",
+            "line_text": "3. 제1호에 따른 사업 중 「지방자치분권 및 균형성장에 관한 특별법」 제78조제2항에 따른 사업에 대한 지역균형발전특별회계의 지역자율계정으로의 전출금",
+            "target_law_name": "지방자치분권 및 균형성장에 관한 특별법",
+            "target_article_no": "제78조",
+            "target_article_title": "지역자율계정의 세입과 세출",
+            "target_mst": "286503",
+            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 균형성장에 관한 특별법/제78조",
+            "resolve_method": "pop",
+            "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
+            "reference_id": "law:지방자치분권및균형성장에관한특별법#JO0078",
+            "target_repo": "LAW",
+            "target_git_path_guess": "지방자치분권 및 균형성장에 관한 특별법/법률/지방자치분권 및 균형성장에 관한 특별법.json"
+          },
+          {
+            "relation_type": "citation",
+            "delegation_type": null,
+            "target_category": "법령",
+            "source_article_no": "제4조의2",
+            "source_clause": "제4조의2",
+            "link_text": "제2항",
+            "line_text": "4. 제2항제1호에 따른 융자금의 원리금",
+            "target_law_name": "지방자치분권 및 균형성장에 관한 특별법",
+            "target_article_no": "제78조",
+            "target_article_title": "지역자율계정의 세입과 세출",
+            "target_mst": "286503",
+            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 균형성장에 관한 특별법/제78조",
+            "resolve_method": "pop",
+            "source_provision_id": "law:농어촌구조개선특별회계법#JO0004_02",
+            "reference_id": "law:지방자치분권및균형성장에관한특별법#JO0078",
+            "target_repo": "LAW",
+            "target_git_path_guess": "지방자치분권 및 균형성장에 관한 특별법/법률/지방자치분권 및 균형성장에 관한 특별법.json"
           }
         ],
         "note": "[전문개정 2014.3.11]",
@@ -440,27 +395,6 @@
             "target_category": "법령",
             "source_article_no": "제5조",
             "source_clause": "제5조",
-            "link_text": "「농어촌특별세법」",
-            "line_text": "1. 「농어촌특별세법」 제5조에 따른 농어촌특별세액",
-            "target_law_name": "농어촌특별세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "285905",
-            "target_url": "https://www.law.go.kr/법령/농어촌특별세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
-            "reference_id": "law:농어촌특별세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
             "link_text": "제5조",
             "line_text": "제5조(농어촌특별세사업계정의 세입 및 세출)",
             "target_law_name": "농어촌특별세법",
@@ -472,51 +406,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
             "reference_id": "law:농어촌특별세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_git_path": "농어촌특별세법/법률/농어촌특별세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「공공자금관리기금법」",
-            "line_text": "3. 「공공자금관리기금법」에 따른 공공자금관리기금으로부터 받은 예수금",
-            "target_law_name": "공공자금관리기금법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276059",
-            "target_url": "https://www.law.go.kr/법령/공공자금관리기금법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
-            "reference_id": "law:공공자금관리기금법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_git_path": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「농림수산업자 신용보증법」",
-            "line_text": "나. 「농림수산업자 신용보증법」 제4조제1항에 따른 농림수산업자 신용보증기금에 대한 지원(출연으로 한정한다)",
-            "target_law_name": "농림수산업자 신용보증법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "277257",
-            "target_url": "https://www.law.go.kr/법령/농림수산업자 신용보증법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
-            "reference_id": "law:농림수산업자신용보증법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농림수산업자 신용보증법/법률/농림수산업자 신용보증법.json",
-            "target_git_path": "농림수산업자 신용보증법/법률/농림수산업자 신용보증법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌특별세법/법률/농어촌특별세법.json"
           },
           {
             "relation_type": "citation",
@@ -535,9 +425,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
             "reference_id": "law:농림수산업자신용보증법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농림수산업자 신용보증법/법률/농림수산업자 신용보증법.json",
-            "target_git_path": "농림수산업자 신용보증법/법률/농림수산업자 신용보증법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농림수산업자 신용보증법/법률/농림수산업자 신용보증법.json"
           },
           {
             "relation_type": "citation",
@@ -556,30 +444,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
             "reference_id": "law:농림수산업자신용보증법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농림수산업자 신용보증법/법률/농림수산업자 신용보증법.json",
-            "target_git_path": "농림수산업자 신용보증법/법률/농림수산업자 신용보증법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「농업인등의 농외소득 활동 지원에 관한 법률」",
-            "line_text": "사. 「농업인등의 농외소득 활동 지원에 관한 법률」 제2조에 따른 농외소득원 개발 및 농외소득 활동 지원",
-            "target_law_name": "농업인등의 농외소득 활동 지원에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286899",
-            "target_url": "https://www.law.go.kr/법령/농업인등의 농외소득 활동 지원에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
-            "reference_id": "law:농업인등의농외소득활동지원에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농업인등의 농외소득 활동 지원에 관한 법률/법률/농업인등의 농외소득 활동 지원에 관한 법률.json",
-            "target_git_path": "농업인등의 농외소득 활동 지원에 관한 법률/법률/농업인등의 농외소득 활동 지원에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농림수산업자 신용보증법/법률/농림수산업자 신용보증법.json"
           },
           {
             "relation_type": "citation",
@@ -598,9 +463,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
             "reference_id": "law:농업인등의농외소득활동지원에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농업인등의 농외소득 활동 지원에 관한 법률/법률/농업인등의 농외소득 활동 지원에 관한 법률.json",
-            "target_git_path": "농업인등의 농외소득 활동 지원에 관한 법률/법률/농업인등의 농외소득 활동 지원에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농업인등의 농외소득 활동 지원에 관한 법률/법률/농업인등의 농외소득 활동 지원에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -608,20 +471,37 @@
             "target_category": "법령",
             "source_article_no": "제5조",
             "source_clause": "제5조",
-            "link_text": "「농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률」",
-            "line_text": "6. 「농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률」 제25조에 따른 농업ㆍ농촌 공익기능 증진 직접지불기금으로의 전출금",
-            "target_law_name": "농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276433",
-            "target_url": "https://www.law.go.kr/법령/농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률",
+            "link_text": "제78조",
+            "line_text": "5. 제1호부터 제4호까지의 규정에 따른 사업 중 「지방자치분권 및 균형성장에 관한 특별법」 제78조제2항에 따른 사업에 대한 지역균형발전특별회계의 지역자율계정으로의 전출금",
+            "target_law_name": "지방자치분권 및 균형성장에 관한 특별법",
+            "target_article_no": "제78조",
+            "target_article_title": "지역자율계정의 세입과 세출",
+            "target_mst": "286503",
+            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 균형성장에 관한 특별법/제78조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
-            "reference_id": "law:농업농촌공익기능증진직접지불제도운영에관한법률#DOC",
+            "reference_id": "law:지방자치분권및균형성장에관한특별법#JO0078",
             "target_repo": "LAW",
-            "target_git_path_guess": "농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률/법률/농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률.json",
-            "target_git_path": "농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률/법률/농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치분권 및 균형성장에 관한 특별법/법률/지방자치분권 및 균형성장에 관한 특별법.json"
+          },
+          {
+            "relation_type": "citation",
+            "delegation_type": null,
+            "target_category": "법령",
+            "source_article_no": "제5조",
+            "source_clause": "제5조",
+            "link_text": "제2항",
+            "line_text": "2. 제2항제1호부터 제4호까지의 규정에 따른 융자금의 원리금",
+            "target_law_name": "지방자치분권 및 균형성장에 관한 특별법",
+            "target_article_no": "제78조",
+            "target_article_title": "지역자율계정의 세입과 세출",
+            "target_mst": "286503",
+            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 균형성장에 관한 특별법/제78조",
+            "resolve_method": "pop",
+            "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
+            "reference_id": "law:지방자치분권및균형성장에관한특별법#JO0078",
+            "target_repo": "LAW",
+            "target_git_path_guess": "지방자치분권 및 균형성장에 관한 특별법/법률/지방자치분권 및 균형성장에 관한 특별법.json"
           },
           {
             "relation_type": "citation",
@@ -634,36 +514,13 @@
             "target_law_name": "농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률",
             "target_article_no": "제25조",
             "target_article_title": "농업ㆍ농촌 공익기능 증진 직접지불기금의 설치 등",
-            "target_mst": "276433",
+            "target_mst": "285917",
             "target_url": "https://www.law.go.kr/법령/농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률/제25조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
             "reference_id": "law:농업농촌공익기능증진직접지불제도운영에관한법률#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률/법률/농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률.json",
-            "target_git_path": "농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률/법률/농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "「농어업재해보험법」",
-            "line_text": "7. 「농어업재해보험법」 제21조에 따른 농어업재해재보험기금으로의 전출금",
-            "target_law_name": "농어업재해보험법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "273371",
-            "target_url": "https://www.law.go.kr/법령/농어업재해보험법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
-            "reference_id": "law:농어업재해보험법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어업재해보험법/법률/농어업재해보험법.json",
-            "target_git_path": "농어업재해보험법/법률/농어업재해보험법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률/법률/농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -682,9 +539,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0005",
             "reference_id": "law:농어업재해보험법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어업재해보험법/법률/농어업재해보험법.json",
-            "target_git_path": "농어업재해보험법/법률/농어업재해보험법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어업재해보험법/법률/농어업재해보험법.json"
           }
         ],
         "note": "[전문개정 2014.3.11]",
@@ -709,27 +564,6 @@
             "target_category": "법령",
             "source_article_no": "제6조",
             "source_clause": "제6조",
-            "link_text": "「사료관리법」",
-            "line_text": "① 국가는 회계연도마다 별표 1의 수입농수산물에 대하여 부과ㆍ징수되는 관세액 전액과 「사료관리법」 제2조제3호에 따른 배합사료 및 별표 2의 축산기자재에 대하여 부과ㆍ징수되는 부가가치세액 전액을 일반회계로부터 특별회계의 농어촌구조개선사업계정에 전입하여야 하며, 별표 1의 수입임산물에 대하여 부과ㆍ징수되는 관세액 전액을 일반회계로부터 특별회계의 임업진흥사업계정에 전입하여야 한다.",
-            "target_law_name": "사료관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "255451",
-            "target_url": "https://www.law.go.kr/법령/사료관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0006",
-            "reference_id": "law:사료관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "사료관리법/법률/사료관리법.json",
-            "target_git_path": "사료관리법/법률/사료관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제6조",
-            "source_clause": "제6조",
             "link_text": "제2조",
             "line_text": "① 국가는 회계연도마다 별표 1의 수입농수산물에 대하여 부과ㆍ징수되는 관세액 전액과 「사료관리법」 제2조제3호에 따른 배합사료 및 별표 2의 축산기자재에 대하여 부과ㆍ징수되는 부가가치세액 전액을 일반회계로부터 특별회계의 농어촌구조개선사업계정에 전입하여야 하며, 별표 1의 수입임산물에 대하여 부과ㆍ징수되는 관세액 전액을 일반회계로부터 특별회계의 임업진흥사업계정에 전입하여야 한다.",
             "target_law_name": "사료관리법",
@@ -741,9 +575,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0006",
             "reference_id": "law:사료관리법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "사료관리법/법률/사료관리법.json",
-            "target_git_path": "사료관리법/법률/사료관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "사료관리법/법률/사료관리법.json"
           },
           {
             "relation_type": "citation",
@@ -762,9 +594,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0006",
             "reference_id": "law:사료관리법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "사료관리법/법률/사료관리법.json",
-            "target_git_path": "사료관리법/법률/사료관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "사료관리법/법률/사료관리법.json"
           }
         ],
         "note": "[전문개정 2014.3.11]",
@@ -803,41 +633,18 @@
             "target_category": "법령",
             "source_article_no": "제8조",
             "source_clause": "제8조",
-            "link_text": "「국가재정법」",
-            "line_text": "제8조(세출예산의 이월) 특별회계의 세출예산 중 해당 회계연도 내에 지출하지 아니한 것은 「국가재정법」 제48조에도 불구하고 다음 회계연도로 이월(移越)하여 사용할 수 있다.",
-            "target_law_name": "국가재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288569",
-            "target_url": "https://www.law.go.kr/법령/국가재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0008",
-            "reference_id": "law:국가재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
             "link_text": "제48조",
             "line_text": "제8조(세출예산의 이월) 특별회계의 세출예산 중 해당 회계연도 내에 지출하지 아니한 것은 「국가재정법」 제48조에도 불구하고 다음 회계연도로 이월(移越)하여 사용할 수 있다.",
             "target_law_name": "국가재정법",
             "target_article_no": "제48조",
             "target_article_title": "세출예산의 이월",
-            "target_mst": "288569",
+            "target_mst": "292785",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제48조",
             "resolve_method": "pop",
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0008",
             "reference_id": "law:국가재정법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           }
         ],
         "note": "[전문개정 2014.3.11]",
@@ -917,9 +724,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
             "reference_id": "law:농어촌구조개선특별회계법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -938,9 +743,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
             "reference_id": "law:농어촌구조개선특별회계법#JO0004_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -959,93 +762,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
             "reference_id": "law:농어촌구조개선특별회계법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「은행법」",
-            "line_text": "① 농림축산식품부장관은 제4조ㆍ제4조의2 및 제5조에 따른 융자사무를 「은행법」에 따른 은행, 「산림조합법」에 따른 산림조합중앙회 및 「농업협동조합법」에 따른 농업협동조합중앙회에 위탁할 수 있다.",
-            "target_law_name": "은행법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282001",
-            "target_url": "https://www.law.go.kr/법령/은행법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
-            "reference_id": "law:은행법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "은행법/법률/은행법.json",
-            "target_git_path": "은행법/법률/은행법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「산림조합법」",
-            "line_text": "① 농림축산식품부장관은 제4조ㆍ제4조의2 및 제5조에 따른 융자사무를 「은행법」에 따른 은행, 「산림조합법」에 따른 산림조합중앙회 및 「농업협동조합법」에 따른 농업협동조합중앙회에 위탁할 수 있다.",
-            "target_law_name": "산림조합법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286911",
-            "target_url": "https://www.law.go.kr/법령/산림조합법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
-            "reference_id": "law:산림조합법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "산림조합법/법률/산림조합법.json",
-            "target_git_path": "산림조합법/법률/산림조합법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「농업협동조합법」",
-            "line_text": "① 농림축산식품부장관은 제4조ㆍ제4조의2 및 제5조에 따른 융자사무를 「은행법」에 따른 은행, 「산림조합법」에 따른 산림조합중앙회 및 「농업협동조합법」에 따른 농업협동조합중앙회에 위탁할 수 있다.",
-            "target_law_name": "농업협동조합법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283949",
-            "target_url": "https://www.law.go.kr/법령/농업협동조합법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
-            "reference_id": "law:농업협동조합법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농업협동조합법/법률/농업협동조합법.json",
-            "target_git_path": "농업협동조합법/법률/농업협동조합법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「농업ㆍ농촌 및 식품산업 기본법」",
-            "line_text": "② 농림축산식품부장관은 다음 각 호의 사무의 일부를 「농업ㆍ농촌 및 식품산업 기본법」 제63조의2제1항에 따라 설립된 농업정책보험금융원(이하 \"농업정책보험금융원\"이라 한다)에 위탁할 수 있다. <개정 2017.3.14>",
-            "target_law_name": "농업ㆍ농촌 및 식품산업 기본법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "281879",
-            "target_url": "https://www.law.go.kr/법령/농업ㆍ농촌 및 식품산업 기본법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
-            "reference_id": "law:농업농촌및식품산업기본법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_git_path": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           },
           {
             "relation_type": "citation",
@@ -1064,9 +781,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
             "reference_id": "law:농업농촌및식품산업기본법#JO0063_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_git_path": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json"
           },
           {
             "relation_type": "citation",
@@ -1085,9 +800,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
             "reference_id": "law:농업농촌및식품산업기본법#JO0063_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_git_path": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농업ㆍ농촌 및 식품산업 기본법/법률/농업ㆍ농촌 및 식품산업 기본법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1106,9 +819,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
             "reference_id": "law:농어촌구조개선특별회계법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1127,9 +838,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
             "reference_id": "law:농어촌구조개선특별회계법#JO0004_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1148,30 +857,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
             "reference_id": "law:농어촌구조개선특별회계법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「회계관계직원 등의 책임에 관한 법률」",
-            "line_text": "⑤ 제4항에 따라 임명된 회계관계직원의 책임 등에 관하여는 「회계관계직원 등의 책임에 관한 법률」을 준용한다.",
-            "target_law_name": "회계관계직원 등의 책임에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276163",
-            "target_url": "https://www.law.go.kr/법령/회계관계직원 등의 책임에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:농어촌구조개선특별회계법#JO0012",
-            "reference_id": "law:회계관계직원등의책임에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "회계관계직원 등의 책임에 관한 법률/법률/회계관계직원 등의 책임에 관한 법률.json",
-            "target_git_path": "회계관계직원 등의 책임에 관한 법률/법률/회계관계직원 등의 책임에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           }
         ],
         "note": "[전문개정 2014.3.11]",
@@ -1206,9 +892,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0013",
             "reference_id": "law:농어촌구조개선특별회계법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1227,9 +911,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0013",
             "reference_id": "law:농어촌구조개선특별회계법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           }
         ],
         "note": "[전문개정 2014.3.11]",
@@ -1264,9 +946,7 @@
             "source_provision_id": "law:농어촌구조개선특별회계법#JO0014",
             "reference_id": "law:농어촌구조개선특별회계법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
           }
         ],
         "note": "[전문개정 2014.3.11]",
@@ -1439,7 +1119,7 @@
       "promulgation_date": "20071221",
       "promulgation_no": "08749",
       "addendum_key": "2007122108749",
-      "content": "부칙(농업ㆍ농촌 및 식품산업 기본법) <제8749호,2007.12.21>\n제1조 (시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다.\n제2조 부터 제7조까지 생략\n제8조 (다른 법률의 개정) ① 생략\n② 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제4조제1항제1호 중 \"「농업ㆍ농촌기본법」 제41조의 규정에 의한 농지전용부담금\"을 \"「농지법」 제38조에 따른 농지보전부담금\"으로 한다.\n③ 부터 ⑩ 까지 생략\n제9조 생략",
+      "content": "부칙(농업ㆍ농촌 및 식품산업 기본법) <제8749호,2007.12.21>\n제1조 (시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다.\n제2조부터 제7조까지 생략\n제8조 (다른 법률의 개정) ① 생략\n② 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제4조제1항제1호 중 \"「농업ㆍ농촌기본법」 제41조의 규정에 의한 농지전용부담금\"을 \"「농지법」 제38조에 따른 농지보전부담금\"으로 한다.\n③ 부터 ⑩ 까지 생략\n제9조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1451,7 +1131,7 @@
       "promulgation_date": "20080229",
       "promulgation_no": "08852",
       "addendum_key": "2008022908852",
-      "content": "부칙(정부조직법) <제8852호,2008.2.29>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, ㆍㆍㆍ<생략>ㆍㆍㆍ 부칙 제6조에 따라 개정되는 법률 중 이 법의 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ① 부터 <281> 까지 생략\n<282> 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제11조 중 \"재정경제원장관\"을 \"기획재정부장관\"으로 한다.\n제2조제1항, 제11조, 제12조제1항ㆍ제2항 각 호 외의 부분ㆍ제3항ㆍ제4항 및 제14조 중 \"농림부장관\"을 각각 \"농림수산식품부장관\"으로 한다.\n<283> 부터 <760> 까지 생략\n제7조 생략",
+      "content": "부칙(정부조직법) <제8852호,2008.2.29>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, ㆍㆍㆍ<생략>ㆍㆍㆍ 부칙 제6조에 따라 개정되는 법률 중 이 법의 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ① 부터 <281> 까지 생략\n<282> 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제11조 중 \"재정경제원장관\"을 \"기획재정부장관\"으로 한다.\n제2조제1항, 제11조, 제12조제1항ㆍ제2항 각 호 외의 부분ㆍ제3항ㆍ제4항 및 제14조 중 \"농림부장관\"을 각각 \"농림수산식품부장관\"으로 한다.\n<283> 부터 <760> 까지 생략\n제7조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1463,7 +1143,7 @@
       "promulgation_date": "20090422",
       "promulgation_no": "09629",
       "addendum_key": "2009042209629",
-      "content": "부칙(국가균형발전 특별법) <제9629호,2009.4.22>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, ㆍㆍㆍ<생략>ㆍㆍㆍ부칙 제6조제1항ㆍ제2항ㆍ제4항ㆍㆍㆍ<생략>ㆍㆍㆍ은 2010년 1월 1일부터 각각 시행한다.\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ① 부터 ③ 까지 생략\n④ 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제4조제2항제3호의2 및 제4조의2제2항제2호의2 중 \"「국가균형발전 특별법」 제34조제2항의 규정에 의한 사업에 대한 국가균형발전특별회계의 지역개발사업계정으로의 전출금\"을 각각 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 광역ㆍ지역발전특별회계의 지역개발계정으로의 전출금\"으로 한다.\n제5조제2항제5호 중 \"「국가균형발전 특별법」 제34조제2항의 규정에 따른 사업에 관한 국가균형발전특별회계의 지역개발사업계정으로의 전출금\"을 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 광역ㆍ지역발전특별회계의 지역개발계정으로의 전출금\"으로 한다.\n⑤ 부터 <16> 까지 생략\n제7조 생략",
+      "content": "부칙(국가균형발전 특별법) <제9629호,2009.4.22>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, ㆍㆍㆍ<생략>ㆍㆍㆍ부칙 제6조제1항ㆍ제2항ㆍ제4항ㆍㆍㆍ<생략>ㆍㆍㆍ은 2010년 1월 1일부터 각각 시행한다.\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ① 부터 ③ 까지 생략\n④ 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제4조제2항제3호의2 및 제4조의2제2항제2호의2 중 \"「국가균형발전 특별법」 제34조제2항의 규정에 의한 사업에 대한 국가균형발전특별회계의 지역개발사업계정으로의 전출금\"을 각각 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 광역ㆍ지역발전특별회계의 지역개발계정으로의 전출금\"으로 한다.\n제5조제2항제5호 중 \"「국가균형발전 특별법」 제34조제2항의 규정에 따른 사업에 관한 국가균형발전특별회계의 지역개발사업계정으로의 전출금\"을 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 광역ㆍ지역발전특별회계의 지역개발계정으로의 전출금\"으로 한다.\n⑤ 부터 <16> 까지 생략\n제7조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1487,7 +1167,7 @@
       "promulgation_date": "20100517",
       "promulgation_no": "10303",
       "addendum_key": "2010051710303",
-      "content": "부칙(은행법) <제10303호,2010.5.17>\n제1조(시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다. <단서 생략>\n제2조 부터 제8조까지 생략\n제9조(다른 법률의 개정) ① 부터 <23> 까지 생략\n<24> 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제12조제1항 중 \"김융기관\"을 \"은행\"으로 한다.\n<25> 부터 <86> 까지 생략\n제10조 생략",
+      "content": "부칙(은행법) <제10303호,2010.5.17>\n제1조(시행일) 이 법은 공포 후 6개월이 경과한 날부터 시행한다. <단서 생략>\n제2조부터 제8조까지 생략\n제9조(다른 법률의 개정) ① 부터 <23> 까지 생략\n<24> 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제12조제1항 중 \"김융기관\"을 \"은행\"으로 한다.\n<25> 부터 <86> 까지 생략\n제10조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1511,7 +1191,7 @@
       "promulgation_date": "20110728",
       "promulgation_no": "10977",
       "addendum_key": "2011072810977",
-      "content": "부칙(야생생물 보호 및 관리에 관한 법률) <제10977호,2011.7.28>\n제1조(시행일) 이 법은 공포 후 1년이 경과한 날부터 시행한다.\n제2조 부터 제9조까지 생략\n제10조(다른 법률의 개정) ① 생략\n② 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제4조의2제1항제1호의2를 다음과 같이 한다.\n1의2. 「야생생물 보호 및 관리에 관한 법률」 제50조제3항에 따른 수렵장 사용료 등 수입금\n③부터 <20>까지 생략\n제11조 생략",
+      "content": "부칙(야생생물 보호 및 관리에 관한 법률) <제10977호,2011.7.28>\n제1조(시행일) 이 법은 공포 후 1년이 경과한 날부터 시행한다.\n제2조부터 제9조까지 생략\n제10조(다른 법률의 개정) ① 생략\n② 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제4조의2제1항제1호의2를 다음과 같이 한다.\n1의2. 「야생생물 보호 및 관리에 관한 법률」 제50조제3항에 따른 수렵장 사용료 등 수입금\n③부터 <20>까지 생략\n제11조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1535,7 +1215,7 @@
       "promulgation_date": "20130323",
       "promulgation_no": "11690",
       "addendum_key": "2013032311690",
-      "content": "부칙(정부조직법) <제11690호,2013.3.23>\n제1조(시행일) ① 이 법은 공포한 날부터 시행한다.\n② 생략\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 <282>까지 생략\n<283> 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제2조제1항, 제11조, 제12조제1항, 같은 조 제2항 각 호 외의 부분, 같은 조 제3항ㆍ제4항 및 제14조 중 \"농림수산식품부장관\"을 각각 \"농림축산식품부장관\"으로 한다.\n<284>부터 <710>까지 생략\n제7조 생략",
+      "content": "부칙(정부조직법) <제11690호,2013.3.23>\n제1조(시행일) ① 이 법은 공포한 날부터 시행한다.\n② 생략\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 <282>까지 생략\n<283> 농어촌구조개선특별회계법 일부를 다음과 같이 개정한다.\n제2조제1항, 제11조, 제12조제1항, 같은 조 제2항 각 호 외의 부분, 같은 조 제3항ㆍ제4항 및 제14조 중 \"농림수산식품부장관\"을 각각 \"농림축산식품부장관\"으로 한다.\n<284>부터 <710>까지 생략\n제7조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1559,7 +1239,7 @@
       "promulgation_date": "20140107",
       "promulgation_no": "12215",
       "addendum_key": "2014010712215",
-      "content": "부칙(국가균형발전 특별법) <제12215호,2014.1.7>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만ㆍㆍㆍ<생략>ㆍㆍㆍ부칙 제6조제1항, 제2항, 제6항부터 제8항까지 및 제12항은 2015년 1월 1일부터 시행한다. <개정 2014.3.11>\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 ④까지 생략\n⑤ 삭제 <2014.3.11>\n⑥부터 ⑬까지 생략\n제7조 생략",
+      "content": "부칙(국가균형발전 특별법) <제12215호,2014.1.7>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만ㆍㆍㆍ<생략>ㆍㆍㆍ부칙 제6조제1항, 제2항, 제6항부터 제8항까지 및 제12항은 2015년 1월 1일부터 시행한다. <개정 2014.3.11>\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 ④까지 생략\n⑤ 삭제 <2014.3.11>\n⑥부터 ⑬까지 생략\n제7조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1619,7 +1299,7 @@
       "promulgation_date": "20180320",
       "promulgation_no": "15489",
       "addendum_key": "2018032015489",
-      "content": "부칙(국가균형발전 특별법) <제15489호,2018.3.20>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. <단서 생략>\n제2조 부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 ⑤까지 생략\n⑥ 농어촌구조개선 특별회계법 일부를 다음과 같이 개정한다.\n제4조제2항제4호 중 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 지역발전특별회계의 생활기반계정\"을 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 국가균형발전특별회계의 지역자율계정\"으로 한다.\n제4조의2제2항제3호 중 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 지역발전특별회계의 생활기반계정\"을 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 국가균형발전특별회계의 지역자율계정\"으로 한다.\n제5조제2항제5호 중 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 지역발전특별회계의 생활기반계정\"을 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 국가균형발전특별회계의 지역자율계정\"으로 한다.\n⑦부터 <20>까지 생략\n제7조 생략",
+      "content": "부칙(국가균형발전 특별법) <제15489호,2018.3.20>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. <단서 생략>\n제2조부터 제5조까지 생략\n제6조(다른 법률의 개정) ①부터 ⑤까지 생략\n⑥ 농어촌구조개선 특별회계법 일부를 다음과 같이 개정한다.\n제4조제2항제4호 중 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 지역발전특별회계의 생활기반계정\"을 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 국가균형발전특별회계의 지역자율계정\"으로 한다.\n제4조의2제2항제3호 중 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 지역발전특별회계의 생활기반계정\"을 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 국가균형발전특별회계의 지역자율계정\"으로 한다.\n제5조제2항제5호 중 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 지역발전특별회계의 생활기반계정\"을 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 국가균형발전특별회계의 지역자율계정\"으로 한다.\n⑦부터 <20>까지 생략\n제7조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1631,7 +1311,7 @@
       "promulgation_date": "20191231",
       "promulgation_no": "16858",
       "addendum_key": "2019123116858",
-      "content": "부칙(농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률) <제16858호,2019.12.31>\n제1조(시행일) ① 이 법은 공포 후 4개월이 경과한 날부터 시행한다. <단서 생략>\n제2조 부터 제8조까지 생략\n제9조(다른 법률의 개정) ① 농어촌구조개선 특별회계법 일부를 다음과 같이 개정한다.\n제5조제2항제6호를 다음과 같이 한다.\n6. 「농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률」 제25조에 따른 농업ㆍ농촌 공익기능 증진 직접지불기금으로의 전출금\n② 및 ③ 생략\n제10조 생략",
+      "content": "부칙(농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률) <제16858호,2019.12.31>\n제1조(시행일) ① 이 법은 공포 후 4개월이 경과한 날부터 시행한다. <단서 생략>\n제2조부터 제8조까지 생략\n제9조(다른 법률의 개정) ① 농어촌구조개선 특별회계법 일부를 다음과 같이 개정한다.\n제5조제2항제6호를 다음과 같이 한다.\n6. 「농업ㆍ농촌 공익기능 증진 직접지불제도 운영에 관한 법률」 제25조에 따른 농업ㆍ농촌 공익기능 증진 직접지불기금으로의 전출금\n② 및 ③ 생략\n제10조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1643,7 +1323,7 @@
       "promulgation_date": "20230609",
       "promulgation_no": "19430",
       "addendum_key": "2023060919430",
-      "content": "부칙(지방자치분권 및 지역균형발전에 관한 특별법) <제19430호,2023.6.9>\n제1조(시행일) 이 법은 공포 후 1개월이 경과한 날부터 시행한다. <단서 생략>\n제2조 부터 제20조까지 생략\n제21조(다른 법률의 개정) ①부터 <20>까지 생략\n<21> 농어촌구조개선 특별회계법 일부를 다음과 같이 개정한다.\n제4조제2항제4호, 제4조의2제2항제3호 및 제5조제2항제5호 중 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 국가균형발전특별회계의 지역자율계정으로의 전출금\"을 각각 \"「지방자치분권 및 지역균형발전에 관한 특별법」 제78조제2항에 따른 사업에 대한 지역균형발전특별회계의 지역자율계정으로의 전출금\"으로 한다.\n<22>부터 <54>까지 생략\n제22조 생략",
+      "content": "부칙(지방자치분권 및 지역균형발전에 관한 특별법) <제19430호,2023.6.9>\n제1조(시행일) 이 법은 공포 후 1개월이 경과한 날부터 시행한다. <단서 생략>\n제2조부터 제20조까지 생략\n제21조(다른 법률의 개정) ①부터 <20>까지 생략\n<21> 농어촌구조개선 특별회계법 일부를 다음과 같이 개정한다.\n제4조제2항제4호, 제4조의2제2항제3호 및 제5조제2항제5호 중 \"「국가균형발전 특별법」 제34조제2항에 따른 사업에 대한 국가균형발전특별회계의 지역자율계정으로의 전출금\"을 각각 \"「지방자치분권 및 지역균형발전에 관한 특별법」 제78조제2항에 따른 사업에 대한 지역균형발전특별회계의 지역자율계정으로의 전출금\"으로 한다.\n<22>부터 <54>까지 생략\n제22조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1655,7 +1335,7 @@
       "promulgation_date": "20251001",
       "promulgation_no": "21065",
       "addendum_key": "2025100121065",
-      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행하고, 다음 각 호의 개정규정은 해당 호에서 정하는 날부터 시행한다.\n1. 다음 각 목의 개정규정은 2026년 1월 2일부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다) 중 본문에 따른 시행일 전에 공포되었으나 본문에 따른 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n가. 제19조제4항, 제23조, 제29조제1항제1호 및 제30조의 개정규정\n나. 제12조제2항, 제19조제3항, 제22조 및 제29조제2항 단서의 개정규정(재정경제부장관 및 재정경제부에 관한 부분으로 한정한다)\n다. 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다)\n2. 생략\n제2조 부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 <188>까지 생략\n<189> 농어촌구조개선 특별회계법 일부를 다음과 같이 개정한다.\n제11조 중 \"기획재정부장관\"을 \"기획예산처장관\"으로 한다.\n<190>부터 <626>까지 생략\n제8조 생략",
+      "content": "부칙(정부조직법) <제21065호,2025.10.1>\n제1조(시행일) 이 법은 공포한 날부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률 중 이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행하고, 다음 각 호의 개정규정은 해당 호에서 정하는 날부터 시행한다.\n1. 다음 각 목의 개정규정은 2026년 1월 2일부터 시행한다. 다만, 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다) 중 본문에 따른 시행일 전에 공포되었으나 본문에 따른 시행일이 도래하지 아니한 법률을 개정한 부분은 각각 해당 법률의 시행일부터 시행한다.\n가. 제19조제4항, 제23조, 제29조제1항제1호 및 제30조의 개정규정\n나. 제12조제2항, 제19조제3항, 제22조 및 제29조제2항 단서의 개정규정(재정경제부장관 및 재정경제부에 관한 부분으로 한정한다)\n다. 부칙 제7조에 따라 개정되는 법률(가목 및 나목의 개정규정과 관련되는 부분으로 한정한다)\n2. 생략\n제2조부터 제6조까지 생략\n제7조(다른 법률의 개정) ①부터 <188>까지 생략\n<189> 농어촌구조개선 특별회계법 일부를 다음과 같이 개정한다.\n제11조 중 \"기획재정부장관\"을 \"기획예산처장관\"으로 한다.\n<190>부터 <626>까지 생략\n제8조 생략",
       "provision_id": "law:농어촌구조개선특별회계법#ADDENDUM",
       "is_future": false,
       "source_mst": "286541",
@@ -1766,13 +1446,13 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 47,
+    "relations_total": 35,
     "by_category": {
-      "법령": 47
+      "법령": 35
     },
     "by_relation_type": {
       "internal_ref": 11,
-      "citation": 36
+      "citation": 24
     },
     "articles_total": 15,
     "articles_with_relations": 8,
@@ -1783,8 +1463,9 @@
     "ordinance_docs_total": 0,
     "addenda_count": 33,
     "appendices_count": 2,
-    "pop_miss": 5,
+    "pop_miss": 26,
     "pop_miss_by_reason": {
+      "target_name_missing": 21,
       "pop_resolve_failed": 5
     },
     "pop_skipped_addendum": 0
@@ -1798,6 +1479,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "농어촌구조개선 특별회계법/법률/농어촌구조개선 특별회계법.json"
 }
