@@ -4,7 +4,9 @@
   "version_uid": "003158:287103:20260701",
   "law_name": "내수면어업법 시행령",
   "law_abbr": "",
-  "name_aliases": [],
+  "name_aliases": [
+    "ENFORCEMENT DECREE OF THE INLAND WATER FISHERIES ACT"
+  ],
   "law_type": "대통령령",
   "promulgation_no": "36423",
   "promulgation_date": "20260623",
@@ -18,6 +20,7 @@
     "별표시행일자문자열": "20260701:별표1",
     "공포번호": "36423",
     "전화번호": "051-773-5637, 5638, 5684",
+    "법령명_영어": "ENFORCEMENT DECREE OF THE INLAND WATER FISHERIES ACT",
     "언어": "한글",
     "제개정구분": "타법개정",
     "법령ID": "003158",
@@ -36,7 +39,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "051-773-5637, 5638, 5684",
-        "부서키": "421677",
+        "부서키": "439347",
         "부서명": "양식산업과",
         "소관부처명": "해양수산부",
         "소관부처코드": "1192000"
@@ -60,29 +63,7 @@
         "chapter_path": "",
         "content": "제1조(목적) 이 영은 「내수면어업법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
         "enforcement_date": "20260701",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제1조",
-            "source_clause": "제1조",
-            "link_text": "「내수면어업법」",
-            "line_text": "제1조(목적) 이 영은 「내수면어업법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0001",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2010.6.8]",
         "revision_type": "타법개정",
         "changed": "N",
@@ -104,27 +85,6 @@
             "target_category": "법령",
             "source_article_no": "제2조",
             "source_clause": "제2조",
-            "link_text": "「내수면어업법」",
-            "line_text": "제2조(공공단체의 범위) 「내수면어업법」(이하 \"법\"이라 한다) 제2조제2호에서 \"대통령령으로 정하는 공공단체\"란 다음 각 호의 단체를 말한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0002",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
             "link_text": "제2조",
             "line_text": "제2조(공공단체의 범위) 「내수면어업법」(이하 \"법\"이라 한다) 제2조제2호에서 \"대통령령으로 정하는 공공단체\"란 다음 각 호의 단체를 말한다.",
             "target_law_name": "내수면어업법",
@@ -136,9 +96,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0002",
             "reference_id": "law:내수면어업법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -157,51 +115,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0002",
             "reference_id": "law:내수면어업법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「한국수자원공사법」",
-            "line_text": "1. 「한국수자원공사법」에 따른 한국수자원공사",
-            "target_law_name": "한국수자원공사법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276809",
-            "target_url": "https://www.law.go.kr/법령/한국수자원공사법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0002",
-            "reference_id": "law:한국수자원공사법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "한국수자원공사법/법률/한국수자원공사법.json",
-            "target_git_path": "한국수자원공사법/법률/한국수자원공사법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「한국농어촌공사 및 농지관리기금법」",
-            "line_text": "2. 「한국농어촌공사 및 농지관리기금법」에 따른 한국농어촌공사",
-            "target_law_name": "한국농어촌공사 및 농지관리기금법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "287807",
-            "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0002",
-            "reference_id": "law:한국농어촌공사및농지관리기금법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -225,27 +139,6 @@
             "target_category": "법령",
             "source_article_no": "제3조",
             "source_clause": "제3조",
-            "link_text": "법",
-            "line_text": "제3조(사유수면의 어업 제한 등 허가 신청) 법 제4조제1항에 따라 타인에 대한 내수면어업의 제한 또는 금지에 관한 허가를 받으려는 자는 다음 각 호의 사항을 적은 내수면 어업 제한 등 허가신청서를 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장(자치구의 구청장을 말하며, 서울특별시의 한강의 경우에는 한강 관리에 관한 업무를 관장하는 기관의 장을 말한다. 이하 같다)에게 제출하여야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0003",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제3조",
-            "source_clause": "제3조",
             "link_text": "제4조",
             "line_text": "제3조(사유수면의 어업 제한 등 허가 신청) 법 제4조제1항에 따라 타인에 대한 내수면어업의 제한 또는 금지에 관한 허가를 받으려는 자는 다음 각 호의 사항을 적은 내수면 어업 제한 등 허가신청서를 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장(자치구의 구청장을 말하며, 서울특별시의 한강의 경우에는 한강 관리에 관한 업무를 관장하는 기관의 장을 말한다. 이하 같다)에게 제출하여야 한다.",
             "target_law_name": "내수면어업법",
@@ -257,9 +150,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0003",
             "reference_id": "law:내수면어업법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -278,9 +169,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0003",
             "reference_id": "law:내수면어업법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -304,27 +193,6 @@
             "target_category": "법령",
             "source_article_no": "제4조",
             "source_clause": "제4조",
-            "link_text": "법",
-            "line_text": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ도지사 또는 특별자치도지사(이하 \"시ㆍ도지사\"라 한다)는 법 제5조제2항에 따라 내수면어업 진흥 시행계획을 수립ㆍ시행해야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0004",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
             "link_text": "제5조",
             "line_text": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ도지사 또는 특별자치도지사(이하 \"시ㆍ도지사\"라 한다)는 법 제5조제2항에 따라 내수면어업 진흥 시행계획을 수립ㆍ시행해야 한다.",
             "target_law_name": "내수면어업법",
@@ -336,9 +204,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0004",
             "reference_id": "law:내수면어업법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -357,30 +223,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0004",
             "reference_id": "law:내수면어업법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "법",
-            "line_text": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ도지사 또는 특별자치도지사(이하 \"시ㆍ도지사\"라 한다)는 법 제5조제2항에 따라 내수면어업 진흥 시행계획을 수립ㆍ시행해야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0004",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -399,9 +242,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0004",
             "reference_id": "law:내수면어업법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -420,30 +261,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0004",
             "reference_id": "law:내수면어업법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "법",
-            "line_text": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ도지사 또는 특별자치도지사(이하 \"시ㆍ도지사\"라 한다)는 법 제5조제2항에 따라 내수면어업 진흥 시행계획을 수립ㆍ시행해야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0004",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -462,9 +280,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0004",
             "reference_id": "law:내수면어업법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -483,9 +299,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0004",
             "reference_id": "law:내수면어업법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -504,9 +318,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0004",
             "reference_id": "law:내수면어업법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2020.8.19]",
@@ -530,27 +342,6 @@
             "target_category": "법령",
             "source_article_no": "제5조",
             "source_clause": "제5조",
-            "link_text": "법",
-            "line_text": "제5조(어업면허 신청) 법 제6조제1항에 따른 어업의 면허를 받으려는 자는 내수면어업 면허신청서를 면허를 받으려는 수면을 관할하는 특별자치도시자ㆍ시장ㆍ군수ㆍ구청장에게 제출하여야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0005",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
             "link_text": "제6조",
             "line_text": "제5조(어업면허 신청) 법 제6조제1항에 따른 어업의 면허를 받으려는 자는 내수면어업 면허신청서를 면허를 받으려는 수면을 관할하는 특별자치도시자ㆍ시장ㆍ군수ㆍ구청장에게 제출하여야 한다.",
             "target_law_name": "내수면어업법",
@@ -562,9 +353,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0005",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -583,9 +372,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0005",
             "reference_id": "law:내수면어업법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -609,27 +396,6 @@
             "target_category": "법령",
             "source_article_no": "제6조",
             "source_clause": "제6조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제4항에 따라 어업시설의 제거나 그 밖에 필요한 조치의 명령을 신청하려는 수면관리자는 다음 각 호의 사항을 적은 신청서를 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장에게 제출하여야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0006",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제6조",
-            "source_clause": "제6조",
             "link_text": "제7조",
             "line_text": "① 법 제7조제4항에 따라 어업시설의 제거나 그 밖에 필요한 조치의 명령을 신청하려는 수면관리자는 다음 각 호의 사항을 적은 신청서를 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장에게 제출하여야 한다.",
             "target_law_name": "내수면어업법",
@@ -641,9 +407,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0006",
             "reference_id": "law:내수면어업법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -662,30 +426,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0006",
             "reference_id": "law:내수면어업법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제6조",
-            "source_clause": "제6조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제4항에 따라 어업시설의 제거나 그 밖에 필요한 조치의 명령을 신청하려는 수면관리자는 다음 각 호의 사항을 적은 신청서를 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장에게 제출하여야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0006",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -704,9 +445,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0006",
             "reference_id": "law:내수면어업법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -725,9 +464,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0006",
             "reference_id": "law:내수면어업법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -751,27 +488,6 @@
             "target_category": "법령",
             "source_article_no": "제7조",
             "source_clause": "제7조",
-            "link_text": "법",
-            "line_text": "① 법 제9조제1항에 따른 어업의 허가를 받으려는 자는 어선으로 조업하는 어업의 경우에는 어선에 대하여, 어구를 사용하여 조업하는 어업의 경우에는 어구에 대하여 각각 어업의 허가를 신청하여야 한다. <개정 2012.9.7>",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0007",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
             "link_text": "제9조",
             "line_text": "① 법 제9조제1항에 따른 어업의 허가를 받으려는 자는 어선으로 조업하는 어업의 경우에는 어선에 대하여, 어구를 사용하여 조업하는 어업의 경우에는 어구에 대하여 각각 어업의 허가를 신청하여야 한다. <개정 2012.9.7>",
             "target_law_name": "내수면어업법",
@@ -783,9 +499,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0007",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -804,30 +518,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0007",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "법",
-            "line_text": "① 법 제9조제1항에 따른 어업의 허가를 받으려는 자는 어선으로 조업하는 어업의 경우에는 어선에 대하여, 어구를 사용하여 조업하는 어업의 경우에는 어구에 대하여 각각 어업의 허가를 신청하여야 한다. <개정 2012.9.7>",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0007",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -846,9 +537,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0007",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -867,9 +556,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0007",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -893,27 +580,6 @@
             "target_category": "법령",
             "source_article_no": "제8조",
             "source_clause": "제8조",
-            "link_text": "법",
-            "line_text": "① 시ㆍ도지사는 법 제9조제4항에 따른 승인을 받으려면 다음 각 호의 사항을 적은 신청서를 해양수산부장관에게 제출하여야 한다. <개정 2013.3.23>",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0008",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
             "link_text": "제9조",
             "line_text": "① 시ㆍ도지사는 법 제9조제4항에 따른 승인을 받으려면 다음 각 호의 사항을 적은 신청서를 해양수산부장관에게 제출하여야 한다. <개정 2013.3.23>",
             "target_law_name": "내수면어업법",
@@ -925,9 +591,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0008",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -946,9 +610,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0008",
             "reference_id": "law:내수면어업법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -972,27 +634,6 @@
             "target_category": "법령",
             "source_article_no": "제9조",
             "source_clause": "제9조",
-            "link_text": "법",
-            "line_text": "① 법 제11조제1항에서 \"대통령령으로 정하는 어업\"이란 다음 각 호와 같다. <개정 2016.6.21>",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0009",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조",
-            "source_clause": "제9조",
             "link_text": "제11조",
             "line_text": "① 법 제11조제1항에서 \"대통령령으로 정하는 어업\"이란 다음 각 호와 같다. <개정 2016.6.21>",
             "target_law_name": "내수면어업법",
@@ -1004,9 +645,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0009",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1025,30 +664,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0009",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조",
-            "source_clause": "제9조",
-            "link_text": "법",
-            "line_text": "① 법 제11조제1항에서 \"대통령령으로 정하는 어업\"이란 다음 각 호와 같다. <개정 2016.6.21>",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0009",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1067,9 +683,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0009",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1088,9 +702,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0009",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1109,30 +721,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0009",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조",
-            "source_clause": "제9조",
-            "link_text": "법",
-            "line_text": "① 법 제11조제1항에서 \"대통령령으로 정하는 어업\"이란 다음 각 호와 같다. <개정 2016.6.21>",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0009",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1151,9 +740,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0009",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1172,9 +759,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0009",
             "reference_id": "law:내수면어업법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -1198,27 +783,6 @@
             "target_category": "법령",
             "source_article_no": "제10조",
             "source_clause": "제10조",
-            "link_text": "법",
-            "line_text": "제10조(수면이용의 협의) 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장이 법 제12조제1항에 따라 수면관리자와 미리 협의하여야 할 사항은 다음 각 호와 같다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0010",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
             "link_text": "제12조",
             "line_text": "제10조(수면이용의 협의) 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장이 법 제12조제1항에 따라 수면관리자와 미리 협의하여야 할 사항은 다음 각 호와 같다.",
             "target_law_name": "내수면어업법",
@@ -1230,9 +794,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0010",
             "reference_id": "law:내수면어업법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1251,9 +813,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0010",
             "reference_id": "law:내수면어업법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -1277,27 +837,6 @@
             "target_category": "법령",
             "source_article_no": "제11조",
             "source_clause": "제11조",
-            "link_text": "법",
-            "line_text": "② 법 제13조제2항 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0011",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조",
-            "source_clause": "제11조",
             "link_text": "제13조",
             "line_text": "② 법 제13조제2항 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다.",
             "target_law_name": "내수면어업법",
@@ -1309,9 +848,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0011",
             "reference_id": "law:내수면어업법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1330,9 +867,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0011",
             "reference_id": "law:내수면어업법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -1356,27 +891,6 @@
             "target_category": "법령",
             "source_article_no": "제12조",
             "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장이 법 제16조에 따라 면허ㆍ허가 또는 신고한 어업에 대하여 어업의 제한 등을 하려는 경우에는 법 제10조제4항에 따른 내수면어업조정협의회의 심의를 거쳐야 한다. 이 경우 법 제10조제5항에 따라 수산조정위원회가 내수면어업조정협의회의 기능을 수행할 때에는 해당 수산조정위원회의 심의를 거쳐야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0012",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
             "link_text": "제16조",
             "line_text": "① 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장이 법 제16조에 따라 면허ㆍ허가 또는 신고한 어업에 대하여 어업의 제한 등을 하려는 경우에는 법 제10조제4항에 따른 내수면어업조정협의회의 심의를 거쳐야 한다. 이 경우 법 제10조제5항에 따라 수산조정위원회가 내수면어업조정협의회의 기능을 수행할 때에는 해당 수산조정위원회의 심의를 거쳐야 한다.",
             "target_law_name": "내수면어업법",
@@ -1388,30 +902,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0012",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장이 법 제16조에 따라 면허ㆍ허가 또는 신고한 어업에 대하여 어업의 제한 등을 하려는 경우에는 법 제10조제4항에 따른 내수면어업조정협의회의 심의를 거쳐야 한다. 이 경우 법 제10조제5항에 따라 수산조정위원회가 내수면어업조정협의회의 기능을 수행할 때에는 해당 수산조정위원회의 심의를 거쳐야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0012",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1430,9 +921,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0012",
             "reference_id": "law:내수면어업법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1451,30 +940,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0012",
             "reference_id": "law:내수면어업법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장이 법 제16조에 따라 면허ㆍ허가 또는 신고한 어업에 대하여 어업의 제한 등을 하려는 경우에는 법 제10조제4항에 따른 내수면어업조정협의회의 심의를 거쳐야 한다. 이 경우 법 제10조제5항에 따라 수산조정위원회가 내수면어업조정협의회의 기능을 수행할 때에는 해당 수산조정위원회의 심의를 거쳐야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0012",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1493,9 +959,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0012",
             "reference_id": "law:내수면어업법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1514,30 +978,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0012",
             "reference_id": "law:내수면어업법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장이 법 제16조에 따라 면허ㆍ허가 또는 신고한 어업에 대하여 어업의 제한 등을 하려는 경우에는 법 제10조제4항에 따른 내수면어업조정협의회의 심의를 거쳐야 한다. 이 경우 법 제10조제5항에 따라 수산조정위원회가 내수면어업조정협의회의 기능을 수행할 때에는 해당 수산조정위원회의 심의를 거쳐야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0012",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1556,9 +997,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0012",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1577,9 +1016,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0012",
             "reference_id": "law:내수면어업법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "delegation",
@@ -1598,9 +1035,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0012",
             "reference_id": "law:내수면어업법시행규칙#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_git_path": "내수면어업법/시행규칙/내수면어업법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행규칙/내수면어업법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -1624,27 +1059,6 @@
             "target_category": "법령",
             "source_article_no": "제13조",
             "source_clause": "제13조",
-            "link_text": "법",
-            "line_text": "제13조(보조대상 사업) 해양수산부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장(이하 \"행정관청\"이라 한다)이 법 제17조에 따라 비용을 보조하거나 자금을 융자할 수 있는 사업은 다음 각 호와 같다. <개정 2013.3.23>",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0013",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제13조",
-            "source_clause": "제13조",
             "link_text": "제17조",
             "line_text": "제13조(보조대상 사업) 해양수산부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장(이하 \"행정관청\"이라 한다)이 법 제17조에 따라 비용을 보조하거나 자금을 융자할 수 있는 사업은 다음 각 호와 같다. <개정 2013.3.23>",
             "target_law_name": "내수면어업법",
@@ -1656,9 +1070,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0013",
             "reference_id": "law:내수면어업법#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -1682,20 +1094,18 @@
             "target_category": "법령",
             "source_article_no": "제14조",
             "source_clause": "제14조",
-            "link_text": "법",
+            "link_text": "제18조",
             "line_text": "① 법 제18조에 따라 유어행위(游漁行爲)를 하는 자는 어구를 사용하여 수산동식물을 포획ㆍ채취할 수 있다. 다만, 다음 각 호의 어느 하나에 해당하는 것을 사용해서는 아니 된다.",
             "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
+            "target_article_no": "제18조",
+            "target_article_title": "유어질서",
             "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
+            "target_url": "https://www.law.go.kr/법령/내수면어업법/제18조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법시행령#JO0014",
-            "reference_id": "law:내수면어업법#DOC",
+            "reference_id": "law:내수면어업법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1714,30 +1124,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0014",
             "reference_id": "law:내수면어업법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제14조",
-            "source_clause": "제14조",
-            "link_text": "법",
-            "line_text": "① 법 제18조에 따라 유어행위(游漁行爲)를 하는 자는 어구를 사용하여 수산동식물을 포획ㆍ채취할 수 있다. 다만, 다음 각 호의 어느 하나에 해당하는 것을 사용해서는 아니 된다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0014",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1756,72 +1143,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0014",
             "reference_id": "law:내수면어업법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제14조",
-            "source_clause": "제14조",
-            "link_text": "「야생생물 보호 및 관리에 관한 법률」",
-            "line_text": "4. 「야생생물 보호 및 관리에 관한 법률」에 따른 멸종위기 야생생물 및 시ㆍ도보호 야생생물 등 보호하여야 할 가치가 있는 수산동식물의 서식 현황",
-            "target_law_name": "야생생물 보호 및 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "279791",
-            "target_url": "https://www.law.go.kr/법령/야생생물 보호 및 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0014",
-            "reference_id": "law:야생생물보호및관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json",
-            "target_git_path": "야생생물 보호 및 관리에 관한 법률/법률/야생생물 보호 및 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제14조",
-            "source_clause": "제14조",
-            "link_text": "법",
-            "line_text": "① 법 제18조에 따라 유어행위(游漁行爲)를 하는 자는 어구를 사용하여 수산동식물을 포획ㆍ채취할 수 있다. 다만, 다음 각 호의 어느 하나에 해당하는 것을 사용해서는 아니 된다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0014",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제14조",
-            "source_clause": "제14조",
-            "link_text": "제18조",
-            "line_text": "① 법 제18조에 따라 유어행위(游漁行爲)를 하는 자는 어구를 사용하여 수산동식물을 포획ㆍ채취할 수 있다. 다만, 다음 각 호의 어느 하나에 해당하는 것을 사용해서는 아니 된다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "제18조",
-            "target_article_title": "유어질서",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법/제18조",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0014",
-            "reference_id": "law:내수면어업법#JO0018",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -1845,27 +1167,6 @@
             "target_category": "법령",
             "source_article_no": "제15조",
             "source_clause": "제15조",
-            "link_text": "법",
-            "line_text": "제15조(유해어법의 사용허가) 폭발물, 유독물 또는 전류를 사용하여 수산동식물을 포획ㆍ채취하기 위하여 법 제19조 단서에 따른 사용허가를 받으려는 자는 유해어법의 사용허가신청서를 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장에게 제출하여야 한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0015",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조",
-            "source_clause": "제15조",
             "link_text": "제19조",
             "line_text": "제15조(유해어법의 사용허가) 폭발물, 유독물 또는 전류를 사용하여 수산동식물을 포획ㆍ채취하기 위하여 법 제19조 단서에 따른 사용허가를 받으려는 자는 유해어법의 사용허가신청서를 특별자치도지사ㆍ시장ㆍ군수ㆍ구청장에게 제출하여야 한다.",
             "target_law_name": "내수면어업법",
@@ -1877,9 +1178,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0015",
             "reference_id": "law:내수면어업법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -1903,27 +1202,6 @@
             "target_category": "법령",
             "source_article_no": "제15조의2",
             "source_clause": "제15조의2",
-            "link_text": "법",
-            "line_text": "제15조의2(어도종합관리계획의 변경) 법 제19조의3제2항 단서에서 \"대통령령으로 정하는 경미한 사항\"이란 어도종합관리계획에서 정한 사업비의 10분의 1 범위에서의 증감을 말한다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0015_02",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조의2",
-            "source_clause": "제15조의2",
             "link_text": "제19조의3",
             "line_text": "제15조의2(어도종합관리계획의 변경) 법 제19조의3제2항 단서에서 \"대통령령으로 정하는 경미한 사항\"이란 어도종합관리계획에서 정한 사업비의 10분의 1 범위에서의 증감을 말한다.",
             "target_law_name": "내수면어업법",
@@ -1935,9 +1213,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0015_02",
             "reference_id": "law:내수면어업법#JO0019_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -1956,9 +1232,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0015_02",
             "reference_id": "law:내수면어업법#JO0019_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[본조신설 2012.11.12]",
@@ -1982,27 +1256,6 @@
             "target_category": "법령",
             "source_article_no": "제15조의3",
             "source_clause": "제15조의3",
-            "link_text": "법",
-            "line_text": "제15조의3(실태조사의 시기ㆍ범위 및 방법 등)",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0015_03",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조의3",
-            "source_clause": "제15조의3",
             "link_text": "제19조의4",
             "line_text": "① 법 제19조의4에 따른 실태조사(이하 \"실태조사\"라 한다)는 다음 각 호의 구분에 따라 실시한다.",
             "target_law_name": "내수면어업법",
@@ -2014,30 +1267,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0015_03",
             "reference_id": "law:내수면어업법#JO0019_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조의3",
-            "source_clause": "제15조의3",
-            "link_text": "법",
-            "line_text": "제15조의3(실태조사의 시기ㆍ범위 및 방법 등)",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0015_03",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -2056,9 +1286,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0015_03",
             "reference_id": "law:내수면어업법#JO0019_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -2077,9 +1305,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0015_03",
             "reference_id": "law:내수면어업법#JO0019_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[본조신설 2012.11.12]",
@@ -2103,27 +1329,6 @@
             "target_category": "법령",
             "source_article_no": "제15조의4",
             "source_clause": "제15조의4",
-            "link_text": "법",
-            "line_text": "제15조의4(조치명령 등의 방법 및 절차)",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0015_04",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조의4",
-            "source_clause": "제15조의4",
             "link_text": "제19조의7",
             "line_text": "① 법 제19조의7제1항에 따라 해양수산부장관 및 지방자치단체의 장은 어도를 설치한 자에게 시정을 명하거나 필요한 조치를 명하려는 경우에는 그 사유와 이행 방법 및 기간 등을 문서로 통보하여야 한다. <개정 2013.3.23>",
             "target_law_name": "내수면어업법",
@@ -2135,9 +1340,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0015_04",
             "reference_id": "law:내수면어업법#JO0019_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -2156,9 +1359,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0015_04",
             "reference_id": "law:내수면어업법#JO0019_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           }
         ],
         "note": "[본조신설 2012.11.12]",
@@ -2182,27 +1383,6 @@
             "target_category": "법령",
             "source_article_no": "제16조",
             "source_clause": "제16조",
-            "link_text": "법",
-            "line_text": "① 법 제21조제1항에 따라 보상을 받으려는 자는 다음 각 호의 사항을 적은 청구서에 손실을 증명할 수 있는 서류를 첨부하여 그 처분을 한 행정관청에 제출하여야 한다. <개정 2015.12.30>",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0016",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제16조",
-            "source_clause": "제16조",
             "link_text": "제21조",
             "line_text": "① 법 제21조제1항에 따라 보상을 받으려는 자는 다음 각 호의 사항을 적은 청구서에 손실을 증명할 수 있는 서류를 첨부하여 그 처분을 한 행정관청에 제출하여야 한다. <개정 2015.12.30>",
             "target_law_name": "내수면어업법",
@@ -2214,9 +1394,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0016",
             "reference_id": "law:내수면어업법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -2235,9 +1413,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0016",
             "reference_id": "law:내수면어업법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2256,30 +1432,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0016",
             "reference_id": "law:내수면어업법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제16조",
-            "source_clause": "제16조",
-            "link_text": "「수산자원관리법」",
-            "line_text": "1. 면허ㆍ허가ㆍ신고번호 또는 법 제22조에 따라 준용되는 「수산자원관리법」 제43조제2항에 따라 공사의 명령을 받은 자의 성명(법인 또는 단체의 경우에는 명칭 및 대표자 성명)ㆍ주소 및 생년월일",
-            "target_law_name": "수산자원관리법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259927",
-            "target_url": "https://www.law.go.kr/법령/수산자원관리법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0016",
-            "reference_id": "law:수산자원관리법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2292,15 +1445,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제43조",
             "target_article_title": "소하성어류의 보호와 인공부화ㆍ방류",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제43조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법시행령#JO0016",
             "reference_id": "law:수산자원관리법#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -2313,36 +1464,13 @@
             "target_law_name": "수산자원관리법",
             "target_article_no": "제43조",
             "target_article_title": "소하성어류의 보호와 인공부화ㆍ방류",
-            "target_mst": "259927",
+            "target_mst": "284375",
             "target_url": "https://www.law.go.kr/법령/수산자원관리법/제43조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법시행령#JO0016",
             "reference_id": "law:수산자원관리법#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json",
-            "target_git_path": "수산자원관리법/법률/수산자원관리법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제16조",
-            "source_clause": "제16조",
-            "link_text": "「수산업법」",
-            "line_text": "② 행정관청은 제1항에 따라 청구서를 받으면 그 내용을 조사ㆍ검토한 후 그에 관한 의견서를 해당 보상신청인과 「수산업법」 제88조제2항에 따른 수익자(수익자가 있는 경우만 해당한다. 이하 같다)에게 보내야 한다. <개정 2023.1.10>",
-            "target_law_name": "수산업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "270747",
-            "target_url": "https://www.law.go.kr/법령/수산업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0016",
-            "reference_id": "law:수산업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산자원관리법/법률/수산자원관리법.json"
           },
           {
             "relation_type": "citation",
@@ -2355,15 +1483,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제88조",
             "target_article_title": "보상",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제88조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법시행령#JO0016",
             "reference_id": "law:수산업법#JO0088",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           },
           {
             "relation_type": "citation",
@@ -2376,15 +1502,13 @@
             "target_law_name": "수산업법",
             "target_article_no": "제88조",
             "target_article_title": "보상",
-            "target_mst": "270747",
+            "target_mst": "285535",
             "target_url": "https://www.law.go.kr/법령/수산업법/제88조",
             "resolve_method": "pop",
             "source_provision_id": "law:내수면어업법시행령#JO0016",
             "reference_id": "law:수산업법#JO0088",
             "target_repo": "LAW",
-            "target_git_path_guess": "수산업법/법률/수산업법.json",
-            "target_git_path": "수산업법/법률/수산업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수산업법/법률/수산업법.json"
           }
         ],
         "note": "[전문개정 2010.6.8]",
@@ -2408,27 +1532,6 @@
             "target_category": "법령",
             "source_article_no": "제17조",
             "source_clause": "제17조",
-            "link_text": "법",
-            "line_text": "제17조(포획ㆍ채취 금지) 법 제21조의2에 따라 내수면 수산자원의 포획ㆍ채취가 금지되는 기간ㆍ구역 및 체장은 별표 1과 같다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0017",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제17조",
-            "source_clause": "제17조",
             "link_text": "제21조의2",
             "line_text": "제17조(포획ㆍ채취 금지) 법 제21조의2에 따라 내수면 수산자원의 포획ㆍ채취가 금지되는 기간ㆍ구역 및 체장은 별표 1과 같다.",
             "target_law_name": "내수면어업법",
@@ -2440,9 +1543,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0017",
             "reference_id": "law:내수면어업법#JO0021_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -2466,10 +1567,7 @@
             "target_unit": "BYL0001",
             "reference_id": "law:내수면어업법시행령#BYL0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_file_path": "내수면어업법/시행령/별표/별표1_내수면 수산자원의 포획ㆍ채취가 금지되는 기간ㆍ구역 및 체장(제17조 관련).hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[본조신설 2010.6.8]",
@@ -2507,27 +1605,6 @@
             "target_category": "법령",
             "source_article_no": "제18조",
             "source_clause": "제18조",
-            "link_text": "법",
-            "line_text": "제18조(과태료의 부과기준) 법 제27조제1항 및 제2항에 따른 과태료의 부과기준은 별표 2와 같다.",
-            "target_law_name": "내수면어업법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "259909",
-            "target_url": "https://www.law.go.kr/법령/내수면어업법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:내수면어업법시행령#JO0018",
-            "reference_id": "law:내수면어업법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제18조",
-            "source_clause": "제18조",
             "link_text": "제27조",
             "line_text": "제18조(과태료의 부과기준) 법 제27조제1항 및 제2항에 따른 과태료의 부과기준은 별표 2와 같다.",
             "target_law_name": "내수면어업법",
@@ -2539,9 +1616,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0018",
             "reference_id": "law:내수면어업법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -2560,9 +1635,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0018",
             "reference_id": "law:내수면어업법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "citation",
@@ -2581,9 +1654,7 @@
             "source_provision_id": "law:내수면어업법시행령#JO0018",
             "reference_id": "law:내수면어업법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json",
-            "target_git_path": "내수면어업법/법률/내수면어업법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/법률/내수면어업법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -2607,10 +1678,7 @@
             "target_unit": "BYL0002",
             "reference_id": "law:내수면어업법시행령#BYL0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-            "target_git_file_path": "내수면어업법/시행령/별표/별표2_과태료의 부과기준(제18조 관련).hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "내수면어업법/시행령/내수면어업법 시행령.json"
           }
         ],
         "note": "[전문개정 2012.11.12]",
@@ -3134,18 +2202,18 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 105,
+    "relations_total": 67,
     "by_category": {
-      "법령": 105
+      "법령": 67
     },
     "by_relation_type": {
-      "citation": 101,
+      "citation": 63,
       "delegation": 1,
       "internal_ref": 1,
       "appendix_ref": 2
     },
     "articles_total": 22,
-    "articles_with_relations": 21,
+    "articles_with_relations": 20,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -3153,8 +2221,9 @@
     "ordinance_docs_total": 0,
     "addenda_count": 34,
     "appendices_count": 2,
-    "pop_miss": 1,
+    "pop_miss": 39,
     "pop_miss_by_reason": {
+      "target_name_missing": 38,
       "target_article_missing": 1
     },
     "pop_skipped_addendum": 0
@@ -3168,6 +2237,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "내수면어업법/시행령/내수면어업법 시행령.json",
-  "_schlpub_id_suffix": "시행령"
+  "git_path": "내수면어업법/시행령/내수면어업법 시행령.json"
 }
