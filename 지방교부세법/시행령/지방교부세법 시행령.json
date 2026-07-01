@@ -35,21 +35,21 @@
       "부서단위": [
         {
           "부서연락처": "044-205-4161",
-          "부서키": "422229",
+          "부서키": "434813",
           "부서명": "안전사업조정과",
           "소관부처명": "행정안전부",
           "소관부처코드": "1311000"
         },
         {
           "부서연락처": "044-205-3754",
-          "부서키": "422231",
+          "부서키": "434815",
           "부서명": "교부세과",
           "소관부처명": "행정안전부",
           "소관부처코드": "1741000"
         },
         {
           "부서연락처": "044-205-3753",
-          "부서키": "422233",
+          "부서키": "434817",
           "부서명": "교부세과 - 보통교부세 총괄",
           "소관부처명": "행정안전부",
           "소관부처코드": "1311000"
@@ -74,29 +74,7 @@
         "chapter_path": "",
         "content": "제1조(목적) 이 영은 「지방교부세법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
         "enforcement_date": "20260701",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제1조",
-            "source_clause": "제1조",
-            "link_text": "「지방교부세법」",
-            "line_text": "제1조(목적) 이 영은 「지방교부세법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0001",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2011.12.30]",
         "revision_type": "타법개정",
         "changed": "N",
@@ -118,27 +96,6 @@
             "target_category": "법령",
             "source_article_no": "제2조",
             "source_clause": "제2조",
-            "link_text": "「지방교부세법」",
-            "line_text": "제2조(교부세액의 산정일) 지방교부세(이하 \"교부세\"라 한다)는 매년 1월 1일을 기준으로 산정한다. 다만, 「지방교부세법」(이하 \"법\"이라 한다) 제9조에 따른 특별교부세는 그 사유가 발생한 때를 기준으로 산정한다.",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0002",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
             "link_text": "제9조",
             "line_text": "제2조(교부세액의 산정일) 지방교부세(이하 \"교부세\"라 한다)는 매년 1월 1일을 기준으로 산정한다. 다만, 「지방교부세법」(이하 \"법\"이라 한다) 제9조에 따른 특별교부세는 그 사유가 발생한 때를 기준으로 산정한다.",
             "target_law_name": "지방교부세법",
@@ -150,9 +107,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0002",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -203,9 +158,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0003_02",
             "reference_id": "law:지방교부세법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -224,9 +177,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0003_02",
             "reference_id": "law:지방교부세법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -245,9 +196,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0003_02",
             "reference_id": "law:지방교부세법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -266,9 +215,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0003_02",
             "reference_id": "law:지방교부세법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -307,27 +254,6 @@
             "target_category": "법령",
             "source_article_no": "제4조",
             "source_clause": "제4조",
-            "link_text": "법",
-            "line_text": "제4조(보통교부세의 산정기초) 법 제6조제1항에 따른 보통교부세는 제8조에 따라 보정(補正)한 기준재정수입액이 제7조에 따라 보정한 기준재정수요액에 못 미치는 금액을 기초로 산정한다.",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0004",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
             "link_text": "제6조",
             "line_text": "제4조(보통교부세의 산정기초) 법 제6조제1항에 따른 보통교부세는 제8조에 따라 보정(補正)한 기준재정수입액이 제7조에 따라 보정한 기준재정수요액에 못 미치는 금액을 기초로 산정한다.",
             "target_law_name": "지방교부세법",
@@ -339,9 +265,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0004",
             "reference_id": "law:지방교부세법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -360,9 +284,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0004",
             "reference_id": "law:지방교부세법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -381,9 +303,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0004",
             "reference_id": "law:지방교부세법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -402,9 +322,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0004",
             "reference_id": "law:지방교부세법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -428,27 +346,6 @@
             "target_category": "법령",
             "source_article_no": "제5조",
             "source_clause": "제5조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제2항에 따른 측정항목 및 측정단위는 별표 1과 같다.",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0005",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
             "link_text": "제7조",
             "line_text": "① 법 제7조제2항에 따른 측정항목 및 측정단위는 별표 1과 같다.",
             "target_law_name": "지방교부세법",
@@ -460,9 +357,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0005",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -481,9 +376,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0005",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -507,10 +400,7 @@
             "target_unit": "BYL0001",
             "reference_id": "law:지방교부세법시행령#BYL0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_file_path": "지방교부세법/시행령/별표/별표1_측정항목ㆍ측정단위표(제5조제1항 관련).hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -534,10 +424,7 @@
             "target_unit": "BYL0002",
             "reference_id": "law:지방교부세법시행령#BYL0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_file_path": "지방교부세법/시행령/별표/별표2_측정단위의 산정기준(제5조제2항 관련).hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -561,27 +448,6 @@
             "target_category": "법령",
             "source_article_no": "제6조",
             "source_clause": "제6조",
-            "link_text": "법",
-            "line_text": "제6조(단위비용의 기준) 법 제7조제2항에 따른 단위비용은 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도ㆍ특별자치도ㆍ시 및 군별로 구분하여 정한다. 이 경우 지방자치단체의 직전 연도 예산을 기준으로 법 제8조제2항에 따른 기준세율을 고려하되, 물가상승 및 재정여건 등 단위비용 결정 요인의 변동이 있는 경우에는 이를 반영한다. <개정 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0006",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제6조",
-            "source_clause": "제6조",
             "link_text": "제7조",
             "line_text": "제6조(단위비용의 기준) 법 제7조제2항에 따른 단위비용은 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도ㆍ특별자치도ㆍ시 및 군별로 구분하여 정한다. 이 경우 지방자치단체의 직전 연도 예산을 기준으로 법 제8조제2항에 따른 기준세율을 고려하되, 물가상승 및 재정여건 등 단위비용 결정 요인의 변동이 있는 경우에는 이를 반영한다. <개정 2026.6.23>",
             "target_law_name": "지방교부세법",
@@ -593,9 +459,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0006",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -614,30 +478,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0006",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제6조",
-            "source_clause": "제6조",
-            "link_text": "법",
-            "line_text": "제6조(단위비용의 기준) 법 제7조제2항에 따른 단위비용은 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도ㆍ특별자치도ㆍ시 및 군별로 구분하여 정한다. 이 경우 지방자치단체의 직전 연도 예산을 기준으로 법 제8조제2항에 따른 기준세율을 고려하되, 물가상승 및 재정여건 등 단위비용 결정 요인의 변동이 있는 경우에는 이를 반영한다. <개정 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0006",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -656,9 +497,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0006",
             "reference_id": "law:지방교부세법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -677,9 +516,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0006",
             "reference_id": "law:지방교부세법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -704,27 +541,6 @@
             "target_category": "법령",
             "source_article_no": "제7조",
             "source_clause": "제7조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제3항에 따른 단위비용의 조정이나 기준재정수요액의 보정은 측정단위의 산정기준, 단위비용, 물가지수, 그 밖에 기준재정수요액 산정에 관계되는 사항을 기초로 하여 일정한 기준이나 객관적인 원칙에 따라 하여야 한다.",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0007",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
             "link_text": "제7조",
             "line_text": "제7조(기준재정수요액의 보정)",
             "target_law_name": "지방교부세법",
@@ -736,9 +552,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -757,30 +571,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제3항에 따른 단위비용의 조정이나 기준재정수요액의 보정은 측정단위의 산정기준, 단위비용, 물가지수, 그 밖에 기준재정수요액 산정에 관계되는 사항을 기초로 하여 일정한 기준이나 객관적인 원칙에 따라 하여야 한다.",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0007",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -799,9 +590,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -820,9 +609,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -841,30 +628,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "「섬 발전 촉진법」",
-            "line_text": "1. 「섬 발전 촉진법」 제4조제2항에 따라 행정안전부장관이 지정하는 섬",
-            "target_law_name": "섬 발전 촉진법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "258727",
-            "target_url": "https://www.law.go.kr/법령/섬 발전 촉진법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0007",
-            "reference_id": "law:섬발전촉진법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "섬 발전 촉진법/법률/섬 발전 촉진법.json",
-            "target_git_path": "섬 발전 촉진법/법률/섬 발전 촉진법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -883,9 +647,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "law:섬발전촉진법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "섬 발전 촉진법/법률/섬 발전 촉진법.json",
-            "target_git_path": "섬 발전 촉진법/법률/섬 발전 촉진법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "섬 발전 촉진법/법률/섬 발전 촉진법.json"
           },
           {
             "relation_type": "citation",
@@ -904,30 +666,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "law:섬발전촉진법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "섬 발전 촉진법/법률/섬 발전 촉진법.json",
-            "target_git_path": "섬 발전 촉진법/법률/섬 발전 촉진법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "법",
-            "line_text": "① 법 제7조제3항에 따른 단위비용의 조정이나 기준재정수요액의 보정은 측정단위의 산정기준, 단위비용, 물가지수, 그 밖에 기준재정수요액 산정에 관계되는 사항을 기초로 하여 일정한 기준이나 객관적인 원칙에 따라 하여야 한다.",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0007",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "섬 발전 촉진법/법률/섬 발전 촉진법.json"
           },
           {
             "relation_type": "citation",
@@ -946,9 +685,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -967,9 +704,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "delegation",
@@ -988,11 +723,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "admrul:개발대상도서지정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "개발대상도서 지정/개발대상도서 지정.json",
-            "target_git_path": "개발대상도서 지정/개발대상도서 지정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "개발대상도서 지정/개발대상도서 지정.json"
           },
           {
             "relation_type": "delegation",
@@ -1013,9 +744,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007",
             "reference_id": "admrul:개발대상도서지정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "개발대상도서 지정/개발대상도서 지정.json",
-            "target_git_path": "개발대상도서 지정/개발대상도서 지정.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "개발대상도서 지정/개발대상도서 지정.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -1039,27 +768,6 @@
             "target_category": "법령",
             "source_article_no": "제7조의2",
             "source_clause": "제7조의2",
-            "link_text": "「세종특별자치시 설치 등에 관한 특별법」",
-            "line_text": "① 행정안전부장관은 「세종특별자치시 설치 등에 관한 특별법」 제14조제2항에 따라 기준재정수요액을 보정할 때에는 기준재정수요액에 기준재정수요액과 기준재정수입액의 차액의 100분의 25에 해당하는 금액을 더하여 보정한다. <개정 2013.3.23, 2014.4.22, 2014.11.19, 2017.7.26>",
-            "target_law_name": "세종특별자치시 설치 등에 관한 특별법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286573",
-            "target_url": "https://www.law.go.kr/법령/세종특별자치시 설치 등에 관한 특별법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0007_02",
-            "reference_id": "law:세종특별자치시설치등에관한특별법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "세종특별자치시 설치 등에 관한 특별법/법률/세종특별자치시 설치 등에 관한 특별법.json",
-            "target_git_path": "세종특별자치시 설치 등에 관한 특별법/법률/세종특별자치시 설치 등에 관한 특별법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조의2",
-            "source_clause": "제7조의2",
             "link_text": "제14조",
             "line_text": "① 행정안전부장관은 「세종특별자치시 설치 등에 관한 특별법」 제14조제2항에 따라 기준재정수요액을 보정할 때에는 기준재정수요액에 기준재정수요액과 기준재정수입액의 차액의 100분의 25에 해당하는 금액을 더하여 보정한다. <개정 2013.3.23, 2014.4.22, 2014.11.19, 2017.7.26>",
             "target_law_name": "세종특별자치시 설치 등에 관한 특별법",
@@ -1071,9 +779,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007_02",
             "reference_id": "law:세종특별자치시설치등에관한특별법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "세종특별자치시 설치 등에 관한 특별법/법률/세종특별자치시 설치 등에 관한 특별법.json",
-            "target_git_path": "세종특별자치시 설치 등에 관한 특별법/법률/세종특별자치시 설치 등에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "세종특별자치시 설치 등에 관한 특별법/법률/세종특별자치시 설치 등에 관한 특별법.json"
           },
           {
             "relation_type": "citation",
@@ -1092,9 +798,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0007_02",
             "reference_id": "law:세종특별자치시설치등에관한특별법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "세종특별자치시 설치 등에 관한 특별법/법률/세종특별자치시 설치 등에 관한 특별법.json",
-            "target_git_path": "세종특별자치시 설치 등에 관한 특별법/법률/세종특별자치시 설치 등에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "세종특별자치시 설치 등에 관한 특별법/법률/세종특별자치시 설치 등에 관한 특별법.json"
           }
         ],
         "note": "[본조신설 2013.1.1]",
@@ -1118,27 +822,6 @@
             "target_category": "법령",
             "source_article_no": "제8조",
             "source_clause": "제8조",
-            "link_text": "법",
-            "line_text": "① 법 제8조제3항에 따른 기준재정수입액의 보정은 지방자치단체의 부동산교부세수입과 세외수입 등으로 한다. 이 경우 구체적인 보정의 대상 및 방법 등은 행정안전부령으로 정한다. <개정 2015.12.10, 2017.7.26>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0008",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
             "link_text": "제8조",
             "line_text": "제8조(기준재정수입액의 보정)",
             "target_law_name": "지방교부세법",
@@ -1150,9 +833,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0008",
             "reference_id": "law:지방교부세법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1171,9 +852,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0008",
             "reference_id": "law:지방교부세법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "delegation",
@@ -1192,9 +871,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0008",
             "reference_id": "law:지방교부세법시행규칙#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행규칙/지방교부세법 시행규칙.json",
-            "target_git_path": "지방교부세법/시행규칙/지방교부세법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행규칙/지방교부세법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -1232,27 +909,6 @@
             "target_category": "법령",
             "source_article_no": "제9조의2",
             "source_clause": "제9조의2",
-            "link_text": "법",
-            "line_text": "① 법 제9조제1항에 따른 특별교부세의 교부대상별 교부기준은 다음 각 호와 같다. <개정 2014.4.22>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0009_02",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조의2",
-            "source_clause": "제9조의2",
             "link_text": "제9조",
             "line_text": "제9조의2(특별교부세의 교부기준 등)",
             "target_law_name": "지방교부세법",
@@ -1264,9 +920,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1285,30 +939,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조의2",
-            "source_clause": "제9조의2",
-            "link_text": "법",
-            "line_text": "① 법 제9조제1항에 따른 특별교부세의 교부대상별 교부기준은 다음 각 호와 같다. <개정 2014.4.22>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0009_02",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1327,9 +958,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1348,9 +977,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1369,30 +996,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조의2",
-            "source_clause": "제9조의2",
-            "link_text": "법",
-            "line_text": "① 법 제9조제1항에 따른 특별교부세의 교부대상별 교부기준은 다음 각 호와 같다. <개정 2014.4.22>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0009_02",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1411,9 +1015,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1432,9 +1034,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1453,30 +1053,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조의2",
-            "source_clause": "제9조의2",
-            "link_text": "법",
-            "line_text": "① 법 제9조제1항에 따른 특별교부세의 교부대상별 교부기준은 다음 각 호와 같다. <개정 2014.4.22>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0009_02",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1495,9 +1072,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1516,9 +1091,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1537,30 +1110,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조의2",
-            "source_clause": "제9조의2",
-            "link_text": "법",
-            "line_text": "① 법 제9조제1항에 따른 특별교부세의 교부대상별 교부기준은 다음 각 호와 같다. <개정 2014.4.22>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0009_02",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1579,9 +1129,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1600,9 +1148,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1621,9 +1167,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0009_02",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -1675,27 +1219,6 @@
             "target_category": "법령",
             "source_article_no": "제10조의3",
             "source_clause": "제10조의3",
-            "link_text": "법",
-            "line_text": "① 법 제9조의3제2항에 따른 부동산교부세의 교부기준은 다음 각 호와 같다. <개정 2015.12.10, 2024.12.10>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0010_03",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조의3",
-            "source_clause": "제10조의3",
             "link_text": "제9조의3",
             "line_text": "① 법 제9조의3제2항에 따른 부동산교부세의 교부기준은 다음 각 호와 같다. <개정 2015.12.10, 2024.12.10>",
             "target_law_name": "지방교부세법",
@@ -1707,9 +1230,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_03",
             "reference_id": "law:지방교부세법#JO0009_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1728,30 +1249,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_03",
             "reference_id": "law:지방교부세법#JO0009_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조의3",
-            "source_clause": "제10조의3",
-            "link_text": "법",
-            "line_text": "① 법 제9조의3제2항에 따른 부동산교부세의 교부기준은 다음 각 호와 같다. <개정 2015.12.10, 2024.12.10>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0010_03",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1770,9 +1268,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_03",
             "reference_id": "law:지방교부세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1791,9 +1287,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_03",
             "reference_id": "law:지방교부세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1812,9 +1306,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_03",
             "reference_id": "law:지방교부세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "delegation",
@@ -1833,9 +1325,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_03",
             "reference_id": "law:지방교부세법시행규칙#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행규칙/지방교부세법 시행규칙.json",
-            "target_git_path": "지방교부세법/시행규칙/지방교부세법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행규칙/지방교부세법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1854,9 +1344,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_03",
             "reference_id": "law:지방교부세법시행규칙#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행규칙/지방교부세법 시행규칙.json",
-            "target_git_path": "지방교부세법/시행규칙/지방교부세법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행규칙/지방교부세법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1875,9 +1363,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_03",
             "reference_id": "law:지방교부세법시행규칙#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행규칙/지방교부세법 시행규칙.json",
-            "target_git_path": "지방교부세법/시행규칙/지방교부세법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행규칙/지방교부세법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -1901,27 +1387,6 @@
             "target_category": "법령",
             "source_article_no": "제10조의4",
             "source_clause": "제10조의4",
-            "link_text": "법",
-            "line_text": "① 법 제9조의4제1항에 따른 소방안전교부세는 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도 및 특별자치도(이하 \"시ㆍ도\"라 한다)에 교부한다. 이 경우 「지방자치분권 및 지역균형발전에 관한 특별법」 제59조제4호에 따라 소방사무를 처리하는 인구 100만 이상 대도시를 관할하는 시ㆍ도에 대해서는 그 대도시에 지급되는 금액을 별도로 구분하여 교부한다. <개정 2018.5.21, 2023.7.7, 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0010_04",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조의4",
-            "source_clause": "제10조의4",
             "link_text": "제9조의4",
             "line_text": "① 법 제9조의4제1항에 따른 소방안전교부세는 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도 및 특별자치도(이하 \"시ㆍ도\"라 한다)에 교부한다. 이 경우 「지방자치분권 및 지역균형발전에 관한 특별법」 제59조제4호에 따라 소방사무를 처리하는 인구 100만 이상 대도시를 관할하는 시ㆍ도에 대해서는 그 대도시에 지급되는 금액을 별도로 구분하여 교부한다. <개정 2018.5.21, 2023.7.7, 2026.6.23>",
             "target_law_name": "지방교부세법",
@@ -1933,9 +1398,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
             "reference_id": "law:지방교부세법#JO0009_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1954,28 +1417,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
             "reference_id": "law:지방교부세법#JO0009_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조의4",
-            "source_clause": "제10조의4",
-            "link_text": "「지방자치분권 및 지역균형발전에 관한 특별법」",
-            "line_text": "① 법 제9조의4제1항에 따른 소방안전교부세는 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도 및 특별자치도(이하 \"시ㆍ도\"라 한다)에 교부한다. 이 경우 「지방자치분권 및 지역균형발전에 관한 특별법」 제59조제4호에 따라 소방사무를 처리하는 인구 100만 이상 대도시를 관할하는 시ㆍ도에 대해서는 그 대도시에 지급되는 금액을 별도로 구분하여 교부한다. <개정 2018.5.21, 2023.7.7, 2026.6.23>",
-            "target_law_name": "지방자치분권 및 지역균형발전에 관한 특별법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284105",
-            "target_url": "https://www.law.go.kr/법령/지방자치분권 및 지역균형발전에 관한 특별법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0010_04",
-            "reference_id": "law:지방자치분권및지역균형발전에관한특별법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치분권 및 지역균형발전에 관한 특별법/법률/지방자치분권 및 지역균형발전에 관한 특별법.json"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -1988,7 +1430,7 @@
             "target_law_name": "지방자치분권 및 지역균형발전에 관한 특별법",
             "target_article_no": "제59조",
             "target_article_title": "특례시의 사무 특례",
-            "target_mst": "284105",
+            "target_mst": "285293",
             "target_url": "https://www.law.go.kr/법령/지방자치분권 및 지역균형발전에 관한 특별법/제59조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
@@ -2007,7 +1449,7 @@
             "target_law_name": "지방자치분권 및 지역균형발전에 관한 특별법",
             "target_article_no": "제59조",
             "target_article_title": "특례시의 사무 특례",
-            "target_mst": "284105",
+            "target_mst": "285293",
             "target_url": "https://www.law.go.kr/법령/지방자치분권 및 지역균형발전에 관한 특별법/제59조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
@@ -2021,27 +1463,6 @@
             "target_category": "법령",
             "source_article_no": "제10조의4",
             "source_clause": "제10조의4",
-            "link_text": "법",
-            "line_text": "① 법 제9조의4제1항에 따른 소방안전교부세는 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도 및 특별자치도(이하 \"시ㆍ도\"라 한다)에 교부한다. 이 경우 「지방자치분권 및 지역균형발전에 관한 특별법」 제59조제4호에 따라 소방사무를 처리하는 인구 100만 이상 대도시를 관할하는 시ㆍ도에 대해서는 그 대도시에 지급되는 금액을 별도로 구분하여 교부한다. <개정 2018.5.21, 2023.7.7, 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0010_04",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조의4",
-            "source_clause": "제10조의4",
             "link_text": "제9조의4",
             "line_text": "① 법 제9조의4제1항에 따른 소방안전교부세는 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도 및 특별자치도(이하 \"시ㆍ도\"라 한다)에 교부한다. 이 경우 「지방자치분권 및 지역균형발전에 관한 특별법」 제59조제4호에 따라 소방사무를 처리하는 인구 100만 이상 대도시를 관할하는 시ㆍ도에 대해서는 그 대도시에 지급되는 금액을 별도로 구분하여 교부한다. <개정 2018.5.21, 2023.7.7, 2026.6.23>",
             "target_law_name": "지방교부세법",
@@ -2053,9 +1474,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
             "reference_id": "law:지방교부세법#JO0009_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -2074,30 +1493,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
             "reference_id": "law:지방교부세법#JO0009_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조의4",
-            "source_clause": "제10조의4",
-            "link_text": "법",
-            "line_text": "① 법 제9조의4제1항에 따른 소방안전교부세는 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도 및 특별자치도(이하 \"시ㆍ도\"라 한다)에 교부한다. 이 경우 「지방자치분권 및 지역균형발전에 관한 특별법」 제59조제4호에 따라 소방사무를 처리하는 인구 100만 이상 대도시를 관할하는 시ㆍ도에 대해서는 그 대도시에 지급되는 금액을 별도로 구분하여 교부한다. <개정 2018.5.21, 2023.7.7, 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0010_04",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -2116,9 +1512,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
             "reference_id": "law:지방교부세법#JO0009_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -2137,30 +1531,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
             "reference_id": "law:지방교부세법#JO0009_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조의4",
-            "source_clause": "제10조의4",
-            "link_text": "법",
-            "line_text": "① 법 제9조의4제1항에 따른 소방안전교부세는 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도 및 특별자치도(이하 \"시ㆍ도\"라 한다)에 교부한다. 이 경우 「지방자치분권 및 지역균형발전에 관한 특별법」 제59조제4호에 따라 소방사무를 처리하는 인구 100만 이상 대도시를 관할하는 시ㆍ도에 대해서는 그 대도시에 지급되는 금액을 별도로 구분하여 교부한다. <개정 2018.5.21, 2023.7.7, 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0010_04",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -2179,9 +1550,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
             "reference_id": "law:지방교부세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -2200,9 +1569,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
             "reference_id": "law:지방교부세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -2221,9 +1588,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0010_04",
             "reference_id": "law:지방교부세법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "delegation",
@@ -2282,27 +1647,6 @@
             "target_category": "법령",
             "source_article_no": "제12조",
             "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 법 제11조제2항에 따른 지방자치단체가 법령을 위반하여 지나치게 많은 경비를 지출하였거나 수입 확보를 위한 징수를 게을리한 경우와 그에 따른 교부세의 감액 또는 반환 금액의 범위는 다음 각 호에 따른다. <개정 2013.1.1, 2013.3.23, 2014.11.19, 2014.11.28, 2015.12.10, 2016.4.28, 2017.7.26, 2021.7.13, 2021.12.16, 2024.6.18, 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
             "link_text": "제11조",
             "line_text": "① 법 제11조제2항에 따른 지방자치단체가 법령을 위반하여 지나치게 많은 경비를 지출하였거나 수입 확보를 위한 징수를 게을리한 경우와 그에 따른 교부세의 감액 또는 반환 금액의 범위는 다음 각 호에 따른다. <개정 2013.1.1, 2013.3.23, 2014.11.19, 2014.11.28, 2015.12.10, 2016.4.28, 2017.7.26, 2021.7.13, 2021.12.16, 2024.6.18, 2026.6.23>",
             "target_law_name": "지방교부세법",
@@ -2314,9 +1658,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방교부세법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -2335,30 +1677,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방교부세법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방재정법」",
-            "line_text": "1. 「지방재정법」 제11조제2항 단서 및 같은 조 제3항에 따라 행정안전부장관의 지방채 발행 승인을 받지 아니하거나 지방채 발행 승인 결과를 따르지 아니하고 지방채를 발행한 경우: 승인을 받지 아니하거나 승인 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -2371,15 +1690,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제11조",
             "target_article_title": "지방채의 발행",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제11조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2392,15 +1709,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제11조",
             "target_article_title": "지방채의 발행",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제11조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2413,15 +1728,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제11조",
             "target_article_title": "지방채의 발행",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제11조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2434,36 +1747,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제11조",
             "target_article_title": "지방채의 발행",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제11조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방재정법」",
-            "line_text": "1. 「지방재정법」 제11조제2항 단서 및 같은 조 제3항에 따라 행정안전부장관의 지방채 발행 승인을 받지 아니하거나 지방채 발행 승인 결과를 따르지 아니하고 지방채를 발행한 경우: 승인을 받지 아니하거나 승인 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2476,15 +1766,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제13조",
             "target_article_title": "보증채무부담행위 등",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제13조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2497,15 +1785,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제13조",
             "target_article_title": "보증채무부담행위 등",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제13조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2518,15 +1804,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제13조",
             "target_article_title": "보증채무부담행위 등",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제13조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2539,36 +1823,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제13조",
             "target_article_title": "보증채무부담행위 등",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제13조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방재정법」",
-            "line_text": "1. 「지방재정법」 제11조제2항 단서 및 같은 조 제3항에 따라 행정안전부장관의 지방채 발행 승인을 받지 아니하거나 지방채 발행 승인 결과를 따르지 아니하고 지방채를 발행한 경우: 승인을 받지 아니하거나 승인 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2581,15 +1842,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제18조",
             "target_article_title": "출자 또는 출연의 제한",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제18조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2602,36 +1861,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제18조",
             "target_article_title": "출자 또는 출연의 제한",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제18조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방자치단체 보조금 관리에 관한 법률」",
-            "line_text": "1의4. 「지방자치단체 보조금 관리에 관한 법률」 제6조제2항 전단을 위반하여 지방보조금을 운영비로 교부한 경우: 같은 항 전단을 위반하여 지방보조금을 운영비로 교부한 금액 이내",
-            "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "249861",
-            "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방자치단체보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -2644,15 +1880,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제6조",
             "target_article_title": "지방보조금의 예산 편성 및 운영",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제6조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2665,36 +1899,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제6조",
             "target_article_title": "지방보조금의 예산 편성 및 운영",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제6조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방자치단체 보조금 관리에 관한 법률」",
-            "line_text": "1의4. 「지방자치단체 보조금 관리에 관한 법률」 제6조제2항 전단을 위반하여 지방보조금을 운영비로 교부한 경우: 같은 항 전단을 위반하여 지방보조금을 운영비로 교부한 금액 이내",
-            "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "249861",
-            "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방자치단체보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2707,15 +1918,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제26조",
             "target_article_title": "지방보조금관리위원회",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제26조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2728,36 +1937,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제26조",
             "target_article_title": "지방보조금관리위원회",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제26조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방자치단체 보조금 관리에 관한 법률」",
-            "line_text": "1의4. 「지방자치단체 보조금 관리에 관한 법률」 제6조제2항 전단을 위반하여 지방보조금을 운영비로 교부한 경우: 같은 항 전단을 위반하여 지방보조금을 운영비로 교부한 금액 이내",
-            "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "249861",
-            "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방자치단체보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2770,15 +1956,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제6조",
             "target_article_title": "지방보조금의 예산 편성 및 운영",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제6조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2791,36 +1975,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제6조",
             "target_article_title": "지방보조금의 예산 편성 및 운영",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제6조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방자치단체 보조금 관리에 관한 법률」",
-            "line_text": "1의4. 「지방자치단체 보조금 관리에 관한 법률」 제6조제2항 전단을 위반하여 지방보조금을 운영비로 교부한 경우: 같은 항 전단을 위반하여 지방보조금을 운영비로 교부한 금액 이내",
-            "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "249861",
-            "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방자치단체보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2833,36 +1994,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제13조",
             "target_article_title": "지방보조금의 용도 외 사용 금지",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제13조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방자치단체 보조금 관리에 관한 법률」",
-            "line_text": "1의4. 「지방자치단체 보조금 관리에 관한 법률」 제6조제2항 전단을 위반하여 지방보조금을 운영비로 교부한 경우: 같은 항 전단을 위반하여 지방보조금을 운영비로 교부한 금액 이내",
-            "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "249861",
-            "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방자치단체보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2875,15 +2013,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제14조",
             "target_article_title": "지방보조사업의 내용 변경 등",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제14조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2896,36 +2032,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제14조",
             "target_article_title": "지방보조사업의 내용 변경 등",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제14조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방자치단체 보조금 관리에 관한 법률」",
-            "line_text": "1의4. 「지방자치단체 보조금 관리에 관한 법률」 제6조제2항 전단을 위반하여 지방보조금을 운영비로 교부한 경우: 같은 항 전단을 위반하여 지방보조금을 운영비로 교부한 금액 이내",
-            "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "249861",
-            "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방자치단체보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2938,15 +2051,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제31조",
             "target_article_title": "지방보조금의 반환",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제31조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2959,15 +2070,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제31조",
             "target_article_title": "지방보조금의 반환",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제31조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -2980,36 +2089,13 @@
             "target_law_name": "지방자치단체 보조금 관리에 관한 법률",
             "target_article_no": "제31조",
             "target_article_title": "지방보조금의 반환",
-            "target_mst": "249861",
+            "target_mst": "291237",
             "target_url": "https://www.law.go.kr/법령/지방자치단체 보조금 관리에 관한 법률/제31조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치단체보조금관리에관한법률#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_git_path": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방재정법」",
-            "line_text": "1. 「지방재정법」 제11조제2항 단서 및 같은 조 제3항에 따라 행정안전부장관의 지방채 발행 승인을 받지 아니하거나 지방채 발행 승인 결과를 따르지 아니하고 지방채를 발행한 경우: 승인을 받지 아니하거나 승인 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치단체 보조금 관리에 관한 법률/법률/지방자치단체 보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3022,36 +2108,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제37조",
             "target_article_title": "투자심사",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제37조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방재정법」",
-            "line_text": "1. 「지방재정법」 제11조제2항 단서 및 같은 조 제3항에 따라 행정안전부장관의 지방채 발행 승인을 받지 아니하거나 지방채 발행 승인 결과를 따르지 아니하고 지방채를 발행한 경우: 승인을 받지 아니하거나 승인 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3064,36 +2127,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제55조의2",
             "target_article_title": "재정위기단체와 재정주의단체의 지정 및 해제",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제55조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0055_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "같은 법",
-            "line_text": "2의2. 「지방재정법」 제55조의2에 따라 지정된 재정위기단체의 장이 같은 법 제55조의4제1항 또는 제2항을 위반하여 재정건전화계획에 의하지 아니하고 지방채 발행 등의 예산을 편성하거나 재정투자사업에 관한 예산을 편성하여 지출한 경우: 재정건전화계획에 의하지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3106,15 +2146,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제55조의4",
             "target_article_title": "재정위기단체의 지방채 발행 제한 등",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제55조의4",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0055_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3127,15 +2165,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제55조의4",
             "target_article_title": "재정위기단체의 지방채 발행 제한 등",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제55조의4",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0055_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3148,36 +2184,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제55조의4",
             "target_article_title": "재정위기단체의 지방채 발행 제한 등",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제55조의4",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0055_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방재정법」",
-            "line_text": "1. 「지방재정법」 제11조제2항 단서 및 같은 조 제3항에 따라 행정안전부장관의 지방채 발행 승인을 받지 아니하거나 지방채 발행 승인 결과를 따르지 아니하고 지방채를 발행한 경우: 승인을 받지 아니하거나 승인 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3190,15 +2203,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제38조",
             "target_article_title": "지방자치단체 재정운용 업무편람 등",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제38조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3211,36 +2222,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제38조",
             "target_article_title": "지방자치단체 재정운용 업무편람 등",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제38조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방재정법」",
-            "line_text": "1. 「지방재정법」 제11조제2항 단서 및 같은 조 제3항에 따라 행정안전부장관의 지방채 발행 승인을 받지 아니하거나 지방채 발행 승인 결과를 따르지 아니하고 지방채를 발행한 경우: 승인을 받지 아니하거나 승인 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3253,15 +2241,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제44조",
             "target_article_title": "채무부담행위",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제44조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3274,36 +2260,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제44조",
             "target_article_title": "채무부담행위",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제44조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방재정법」",
-            "line_text": "1. 「지방재정법」 제11조제2항 단서 및 같은 조 제3항에 따라 행정안전부장관의 지방채 발행 승인을 받지 아니하거나 지방채 발행 승인 결과를 따르지 아니하고 지방채를 발행한 경우: 승인을 받지 아니하거나 승인 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3316,15 +2279,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제47조의2",
             "target_article_title": "예산의 이용ㆍ이체",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제47조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0047_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3337,36 +2298,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제47조의2",
             "target_article_title": "예산의 이용ㆍ이체",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제47조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0047_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방재정법」",
-            "line_text": "1. 「지방재정법」 제11조제2항 단서 및 같은 조 제3항에 따라 행정안전부장관의 지방채 발행 승인을 받지 아니하거나 지방채 발행 승인 결과를 따르지 아니하고 지방채를 발행한 경우: 승인을 받지 아니하거나 승인 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283145",
-            "target_url": "https://www.law.go.kr/법령/지방재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3379,15 +2317,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제49조",
             "target_article_title": "예산의 전용",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제49조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0049",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3400,15 +2336,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제49조",
             "target_article_title": "예산의 전용",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제49조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0049",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3421,36 +2355,13 @@
             "target_law_name": "지방재정법",
             "target_article_no": "제49조",
             "target_article_title": "예산의 전용",
-            "target_mst": "283145",
+            "target_mst": "291245",
             "target_url": "https://www.law.go.kr/법령/지방재정법/제49조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방재정법#JO0049",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
-            "target_git_path": "지방재정법/법률/지방재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방자치법」",
-            "line_text": "5의2. 「지방자치법」 제47조제1항제8호에 따라 지방의회의 의결을 얻지 아니하고 예산 외의 의무부담을 하거나 권리를 포기한 경우: 의결을 얻지 아니하고 예산 외의 의무부담을 하여 지출하거나 권리를 포기하여 확보하지 못한 금액 이내",
-            "target_law_name": "지방자치법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284005",
-            "target_url": "https://www.law.go.kr/법령/지방자치법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방자치법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치법/법률/지방자치법.json",
-            "target_git_path": "지방자치법/법률/지방자치법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
           },
           {
             "relation_type": "citation",
@@ -3463,15 +2374,13 @@
             "target_law_name": "지방자치법",
             "target_article_no": "제47조",
             "target_article_title": "지방의회의 의결사항",
-            "target_mst": "284005",
+            "target_mst": "285291",
             "target_url": "https://www.law.go.kr/법령/지방자치법/제47조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치법/법률/지방자치법.json",
-            "target_git_path": "지방자치법/법률/지방자치법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치법/법률/지방자치법.json"
           },
           {
             "relation_type": "citation",
@@ -3484,15 +2393,13 @@
             "target_law_name": "지방자치법",
             "target_article_no": "제47조",
             "target_article_title": "지방의회의 의결사항",
-            "target_mst": "284005",
+            "target_mst": "285291",
             "target_url": "https://www.law.go.kr/법령/지방자치법/제47조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치법/법률/지방자치법.json",
-            "target_git_path": "지방자치법/법률/지방자치법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치법/법률/지방자치법.json"
           },
           {
             "relation_type": "citation",
@@ -3505,36 +2412,13 @@
             "target_law_name": "지방자치법",
             "target_article_no": "제47조",
             "target_article_title": "지방의회의 의결사항",
-            "target_mst": "284005",
+            "target_mst": "285291",
             "target_url": "https://www.law.go.kr/법령/지방자치법/제47조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치법/법률/지방자치법.json",
-            "target_git_path": "지방자치법/법률/지방자치법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「보조금 관리에 관한 법률」",
-            "line_text": "6. 「보조금 관리에 관한 법률」 제22조를 위반하여 지방자치단체가 보조금을 다른 용도에 사용한 경우: 다른 용도에 사용한 금액 이내",
-            "target_law_name": "보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286449",
-            "target_url": "https://www.law.go.kr/법령/보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치법/법률/지방자치법.json"
           },
           {
             "relation_type": "citation",
@@ -3553,30 +2437,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:보조금관리에관한법률#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「보조금 관리에 관한 법률」",
-            "line_text": "6. 「보조금 관리에 관한 법률」 제22조를 위반하여 지방자치단체가 보조금을 다른 용도에 사용한 경우: 다른 용도에 사용한 금액 이내",
-            "target_law_name": "보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286449",
-            "target_url": "https://www.law.go.kr/법령/보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3595,9 +2456,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:보조금관리에관한법률#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3616,9 +2475,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:보조금관리에관한법률#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3637,9 +2494,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:보조금관리에관한법률#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3658,30 +2513,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:보조금관리에관한법률#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「보조금 관리에 관한 법률」",
-            "line_text": "6. 「보조금 관리에 관한 법률」 제22조를 위반하여 지방자치단체가 보조금을 다른 용도에 사용한 경우: 다른 용도에 사용한 금액 이내",
-            "target_law_name": "보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286449",
-            "target_url": "https://www.law.go.kr/법령/보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3700,9 +2532,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:보조금관리에관한법률#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3721,30 +2551,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:보조금관리에관한법률#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「사회보장기본법」",
-            "line_text": "9. 「사회보장기본법」 제26조제2항 및 제4항에 따른 협의ㆍ조정을 거치지 아니하고 사회보장제도를 신설 또는 변경하여 경비를 지출하거나 협의ㆍ조정 결과를 따르지 아니하고 경비를 지출한 경우: 협의ㆍ조정을 거치지 아니하거나 협의ㆍ조정 결과를 따르지 아니하고 지출한 금액 이내",
-            "target_law_name": "사회보장기본법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276663",
-            "target_url": "https://www.law.go.kr/법령/사회보장기본법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:사회보장기본법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json",
-            "target_git_path": "사회보장기본법/법률/사회보장기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -3757,15 +2564,13 @@
             "target_law_name": "사회보장기본법",
             "target_article_no": "제26조",
             "target_article_title": "협의 및 조정",
-            "target_mst": "276663",
+            "target_mst": "289735",
             "target_url": "https://www.law.go.kr/법령/사회보장기본법/제26조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:사회보장기본법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json",
-            "target_git_path": "사회보장기본법/법률/사회보장기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json"
           },
           {
             "relation_type": "citation",
@@ -3778,15 +2583,13 @@
             "target_law_name": "사회보장기본법",
             "target_article_no": "제26조",
             "target_article_title": "협의 및 조정",
-            "target_mst": "276663",
+            "target_mst": "289735",
             "target_url": "https://www.law.go.kr/법령/사회보장기본법/제26조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:사회보장기본법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json",
-            "target_git_path": "사회보장기본법/법률/사회보장기본법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json"
           },
           {
             "relation_type": "citation",
@@ -3799,36 +2602,13 @@
             "target_law_name": "사회보장기본법",
             "target_article_no": "제26조",
             "target_article_title": "협의 및 조정",
-            "target_mst": "276663",
+            "target_mst": "289735",
             "target_url": "https://www.law.go.kr/법령/사회보장기본법/제26조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:사회보장기본법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json",
-            "target_git_path": "사회보장기본법/법률/사회보장기본법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「감사원법」",
-            "line_text": "10. 그 밖에 「감사원법」 제22조제1항에 따른 감사원의 감사 결과나 「지방자치법」 제21조ㆍ제190조에 따른 주무부장관, 행정안전부장관 또는 특별시장ㆍ통합특별시장ㆍ광역시장ㆍ도지사ㆍ특별자치도지사(이하 \"시ㆍ도지사\"라 한다)의 감사 결과, 같은 법 제185조에 따른 주무부장관 또는 시ㆍ도지사의 감독 결과 등에 의하여 법령을 위반하여 지나치게 많은 경비를 지출하였거나 수입 확보를 위한 징수를 게을리하였음이 밝혀진 경우: 법령을 위반하여 지출한 금액 또는 징수하지 못한 수입액 이내",
-            "target_law_name": "감사원법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "222549",
-            "target_url": "https://www.law.go.kr/법령/감사원법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:감사원법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "감사원법/법률/감사원법.json",
-            "target_git_path": "감사원법/법률/감사원법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "사회보장기본법/법률/사회보장기본법.json"
           },
           {
             "relation_type": "citation",
@@ -3847,9 +2627,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:감사원법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "감사원법/법률/감사원법.json",
-            "target_git_path": "감사원법/법률/감사원법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "감사원법/법률/감사원법.json"
           },
           {
             "relation_type": "citation",
@@ -3868,30 +2646,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:감사원법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "감사원법/법률/감사원법.json",
-            "target_git_path": "감사원법/법률/감사원법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "「지방자치법」",
-            "line_text": "5의2. 「지방자치법」 제47조제1항제8호에 따라 지방의회의 의결을 얻지 아니하고 예산 외의 의무부담을 하거나 권리를 포기한 경우: 의결을 얻지 아니하고 예산 외의 의무부담을 하여 지출하거나 권리를 포기하여 확보하지 못한 금액 이내",
-            "target_law_name": "지방자치법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284005",
-            "target_url": "https://www.law.go.kr/법령/지방자치법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방자치법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치법/법률/지방자치법.json",
-            "target_git_path": "지방자치법/법률/지방자치법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "감사원법/법률/감사원법.json"
           },
           {
             "relation_type": "citation",
@@ -3904,15 +2659,13 @@
             "target_law_name": "지방자치법",
             "target_article_no": "제21조",
             "target_article_title": "주민의 감사 청구",
-            "target_mst": "284005",
+            "target_mst": "285291",
             "target_url": "https://www.law.go.kr/법령/지방자치법/제21조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치법/법률/지방자치법.json",
-            "target_git_path": "지방자치법/법률/지방자치법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치법/법률/지방자치법.json"
           },
           {
             "relation_type": "citation",
@@ -3925,36 +2678,13 @@
             "target_law_name": "지방자치법",
             "target_article_no": "제190조",
             "target_article_title": "지방자치단체의 자치사무에 대한 감사",
-            "target_mst": "284005",
+            "target_mst": "285291",
             "target_url": "https://www.law.go.kr/법령/지방자치법/제190조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치법#JO0190",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치법/법률/지방자치법.json",
-            "target_git_path": "지방자치법/법률/지방자치법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "같은 법",
-            "line_text": "2의2. 「지방재정법」 제55조의2에 따라 지정된 재정위기단체의 장이 같은 법 제55조의4제1항 또는 제2항을 위반하여 재정건전화계획에 의하지 아니하고 지방채 발행 등의 예산을 편성하거나 재정투자사업에 관한 예산을 편성하여 지출한 경우: 재정건전화계획에 의하지 아니하고 지출한 금액 이내",
-            "target_law_name": "지방자치법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284005",
-            "target_url": "https://www.law.go.kr/법령/지방자치법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방자치법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방자치법/법률/지방자치법.json",
-            "target_git_path": "지방자치법/법률/지방자치법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치법/법률/지방자치법.json"
           },
           {
             "relation_type": "citation",
@@ -3967,36 +2697,13 @@
             "target_law_name": "지방자치법",
             "target_article_no": "제185조",
             "target_article_title": "국가사무나 시ㆍ도 사무 처리의 지도ㆍ감독",
-            "target_mst": "284005",
+            "target_mst": "285291",
             "target_url": "https://www.law.go.kr/법령/지방자치법/제185조",
             "resolve_method": "pop",
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방자치법#JO0185",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방자치법/법률/지방자치법.json",
-            "target_git_path": "지방자치법/법률/지방자치법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 법 제11조제2항에 따른 지방자치단체가 법령을 위반하여 지나치게 많은 경비를 지출하였거나 수입 확보를 위한 징수를 게을리한 경우와 그에 따른 교부세의 감액 또는 반환 금액의 범위는 다음 각 호에 따른다. <개정 2013.1.1, 2013.3.23, 2014.11.19, 2014.11.28, 2015.12.10, 2016.4.28, 2017.7.26, 2021.7.13, 2021.12.16, 2024.6.18, 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방자치법/법률/지방자치법.json"
           },
           {
             "relation_type": "citation",
@@ -4015,9 +2722,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방교부세법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4036,30 +2741,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방교부세법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 법 제11조제2항에 따른 지방자치단체가 법령을 위반하여 지나치게 많은 경비를 지출하였거나 수입 확보를 위한 징수를 게을리한 경우와 그에 따른 교부세의 감액 또는 반환 금액의 범위는 다음 각 호에 따른다. <개정 2013.1.1, 2013.3.23, 2014.11.19, 2014.11.28, 2015.12.10, 2016.4.28, 2017.7.26, 2021.7.13, 2021.12.16, 2024.6.18, 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4078,9 +2760,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방교부세법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4099,30 +2779,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방교부세법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조",
-            "source_clause": "제12조",
-            "link_text": "법",
-            "line_text": "① 법 제11조제2항에 따른 지방자치단체가 법령을 위반하여 지나치게 많은 경비를 지출하였거나 수입 확보를 위한 징수를 게을리한 경우와 그에 따른 교부세의 감액 또는 반환 금액의 범위는 다음 각 호에 따른다. <개정 2013.1.1, 2013.3.23, 2014.11.19, 2014.11.28, 2015.12.10, 2016.4.28, 2017.7.26, 2021.7.13, 2021.12.16, 2024.6.18, 2026.6.23>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4141,9 +2798,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "law:지방교부세법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "delegation",
@@ -4162,11 +2817,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "admrul:지방교부세감액세부운영기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json",
-            "target_git_path": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json"
           },
           {
             "relation_type": "delegation",
@@ -4185,11 +2836,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "admrul:지방교부세감액세부운영기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json",
-            "target_git_path": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json"
           },
           {
             "relation_type": "delegation",
@@ -4210,9 +2857,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "admrul:지방교부세감액세부운영기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json",
-            "target_git_path": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json"
           },
           {
             "relation_type": "delegation",
@@ -4238,9 +2883,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012",
             "reference_id": "admrul:지방교부세감액세부운영기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json",
-            "target_git_path": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "지방교부세 감액 세부운영기준/지방교부세 감액 세부운영기준.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -4276,9 +2919,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4297,9 +2938,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4318,30 +2957,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조의2",
-            "source_clause": "제12조의2",
-            "link_text": "「보조금 관리에 관한 법률」",
-            "line_text": "① 행정안전부장관은 제12조제1항제6호부터 제8호까지의 규정에 따른 교부세의 감액 또는 반환 명령을 위하여 필요한 경우 「보조금 관리에 관한 법률」 제2조제7호에 따른 중앙관서의 장에게 제12조제1항제6호부터 제8호까지의 규정에 따른 위반 등의 사실 확인을 위한 자료의 제출을 요청할 수 있다. 이 경우 자료의 제출을 요청받은 중앙관서의 장은 특별한 사유가 없으면 이에 따라야 한다.",
-            "target_law_name": "보조금 관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286449",
-            "target_url": "https://www.law.go.kr/법령/보조금 관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0012_02",
-            "reference_id": "law:보조금관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -4360,9 +2976,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:보조금관리에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -4381,9 +2995,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:보조금관리에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4402,9 +3014,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4423,9 +3033,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4444,9 +3052,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4465,9 +3071,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4486,9 +3090,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4507,9 +3109,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0012_02",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           }
         ],
         "note": "[본조신설 2024.6.18]",
@@ -4533,27 +3133,6 @@
             "target_category": "법령",
             "source_article_no": "제13조",
             "source_clause": "제13조",
-            "link_text": "법",
-            "line_text": "2. 지방자치단체의 구역이 변경되거나 하나의 지방자치단체가 둘 이상의 지방자치단체로 나누어진 경우: 새로운 지방자치단체에 교부할 보통교부세ㆍ부동산교부세 및 소방안전교부세는 종전의 그 지방자치단체에 교부할 보통교부세ㆍ부동산교부세 및 소방안전교부세를 기준으로 법 제6조부터 제8조까지, 제9조의3 및 제9조의4에 따라 다시 산정. 다만, 구역의 변경이 일부에 국한되거나 경미한 경우에는 다음 연도 교부세를 산정할 때에 조정할 수 있다.",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0013",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제13조",
-            "source_clause": "제13조",
             "link_text": "제6조부터 제8조",
             "line_text": "2. 지방자치단체의 구역이 변경되거나 하나의 지방자치단체가 둘 이상의 지방자치단체로 나누어진 경우: 새로운 지방자치단체에 교부할 보통교부세ㆍ부동산교부세 및 소방안전교부세는 종전의 그 지방자치단체에 교부할 보통교부세ㆍ부동산교부세 및 소방안전교부세를 기준으로 법 제6조부터 제8조까지, 제9조의3 및 제9조의4에 따라 다시 산정. 다만, 구역의 변경이 일부에 국한되거나 경미한 경우에는 다음 연도 교부세를 산정할 때에 조정할 수 있다.",
             "target_law_name": "지방교부세법",
@@ -4565,9 +3144,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0013",
             "reference_id": "law:지방교부세법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4586,9 +3163,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0013",
             "reference_id": "law:지방교부세법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4607,9 +3182,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0013",
             "reference_id": "law:지방교부세법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4628,9 +3201,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0013",
             "reference_id": "law:지방교부세법#JO0009_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4649,30 +3220,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0013",
             "reference_id": "law:지방교부세법#JO0009_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제13조",
-            "source_clause": "제13조",
-            "link_text": "법",
-            "line_text": "2. 지방자치단체의 구역이 변경되거나 하나의 지방자치단체가 둘 이상의 지방자치단체로 나누어진 경우: 새로운 지방자치단체에 교부할 보통교부세ㆍ부동산교부세 및 소방안전교부세는 종전의 그 지방자치단체에 교부할 보통교부세ㆍ부동산교부세 및 소방안전교부세를 기준으로 법 제6조부터 제8조까지, 제9조의3 및 제9조의4에 따라 다시 산정. 다만, 구역의 변경이 일부에 국한되거나 경미한 경우에는 다음 연도 교부세를 산정할 때에 조정할 수 있다.",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0013",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4691,9 +3239,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0013",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4712,9 +3258,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0013",
             "reference_id": "law:지방교부세법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -4738,27 +3282,6 @@
             "target_category": "법령",
             "source_article_no": "제14조",
             "source_clause": "제14조",
-            "link_text": "법",
-            "line_text": "제14조(교부세액 등에 대한 이의신청) 행정안전부장관은  법 제13조제1항에 따른 지방자치단체의 이의신청이 타당하다고 인정하는 경우에는 다음 교부세 산정 시 해당 지방자치단체의 기준재정수요액 및 기준재정수입액을 증액하거나 감액하고, 그 결과를 해당 지방자치단체에 통지하여야 한다. <개정 2013.3.23, 2014.11.19, 2017.7.26>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0014",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제14조",
-            "source_clause": "제14조",
             "link_text": "제13조",
             "line_text": "제14조(교부세액 등에 대한 이의신청) 행정안전부장관은  법 제13조제1항에 따른 지방자치단체의 이의신청이 타당하다고 인정하는 경우에는 다음 교부세 산정 시 해당 지방자치단체의 기준재정수요액 및 기준재정수입액을 증액하거나 감액하고, 그 결과를 해당 지방자치단체에 통지하여야 한다. <개정 2013.3.23, 2014.11.19, 2017.7.26>",
             "target_law_name": "지방교부세법",
@@ -4770,9 +3293,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0014",
             "reference_id": "law:지방교부세법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "citation",
@@ -4791,9 +3312,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0014",
             "reference_id": "law:지방교부세법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           }
         ],
         "note": "[전문개정 2011.12.30]",
@@ -4817,27 +3336,6 @@
             "target_category": "법령",
             "source_article_no": "제15조",
             "source_clause": "제15조",
-            "link_text": "법",
-            "line_text": "제15조(교부세 감액 내용 등의 공개) 행정안전부장관은 법 제8조의3에 따른 자체노력 반영사항과 제12조제1항에 따른 교부세의 반환 또는 감액 결정 내용을 언론 매체 등을 통하여 공개할 수 있다. <개정 2013.3.23, 2014.11.19, 2017.7.26>",
-            "target_law_name": "지방교부세법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284101",
-            "target_url": "https://www.law.go.kr/법령/지방교부세법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:지방교부세법시행령#JO0015",
-            "reference_id": "law:지방교부세법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제15조",
-            "source_clause": "제15조",
             "link_text": "제8조의3",
             "line_text": "제15조(교부세 감액 내용 등의 공개) 행정안전부장관은 법 제8조의3에 따른 자체노력 반영사항과 제12조제1항에 따른 교부세의 반환 또는 감액 결정 내용을 언론 매체 등을 통하여 공개할 수 있다. <개정 2013.3.23, 2014.11.19, 2017.7.26>",
             "target_law_name": "지방교부세법",
@@ -4849,9 +3347,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0015",
             "reference_id": "law:지방교부세법#JO0008_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json",
-            "target_git_path": "지방교부세법/법률/지방교부세법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/법률/지방교부세법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4870,9 +3366,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0015",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4891,9 +3385,7 @@
             "source_provision_id": "law:지방교부세법시행령#JO0015",
             "reference_id": "law:지방교부세법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "지방교부세법/시행령/지방교부세법 시행령.json"
           }
         ],
         "note": "[본조신설 2011.12.30]",
@@ -5562,19 +4054,19 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 212,
+    "relations_total": 155,
     "by_category": {
-      "법령": 206,
+      "법령": 149,
       "행정규칙": 6
     },
     "by_relation_type": {
-      "citation": 182,
+      "citation": 125,
       "internal_ref": 17,
       "appendix_ref": 2,
       "delegation": 11
     },
     "articles_total": 23,
-    "articles_with_relations": 17,
+    "articles_with_relations": 16,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -5582,8 +4074,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 45,
     "appendices_count": 3,
-    "pop_miss": 0,
-    "pop_miss_by_reason": {},
+    "pop_miss": 57,
+    "pop_miss_by_reason": {
+      "target_name_missing": 57
+    },
     "pop_skipped_addendum": 0
   },
   "source": {
@@ -5595,6 +4089,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "지방교부세법/시행령/지방교부세법 시행령.json",
-  "_schlpub_id_suffix": "시행령"
+  "git_path": "지방교부세법/시행령/지방교부세법 시행령.json"
 }
