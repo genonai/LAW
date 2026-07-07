@@ -5,7 +5,8 @@
   "law_name": "한국농어촌공사 및 농지관리기금법",
   "law_abbr": "농어촌공사법",
   "name_aliases": [
-    "농어촌공사법"
+    "농어촌공사법",
+    "KOREA RURAL COMMUNITY CORPORATION AND FARMLAND MANAGEMENT FUND ACT"
   ],
   "law_type": "법률",
   "promulgation_no": "21841",
@@ -19,6 +20,7 @@
     "법령명_한글": "한국농어촌공사 및 농지관리기금법",
     "공포번호": "21841",
     "전화번호": "044-201-1512, 1513",
+    "법령명_영어": "KOREA RURAL COMMUNITY CORPORATION AND FARMLAND MANAGEMENT FUND ACT",
     "언어": "한글",
     "제개정구분": "일부개정",
     "법령ID": "001980",
@@ -37,28 +39,28 @@
       "부서단위": [
         {
           "부서연락처": "044-201-1512, 1513",
-          "부서키": "423635",
+          "부서키": "437221",
           "부서명": "농촌정책과-공사 관련",
           "소관부처명": "농림축산식품부",
           "소관부처코드": "1543000"
         },
         {
           "부서연락처": "044-201-1732, 1733",
-          "부서키": "423631",
+          "부서키": "437217",
           "부서명": "농지과-농지은행",
           "소관부처명": "농림축산식품부",
           "소관부처코드": "1543000"
         },
         {
           "부서연락처": "044-201-1742, 1734",
-          "부서키": "423633",
+          "부서키": "437219",
           "부서명": "농지과-농지연금",
           "소관부처명": "농림축산식품부",
           "소관부처코드": "1543000"
         },
         {
           "부서연락처": "044-201-1737, 1738",
-          "부서키": "423629",
+          "부서키": "437215",
           "부서명": "농지과-기금 관련",
           "소관부처명": "농림축산식품부",
           "소관부처코드": "1543000"
@@ -75,7 +77,7 @@
   "revision_reason": "[일부개정]\n◇ 개정이유 및 주요내용\n한국농어촌공사가 수행하는 사업에 신ㆍ재생에너지 발전 사업과 이와 관련한 교육ㆍ컨설팅 및 관리 등 지원 사업을 추가하는 한편,\n한국농어촌공사가 수리시설감시원을 위촉할 수 있는 근거를 마련하고, 사고 발생 시 적절한 보상을 위하여 필요한 조치와 안전사고 예방 등을 위한 교육을 실시하도록 하는 등 관련 제도를 정비하려는 것임.\n<법제처 제공>",
   "body": {
     "format": "articles",
-    "article_count": 62,
+    "article_count": 61,
     "articles": [
       {
         "article_no": "제1조",
@@ -106,27 +108,6 @@
             "target_category": "법령",
             "source_article_no": "제2조",
             "source_clause": "제2조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "1. \"농업기반시설\"이란 「농어촌정비법」 제2조제6호에 따른 농업생산기반시설을 말한다.",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
             "link_text": "제2조",
             "line_text": "제2조(정의) 이 법에서 사용하는 용어의 뜻은 다음과 같다. <개정 2011.7.14, 2013.3.23, 2015.1.20>",
             "target_law_name": "농어촌정비법",
@@ -138,9 +119,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:농어촌정비법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -159,30 +138,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:농어촌정비법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「농지법」",
-            "line_text": "3. \"농지\"란 「농지법」 제2조제1호에 따른 농지를 말한다.",
-            "target_law_name": "농지법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284301",
-            "target_url": "https://www.law.go.kr/법령/농지법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
-            "reference_id": "law:농지법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -195,15 +151,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:농지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -216,36 +170,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:농지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「농지법」",
-            "line_text": "3. \"농지\"란 「농지법」 제2조제1호에 따른 농지를 말한다.",
-            "target_law_name": "농지법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284301",
-            "target_url": "https://www.law.go.kr/법령/농지법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
-            "reference_id": "law:농지법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -258,15 +189,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:농지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -279,36 +208,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:농지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「농지법」",
-            "line_text": "3. \"농지\"란 「농지법」 제2조제1호에 따른 농지를 말한다.",
-            "target_law_name": "농지법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284301",
-            "target_url": "https://www.law.go.kr/법령/농지법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
-            "reference_id": "law:농지법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -321,15 +227,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:농지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -342,78 +246,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:농지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "1. \"농업기반시설\"이란 「농어촌정비법」 제2조제6호에 따른 농업생산기반시설을 말한다.",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「공공자금관리기금법」",
-            "line_text": "8. \"장기채\"란 「농어촌정비법」에 따른 농업생산기반정비사업 시행자가 농업생산기반정비사업을 위하여 정부 일반회계, 「공공자금관리기금법」에 따른 공공자금관리기금의 융자계정에서 지급된 자금을 금융기관으로부터 융자받아 생긴 채무와 국제금융기구(외국 정부 기금을 포함한다)로부터 차관을 받아 생긴 채무를 말한다.",
-            "target_law_name": "공공자금관리기금법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276059",
-            "target_url": "https://www.law.go.kr/법령/공공자금관리기금법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
-            "reference_id": "law:공공자금관리기금법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_git_path": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "「해외농업ㆍ산림자원 개발협력법」",
-            "line_text": "9. \"해외농업개발\"이란 국외에서 농ㆍ축산물을 「해외농업ㆍ산림자원 개발협력법」 제3조에 따른 방법으로 개발(개발을 위한 조사 및 개발에 따른 사업을 포함한다)하는 것을 말한다.",
-            "target_law_name": "해외농업ㆍ산림자원 개발협력법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284325",
-            "target_url": "https://www.law.go.kr/법령/해외농업ㆍ산림자원 개발협력법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
-            "reference_id": "law:해외농업산림자원개발협력법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "해외농업ㆍ산림자원 개발협력법/법률/해외농업ㆍ산림자원 개발협력법.json",
-            "target_git_path": "해외농업ㆍ산림자원 개발협력법/법률/해외농업ㆍ산림자원 개발협력법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -432,9 +271,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:해외농업산림자원개발협력법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "해외농업ㆍ산림자원 개발협력법/법률/해외농업ㆍ산림자원 개발협력법.json",
-            "target_git_path": "해외농업ㆍ산림자원 개발협력법/법률/해외농업ㆍ산림자원 개발협력법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "해외농업ㆍ산림자원 개발협력법/법률/해외농업ㆍ산림자원 개발협력법.json"
           },
           {
             "relation_type": "delegation",
@@ -453,9 +290,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0002",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -490,9 +325,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0003",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0001",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -542,11 +375,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0005",
             "reference_id": "SchlPubRul:(한국농어촌공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_git_path": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json"
           },
           {
             "relation_type": "delegation",
@@ -565,11 +394,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0005",
             "reference_id": "SchlPubRul:(한국농어촌공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_git_path": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json"
           },
           {
             "relation_type": "delegation",
@@ -585,14 +410,10 @@
             "target_mst": "2200000124333",
             "target_url": "https://www.law.go.kr/학칙공단/(한국농어촌공사) 정관",
             "resolve_method": "delegation",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0005",
             "reference_id": "SchlPubRul:(한국농어촌공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_git_path": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL"
+            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json"
           },
           {
             "relation_type": "delegation",
@@ -608,14 +429,10 @@
             "target_mst": "2200000124333",
             "target_url": "https://www.law.go.kr/학칙공단/(한국농어촌공사) 정관",
             "resolve_method": "delegation",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0005",
             "reference_id": "SchlPubRul:(한국농어촌공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_git_path": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL"
+            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -639,41 +456,18 @@
             "target_category": "법령",
             "source_article_no": "제5조의2",
             "source_clause": "제5조의2",
-            "link_text": "「농지법」",
-            "line_text": "2. 「농지법」 제51조제2항에 따라 농림축산식품부장관이 위탁하는 업무",
-            "target_law_name": "농지법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284301",
-            "target_url": "https://www.law.go.kr/법령/농지법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0005_02",
-            "reference_id": "law:농지법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조의2",
-            "source_clause": "제5조의2",
             "link_text": "제51조",
             "line_text": "2. 「농지법」 제51조제2항에 따라 농림축산식품부장관이 위탁하는 업무",
             "target_law_name": "농지법",
             "target_article_no": "제51조",
             "target_article_title": "권한의 위임과 위탁 등",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제51조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0005_02",
             "reference_id": "law:농지법#JO0051",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -686,15 +480,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제51조",
             "target_article_title": "권한의 위임과 위탁 등",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제51조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0005_02",
             "reference_id": "law:농지법#JO0051",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           }
         ],
         "note": "[본조신설 2021.8.17]",
@@ -729,9 +521,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0006",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -766,9 +556,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0007",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -787,9 +575,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0007",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -808,9 +594,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0007",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -829,9 +613,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0007",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -850,9 +632,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0007",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -898,14 +678,10 @@
             "target_mst": "2200000124333",
             "target_url": "https://www.law.go.kr/학칙공단/(한국농어촌공사) 정관",
             "resolve_method": "delegation",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0009",
             "reference_id": "SchlPubRul:(한국농어촌공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_git_path": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL"
+            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json"
           },
           {
             "relation_type": "delegation",
@@ -924,11 +700,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0009",
             "reference_id": "SchlPubRul:(한국농어촌공사)정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_git_path": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "(한국농어촌공사) 정관/(한국농어촌공사) 정관.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -947,27 +719,6 @@
         "enforcement_date": "20260707",
         "relations": [
           {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "1. 「농어촌정비법」에 따른 농어촌정비사업(농업생산기반정비사업 지구에서의 하천 정비사업을 포함한다)",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
             "relation_type": "internal_ref",
             "delegation_type": null,
             "target_category": "법령",
@@ -984,9 +735,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0005_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1005,9 +754,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0005_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1026,72 +773,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0005_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「지역 개발 및 지원에 관한 법률」",
-            "line_text": "6. 농어촌 도로의 개발 및 정비, 「지역 개발 및 지원에 관한 법률」에 따른 지역개발사업, 「산업입지 및 개발에 관한 법률」에 따른 농공단지의 개발 등 농어촌지역개발사업",
-            "target_law_name": "지역 개발 및 지원에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286609",
-            "target_url": "https://www.law.go.kr/법령/지역 개발 및 지원에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
-            "reference_id": "law:지역개발및지원에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "지역 개발 및 지원에 관한 법률/법률/지역 개발 및 지원에 관한 법률.json",
-            "target_git_path": "지역 개발 및 지원에 관한 법률/법률/지역 개발 및 지원에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「산업입지 및 개발에 관한 법률」",
-            "line_text": "6. 농어촌 도로의 개발 및 정비, 「지역 개발 및 지원에 관한 법률」에 따른 지역개발사업, 「산업입지 및 개발에 관한 법률」에 따른 농공단지의 개발 등 농어촌지역개발사업",
-            "target_law_name": "산업입지 및 개발에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284367",
-            "target_url": "https://www.law.go.kr/법령/산업입지 및 개발에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
-            "reference_id": "law:산업입지및개발에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "산업입지 및 개발에 관한 법률/법률/산업입지 및 개발에 관한 법률.json",
-            "target_git_path": "산업입지 및 개발에 관한 법률/법률/산업입지 및 개발에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「도시와 농어촌 간의 교류촉진에 관한 법률」",
-            "line_text": "가. 「도시와 농어촌 간의 교류촉진에 관한 법률」 제13조에 따른 농어촌관광사업에 대한 평가 및 등급결정",
-            "target_law_name": "도시와 농어촌 간의 교류촉진에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "267363",
-            "target_url": "https://www.law.go.kr/법령/도시와 농어촌 간의 교류촉진에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
-            "reference_id": "law:도시와농어촌간의교류촉진에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "도시와 농어촌 간의 교류촉진에 관한 법률/법률/도시와 농어촌 간의 교류촉진에 관한 법률.json",
-            "target_git_path": "도시와 농어촌 간의 교류촉진에 관한 법률/법률/도시와 농어촌 간의 교류촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "citation",
@@ -1110,30 +792,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:도시와농어촌간의교류촉진에관한법률#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "도시와 농어촌 간의 교류촉진에 관한 법률/법률/도시와 농어촌 간의 교류촉진에 관한 법률.json",
-            "target_git_path": "도시와 농어촌 간의 교류촉진에 관한 법률/법률/도시와 농어촌 간의 교류촉진에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「재생에너지 개발ㆍ이용ㆍ보급 촉진법」",
-            "line_text": "13의2. 공사가 관리하는 시설 및 부지를 활용한 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제4호에 따른 재생에너지 발전 및 「수소경제 육성 및 수소 안전관리에 관한 법률」 제2조제7호의3에 따른 수소발전 사업",
-            "target_law_name": "재생에너지 개발ㆍ이용ㆍ보급 촉진법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284289",
-            "target_url": "https://www.law.go.kr/법령/재생에너지 개발ㆍ이용ㆍ보급 촉진법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
-            "reference_id": "law:재생에너지개발이용보급촉진법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_git_path": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "도시와 농어촌 간의 교류촉진에 관한 법률/법률/도시와 농어촌 간의 교류촉진에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1152,9 +811,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:재생에너지개발이용보급촉진법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_git_path": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json"
           },
           {
             "relation_type": "citation",
@@ -1173,30 +830,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:재생에너지개발이용보급촉진법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_git_path": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「수소경제 육성 및 수소 안전관리에 관한 법률」",
-            "line_text": "13의2. 공사가 관리하는 시설 및 부지를 활용한 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제4호에 따른 재생에너지 발전 및 「수소경제 육성 및 수소 안전관리에 관한 법률」 제2조제7호의3에 따른 수소발전 사업",
-            "target_law_name": "수소경제 육성 및 수소 안전관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284335",
-            "target_url": "https://www.law.go.kr/법령/수소경제 육성 및 수소 안전관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
-            "reference_id": "law:수소경제육성및수소안전관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_git_path": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json"
           },
           {
             "relation_type": "citation",
@@ -1215,9 +849,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:수소경제육성및수소안전관리에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_git_path": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1236,30 +868,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:수소경제육성및수소안전관리에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_git_path": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「재생에너지 개발ㆍ이용ㆍ보급 촉진법」",
-            "line_text": "13의2. 공사가 관리하는 시설 및 부지를 활용한 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제4호에 따른 재생에너지 발전 및 「수소경제 육성 및 수소 안전관리에 관한 법률」 제2조제7호의3에 따른 수소발전 사업",
-            "target_law_name": "재생에너지 개발ㆍ이용ㆍ보급 촉진법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284289",
-            "target_url": "https://www.law.go.kr/법령/재생에너지 개발ㆍ이용ㆍ보급 촉진법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
-            "reference_id": "law:재생에너지개발이용보급촉진법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_git_path": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1278,9 +887,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:재생에너지개발이용보급촉진법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_git_path": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json"
           },
           {
             "relation_type": "citation",
@@ -1299,30 +906,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:재생에너지개발이용보급촉진법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_git_path": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "「수소경제 육성 및 수소 안전관리에 관한 법률」",
-            "line_text": "13의2. 공사가 관리하는 시설 및 부지를 활용한 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제4호에 따른 재생에너지 발전 및 「수소경제 육성 및 수소 안전관리에 관한 법률」 제2조제7호의3에 따른 수소발전 사업",
-            "target_law_name": "수소경제 육성 및 수소 안전관리에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284335",
-            "target_url": "https://www.law.go.kr/법령/수소경제 육성 및 수소 안전관리에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
-            "reference_id": "law:수소경제육성및수소안전관리에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_git_path": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "재생에너지 개발ㆍ이용ㆍ보급 촉진법/법률/재생에너지 개발ㆍ이용ㆍ보급 촉진법.json"
           },
           {
             "relation_type": "citation",
@@ -1341,9 +925,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:수소경제육성및수소안전관리에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_git_path": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -1362,9 +944,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "reference_id": "law:수소경제육성및수소안전관리에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_git_path": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "수소경제 육성 및 수소 안전관리에 관한 법률/법률/수소경제 육성 및 수소 안전관리에 관한 법률.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -1373,14 +953,7 @@
         "article_key": "0010001",
         "moved": "000000",
         "images": [],
-        "provision_id": "law:한국농어촌공사및농지관리기금법#JO0010",
-        "scheduled": [
-          {
-            "enforcement_date": "20270617",
-            "change": "개정",
-            "content": "제10조(사업)\n① 공사는 다음 각 호의 사업을 한다. <개정 2014.3.11, 2014.6.3, 2016.12.27, 2021.8.17, 2026.6.16, 2026.7.7>\n1. 「농어촌정비법」에 따른 농어촌정비사업(농업생산기반정비사업 지구에서의 하천 정비사업을 포함한다) 및 「농어촌 빈집 정비 및 관리에 관한 특별법」에 따른 빈집정비사업\n2. 농업기반시설의 유지ㆍ관리 및 이용에 관한 사업\n3. 농어촌용수 및 지하수자원의 개발ㆍ이용 및 보전(保全)ㆍ관리에 관한 사업\n4. 농지의 조성 및 이용증진 사업과 농지 등의 재개발 사업\n5. 제5조의2제1항제1호에 따른 농지은행사업\n6. 농어촌 도로의 개발 및 정비, 「지역 개발 및 지원에 관한 법률」에 따른 지역개발사업, 「산업입지 및 개발에 관한 법률」에 따른 농공단지의 개발 등 농어촌지역개발사업\n7. 농어촌의 환경보전ㆍ복원에 관한 다음 각 목 시설의 설치 및 지원 사업\n가. 수질오염방지시설\n나. 하수도시설\n다. 오수ㆍ폐수처리시설\n라. 가축분뇨처리시설\n8. 토양오염에 관한 조사ㆍ평가 및 오염토양 개선사업\n9. 제1호부터 제8호까지의 사업을 위한 시험ㆍ연구ㆍ기술개발ㆍ조사ㆍ측량ㆍ환지ㆍ설계ㆍ공사감리, 시설물안전진단 및 인력양성ㆍ교육에 관한 사업\n10. 해외농업개발 및 기술용역사업\n11. 도시와 농어촌 간의 교류촉진에 관한 다음 각 목의 사업\n가. 「도시와 농어촌 간의 교류촉진에 관한 법률」 제13조에 따른 농어촌관광사업에 대한 평가 및 등급결정\n나. 농어촌 정주 지원 및 농어촌지역 투자 활성화\n다. 도농교류 교육프로그램의 개발ㆍ보급\n라. 농어촌체험지도사 및 농어촌마을해설가의 선발ㆍ활용\n마. 농어업ㆍ농어촌과 관련된 홍보사업 및 조사ㆍ연구사업\n12. 농업기반시설과 그 주변지역의 개발 및 이용에 관한 사업\n13. 수산업과 어촌의 지속 가능한 발전을 위한 다음 각 목의 사업\n가. 어촌종합개발에 관한 사업\n나. 어촌지역산업의 진흥 및 개발에 관한 사업\n다. 양식어업기반 조성사업\n라. 내수면 수산자원 조성 및 유어기반(遊漁基盤) 정비사업\n13의2. 공사가 관리하는 시설 및 부지를 활용한 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제4호에 따른 재생에너지 발전 및 「수소경제 육성 및 수소 안전관리에 관한 법률」 제2조제7호의3에 따른 수소발전 사업\n13의3. 농어촌지역의 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제4호에 따른 재생에너지 발전 및 「수소경제 육성 및 수소 안전관리에 관한 법률」 제2조제7호의3에 따른 수소발전과 관련한 교육ㆍ컨설팅 및 관리 등 지원 사업\n14. 국가ㆍ지방자치단체 또는 그 밖의 자로부터 위탁받은 사업\n15. 다른 법령에 따라 공사가 시행할 수 있는 사업\n16. 그 밖에 공사의 설립목적을 달성하기 위하여 필요한 사업\n② 공사는 제1항 각 호(제10호는 제외한다)의 사업을 국외에서 시행할 수 있다. <신설 2020.2.11>\n③ 공사는 이사회의 의결을 거쳐 제1항 및 제2항에 따른 사업 또는 이와 유사한 사업을 하는 법인에 출자할 수 있다. <개정 2020.2.11>"
-          }
-        ]
+        "provision_id": "law:한국농어촌공사및농지관리기금법#JO0010"
       },
       {
         "article_no": "제11조",
@@ -1407,9 +980,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0011",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1428,9 +999,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0011",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -1465,9 +1034,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0012",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1486,9 +1053,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0012",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "delegation",
@@ -1507,9 +1072,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0012",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1528,9 +1091,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0012",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1549,9 +1110,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0012",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -1586,9 +1145,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0013",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -1607,9 +1164,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0013",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -1674,9 +1229,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0016",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1695,9 +1248,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0016",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -1721,30 +1272,6 @@
         "article_key": "0017001",
         "images": [],
         "provision_id": "law:한국농어촌공사및농지관리기금법#JO0017"
-      },
-      {
-        "article_no": "제17조의2",
-        "article_title": "수리시설감시원",
-        "chapter": "제2절 사업 <개정 2008.12.29>",
-        "chapter_path": "제2장 한국농어촌공사 <개정 2008.12.29> > 제2절 사업 <개정 2008.12.29>",
-        "content": "제17조의2(수리시설감시원)\n① 공사는 공사관리지역 내 농업기반시설 및 농업용수를 안전하게 유지ㆍ관리하기 위하여 해당 농업기반시설 및 농업용수가 소재한 공사관리지역의 주민 등을 수리시설감시원으로 위촉할 수 있다.\n② 공사는 제1항에 따라 수리시설감시원을 위촉한 경우 수리시설감시원을 대상으로 업무 수행 및 안전사고 예방에 필요한 교육을 실시하여야 한다.\n③ 공사는 수리시설감시원의 업무 수행으로 인한 질병, 부상 또는 사망에 대하여 적절한 보상이 이루어질 수 있도록 대통령령으로 정하는 바에 따라 보험가입 등 필요한 조치를 하여야 한다.\n④ 그 밖에 수리시설감시원의 자격, 업무 범위, 위촉ㆍ해촉 절차, 수당 지급 및 교육 실시 등에 필요한 사항은 공사의 정관으로 정한다.",
-        "enforcement_date": "20270108",
-        "relations": [],
-        "note": "[본조신설 2026.7.7]",
-        "revision_type": "일부개정",
-        "changed": "Y",
-        "article_key": "0017021",
-        "moved": "000000",
-        "images": [],
-        "provision_id": "law:한국농어촌공사및농지관리기금법#JO0017_02",
-        "future_only": true,
-        "scheduled": [
-          {
-            "enforcement_date": "20270108",
-            "change": "신설",
-            "content": "제17조의2(수리시설감시원)\n① 공사는 공사관리지역 내 농업기반시설 및 농업용수를 안전하게 유지ㆍ관리하기 위하여 해당 농업기반시설 및 농업용수가 소재한 공사관리지역의 주민 등을 수리시설감시원으로 위촉할 수 있다.\n② 공사는 제1항에 따라 수리시설감시원을 위촉한 경우 수리시설감시원을 대상으로 업무 수행 및 안전사고 예방에 필요한 교육을 실시하여야 한다.\n③ 공사는 수리시설감시원의 업무 수행으로 인한 질병, 부상 또는 사망에 대하여 적절한 보상이 이루어질 수 있도록 대통령령으로 정하는 바에 따라 보험가입 등 필요한 조치를 하여야 한다.\n④ 그 밖에 수리시설감시원의 자격, 업무 범위, 위촉ㆍ해촉 절차, 수당 지급 및 교육 실시 등에 필요한 사항은 공사의 정관으로 정한다."
-          }
-        ]
       },
       {
         "article_no": "제18조",
@@ -1771,9 +1298,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1792,9 +1317,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1813,9 +1336,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1834,9 +1355,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1855,9 +1374,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -1892,9 +1409,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1913,9 +1428,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1934,9 +1447,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -1986,9 +1497,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0021",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "delegation",
@@ -2007,9 +1516,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0021",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2008.12.29][제목개정 2020.2.11]",
@@ -2033,27 +1540,6 @@
             "target_category": "법령",
             "source_article_no": "제22조",
             "source_clause": "제22조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "② 제1항에 따른 농지의 교환 또는 분리ㆍ합병에 관하여는 「농어촌정비법」 제43조부터 제47조까지의 규정을 준용한다. <개정 2009.6.9>",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0022",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제22조",
-            "source_clause": "제22조",
             "link_text": "제43조부터 제47조",
             "line_text": "② 제1항에 따른 농지의 교환 또는 분리ㆍ합병에 관하여는 「농어촌정비법」 제43조부터 제47조까지의 규정을 준용한다. <개정 2009.6.9>",
             "target_law_name": "농어촌정비법",
@@ -2065,9 +1551,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "reference_id": "law:농어촌정비법#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -2086,9 +1570,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "reference_id": "law:농어촌정비법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -2107,9 +1589,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "reference_id": "law:농어촌정비법#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -2128,9 +1608,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "reference_id": "law:농어촌정비법#JO0046",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -2149,9 +1627,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "reference_id": "law:농어촌정비법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -2186,9 +1662,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2207,9 +1681,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2228,9 +1700,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2249,9 +1719,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2270,9 +1738,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2291,9 +1757,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2312,9 +1776,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2333,9 +1795,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2354,9 +1814,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2375,9 +1833,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2396,9 +1852,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2417,9 +1871,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2438,9 +1890,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2459,9 +1909,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2480,9 +1928,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2501,9 +1947,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2522,9 +1966,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2543,9 +1985,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2564,9 +2004,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2585,9 +2023,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2606,9 +2042,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "delegation",
@@ -2627,9 +2061,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0023",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -2653,48 +2085,6 @@
             "target_category": "법령",
             "source_article_no": "제24조",
             "source_clause": "제24조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "② 공사는 취득ㆍ소유하는 재산 중 「농어촌정비법」에 따른 한계농지, 간척지, 임야 등 부동산 및 같은 법 제24조에 따라 폐지된 농업기반시설을 다음 각 호의 용도로 개발하여 이용하거나 임대 또는 매도할 수 있다. 이 경우 사업시행으로 생긴 수익금은 농어촌정비사업, 농업기반시설 유지ㆍ관리 및 농어촌지역개발사업에 사용하여야 한다. <개정 2009.6.9, 2013.3.23>",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
-            "link_text": "같은 법",
-            "line_text": "② 공사는 취득ㆍ소유하는 재산 중 「농어촌정비법」에 따른 한계농지, 간척지, 임야 등 부동산 및 같은 법 제24조에 따라 폐지된 농업기반시설을 다음 각 호의 용도로 개발하여 이용하거나 임대 또는 매도할 수 있다. 이 경우 사업시행으로 생긴 수익금은 농어촌정비사업, 농업기반시설 유지ㆍ관리 및 농어촌지역개발사업에 사용하여야 한다. <개정 2009.6.9, 2013.3.23>",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조",
-            "source_clause": "제24조",
             "link_text": "제24조",
             "line_text": "제24조(농지 등의 재개발)",
             "target_law_name": "농어촌정비법",
@@ -2706,9 +2096,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024",
             "reference_id": "law:농어촌정비법#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "delegation",
@@ -2727,9 +2115,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2748,9 +2134,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -2769,9 +2153,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -2779,14 +2161,7 @@
         "changed": "N",
         "article_key": "0024001",
         "images": [],
-        "provision_id": "law:한국농어촌공사및농지관리기금법#JO0024",
-        "scheduled": [
-          {
-            "enforcement_date": "20270617",
-            "change": "개정",
-            "content": "제24조(농지 등의 재개발)\n① 공사는 농지의 생산성 향상을 위하여 대통령령으로 정하는 바에 따라 농지를 재개발하거나 지방자치단체 또는 농지소유자의 농지재개발사업에 필요한 기술과 자금을 지원할 수 있다.\n② 공사는 취득ㆍ소유하는 재산 중 「농어촌정비법」에 따른 한계농지, 간척지, 임야 등 부동산 및 같은 법 제24조에 따라 폐지된 농업기반시설을 다음 각 호의 용도로 개발하여 이용하거나 임대 또는 매도할 수 있다. 이 경우 사업시행으로 생긴 수익금은 농어촌정비사업, 농업기반시설 유지ㆍ관리 및 농어촌지역개발사업과 「농어촌 빈집 정비 및 관리에 관한 특별법」 제2조제3호에 따른 빈집정비사업에 사용하여야 한다. <개정 2009.6.9, 2013.3.23, 2026.6.16>\n1. 농지ㆍ초지(草地) 및 주택 등 농어촌 취락용지\n2. 농어촌의 소득증대를 위한 상공업 용지\n3. 도시와 농어촌 간의 교류촉진을 위한 농원\n4. 농어촌 휴양지\n5. 그 밖에 농림축산식품부령으로 정하는 용도\n③ 공사가 제2항에 따른 사업을 하려는 경우에는 대통령령으로 정하는 바에 따라 사업계획을 수립하여 농림축산식품부장관의 승인을 받아야 한다. <개정 2013.3.23>"
-          }
-        ]
+        "provision_id": "law:한국농어촌공사및농지관리기금법#JO0024"
       },
       {
         "article_no": "제24조의2",
@@ -2796,48 +2171,6 @@
         "content": "제24조의2(농지의 매입ㆍ매도 등)\n① 공사는 농지의 가격 및 거래 등에 관한 정보를 수집하여 적절한 보존과 신속한 검색이 이루어지도록 정보관리체계를 정비하고, 정보통신망을 활용한 정보공개시스템 등을 구축하여야 한다.\n② 공사는 농지시장 안정과 농업구조 개선을 위하여 농지를 매입하여 소유(「농어촌정비법」에 따른 농업생산기반 정비사업 시행자가 조성한 간척농지를 농업생산기반 정비사업 시행자로부터 인수하여 소유하는 것을 포함한다)하거나 농지 활용을 위하여 「혁신도시 조성 및 발전에 관한 특별법」 제2조제2호에 따른 이전공공기관이 소유하고 있는 농지를 이전공공기관으로부터 매입하여 소유할 수 있으며, 소유하고 있는 농지를 매도 또는 임대할 수 있다. <개정 2013.8.13, 2017.12.26>\n③ 제2항에 따른 농지의 매입ㆍ매도 또는 임대에 필요한 사항은 대통령령으로 정한다.",
         "enforcement_date": "20260707",
         "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조의2",
-            "source_clause": "제24조의2",
-            "link_text": "「농어촌정비법」",
-            "line_text": "② 공사는 농지시장 안정과 농업구조 개선을 위하여 농지를 매입하여 소유(「농어촌정비법」에 따른 농업생산기반 정비사업 시행자가 조성한 간척농지를 농업생산기반 정비사업 시행자로부터 인수하여 소유하는 것을 포함한다)하거나 농지 활용을 위하여 「혁신도시 조성 및 발전에 관한 특별법」 제2조제2호에 따른 이전공공기관이 소유하고 있는 농지를 이전공공기관으로부터 매입하여 소유할 수 있으며, 소유하고 있는 농지를 매도 또는 임대할 수 있다. <개정 2013.8.13, 2017.12.26>",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조의2",
-            "source_clause": "제24조의2",
-            "link_text": "「혁신도시 조성 및 발전에 관한 특별법」",
-            "line_text": "② 공사는 농지시장 안정과 농업구조 개선을 위하여 농지를 매입하여 소유(「농어촌정비법」에 따른 농업생산기반 정비사업 시행자가 조성한 간척농지를 농업생산기반 정비사업 시행자로부터 인수하여 소유하는 것을 포함한다)하거나 농지 활용을 위하여 「혁신도시 조성 및 발전에 관한 특별법」 제2조제2호에 따른 이전공공기관이 소유하고 있는 농지를 이전공공기관으로부터 매입하여 소유할 수 있으며, 소유하고 있는 농지를 매도 또는 임대할 수 있다. <개정 2013.8.13, 2017.12.26>",
-            "target_law_name": "혁신도시 조성 및 발전에 관한 특별법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "286619",
-            "target_url": "https://www.law.go.kr/법령/혁신도시 조성 및 발전에 관한 특별법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
-            "reference_id": "law:혁신도시조성및발전에관한특별법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "혁신도시 조성 및 발전에 관한 특별법/법률/혁신도시 조성 및 발전에 관한 특별법.json",
-            "target_git_path": "혁신도시 조성 및 발전에 관한 특별법/법률/혁신도시 조성 및 발전에 관한 특별법.json",
-            "target_source_repository": "LAW"
-          },
           {
             "relation_type": "citation",
             "delegation_type": null,
@@ -2855,9 +2188,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "reference_id": "law:혁신도시조성및발전에관한특별법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "혁신도시 조성 및 발전에 관한 특별법/법률/혁신도시 조성 및 발전에 관한 특별법.json",
-            "target_git_path": "혁신도시 조성 및 발전에 관한 특별법/법률/혁신도시 조성 및 발전에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "혁신도시 조성 및 발전에 관한 특별법/법률/혁신도시 조성 및 발전에 관한 특별법.json"
           },
           {
             "relation_type": "citation",
@@ -2876,9 +2207,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "reference_id": "law:혁신도시조성및발전에관한특별법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "혁신도시 조성 및 발전에 관한 특별법/법률/혁신도시 조성 및 발전에 관한 특별법.json",
-            "target_git_path": "혁신도시 조성 및 발전에 관한 특별법/법률/혁신도시 조성 및 발전에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "혁신도시 조성 및 발전에 관한 특별법/법률/혁신도시 조성 및 발전에 관한 특별법.json"
           },
           {
             "relation_type": "delegation",
@@ -2897,9 +2226,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2918,9 +2245,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -2955,9 +2280,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_03",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2976,9 +2299,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_03",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2997,9 +2318,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_03",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3018,9 +2337,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_03",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -3044,27 +2361,6 @@
             "target_category": "법령",
             "source_article_no": "제24조의4",
             "source_clause": "제24조의4",
-            "link_text": "「공공기관의 운영에 관한 법률」",
-            "line_text": "① 공사는 국가ㆍ지방자치단체, 「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관, 그 밖의 법인 또는 개인이 소유하는 농지를 임대ㆍ사용대(使用貸) 또는 매도하려는 경우에는 그 임대ㆍ사용대 또는 매도를 수탁(受託)할 수 있다.",
-            "target_law_name": "공공기관의 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288587",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 운영에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_04",
-            "reference_id": "law:공공기관의운영에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제24조의4",
-            "source_clause": "제24조의4",
             "link_text": "제4조",
             "line_text": "① 공사는 국가ㆍ지방자치단체, 「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관, 그 밖의 법인 또는 개인이 소유하는 농지를 임대ㆍ사용대(使用貸) 또는 매도하려는 경우에는 그 임대ㆍ사용대 또는 매도를 수탁(受託)할 수 있다.",
             "target_law_name": "공공기관의 운영에 관한 법률",
@@ -3076,9 +2372,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_04",
             "reference_id": "law:공공기관의운영에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json"
           },
           {
             "relation_type": "delegation",
@@ -3097,9 +2391,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_04",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3118,9 +2410,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_04",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -3155,9 +2445,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3176,9 +2464,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_10",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3197,9 +2483,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_11",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3218,9 +2502,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_12",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3239,9 +2521,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_13",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3260,9 +2540,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_14",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[본조신설 2008.12.29]",
@@ -3297,9 +2575,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_06",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_15",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3318,9 +2594,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_06",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_16",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3339,9 +2613,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_06",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_16",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -3360,9 +2632,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_06",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0019_16",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[본조신설 2019.12.10]",
@@ -3397,9 +2667,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_07",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3418,9 +2686,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_07",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3439,9 +2705,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_07",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3460,9 +2724,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0024_07",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           }
         ],
         "note": "[본조신설 2019.12.10]",
@@ -3497,9 +2759,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0025",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3518,9 +2778,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0025",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3539,9 +2797,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0025",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -3591,9 +2847,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0027",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -3628,9 +2882,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0028",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -3680,9 +2932,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3701,9 +2951,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3722,30 +2970,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제30조",
-            "source_clause": "제30조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "1. 공사가 소유하는 재산 중 「농어촌정비법」에 따른 농업생산기반정비사업으로 조성된 시설 및 토지로서 농업기반시설로 제공되지 아니하는 부동산의 매각대금",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3764,9 +2989,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
             "reference_id": "law:한국농어촌공사및농지관리기금법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3785,51 +3008,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제30조",
-            "source_clause": "제30조",
-            "link_text": "「은행법」",
-            "line_text": "1. 「은행법」에 따른 은행에 예치",
-            "target_law_name": "은행법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282001",
-            "target_url": "https://www.law.go.kr/법령/은행법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
-            "reference_id": "law:은행법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "은행법/법률/은행법.json",
-            "target_git_path": "은행법/법률/은행법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제30조",
-            "source_clause": "제30조",
-            "link_text": "「자본시장과 금융투자업에 관한 법률」",
-            "line_text": "2. 「자본시장과 금융투자업에 관한 법률」 제4조에 따른 증권의 매입. 다만, 주권, 신주인수권 및 외국법인 등이 발행한 증권은 제외한다.",
-            "target_law_name": "자본시장과 금융투자업에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288615",
-            "target_url": "https://www.law.go.kr/법령/자본시장과 금융투자업에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
-            "reference_id": "law:자본시장과금융투자업에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_git_path": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "citation",
@@ -3842,15 +3021,13 @@
             "target_law_name": "자본시장과 금융투자업에 관한 법률",
             "target_article_no": "제4조",
             "target_article_title": "증권",
-            "target_mst": "288615",
+            "target_mst": "289411",
             "target_url": "https://www.law.go.kr/법령/자본시장과 금융투자업에 관한 법률/제4조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
             "reference_id": "law:자본시장과금융투자업에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_git_path": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json"
           },
           {
             "relation_type": "delegation",
@@ -3869,9 +3046,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0030",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0026_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -3921,51 +3096,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제32조",
-            "source_clause": "제32조",
-            "link_text": "「공공자금관리기금법」",
-            "line_text": "3. 「공공자금관리기금법」에 따른 공공자금관리기금으로부터의 예수금(預受金)",
-            "target_law_name": "공공자금관리기금법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276059",
-            "target_url": "https://www.law.go.kr/법령/공공자금관리기금법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
-            "reference_id": "law:공공자금관리기금법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_git_path": "공공자금관리기금법/법률/공공자금관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제32조",
-            "source_clause": "제32조",
-            "link_text": "「농지법」",
-            "line_text": "4. 「농지법」 제38조에 따른 농지보전부담금 납입금",
-            "target_law_name": "농지법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284301",
-            "target_url": "https://www.law.go.kr/법령/농지법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
-            "reference_id": "law:농지법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "citation",
@@ -3978,36 +3109,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제38조",
             "target_article_title": "농지보전부담금",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제38조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
             "reference_id": "law:농지법#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제32조",
-            "source_clause": "제32조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "6. 「농어촌정비법」 제14조제4항에 따라 조성된 재산의 매각 대금, 임대료 및 일시사용료",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -4026,9 +3134,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
             "reference_id": "law:농어촌정비법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -4047,30 +3153,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
             "reference_id": "law:농어촌정비법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제32조",
-            "source_clause": "제32조",
-            "link_text": "「새만금사업 추진 및 지원에 관한 특별법」",
-            "line_text": "9. 「새만금사업 추진 및 지원에 관한 특별법」 제36조의5제2항에 따른 상환금(조성토지 또는 매립면허권을 포함한다)",
-            "target_law_name": "새만금사업 추진 및 지원에 관한 특별법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284373",
-            "target_url": "https://www.law.go.kr/법령/새만금사업 추진 및 지원에 관한 특별법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
-            "reference_id": "law:새만금사업추진및지원에관한특별법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "새만금사업 추진 및 지원에 관한 특별법/법률/새만금사업 추진 및 지원에 관한 특별법.json",
-            "target_git_path": "새만금사업 추진 및 지원에 관한 특별법/법률/새만금사업 추진 및 지원에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -4089,9 +3172,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
             "reference_id": "law:새만금사업추진및지원에관한특별법#JO0036_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "새만금사업 추진 및 지원에 관한 특별법/법률/새만금사업 추진 및 지원에 관한 특별법.json",
-            "target_git_path": "새만금사업 추진 및 지원에 관한 특별법/법률/새만금사업 추진 및 지원에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "새만금사업 추진 및 지원에 관한 특별법/법률/새만금사업 추진 및 지원에 관한 특별법.json"
           },
           {
             "relation_type": "citation",
@@ -4110,9 +3191,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0032",
             "reference_id": "law:새만금사업추진및지원에관한특별법#JO0036_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "새만금사업 추진 및 지원에 관한 특별법/법률/새만금사업 추진 및 지원에 관한 특별법.json",
-            "target_git_path": "새만금사업 추진 및 지원에 관한 특별법/법률/새만금사업 추진 및 지원에 관한 특별법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "새만금사업 추진 및 지원에 관한 특별법/법률/새만금사업 추진 및 지원에 관한 특별법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -4136,41 +3215,18 @@
             "target_category": "법령",
             "source_article_no": "제33조",
             "source_clause": "제33조",
-            "link_text": "「국가재정법」",
-            "line_text": "제33조(자금의 차입) 농림축산식품부장관은 기금 운용에 필요한 경우에는 기금의 부담으로 「국가재정법」 제4조제3항에 따른 특별회계, 금융기관 또는 다른 기금으로부터 자금을 차입할 수 있다. <개정 2013.3.23>",
-            "target_law_name": "국가재정법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283845",
-            "target_url": "https://www.law.go.kr/법령/국가재정법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0033",
-            "reference_id": "law:국가재정법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제33조",
-            "source_clause": "제33조",
             "link_text": "제4조",
             "line_text": "제33조(자금의 차입) 농림축산식품부장관은 기금 운용에 필요한 경우에는 기금의 부담으로 「국가재정법」 제4조제3항에 따른 특별회계, 금융기관 또는 다른 기금으로부터 자금을 차입할 수 있다. <개정 2013.3.23>",
             "target_law_name": "국가재정법",
             "target_article_no": "제4조",
             "target_article_title": "회계구분",
-            "target_mst": "283845",
+            "target_mst": "292785",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제4조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0033",
             "reference_id": "law:국가재정법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           },
           {
             "relation_type": "citation",
@@ -4183,15 +3239,13 @@
             "target_law_name": "국가재정법",
             "target_article_no": "제4조",
             "target_article_title": "회계구분",
-            "target_mst": "283845",
+            "target_mst": "292785",
             "target_url": "https://www.law.go.kr/법령/국가재정법/제4조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0033",
             "reference_id": "law:국가재정법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
-            "target_git_path": "국가재정법/법률/국가재정법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -4226,9 +3280,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4247,9 +3299,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4268,30 +3318,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제34조",
-            "source_clause": "제34조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "3. 제22조에 따른 농지의 교환 또는 분리ㆍ합병사업과 「농어촌정비법」에 따른 농업생산기반정비사업 시행자가 시행ㆍ알선하는 농지의 교환 또는 분리ㆍ합병 및 집단환지사업의 청산금 융자 및 필요한 경비의 지출",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4310,9 +3337,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4331,9 +3356,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4352,9 +3375,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4373,9 +3394,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4394,9 +3413,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4415,9 +3432,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4436,51 +3451,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제34조",
-            "source_clause": "제34조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "3. 제22조에 따른 농지의 교환 또는 분리ㆍ합병사업과 「농어촌정비법」에 따른 농업생산기반정비사업 시행자가 시행ㆍ알선하는 농지의 교환 또는 분리ㆍ합병 및 집단환지사업의 청산금 융자 및 필요한 경비의 지출",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제34조",
-            "source_clause": "제34조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "3. 제22조에 따른 농지의 교환 또는 분리ㆍ합병사업과 「농어촌정비법」에 따른 농업생산기반정비사업 시행자가 시행ㆍ알선하는 농지의 교환 또는 분리ㆍ합병 및 집단환지사업의 청산금 융자 및 필요한 경비의 지출",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "citation",
@@ -4499,9 +3470,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:농어촌정비법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -4520,9 +3489,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:농어촌정비법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -4541,30 +3508,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:농어촌정비법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제34조",
-            "source_clause": "제34조",
-            "link_text": "「농지법」",
-            "line_text": "10. 「농지법」 제38조에 따른 농지보전부담금의 환급 및 같은 법 제52조에 따른 포상금의 지급",
-            "target_law_name": "농지법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284301",
-            "target_url": "https://www.law.go.kr/법령/농지법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
-            "reference_id": "law:농지법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -4577,36 +3521,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제38조",
             "target_article_title": "농지보전부담금",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제38조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:농지법#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제34조",
-            "source_clause": "제34조",
-            "link_text": "같은 법",
-            "line_text": "10. 「농지법」 제38조에 따른 농지보전부담금의 환급 및 같은 법 제52조에 따른 포상금의 지급",
-            "target_law_name": "농지법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284301",
-            "target_url": "https://www.law.go.kr/법령/농지법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
-            "reference_id": "law:농지법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -4619,36 +3540,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제52조",
             "target_article_title": "포상금",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제52조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:농지법#JO0052",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제34조",
-            "source_clause": "제34조",
-            "link_text": "「자본시장과 금융투자업에 관한 법률」",
-            "line_text": "2. 「자본시장과 금융투자업에 관한 법률」 제4조에 따른 증권의 매입",
-            "target_law_name": "자본시장과 금융투자업에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288615",
-            "target_url": "https://www.law.go.kr/법령/자본시장과 금융투자업에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
-            "reference_id": "law:자본시장과금융투자업에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_git_path": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -4661,15 +3559,13 @@
             "target_law_name": "자본시장과 금융투자업에 관한 법률",
             "target_article_no": "제4조",
             "target_article_title": "증권",
-            "target_mst": "288615",
+            "target_mst": "289411",
             "target_url": "https://www.law.go.kr/법령/자본시장과 금융투자업에 관한 법률/제4조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:자본시장과금융투자업에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_git_path": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "자본시장과 금융투자업에 관한 법률/법률/자본시장과 금융투자업에 관한 법률.json"
           },
           {
             "relation_type": "delegation",
@@ -4688,9 +3584,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0030_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -4709,9 +3603,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -4730,9 +3622,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0034",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -4751,69 +3641,6 @@
         "enforcement_date": "20260707",
         "relations": [
           {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제35조",
-            "source_clause": "제35조",
-            "link_text": "「농업협동조합법」",
-            "line_text": "② 농림축산식품부장관은 대통령령으로 정하는 바에 따라 기금의 운용ㆍ관리에 관한 업무의 일부를 공사에 위탁할 수 있다. 다만, 기금을 농업인에 대한 대출금으로 운용하려는 경우에는 「농업협동조합법」에 따른 조합 및 농협은행과 「은행법」에 따른 은행을 통하여 융자할 수 있다. <개정 2010.5.17, 2011.3.31, 2013.3.23>",
-            "target_law_name": "농업협동조합법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "290695",
-            "target_url": "https://www.law.go.kr/법령/농업협동조합법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0035",
-            "reference_id": "law:농업협동조합법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농업협동조합법/법률/농업협동조합법.json",
-            "target_git_path": "농업협동조합법/법률/농업협동조합법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제35조",
-            "source_clause": "제35조",
-            "link_text": "「은행법」",
-            "line_text": "② 농림축산식품부장관은 대통령령으로 정하는 바에 따라 기금의 운용ㆍ관리에 관한 업무의 일부를 공사에 위탁할 수 있다. 다만, 기금을 농업인에 대한 대출금으로 운용하려는 경우에는 「농업협동조합법」에 따른 조합 및 농협은행과 「은행법」에 따른 은행을 통하여 융자할 수 있다. <개정 2010.5.17, 2011.3.31, 2013.3.23>",
-            "target_law_name": "은행법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "282001",
-            "target_url": "https://www.law.go.kr/법령/은행법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0035",
-            "reference_id": "law:은행법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "은행법/법률/은행법.json",
-            "target_git_path": "은행법/법률/은행법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제35조",
-            "source_clause": "제35조",
-            "link_text": "「국가회계법」",
-            "line_text": "③ 기금은 「국가회계법」에 따라 회계처리하여야 한다. <개정 2021.8.17>",
-            "target_law_name": "국가회계법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "276077",
-            "target_url": "https://www.law.go.kr/법령/국가회계법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0035",
-            "reference_id": "law:국가회계법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "국가회계법/법률/국가회계법.json",
-            "target_git_path": "국가회계법/법률/국가회계법.json",
-            "target_source_repository": "LAW"
-          },
-          {
             "relation_type": "delegation",
             "delegation_type": "시행령",
             "target_category": "법령",
@@ -4830,9 +3657,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0035",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -4881,9 +3706,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0037",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -4902,9 +3725,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0037",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -4939,9 +3760,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0038",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행규칙#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행규칙/한국농어촌공사 및 농지관리기금법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -4973,29 +3792,7 @@
         "chapter_path": "제4장 보칙 및 벌칙 <개정 2008.12.29>",
         "content": "제40조(「공공기관의 운영에 관한 법률」과의 관계) 공사의 조직 및 운영 등에 관하여 이 법에 규정된 것을 제외하고는 「공공기관의 운영에 관한 법률」에서 정하는 바에 따른다.",
         "enforcement_date": "20260707",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제40조",
-            "source_clause": "제40조",
-            "link_text": "「공공기관의 운영에 관한 법률」",
-            "line_text": "제40조(「공공기관의 운영에 관한 법률」과의 관계) 공사의 조직 및 운영 등에 관하여 이 법에 규정된 것을 제외하고는 「공공기관의 운영에 관한 법률」에서 정하는 바에 따른다.",
-            "target_law_name": "공공기관의 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288587",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 운영에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0040",
-            "reference_id": "law:공공기관의운영에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2008.12.29]",
         "revision_type": "일부개정",
         "changed": "N",
@@ -5028,9 +3825,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0041",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5049,9 +3844,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0041",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5070,30 +3863,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0041",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제41조",
-            "source_clause": "제41조",
-            "link_text": "「부동산등기법」",
-            "line_text": "제41조(등기촉탁의 대위) 공사가 제10조제1항제14호에 따라 국가 또는 지방자치단체로부터 위탁받아 시행하는 사업과 관련하여 국가 또는 지방자치단체가 취득한 부동산에 관한 권리를 「부동산등기법」 제98조에 따라 등기하여야 하는 경우 공사는 국가 또는 지방자치단체를 대위(代位)하여 등기를 촉탁할 수 있다. <개정 2011.4.12, 2016.12.27>",
-            "target_law_name": "부동산등기법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "265377",
-            "target_url": "https://www.law.go.kr/법령/부동산등기법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0041",
-            "reference_id": "law:부동산등기법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "부동산등기법/법률/부동산등기법.json",
-            "target_git_path": "부동산등기법/법률/부동산등기법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "citation",
@@ -5112,9 +3882,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0041",
             "reference_id": "law:부동산등기법#JO0098",
             "target_repo": "LAW",
-            "target_git_path_guess": "부동산등기법/법률/부동산등기법.json",
-            "target_git_path": "부동산등기법/법률/부동산등기법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "부동산등기법/법률/부동산등기법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -5149,9 +3917,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0042",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5170,9 +3936,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0042",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5191,9 +3955,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0042",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5212,9 +3974,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0042",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5233,30 +3993,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0042",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0024_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제42조",
-            "source_clause": "제42조",
-            "link_text": "「농지법」",
-            "line_text": "제42조(다른 법률의 적용배제) 공사가 제18조ㆍ제19조ㆍ제24조ㆍ제24조의2ㆍ제24조의3에 따른 사업을 할 경우에 「농지법」 제9조 및 제25조는 적용하지 아니한다.",
-            "target_law_name": "농지법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284301",
-            "target_url": "https://www.law.go.kr/법령/농지법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0042",
-            "reference_id": "law:농지법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "citation",
@@ -5269,15 +4006,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제9조",
             "target_article_title": "농지의 위탁경영",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0042",
             "reference_id": "law:농지법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           },
           {
             "relation_type": "citation",
@@ -5290,15 +4025,13 @@
             "target_law_name": "농지법",
             "target_article_no": "제25조",
             "target_article_title": "묵시의 갱신",
-            "target_mst": "284301",
+            "target_mst": "286901",
             "target_url": "https://www.law.go.kr/법령/농지법/제25조",
             "resolve_method": "pop",
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0042",
             "reference_id": "law:농지법#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "농지법/법률/농지법.json",
-            "target_git_path": "농지법/법률/농지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농지법/법률/농지법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -5336,27 +4069,6 @@
             "target_category": "법령",
             "source_article_no": "제44조",
             "source_clause": "제44조",
-            "link_text": "「농어촌정비법」",
-            "line_text": "제44조(조성토지의 처분 특례) 국가는 「농어촌정비법」 제14조제1항에 따라 국가가 시행한 농업생산기반정비사업으로 조성된 재산 중 농업기반시설로 제공되지 아니하는 재산은 공사에 무상으로 양여(讓與)할 수 있다. <개정 2009.6.9, 2020.2.11>",
-            "target_law_name": "농어촌정비법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "283947",
-            "target_url": "https://www.law.go.kr/법령/농어촌정비법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0044",
-            "reference_id": "law:농어촌정비법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제44조",
-            "source_clause": "제44조",
             "link_text": "제14조",
             "line_text": "제44조(조성토지의 처분 특례) 국가는 「농어촌정비법」 제14조제1항에 따라 국가가 시행한 농업생산기반정비사업으로 조성된 재산 중 농업기반시설로 제공되지 아니하는 재산은 공사에 무상으로 양여(讓與)할 수 있다. <개정 2009.6.9, 2020.2.11>",
             "target_law_name": "농어촌정비법",
@@ -5368,9 +4080,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0044",
             "reference_id": "law:농어촌정비법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           },
           {
             "relation_type": "citation",
@@ -5389,9 +4099,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0044",
             "reference_id": "law:농어촌정비법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json",
-            "target_git_path": "농어촌정비법/법률/농어촌정비법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "농어촌정비법/법률/농어촌정비법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -5426,9 +4134,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0045",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -5445,29 +4151,7 @@
         "chapter_path": "제4장 보칙 및 벌칙 <개정 2008.12.29>",
         "content": "제46조(농업기반시설 관리권의 성질) 농업기반시설 관리권은 물권으로 보며, 이 법에 특별한 규정이 있는 경우를 제외하고는 「민법」 중 부동산에 관한 규정을 준용한다.",
         "enforcement_date": "20260707",
-        "relations": [
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제46조",
-            "source_clause": "제46조",
-            "link_text": "「민법」",
-            "line_text": "제46조(농업기반시설 관리권의 성질) 농업기반시설 관리권은 물권으로 보며, 이 법에 특별한 규정이 있는 경우를 제외하고는 「민법」 중 부동산에 관한 규정을 준용한다.",
-            "target_law_name": "민법",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "284415",
-            "target_url": "https://www.law.go.kr/법령/민법",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0046",
-            "reference_id": "law:민법#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "민법/법률/민법.json",
-            "target_git_path": "민법/법률/민법.json",
-            "target_source_repository": "LAW"
-          }
-        ],
+        "relations": [],
         "note": "[전문개정 2008.12.29]",
         "revision_type": "일부개정",
         "changed": "N",
@@ -5484,27 +4168,6 @@
         "enforcement_date": "20260707",
         "relations": [
           {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제47조",
-            "source_clause": "제47조",
-            "link_text": "「공공기관의 운영에 관한 법률」",
-            "line_text": "① 공사는 대법원 등 국가기관, 지방자치단체, 「공공기관의 운영에 관한 법률」에 따른 공공기관, 그 밖의 공공단체 또는 농업인 등에 대하여 제10조제1항에 따른 업무 수행에 필요한 자료 및 정보의 제공을 요청할 수 있다. 이 경우 그 제공 기관과 자료 및 정보의 범위는 대통령령으로 정한다. <개정 2021.8.17>",
-            "target_law_name": "공공기관의 운영에 관한 법률",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "288587",
-            "target_url": "https://www.law.go.kr/법령/공공기관의 운영에 관한 법률",
-            "resolve_method": "pop",
-            "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0047",
-            "reference_id": "law:공공기관의운영에관한법률#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_git_path": "공공기관의 운영에 관한 법률/법률/공공기관의 운영에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
             "relation_type": "internal_ref",
             "delegation_type": null,
             "target_category": "법령",
@@ -5521,9 +4184,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0047",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5542,9 +4203,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0047",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5563,9 +4222,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0047",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5584,9 +4241,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0047",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5605,9 +4260,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0047",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "delegation",
@@ -5626,9 +4279,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0047",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0043_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -5647,9 +4298,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0047",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0043_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -5684,9 +4333,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0048",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5705,9 +4352,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0048",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5726,9 +4371,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0048",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5747,9 +4390,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0048",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5768,9 +4409,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0048",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -5805,9 +4444,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0049",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5826,9 +4463,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0049",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5847,9 +4482,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0049",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -5929,9 +4562,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5950,9 +4581,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5971,9 +4600,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5992,9 +4619,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -6013,9 +4638,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -6034,9 +4657,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -6055,9 +4676,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -6076,9 +4695,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -6097,9 +4714,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -6118,9 +4733,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -6139,9 +4752,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0051",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0050_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -6176,9 +4787,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0052",
             "reference_id": "law:한국농어촌공사및농지관리기금법#JO0050_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
           },
           {
             "relation_type": "delegation",
@@ -6197,9 +4806,7 @@
             "source_provision_id": "law:한국농어촌공사및농지관리기금법#JO0052",
             "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json"
           }
         ],
         "note": "[전문개정 2008.12.29]",
@@ -6633,19 +5240,6 @@
       "version_enforcement_date": "20260707"
     },
     {
-      "promulgation_date": "20260616",
-      "promulgation_no": "21796",
-      "addendum_key": "2026061621796",
-      "content": "부칙(농어촌 빈집 정비 및 관리에 관한 특별법) <제21796호,2026.6.16>\n제1조(시행일) 이 법은 공포 후 1년이 경과한 날부터 시행한다.\n제2조 생략\n제3조(다른 법률의 개정) ①부터 ⑩까지 생략\n⑪ 한국농어촌공사 및 농지관리기금법 일부를 다음과 같이 개정한다.\n제10조제1항제1호를 다음과 같이 한다.\n1. 「농어촌정비법」에 따른 농어촌정비사업(농업생산기반정비사업 지구에서의 하천 정비사업을 포함한다) 및 「농어촌 빈집 정비 및 관리에 관한 특별법」에 따른 빈집정비사업\n제24조제2항 각 호 외의 부분 후단 중 \"농어촌지역개발사업\"을 \"농어촌지역개발사업과 「농어촌 빈집 정비 및 관리에 관한 특별법」 제2조제3호에 따른 빈집정비사업\"으로 한다.\n제4조 생략",
-      "provision_id": "law:한국농어촌공사및농지관리기금법#ADDENDUM",
-      "is_future": true,
-      "source_mst": "286941",
-      "source_version_uid": "001980:286941:20270617",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20270617",
-      "enforcement_date": "20270617"
-    },
-    {
       "promulgation_date": "20260707",
       "promulgation_no": "21841",
       "addendum_key": "2026070721841",
@@ -6661,18 +5255,18 @@
   "appendices": [],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 244,
+    "relations_total": 199,
     "by_category": {
-      "법령": 238,
+      "법령": 193,
       "학칙공단": 6
     },
     "by_relation_type": {
       "delegation": 63,
-      "citation": 93,
+      "citation": 48,
       "internal_ref": 88
     },
     "articles_total": 61,
-    "articles_with_relations": 45,
+    "articles_with_relations": 43,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -6680,8 +5274,9 @@
     "ordinance_docs_total": 0,
     "addenda_count": 36,
     "appendices_count": 0,
-    "pop_miss": 1,
+    "pop_miss": 46,
     "pop_miss_by_reason": {
+      "target_name_missing": 45,
       "pop_resolve_failed": 1
     },
     "pop_skipped_addendum": 0
@@ -6692,11 +5287,8 @@
   "provision_id": "law:한국농어촌공사및농지관리기금법#DOC",
   "addendum_provision_id": "law:한국농어촌공사및농지관리기금법#ADDENDUM",
   "amendment_provision_id": "law:한국농어촌공사및농지관리기금법#AMENDMENT",
-  "future_enforcement_dates": [
-    "20270108",
-    "20270617"
-  ],
-  "has_future": true,
-  "version_count": 3,
+  "future_enforcement_dates": [],
+  "has_future": false,
+  "version_count": 1,
   "git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json"
 }
