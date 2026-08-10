@@ -35,7 +35,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-215-4432, 4434",
-        "부서키": "425725",
+        "부서키": "439895",
         "부서명": "산업관세과",
         "소관부처명": "재정경제부",
         "소관부처코드": "1053000"
@@ -66,27 +66,6 @@
             "target_category": "법령",
             "source_article_no": "제1조",
             "source_clause": "제1조",
-            "link_text": "「세계무역기구협정 등에 의한 양허관세 규정」",
-            "line_text": "제1조(목적) 이 규칙은 「세계무역기구협정 등에 의한 양허관세 규정」(이하 \"양허관세규정\"이라 한다) 제7조의 규정에 의하여 시장접근물량을 증량하는 물품 및 증량물량등 기타 필요한 사항을 규정함을 목적으로 한다. <개정 2005.4.11>",
-            "target_law_name": "세계무역기구협정 등에 의한 양허관세 규정",
-            "target_article_no": "",
-            "target_article_title": "",
-            "target_mst": "280861",
-            "target_url": "https://www.law.go.kr/법령/세계무역기구협정 등에 의한 양허관세 규정",
-            "resolve_method": "pop",
-            "source_provision_id": "law:시장접근물량증량에관한규칙#JO0001",
-            "reference_id": "law:세계무역기구협정등에의한양허관세규정#DOC",
-            "target_repo": "LAW",
-            "target_git_path_guess": "세계무역기구협정 등에 의한 양허관세 규정/법률/세계무역기구협정 등에 의한 양허관세 규정.json",
-            "target_git_path": "세계무역기구협정 등에 의한 양허관세 규정/법률/세계무역기구협정 등에 의한 양허관세 규정.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제1조",
-            "source_clause": "제1조",
             "link_text": "제7조",
             "line_text": "제1조(목적) 이 규칙은 「세계무역기구협정 등에 의한 양허관세 규정」(이하 \"양허관세규정\"이라 한다) 제7조의 규정에 의하여 시장접근물량을 증량하는 물품 및 증량물량등 기타 필요한 사항을 규정함을 목적으로 한다. <개정 2005.4.11>",
             "target_law_name": "세계무역기구협정 등에 의한 양허관세 규정",
@@ -98,9 +77,7 @@
             "source_provision_id": "law:시장접근물량증량에관한규칙#JO0001",
             "reference_id": "law:세계무역기구협정등에의한양허관세규정#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "세계무역기구협정 등에 의한 양허관세 규정/법률/세계무역기구협정 등에 의한 양허관세 규정.json",
-            "target_git_path": "세계무역기구협정 등에 의한 양허관세 규정/법률/세계무역기구협정 등에 의한 양허관세 규정.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "세계무역기구협정 등에 의한 양허관세 규정/법률/세계무역기구협정 등에 의한 양허관세 규정.json"
           }
         ],
         "revision_type": "일부개정",
@@ -904,12 +881,12 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 2,
+    "relations_total": 1,
     "by_category": {
-      "법령": 2
+      "법령": 1
     },
     "by_relation_type": {
-      "citation": 2
+      "citation": 1
     },
     "articles_total": 4,
     "articles_with_relations": 1,
@@ -920,10 +897,10 @@
     "ordinance_docs_total": 0,
     "addenda_count": 55,
     "appendices_count": 1,
-    "pop_miss": 3,
+    "pop_miss": 4,
     "pop_miss_by_reason": {
-      "pop_resolve_failed": 2,
-      "appendix_number_missing": 1
+      "target_name_missing": 2,
+      "pop_resolve_failed": 2
     },
     "pop_skipped_addendum": 0
   },
@@ -936,6 +913,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "시장접근물량 증량에 관한 규칙/법률/시장접근물량 증량에 관한 규칙.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "시장접근물량 증량에 관한 규칙/법률/시장접근물량 증량에 관한 규칙.json"
 }
