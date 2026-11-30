@@ -69526,14 +69526,14 @@
   "version_signature": "027c1175ca228c83"
  },
  "law:eflaw:009767": {
-  "attempt_run": "01a1b302-192",
+  "attempt_run": "01a22d02-141",
   "attempts": 0,
   "body_stats": {
    "articles": 108,
-   "chars": 52317
+   "chars": 52468
   },
-  "collected_signature": "c1b7d0e4ccf08e7d",
-  "content_hash": "58d0b06e15b307af6385dfeb9863f4a614b60334abdb81912f1682d4ce8e9d1c",
+  "collected_signature": "0e3c495d2f1c46af",
+  "content_hash": "11a8006191921d7b5ee221c5e086697bbf98c15fb18cc97dd3f98903d8d43dea",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286261&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "009767",
@@ -69543,8 +69543,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:37:03.111516+00:00",
-  "last_collected_at": "2026-11-06T22:43:48.206767+00:00",
+  "last_checked_at": "2026-11-30T15:10:40.990851+00:00",
+  "last_collected_at": "2026-11-30T15:16:59.753897+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "중소벤처기업부",
   "mst": "286261",
@@ -69553,8 +69553,8 @@
   "prev_name": null,
   "promulgation_date": "20260526",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 4,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "0e3c495d2f1c46af"
  },
  "law:eflaw:009770": {
@@ -118224,14 +118224,14 @@
   "version_signature": "1975841a93f3128f"
  },
  "law:eflaw:013572": {
-  "attempt_run": "01a1b384-52c",
+  "attempt_run": "01a22d02-151",
   "attempts": 0,
   "body_stats": {
    "articles": 66,
-   "chars": 41353
+   "chars": 41408
   },
-  "collected_signature": "4fbcdf4e6ded0848",
-  "content_hash": "fcf4a23143af848e7456decf92674c301ac9c04365624ce2852770c818ed1ffa",
+  "collected_signature": "2c640e65c2191b0a",
+  "content_hash": "ab841226eec084b8542be9530f50d7be6de9ff16446ab09fd84e2e7c6fc8aeea",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286171&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "013572",
@@ -118241,8 +118241,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T00:59:20.577707+00:00",
-  "last_collected_at": "2026-11-07T01:03:54.170620+00:00",
+  "last_checked_at": "2026-11-30T15:10:42.894535+00:00",
+  "last_collected_at": "2026-11-30T15:14:24.776982+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "보건복지부,식품의약품안전처",
   "mst": "286171",
@@ -118251,8 +118251,8 @@
   "prev_name": null,
   "promulgation_date": "20260526",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "2c640e65c2191b0a"
  },
  "law:eflaw:013573": {
@@ -122108,8 +122108,14 @@
   "version_signature": "046c4bd6ef1276f9"
  },
  "law:eflaw:013856": {
-  "collected_signature": "526eb7cce5fab0b9",
-  "content_hash": "4d05b3e989d429772be316a058cf6ce363b285eed5cebada541522e5646eaf8c",
+  "attempt_run": "01a22d02-146",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 41,
+   "chars": 25281
+  },
+  "collected_signature": "0f076ccccaf8ea5a",
+  "content_hash": "ef0c770e15919c8027733f206f35503c4e4189fb0964c8d26498a944e63ab9e9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292045&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "013856",
@@ -122117,16 +122123,19 @@
   "doc_type": "총리령",
   "emitted_signature": "526eb7cce5fab0b9",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T18:09:52.715485+00:00",
-  "last_collected_at": "2026-08-25T18:13:41.825960+00:00",
+  "last_checked_at": "2026-11-30T15:10:41.490308+00:00",
+  "last_collected_at": "2026-11-30T15:16:51.094431+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "식품의약품안전처",
   "mst": "292045",
   "name": "첨단바이오의약품 안전 및 지원에 관한 규칙",
   "payload_law_id": "013856",
+  "prev_name": null,
   "promulgation_date": "20261126",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "0f076ccccaf8ea5a"
  },
@@ -125936,14 +125945,14 @@
   "version_signature": "4872193cb66d0364"
  },
  "law:eflaw:014126": {
-  "attempt_run": "01a1b37e-5c2",
+  "attempt_run": "01a22d02-143",
   "attempts": 0,
   "body_stats": {
    "articles": 35,
-   "chars": 16987
+   "chars": 17179
   },
-  "collected_signature": "93bee06dd1ea9f2b",
-  "content_hash": "a2115ac373deeeba172f35c6ca1c44b2df290d055e52ede017f1d71e37c49b27",
+  "collected_signature": "2e012fb3b8f5a4e5",
+  "content_hash": "ec20ad4ec31a8eb1e6fd09851cc81f20cd7378fb30d1cad22e67ff0c40801c3d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286267&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "014126",
@@ -125953,8 +125962,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T00:52:47.252869+00:00",
-  "last_collected_at": "2026-11-07T00:54:38.265966+00:00",
+  "last_checked_at": "2026-11-30T15:10:45.095109+00:00",
+  "last_collected_at": "2026-11-30T15:12:37.227189+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "중소벤처기업부",
   "mst": "286267",
@@ -125963,7 +125972,7 @@
   "prev_name": null,
   "promulgation_date": "20260526",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "2e012fb3b8f5a4e5"
  },
@@ -127677,14 +127686,14 @@
   "version_signature": "1dc2f4206a6143b9"
  },
  "law:eflaw:014230": {
-  "attempt_run": "01a1ea1e-706",
+  "attempt_run": "01a22d02-148",
   "attempts": 0,
   "body_stats": {
    "articles": 42,
-   "chars": 17564
+   "chars": 18438
   },
-  "collected_signature": "d91c4323da82a2eb",
-  "content_hash": "eca5e1f6fe788c60066fd3aef6cee278a18b5f626473f12e306749f81b526481",
+  "collected_signature": "96697e3e04a90b42",
+  "content_hash": "5a3d2bacdbe7a0afc085c88f23c06d0436d75d8dfb69ef2f9371afeceba24336",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291913&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "014230",
@@ -127694,8 +127703,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-17T15:27:09.083011+00:00",
-  "last_collected_at": "2026-11-17T15:31:51.687003+00:00",
+  "last_checked_at": "2026-11-30T15:10:42.100517+00:00",
+  "last_collected_at": "2026-11-30T15:15:56.181808+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "중소벤처기업부",
   "mst": "291913",
@@ -127704,7 +127713,7 @@
   "prev_name": null,
   "promulgation_date": "20261117",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "96697e3e04a90b42"
  },
@@ -143031,19 +143040,33 @@
   "version_signature": "594ca9b5b83f8b04"
  },
  "law:eflaw:015248": {
+  "attempt_run": "01a22d02-14d",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 4,
+   "chars": 712
+  },
+  "collected_signature": "2804d15e28711920",
+  "content_hash": "557c0c43883b893b788fcc3bfba3a39420d9c80583cbdb490dbf5480a0bca9a3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292327&type=HTML&mobileYn=&efYd=20261130",
   "doc_domain": "law",
   "doc_id": "015248",
   "doc_target": "eflaw",
   "doc_type": "재정경제부령",
   "enforcement_date": "20261130",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-11-30T15:10:43.640650+00:00",
+  "last_collected_at": "2026-11-30T15:11:20.237449+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "재정경제부",
   "mst": "292327",
   "name": "중국산 에이치(H) 형강에 대한 덤핑방지관세의 부과에 관한 규칙",
+  "payload_law_id": "015248",
+  "prev_name": null,
   "promulgation_date": "20261130",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "2804d15e28711920"
  },
