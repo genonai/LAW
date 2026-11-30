@@ -1303,13 +1303,14 @@
   "version_signature": "2522646ab78d14ec"
  },
  "law:eflaw:000130": {
+  "attempt_run": "01a22cdb-684",
   "attempts": 0,
   "body_stats": {
    "articles": 72,
-   "chars": 31501
+   "chars": 31771
   },
-  "collected_signature": "8d843ece00a28c22",
-  "content_hash": "8c3ce026a07e6589e778a7d20a8e6b0dba551606f0c99c808dc4f38ea87d8b50",
+  "collected_signature": "45f1ce85eda17b75",
+  "content_hash": "a7c8866b121ee78d68ac815e49716224896b57c2dca4ed0c60e6bd23915e1db7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286255&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "000130",
@@ -1319,8 +1320,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T15:52:17.243804+00:00",
-  "last_collected_at": "2026-09-18T15:53:06.949564+00:00",
+  "last_checked_at": "2026-11-30T14:28:30.115904+00:00",
+  "last_collected_at": "2026-11-30T14:33:31.339636+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "고용노동부,성평등가족부",
   "mst": "286255",
@@ -1328,7 +1329,8 @@
   "payload_law_id": "000130",
   "prev_name": null,
   "promulgation_date": "20260526",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "45f1ce85eda17b75"
  },
@@ -17192,8 +17194,14 @@
   "version_signature": "4ce91c8b5865c6f3"
  },
  "law:eflaw:001851": {
-  "collected_signature": "f447f4c3650c1b89",
-  "content_hash": "f2ebe2f613a2d4559b03f6d74a0b367f481760d4c90d21a389f1d7b8c0fb69cf",
+  "attempt_run": "01a22cdb-67a",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 125,
+   "chars": 63592
+  },
+  "collected_signature": "2583a4eed4681fd2",
+  "content_hash": "d6068c9624310efa33517b41d8e52a4c42f50e68e36c533afaac6be97b829a33",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286287&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "001851",
@@ -17201,16 +17209,19 @@
   "doc_type": "법률",
   "emitted_signature": "f447f4c3650c1b89",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T09:56:13.968614+00:00",
-  "last_collected_at": "2026-08-23T10:11:47.727985+00:00",
+  "last_checked_at": "2026-11-30T14:28:26.516519+00:00",
+  "last_collected_at": "2026-11-30T14:33:41.147420+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "산업통상부",
   "mst": "286287",
   "name": "도시가스사업법",
   "payload_law_id": "001851",
+  "prev_name": null,
   "promulgation_date": "20260526",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "2583a4eed4681fd2"
  },
@@ -25131,14 +25142,14 @@
   "version_signature": "dcc4909997b31a9d"
  },
  "law:eflaw:003140": {
-  "attempt_run": "01a1c60a-fbd",
+  "attempt_run": "01a22cdb-680",
   "attempts": 0,
   "body_stats": {
    "articles": 41,
-   "chars": 18720
+   "chars": 19130
   },
-  "collected_signature": "65b86a869571025d",
-  "content_hash": "daf65e210a50a5c94b112288aaee6799e0362117dd7f2915401ab740214ace75",
+  "collected_signature": "f904bb3910239c57",
+  "content_hash": "4657147be6bcd87aeca223f8c15aa5a614b6a808953bc1401406c3cad16c2a26",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291659&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "003140",
@@ -25148,8 +25159,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-10T15:19:32.370755+00:00",
-  "last_collected_at": "2026-11-10T15:24:39.160861+00:00",
+  "last_checked_at": "2026-11-30T14:28:28.071835+00:00",
+  "last_collected_at": "2026-11-30T14:34:25.200718+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "고용노동부,성평등가족부",
   "mst": "291659",
@@ -25158,7 +25169,7 @@
   "prev_name": null,
   "promulgation_date": "20261110",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "f904bb3910239c57"
  },
@@ -26624,14 +26635,14 @@
   "version_signature": "fd4653583bc0d25f"
  },
  "law:eflaw:003420": {
-  "attempt_run": "01a20e12-930",
+  "attempt_run": "01a22cdb-67c",
   "attempts": 0,
   "body_stats": {
    "articles": 53,
    "chars": 23056
   },
-  "collected_signature": "334f0dda72610b39",
-  "content_hash": "113ecb1d7979a22f416a63f07c0177dfe94debb85fee8468afee1e279221b8f4",
+  "collected_signature": "f249a92140d3decb",
+  "content_hash": "e82f605302080424effe5f9e5ac941bb23ef353fe8337ecb8b3529ff990e2cd2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292001&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "003420",
@@ -26641,8 +26652,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-24T15:00:32.799215+00:00",
-  "last_collected_at": "2026-11-24T15:05:30.485568+00:00",
+  "last_checked_at": "2026-11-30T14:28:26.984324+00:00",
+  "last_collected_at": "2026-11-30T14:34:44.912500+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "산업통상부",
   "mst": "292001",
@@ -26651,7 +26662,7 @@
   "prev_name": null,
   "promulgation_date": "20261124",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "f249a92140d3decb"
  },
@@ -50033,14 +50044,14 @@
   "version_signature": "26d9caac6e4b5a7c"
  },
  "law:eflaw:007038": {
-  "attempt_run": "01a1d05d-ffe",
+  "attempt_run": "01a22cdb-682",
   "attempts": 0,
   "body_stats": {
    "articles": 242,
    "chars": 94100
   },
-  "collected_signature": "3dc7ad064a657a69",
-  "content_hash": "b0aeb43a0a36af39370a8fb24fff3a5e7057c7596d379d032b7c77bd48073771",
+  "collected_signature": "414c536427cb0a14",
+  "content_hash": "b2d36b082b96be217ec81e0aa3f44df4e5555baeac2b1067a3f4e447b98df502",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291941&type=HTML&mobileYn=&efYd=20261112",
   "doc_domain": "law",
   "doc_id": "007038",
@@ -50050,8 +50061,8 @@
   "enforcement_date": "20261112",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-12T15:26:25.069760+00:00",
-  "last_collected_at": "2026-11-12T15:40:21.610049+00:00",
+  "last_checked_at": "2026-11-30T14:28:27.456284+00:00",
+  "last_collected_at": "2026-11-30T14:39:05.914663+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "기후에너지환경부",
@@ -50062,7 +50073,7 @@
   "promulgation_date": "20261112",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "414c536427cb0a14"
  },
  "law:eflaw:007043": {
@@ -79250,8 +79261,14 @@
   "version_signature": "2f0b4ad598f757af"
  },
  "law:eflaw:010436": {
-  "collected_signature": "827d6ae44ca2d306",
-  "content_hash": "a03f494f61a0c068e7a7cdc0cf612540b90b971c7efbe57574baa1d602635774",
+  "attempt_run": "01a22cdb-687",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 94,
+   "chars": 42622
+  },
+  "collected_signature": "8fbd928d7238b284",
+  "content_hash": "b80976d54cfec5c99ccdc5813205f6f37f01b4cf22097a5f1fe8b8b5e6be6c0f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286217&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "010436",
@@ -79259,16 +79276,19 @@
   "doc_type": "법률",
   "emitted_signature": "827d6ae44ca2d306",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T04:48:06.593438+00:00",
-  "last_collected_at": "2026-08-23T04:59:07.220375+00:00",
+  "last_checked_at": "2026-11-30T14:28:29.416187+00:00",
+  "last_collected_at": "2026-11-30T14:34:16.869462+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "보건복지부",
   "mst": "286217",
   "name": "노인장기요양보험법",
   "payload_law_id": "010436",
+  "prev_name": null,
   "promulgation_date": "20260526",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "8fbd928d7238b284"
  },
