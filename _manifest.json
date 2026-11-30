@@ -15995,14 +15995,14 @@
   "version_signature": "7c45273ca752c16c"
  },
  "law:eflaw:001749": {
-  "attempt_run": "01a1b28c-9f6",
+  "attempt_run": "01a22ce9-b60",
   "attempts": 0,
   "body_stats": {
    "articles": 141,
-   "chars": 75558
+   "chars": 75422
   },
-  "collected_signature": "368f0361d83c06ba",
-  "content_hash": "6c3fa67fbb6e1a9767f25ce65eb485779a0819a21243df6fa47b4df915595ecf",
+  "collected_signature": "880416deb115adaf",
+  "content_hash": "46cfd40de81c187f731cdd6d15779842eb192b8c4bd2153c214455356542dffc",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286391&type=HTML&mobileYn=&efYd=20261130",
   "doc_domain": "law",
   "doc_id": "001749",
@@ -16012,8 +16012,8 @@
   "enforcement_date": "20261130",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:28:46.184593+00:00",
-  "last_collected_at": "2026-11-06T20:34:23.921644+00:00",
+  "last_checked_at": "2026-11-30T14:44:06.360226+00:00",
+  "last_collected_at": "2026-11-30T14:52:44.904898+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "국토교통부",
   "mst": "286391",
@@ -16022,8 +16022,8 @@
   "prev_name": null,
   "promulgation_date": "20260529",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "880416deb115adaf"
  },
  "law:eflaw:001751": {
@@ -16444,14 +16444,14 @@
   "version_signature": "12887f98d5159d13"
  },
  "law:eflaw:001783": {
-  "attempt_run": "01a1d06b-677",
+  "attempt_run": "01a22ce9-b5e",
   "attempts": 0,
   "body_stats": {
    "articles": 222,
-   "chars": 134641
+   "chars": 134915
   },
-  "collected_signature": "6d7fa9d44d14418e",
-  "content_hash": "751ff1c9b2b9d36b8a2814e0d9bfa2d5941f2b4feaf8bfd5d71b07d0a58280df",
+  "collected_signature": "49a9308bd4558b12",
+  "content_hash": "a62aa049438ce91d4083186f2ea78a6958bc8060f6e9b032f69cf969f946874c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286219&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "001783",
@@ -16461,8 +16461,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-12T15:41:05.576565+00:00",
-  "last_collected_at": "2026-11-12T15:50:13.287389+00:00",
+  "last_checked_at": "2026-11-30T14:44:04.314051+00:00",
+  "last_collected_at": "2026-11-30T14:56:23.572644+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "보건복지부,식품의약품안전처",
   "mst": "286219",
@@ -16471,8 +16471,8 @@
   "prev_name": null,
   "promulgation_date": "20260526",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 5,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "49a9308bd4558b12"
  },
  "law:eflaw:001784": {
@@ -31738,8 +31738,14 @@
   "version_signature": "7df6ce593e32dec0"
  },
  "law:eflaw:004175": {
-  "collected_signature": "db94a05e5c7af2d1",
-  "content_hash": "ff8124c4bfacfbee91b27bfd50c36f4bf31caca102d94bc0c7addf253b6e7a8d",
+  "attempt_run": "01a22ce9-b59",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 108,
+   "chars": 47373
+  },
+  "collected_signature": "ee33bffaf88b4c00",
+  "content_hash": "fd8fcacc655a45d4bd1bc6cc4082fcf7bf1b8b4345aa2e571b8e2710ca4e5856",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292075&type=HTML&mobileYn=&efYd=20261130",
   "doc_domain": "law",
   "doc_id": "004175",
@@ -31747,17 +31753,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "db94a05e5c7af2d1",
   "enforcement_date": "20261130",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T12:17:43.639398+00:00",
-  "last_collected_at": "2026-08-24T12:32:38.720211+00:00",
+  "last_checked_at": "2026-11-30T14:44:03.892100+00:00",
+  "last_collected_at": "2026-11-30T14:57:42.792352+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "국토교통부",
   "mst": "292075",
   "name": "여객자동차 운수사업법 시행령",
   "payload_law_id": "004175",
+  "prev_name": null,
   "promulgation_date": "20261127",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "ee33bffaf88b4c00"
  },
  "law:eflaw:004177": {
@@ -54620,13 +54629,14 @@
   "version_signature": "1c96dfa0325b8497"
  },
  "law:eflaw:007709": {
+  "attempt_run": "01a22ce9-b63",
   "attempts": 0,
   "body_stats": {
-   "articles": 159,
-   "chars": 90616
+   "articles": 160,
+   "chars": 90265
   },
-  "collected_signature": "34619e29dc84e0ad",
-  "content_hash": "fe95457d22c3dbc34210ac09955d0b6aa61c101fcd328f0467e5cef9aef39e7d",
+  "collected_signature": "6ed3026dd3051c7e",
+  "content_hash": "ea37f95dacf3c2b732172ac90b4fcd02dc0130fe3ab95ff1fdab1cf98b0f6648",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292325&type=HTML&mobileYn=&efYd=20261130",
   "doc_domain": "law",
   "doc_id": "007709",
@@ -54636,8 +54646,8 @@
   "enforcement_date": "20261130",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-15T16:23:07.942645+00:00",
-  "last_collected_at": "2026-09-15T16:33:50.180005+00:00",
+  "last_checked_at": "2026-11-30T14:44:04.872634+00:00",
+  "last_collected_at": "2026-11-30T14:58:21.949659+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "국토교통부",
   "mst": "292325",
@@ -54645,8 +54655,9 @@
   "payload_law_id": "007709",
   "prev_name": null,
   "promulgation_date": "20261130",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "6ed3026dd3051c7e"
  },
  "law:eflaw:007710": {
@@ -115275,14 +115286,14 @@
   "version_signature": "3ab6a20c11773aac"
  },
  "law:eflaw:013094": {
-  "attempt_run": "01a1b267-9b1",
+  "attempt_run": "01a22ce9-b5b",
   "attempts": 0,
   "body_stats": {
    "articles": 37,
-   "chars": 16912
+   "chars": 17132
   },
-  "collected_signature": "f3c0ac7e6e810e46",
-  "content_hash": "80ebf0dbf7293bcee315be6b45d5b75769645b24ac4562f7f8a6d1b5c5dd70aa",
+  "collected_signature": "abade54925bb4fb0",
+  "content_hash": "13b472560c2c806fac641c147f6455f637e99d1e7ffe8fbb5cb6ece5ff17fc43",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286269&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "013094",
@@ -115292,8 +115303,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T19:48:18.630927+00:00",
-  "last_collected_at": "2026-11-06T19:52:38.128831+00:00",
+  "last_checked_at": "2026-11-30T14:44:07.291418+00:00",
+  "last_collected_at": "2026-11-30T14:48:00.741377+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "식품의약품안전처",
   "mst": "286269",
@@ -115302,7 +115313,7 @@
   "prev_name": null,
   "promulgation_date": "20260526",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "abade54925bb4fb0"
  },
@@ -117338,8 +117349,14 @@
   "version_signature": "5f3a1d60f4be820f"
  },
  "law:eflaw:013475": {
-  "collected_signature": "712fb4e9394c33a4",
-  "content_hash": "c8a019474ba141acd588eb5359e310f06194125d19286398cbb1b2708573c7a8",
+  "attempt_run": "01a22ce9-b62",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 25,
+   "chars": 8974
+  },
+  "collected_signature": "cef8f73dd396462d",
+  "content_hash": "05d652155191fb7566fbd603443183239c2613aae599e2ee8b16ac49075b6836",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292043&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "013475",
@@ -117347,17 +117364,20 @@
   "doc_type": "총리령",
   "emitted_signature": "712fb4e9394c33a4",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T08:44:24.185105+00:00",
-  "last_collected_at": "2026-08-24T08:47:13.035821+00:00",
+  "last_checked_at": "2026-11-30T14:44:05.565551+00:00",
+  "last_collected_at": "2026-11-30T14:48:01.563002+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "식품의약품안전처",
   "mst": "292043",
   "name": "식품 등의 표시ㆍ광고에 관한 법률 시행규칙",
   "payload_law_id": "013475",
+  "prev_name": null,
   "promulgation_date": "20261126",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "cef8f73dd396462d"
  },
  "law:eflaw:013476": {
