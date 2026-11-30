@@ -32370,13 +32370,14 @@
   "version_signature": "174eec3097449d4b"
  },
  "law:eflaw:004280": {
+  "attempt_run": "01a22cf7-961",
   "attempts": 0,
   "body_stats": {
    "articles": 81,
-   "chars": 39954
+   "chars": 39971
   },
-  "collected_signature": "6965f89b92e8e2c1",
-  "content_hash": "cffa4707f4aebf8c06574937a260b632de640eaf9f64027246596b1d6e847118",
+  "collected_signature": "985dd509dac0544d",
+  "content_hash": "0cff78531ab91c3919405d2ceb1c41c04222f4923969c06ae3b6e85e926d2d62",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292079&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "004280",
@@ -32386,8 +32387,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T19:10:52.146309+00:00",
-  "last_collected_at": "2026-10-02T19:16:38.246420+00:00",
+  "last_checked_at": "2026-11-30T14:59:15.221629+00:00",
+  "last_collected_at": "2026-11-30T15:05:41.511461+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "외교부",
   "mst": "292079",
@@ -32395,7 +32396,8 @@
   "payload_law_id": "004280",
   "prev_name": null,
   "promulgation_date": "20261127",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "985dd509dac0544d"
  },
@@ -54923,8 +54925,14 @@
   "version_signature": "1aa51a2f73bed278"
  },
  "law:eflaw:007756": {
-  "collected_signature": "fccc8e65fa795696",
-  "content_hash": "dec2806ecf9083bc69106fd1d5854a79cae8d355edc894f7173eed7f9668f716",
+  "attempt_run": "01a22cf7-95d",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 11,
+   "chars": 2913
+  },
+  "collected_signature": "7f7badb81505502e",
+  "content_hash": "8a7ede9aac660b105a7686f45c2c2f02ad2989ba063d2ea5719a61215fd3d148",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292051&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "007756",
@@ -54932,16 +54940,19 @@
   "doc_type": "외교부령",
   "emitted_signature": "fccc8e65fa795696",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T14:04:48.994708+00:00",
-  "last_collected_at": "2026-08-24T14:05:33.735782+00:00",
+  "last_checked_at": "2026-11-30T14:59:16.201895+00:00",
+  "last_collected_at": "2026-11-30T14:59:58.842766+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "외교부",
   "mst": "292051",
   "name": "외교문서 공개에 관한 규칙",
   "payload_law_id": "007756",
+  "prev_name": null,
   "promulgation_date": "20261127",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "7f7badb81505502e"
  },
@@ -70499,14 +70510,14 @@
   "version_signature": "22f6aa2f680fbd52"
  },
  "law:eflaw:009878": {
-  "attempt_run": "01a1b292-5da",
+  "attempt_run": "01a22cf7-95b",
   "attempts": 0,
   "body_stats": {
    "articles": 110,
-   "chars": 51772
+   "chars": 51781
   },
-  "collected_signature": "20e09aea46674ee5",
-  "content_hash": "e007dead93cd54496356c15bd263e57852977e6abae2201680428961012effd1",
+  "collected_signature": "b3d1f9d1010402c2",
+  "content_hash": "ff2898ad772480d4c62d1df2ba828f961d8f934b5597881e868f4fd495265648",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286285&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "009878",
@@ -70516,8 +70527,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:35:00.425166+00:00",
-  "last_collected_at": "2026-11-06T20:39:42.323823+00:00",
+  "last_checked_at": "2026-11-30T14:59:17.192279+00:00",
+  "last_collected_at": "2026-11-30T15:05:05.889553+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "286285",
@@ -70526,8 +70537,8 @@
   "prev_name": null,
   "promulgation_date": "20260526",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b3d1f9d1010402c2"
  },
  "law:eflaw:009880": {
@@ -99820,14 +99831,14 @@
   "version_signature": "6505a99bb27bb35d"
  },
  "law:eflaw:011780": {
-  "attempt_run": "01a1b297-2c9",
+  "attempt_run": "01a22cf7-957",
   "attempts": 0,
   "body_stats": {
-   "articles": 70,
-   "chars": 25246
+   "articles": 71,
+   "chars": 25460
   },
-  "collected_signature": "d4630ae520143477",
-  "content_hash": "e70ee7970589e60bc03289325262af75d2496adfd54bb2998b1ecf4aa96f5f45",
+  "collected_signature": "908dc4d7c3a3aed0",
+  "content_hash": "e4533aee018f7cc7a5478495e04b9ed839a5c8304e9b063d89bf4aaf8bc07346",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292077&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "011780",
@@ -99837,8 +99848,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:40:18.561267+00:00",
-  "last_collected_at": "2026-11-06T20:43:00.003008+00:00",
+  "last_checked_at": "2026-11-30T14:59:13.637957+00:00",
+  "last_collected_at": "2026-11-30T15:00:45.575299+00:00",
   "last_error": "Child Workflow execution failed",
   "last_git_error": "git commit 실패(rc=128) /workspace/law_ai/data/LAW :: 외교부와 그 소속기관 직제/법률 — fatal: invalid date format: 9999-01-01T12:00:00",
   "last_git_error_at": "2026-09-03T04:25:30.877378+00:00",
@@ -99850,8 +99861,8 @@
   "prev_name": null,
   "promulgation_date": "20261127",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "908dc4d7c3a3aed0"
  },
  "law:eflaw:011784": {
@@ -100092,14 +100103,14 @@
   "version_signature": "b01cfcf96c82d646"
  },
  "law:eflaw:011794": {
-  "attempt_run": "01a1d074-966",
+  "attempt_run": "01a22cf7-955",
   "attempts": 0,
   "body_stats": {
    "articles": 164,
-   "chars": 128523
+   "chars": 128787
   },
-  "collected_signature": "7f493f864ecb54d4",
-  "content_hash": "9ddad122c319d03606e7c65ae90a0c83c5784fc30c1c4a776d2be59dafc49e43",
+  "collected_signature": "10376f761e82a6fa",
+  "content_hash": "1658a0097fc5f2e83ea2adce397c821191e072ff867d95c8562adb1fe45f99b1",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292313&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "011794",
@@ -100109,8 +100120,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-12T15:51:07.298076+00:00",
-  "last_collected_at": "2026-11-12T16:02:08.160462+00:00",
+  "last_checked_at": "2026-11-30T14:59:13.147399+00:00",
+  "last_collected_at": "2026-11-30T15:10:00.478850+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "식품의약품안전처",
   "mst": "292313",
@@ -100119,7 +100130,7 @@
   "prev_name": null,
   "promulgation_date": "20261126",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "10376f761e82a6fa"
  },
@@ -100386,9 +100397,14 @@
   "version_signature": "d2b1cc6f458939ac"
  },
  "law:eflaw:011808": {
+  "attempt_run": "01a22cf7-960",
   "attempts": 0,
-  "collected_signature": "bae805e7df676512",
-  "content_hash": "8ac4f4885dbd30a42f27ffec00abe6b22c6c07c0ad5d012df4ba78318a6af69d",
+  "body_stats": {
+   "articles": 45,
+   "chars": 44511
+  },
+  "collected_signature": "3b7968fd6a7642ff",
+  "content_hash": "8f2a3f44b88203730315ae93482cb4220e61ac86617df5b3901e52ae98d30d83",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292049&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "011808",
@@ -100396,17 +100412,20 @@
   "doc_type": "외교부령",
   "emitted_signature": "bae805e7df676512",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-03T04:22:03.235862+00:00",
-  "last_collected_at": "2026-09-03T04:24:44.899339+00:00",
+  "last_checked_at": "2026-11-30T14:59:14.226824+00:00",
+  "last_collected_at": "2026-11-30T15:02:24.141809+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "외교부",
   "mst": "292049",
   "name": "외교부와 그 소속기관 직제 시행규칙",
   "payload_law_id": "011808",
+  "prev_name": null,
   "promulgation_date": "20261127",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "3b7968fd6a7642ff"
  },
