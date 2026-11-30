@@ -3507,14 +3507,14 @@
   "version_signature": "567af7a33013ec0a"
  },
  "law:eflaw:000360": {
-  "attempt_run": "01a1b252-7c8",
+  "attempt_run": "01a22ce6-095",
   "attempts": 0,
   "body_stats": {
    "articles": 59,
-   "chars": 24745
+   "chars": 24898
   },
-  "collected_signature": "ed5ca3306382fe9e",
-  "content_hash": "7c12a6a6d24f922385bc776c58e511a29f46481505d9ee37424218a596e757be",
+  "collected_signature": "dcf365fefc4b2dec",
+  "content_hash": "5bb43c0ed223a5da4e70bdefbec278a4157d4880ed82ae8887080e5599bec73b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286259&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "000360",
@@ -3524,8 +3524,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T19:25:13.014311+00:00",
-  "last_collected_at": "2026-11-06T19:27:46.379335+00:00",
+  "last_checked_at": "2026-11-30T14:40:03.492887+00:00",
+  "last_collected_at": "2026-11-30T14:42:42.531316+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "중소벤처기업부",
   "mst": "286259",
@@ -3534,8 +3534,8 @@
   "prev_name": null,
   "promulgation_date": "20260526",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "dcf365fefc4b2dec"
  },
  "law:eflaw:000370": {
@@ -12324,14 +12324,14 @@
   "version_signature": "64b65db1702693ed"
  },
  "law:eflaw:001471": {
-  "attempt_run": "01a1b19a-0f5",
+  "attempt_run": "01a22ce6-09c",
   "attempts": 0,
   "body_stats": {
    "articles": 106,
-   "chars": 41782
+   "chars": 41804
   },
-  "collected_signature": "ba88db753b459b48",
-  "content_hash": "95b85f21a904c6b3570e1d42390244e034907a9b6fe9a0ea684e750f42890d26",
+  "collected_signature": "2e711f19efd2a36b",
+  "content_hash": "ecb8cf280df82c718115eb411f9fe928172c8dba6cf8403217dd3c10d7a782ff",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286283&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "001471",
@@ -12341,8 +12341,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T16:03:49.430130+00:00",
-  "last_collected_at": "2026-11-06T16:12:54.538098+00:00",
+  "last_checked_at": "2026-11-30T14:40:05.142388+00:00",
+  "last_collected_at": "2026-11-30T14:43:35.175665+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "중소벤처기업부",
   "mst": "286283",
@@ -12351,7 +12351,7 @@
   "prev_name": null,
   "promulgation_date": "20260526",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "2e711f19efd2a36b"
  },
@@ -43661,8 +43661,14 @@
   "version_signature": "58e873383c97455c"
  },
  "law:eflaw:006045": {
-  "collected_signature": "ec9089218fba556d",
-  "content_hash": "2a77f18dfadff991a6d3ddd6648fb2cc8812b794b0d4438b497b5840d76734a3",
+  "attempt_run": "01a22ce6-0a4",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 38,
+   "chars": 12083
+  },
+  "collected_signature": "354de77750b5e3d0",
+  "content_hash": "35b5fac53874866a03a7e57b2b73fd6ef147b39aafee69f2da03b995b4378b1f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=269381&type=HTML&mobileYn=&efYd=20250221",
   "doc_domain": "law",
   "doc_id": "006045",
@@ -43670,22 +43676,31 @@
   "doc_type": "중앙선거관리위원회규칙",
   "emitted_signature": "ec9089218fba556d",
   "enforcement_date": "20250221",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T02:27:28.791139+00:00",
-  "last_collected_at": "2026-08-24T02:30:01.634240+00:00",
+  "last_checked_at": "2026-11-30T14:40:07.285582+00:00",
+  "last_collected_at": "2026-11-30T14:41:27.458565+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "중앙선거관리위원회",
   "mst": "269381",
   "name": "선거관리위원회 공무원 평정 규칙",
   "payload_law_id": "006045",
+  "prev_name": null,
   "promulgation_date": "20250221",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "354de77750b5e3d0"
  },
  "law:eflaw:006046": {
-  "collected_signature": "3cb98accdeac0926",
-  "content_hash": "7b84f75aa40ca233136339379c5ea96e27fff32c4744b47c287c52dbec045616",
+  "attempt_run": "01a22ce6-0b5",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 24,
+   "chars": 8734
+  },
+  "collected_signature": "26940e4f211bc968",
+  "content_hash": "4d74666dbabe69e124dc25faee9db1c08220157ea22e573289bffaf42cc6c965",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286877&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "006046",
@@ -43693,17 +43708,20 @@
   "doc_type": "중앙선거관리위원회규칙",
   "emitted_signature": "3cb98accdeac0926",
   "enforcement_date": "20260701",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T02:42:16.913090+00:00",
-  "last_collected_at": "2026-08-24T02:46:09.525777+00:00",
+  "last_checked_at": "2026-11-30T14:40:06.043686+00:00",
+  "last_collected_at": "2026-11-30T14:41:23.041896+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "중앙선거관리위원회",
   "mst": "286877",
   "name": "선거관리위원회법 시행규칙",
   "payload_law_id": "006046",
+  "prev_name": null,
   "promulgation_date": "20260608",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "26940e4f211bc968"
  },
  "law:eflaw:006047": {
@@ -43762,8 +43780,14 @@
   "version_signature": "4c9a8bf4f2438c59"
  },
  "law:eflaw:006050": {
-  "collected_signature": "16d9b03e3f110768",
-  "content_hash": "d28ced2c1de54940bbcdb1249b31bebdd3edcab33a864bdc72b1e321412b0623",
+  "attempt_run": "01a22ce6-0b3",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 25,
+   "chars": 11375
+  },
+  "collected_signature": "d5e4695842aacd34",
+  "content_hash": "fd0e7948221cbbbd4d7f7f1117fa7ba96dd285fbcb7be8620488ce4302640f47",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286875&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "006050",
@@ -43771,17 +43795,20 @@
   "doc_type": "중앙선거관리위원회규칙",
   "emitted_signature": "16d9b03e3f110768",
   "enforcement_date": "20260701",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T02:37:07.384982+00:00",
-  "last_collected_at": "2026-08-24T02:41:54.604740+00:00",
+  "last_checked_at": "2026-11-30T14:40:08.115880+00:00",
+  "last_collected_at": "2026-11-30T14:40:53.361458+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "중앙선거관리위원회",
   "mst": "286875",
   "name": "선거관리위원회 사무기구에 관한 규칙",
   "payload_law_id": "006050",
+  "prev_name": null,
   "promulgation_date": "20260608",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "d5e4695842aacd34"
  },
  "law:eflaw:006054": {
@@ -142934,19 +142961,33 @@
   "version_signature": "7a047f10c2abb7ff"
  },
  "law:eflaw:015247": {
+  "attempt_run": "01a22ce6-0ac",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 13,
+   "chars": 2980
+  },
+  "collected_signature": "594ca9b5b83f8b04",
+  "content_hash": "30809077672028513560eb191e05ca687d4f7d51d2d43c6a126b8bf41f3a00ca",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292315&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "015247",
   "doc_target": "eflaw",
   "doc_type": "중앙선거관리위원회규칙",
   "enforcement_date": "20270101",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-11-30T14:40:08.917303+00:00",
+  "last_collected_at": "2026-11-30T14:40:13.829068+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "중앙선거관리위원회",
   "mst": "292315",
   "name": "선거관리위원회 위원회의 운영규칙",
+  "payload_law_id": "015247",
+  "prev_name": null,
   "promulgation_date": "20261127",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "594ca9b5b83f8b04"
  },
