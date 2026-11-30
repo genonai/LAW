@@ -17854,13 +17854,14 @@
   "version_signature": "b5167f3233fce5de"
  },
  "law:eflaw:001971": {
+  "attempt_run": "01a22cd3-c99",
   "attempts": 0,
   "body_stats": {
    "articles": 152,
-   "chars": 68047
+   "chars": 68078
   },
-  "collected_signature": "8e89e005acaf29e1",
-  "content_hash": "f027c0441684fc08b4db9d19e72b84ef95a3fb37c6b19f7d1d9ad3e60b1770b9",
+  "collected_signature": "2ac639a11467a871",
+  "content_hash": "4926d390396e645563f4cddecdbb3e18e938bd96a731c1581ae9784092dd5c47",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286213&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "001971",
@@ -17870,8 +17871,8 @@
   "enforcement_date": "20261127",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-08T00:56:05.329932+00:00",
-  "last_collected_at": "2026-10-08T01:01:09.644207+00:00",
+  "last_checked_at": "2026-11-30T14:20:08.977101+00:00",
+  "last_collected_at": "2026-11-30T14:25:23.156493+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "보건복지부",
   "mst": "286213",
@@ -17879,8 +17880,9 @@
   "payload_law_id": "001971",
   "prev_name": null,
   "promulgation_date": "20260526",
-  "status": "pending",
-  "version_count": 3,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "2ac639a11467a871"
  },
  "law:eflaw:001972": {
@@ -23149,13 +23151,14 @@
   "version_signature": "4fd2946fb4cd4330"
  },
  "law:eflaw:002813": {
+  "attempt_run": "01a22cd3-c96",
   "attempts": 0,
   "body_stats": {
    "articles": 130,
    "chars": 61955
   },
-  "collected_signature": "95440322ba4231c7",
-  "content_hash": "4c63d50f490e8930ae14c72a1c9297af41b81b898550a6f180acc522ef67fdd5",
+  "collected_signature": "df27ce63c21e0eb3",
+  "content_hash": "78bc0f5fc6fc8ff5a1713e95c090ba5730badb102f0366e44d733d2a4af01684",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289701&type=HTML&mobileYn=&efYd=20261001",
   "doc_domain": "law",
   "doc_id": "002813",
@@ -23165,8 +23168,8 @@
   "enforcement_date": "20261001",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-01T15:21:42.720020+00:00",
-  "last_collected_at": "2026-10-01T15:28:19.777137+00:00",
+  "last_checked_at": "2026-11-30T14:20:07.134317+00:00",
+  "last_collected_at": "2026-11-30T14:27:44.098980+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "보건복지부",
   "mst": "289701",
@@ -23174,8 +23177,9 @@
   "payload_law_id": "002813",
   "prev_name": null,
   "promulgation_date": "20260915",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "df27ce63c21e0eb3"
  },
  "law:eflaw:002814": {
@@ -64131,8 +64135,14 @@
   "version_signature": "7f1351a31a0a13a3"
  },
  "law:eflaw:009371": {
-  "collected_signature": "d3716bedcf64df98",
-  "content_hash": "660b67680ee39b551c663db90d63abb542bfb7ca1c273a26ff59f879cf52de6d",
+  "attempt_run": "01a22cd3-c94",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 61,
+   "chars": 25149
+  },
+  "collected_signature": "13ddf521f89de3e8",
+  "content_hash": "a36f81eb483be865a47c2710f2cb4cb5aeaa98737cafc5fdcc1b37a7ae2c478c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286279&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "009371",
@@ -64140,16 +64150,19 @@
   "doc_type": "법률",
   "emitted_signature": "d3716bedcf64df98",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T03:24:36.116506+00:00",
-  "last_collected_at": "2026-08-23T03:30:10.895972+00:00",
+  "last_checked_at": "2026-11-30T14:20:08.201640+00:00",
+  "last_collected_at": "2026-11-30T14:22:38.824242+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "산업통상부",
   "mst": "286279",
   "name": "기술의 이전 및 사업화 촉진에 관한 법률",
   "payload_law_id": "009371",
+  "prev_name": null,
   "promulgation_date": "20260526",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "13ddf521f89de3e8"
  },
@@ -92395,8 +92408,14 @@
   "version_signature": "a415f7a8225fd311"
  },
  "law:eflaw:011329": {
-  "collected_signature": "088f11d347dd1ca5",
-  "content_hash": "ca4e2869d0cc5e93c4e8dd89b80ae75c0f8853e9ceb7794c50aa2d968c59fac9",
+  "attempt_run": "01a22cd3-c9e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 59,
+   "chars": 19889
+  },
+  "collected_signature": "784c79566c4eabaf",
+  "content_hash": "08aa65a393585b4356f2f66e1d1dd51880ecce00474461c6f87a36d44954ec4b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286281&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "011329",
@@ -92404,16 +92423,19 @@
   "doc_type": "법률",
   "emitted_signature": "088f11d347dd1ca5",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T23:33:36.006881+00:00",
-  "last_collected_at": "2026-08-22T23:36:18.645128+00:00",
+  "last_checked_at": "2026-11-30T14:20:10.260524+00:00",
+  "last_collected_at": "2026-11-30T14:23:16.783723+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "286281",
   "name": "국제과학비즈니스벨트 조성 및 지원에 관한 특별법",
   "payload_law_id": "011329",
+  "prev_name": null,
   "promulgation_date": "20260526",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "784c79566c4eabaf"
  },
@@ -140881,8 +140903,14 @@
   "version_signature": "6c99ce9f855c2c0c"
  },
  "law:eflaw:015132": {
+  "attempt_run": "01a22cd3-c9a",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 50,
+   "chars": 13632
+  },
   "collected_signature": "e99fff570746f754",
-  "content_hash": "ba094453a61b1e8757621bfebfb2b196b8055361808cebe45510fc788fa9ffa1",
+  "content_hash": "28179fcd1a303bf7a7b48acb8fa1f4156222c84a0b7bec73ec78fe700b718802",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286295&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "015132",
@@ -140890,16 +140918,19 @@
   "doc_type": "법률",
   "emitted_signature": "e99fff570746f754",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T20:46:52.824828+00:00",
-  "last_collected_at": "2026-08-22T20:46:57.097896+00:00",
+  "last_checked_at": "2026-11-30T14:20:07.585262+00:00",
+  "last_collected_at": "2026-11-30T14:21:39.983000+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "보건복지부",
   "mst": "286295",
   "name": "국립의학전문대학원 설립 및 운영에 관한 법률",
   "payload_law_id": "015132",
+  "prev_name": null,
   "promulgation_date": "20260526",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "e99fff570746f754"
  },
@@ -142852,19 +142883,33 @@
   "version_signature": "5e4fa27586b237cb"
  },
  "law:eflaw:015243": {
+  "attempt_run": "01a22cd3-c9c",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 27,
+   "chars": 8153
+  },
+  "collected_signature": "7a047f10c2abb7ff",
+  "content_hash": "28dfefc2b393dd39f2480bd24db8e5f7cef3a3ee969675881e9676ff69cad198",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292071&type=HTML&mobileYn=&efYd=20261127",
   "doc_domain": "law",
   "doc_id": "015243",
   "doc_target": "eflaw",
   "doc_type": "대통령령",
   "enforcement_date": "20261127",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-11-30T14:20:11.561764+00:00",
+  "last_collected_at": "2026-11-30T14:21:59.541336+00:00",
   "last_seen_at": "2026-11-30T14:00:45.465684+00:00",
   "ministry": "보건복지부",
   "mst": "292071",
   "name": "국립의학전문대학원 설립 및 운영에 관한 법률 시행령",
+  "payload_law_id": "015243",
+  "prev_name": null,
   "promulgation_date": "20261126",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "7a047f10c2abb7ff"
  },
