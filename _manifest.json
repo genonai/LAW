@@ -26638,8 +26638,14 @@
   "version_signature": "1410fd827825dfd1"
  },
  "law:eflaw:003407": {
-  "collected_signature": "3ab1cf5a4a231d20",
-  "content_hash": "5ea11c5567a1f76540eb416a660dc2623aa0af613dd37bccb3593b14b82ebbb1",
+  "attempt_run": "01a23291-5c5",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 25,
+   "chars": 8774
+  },
+  "collected_signature": "e89c8ba931b721ab",
+  "content_hash": "d558c1572780b976a22986173a405caa4931393b771bf1de28f663d5959e69c6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281531&type=HTML&mobileYn=&efYd=20260102",
   "doc_domain": "law",
   "doc_id": "003407",
@@ -26647,17 +26653,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "3ab1cf5a4a231d20",
   "enforcement_date": "20260102",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T03:29:31.269071+00:00",
-  "last_collected_at": "2026-08-24T03:31:17.841036+00:00",
+  "last_checked_at": "2026-12-01T17:05:20.007522+00:00",
+  "last_collected_at": "2026-12-01T17:06:11.036087+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "행정안전부",
   "mst": "281531",
   "name": "섬 발전 촉진법 시행령",
   "payload_law_id": "003407",
+  "prev_name": null,
   "promulgation_date": "20251230",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "e89c8ba931b721ab"
  },
  "law:eflaw:003409": {
@@ -29938,8 +29947,14 @@
   "version_signature": "a0356a1e91ec837b"
  },
  "law:eflaw:003880": {
-  "collected_signature": "723bb091c10f8212",
-  "content_hash": "72c8502d4c7e6fdb8ba76449776892abe4ee793537dd209fb7e62617152efbf8",
+  "attempt_run": "01a23291-5c0",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 54,
+   "chars": 12587
+  },
+  "collected_signature": "37717f4a3bcb23f9",
+  "content_hash": "3c2b469302c51bf22cf334349496296e3bad339cf6c531d8776067dfdc62fb5e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292251&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "003880",
@@ -29947,16 +29962,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "723bb091c10f8212",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T02:22:50.283139+00:00",
-  "last_collected_at": "2026-08-24T02:27:07.778363+00:00",
+  "last_checked_at": "2026-12-01T17:05:18.085169+00:00",
+  "last_collected_at": "2026-12-01T17:08:57.890779+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292251",
   "name": "석탄산업법 시행령",
   "payload_law_id": "003880",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "37717f4a3bcb23f9"
  },
@@ -30221,14 +30239,14 @@
   "version_signature": "2a340d9764f52696"
  },
  "law:eflaw:003956": {
-  "attempt_run": "01a1b213-765",
+  "attempt_run": "01a23291-5be",
   "attempts": 0,
   "body_stats": {
    "articles": 468,
-   "chars": 414513
+   "chars": 415111
   },
-  "collected_signature": "9a15620848e7d886",
-  "content_hash": "5fc206c8b547189a7604c5846c67e0a55c3d70cea0decb7ebf77b9ed59bb1ebc",
+  "collected_signature": "b6c4ae6ede44357c",
+  "content_hash": "4adea5bfa4def56c7cc4fe3c47705286e34123fde8eda3bb8914ddfc87130ce9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290841&type=HTML&mobileYn=&efYd=20261001",
   "doc_domain": "law",
   "doc_id": "003956",
@@ -30238,8 +30256,8 @@
   "enforcement_date": "20261001",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T18:16:26.959943+00:00",
-  "last_collected_at": "2026-11-06T19:19:13.773543+00:00",
+  "last_checked_at": "2026-12-01T17:05:17.083086+00:00",
+  "last_collected_at": "2026-12-01T17:29:01.990691+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "재정경제부",
   "mst": "290841",
@@ -30249,7 +30267,7 @@
   "promulgation_date": "20260930",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 13,
+  "version_count": 1,
   "version_signature": "b6c4ae6ede44357c"
  },
  "law:eflaw:003959": {
@@ -30430,14 +30448,14 @@
   "version_signature": "2d7b3c98cb8c08e5"
  },
  "law:eflaw:003979": {
-  "attempt_run": "01a1c61a-174",
+  "attempt_run": "01a23291-5c7",
   "attempts": 0,
   "body_stats": {
    "articles": 82,
-   "chars": 28610
+   "chars": 28543
   },
-  "collected_signature": "e9d253e10a454771",
-  "content_hash": "e10ca7247e97e58520d175b781b0b3122bb7e037c25f1f7280e6a44ca5ee5097",
+  "collected_signature": "c9a8983ddbfe6833",
+  "content_hash": "834477514a34096ebf3af8aef8e915c7e6d6f1c32199b45896cf8968efd29e5f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292283&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "003979",
@@ -30447,8 +30465,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-10T15:36:02.421575+00:00",
-  "last_collected_at": "2026-11-10T15:42:52.931139+00:00",
+  "last_checked_at": "2026-12-01T17:05:17.482952+00:00",
+  "last_collected_at": "2026-12-01T17:10:48.147387+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "공정거래위원회",
   "mst": "292283",
@@ -30457,7 +30475,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "c9a8983ddbfe6833"
  },
@@ -61908,8 +61926,14 @@
   "version_signature": "68db8bc51b42a49f"
  },
  "law:eflaw:009206": {
-  "collected_signature": "af188f569a95461a",
-  "content_hash": "48442e5f5bb7e3c430e3a923ed82b621fc707824247e2580e236503c08d91cd2",
+  "attempt_run": "01a23291-5c4",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 24,
+   "chars": 8934
+  },
+  "collected_signature": "999f6906a9096db4",
+  "content_hash": "d5918831f802c4bada216596e941c89f1054e23f3825d073edfd375cf3e03b2c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292403&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "009206",
@@ -61917,16 +61941,19 @@
   "doc_type": "산업통상부령",
   "emitted_signature": "af188f569a95461a",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T06:00:26.073637+00:00",
-  "last_collected_at": "2026-08-24T06:03:26.661987+00:00",
+  "last_checked_at": "2026-12-01T17:05:18.892100+00:00",
+  "last_collected_at": "2026-12-01T17:07:18.717211+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292403",
   "name": "소재ㆍ부품ㆍ장비산업 경쟁력 강화 및 공급망 안정화를 위한 특별조치법 시행규칙",
   "payload_law_id": "009206",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "999f6906a9096db4"
  },
@@ -116981,8 +117008,14 @@
   "version_signature": "46d29f0133cb8ea6"
  },
  "law:eflaw:013220": {
-  "collected_signature": "0c3b3d7f407da62f",
-  "content_hash": "17eeda594f192cc95359f83c4066542fa455dc830d52dcd6c1ee40a9272b5321",
+  "attempt_run": "01a23291-5c3",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 58,
+   "chars": 17609
+  },
+  "collected_signature": "eabfbf0cac72b727",
+  "content_hash": "1b744da4bced3faa7df7f38e0c7c79b55af38db29bfc39e52fdf0dbe982813e7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287377&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "013220",
@@ -116990,17 +117023,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "0c3b3d7f407da62f",
   "enforcement_date": "20260701",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T05:46:31.152685+00:00",
-  "last_collected_at": "2026-08-24T05:49:00.309604+00:00",
+  "last_checked_at": "2026-12-01T17:05:21.339425+00:00",
+  "last_collected_at": "2026-12-01T17:09:04.245505+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "소방청",
   "mst": "287377",
   "name": "소방장비관리법 시행령",
   "payload_law_id": "013220",
+  "prev_name": null,
   "promulgation_date": "20260623",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "eabfbf0cac72b727"
  },
  "law:eflaw:013221": {
