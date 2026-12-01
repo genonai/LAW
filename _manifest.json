@@ -27248,8 +27248,14 @@
   "version_signature": "99f9d052fad902dc"
  },
  "law:eflaw:003489": {
-  "collected_signature": "69065c64cf85769b",
-  "content_hash": "70ab3e90782f25bb148c10bd774b46239e69ea9ed72eba93c0658bad027d8dd2",
+  "attempt_run": "01a2325c-f60",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 20,
+   "chars": 3656
+  },
+  "collected_signature": "0e07156d2e39c12f",
+  "content_hash": "35727aca0a4bf42045738a08a3273f7fdd04c8e94f782b32650134d06daf9644",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292241&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "003489",
@@ -27257,16 +27263,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "69065c64cf85769b",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T12:24:37.533014+00:00",
-  "last_collected_at": "2026-08-23T12:28:13.872259+00:00",
+  "last_checked_at": "2026-12-01T16:08:09.939911+00:00",
+  "last_collected_at": "2026-12-01T16:10:21.374594+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292241",
   "name": "무역거래기반 조성에 관한 법률 시행령",
   "payload_law_id": "003489",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "0e07156d2e39c12f"
  },
@@ -32783,13 +32792,14 @@
   "version_signature": "b8334e4b306e410f"
  },
  "law:eflaw:004387": {
+  "attempt_run": "01a2325c-f6b",
   "attempts": 0,
   "body_stats": {
    "articles": 71,
-   "chars": 36357
+   "chars": 36369
   },
-  "collected_signature": "b931570a6973994d",
-  "content_hash": "c1cfa9101d2132fa176296fe9c9e6ef9af49d0b0dabb87488553b9e4bf6fe602",
+  "collected_signature": "b1144998b35d598f",
+  "content_hash": "69296af600b40e9699d78541d0d8e2475a1baa7956383a18bdd15f3e3d031398",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292301&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "004387",
@@ -32799,8 +32809,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-15T15:50:50.319546+00:00",
-  "last_collected_at": "2026-09-15T15:59:52.451469+00:00",
+  "last_checked_at": "2026-12-01T16:08:04.008369+00:00",
+  "last_collected_at": "2026-12-01T16:14:04.441927+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "국토교통부",
   "mst": "292301",
@@ -32808,8 +32818,9 @@
   "payload_law_id": "004387",
   "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b1144998b35d598f"
  },
  "law:eflaw:004388": {
@@ -55550,8 +55561,14 @@
   "version_signature": "2a2abada74c06b29"
  },
  "law:eflaw:007842": {
-  "collected_signature": "bd8d00f479962e2b",
-  "content_hash": "57c3630e42153fc4f2dae99131fe7887f6b702c56c149cee5dde03e80f324ea2",
+  "attempt_run": "01a2325c-f65",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 57,
+   "chars": 19456
+  },
+  "collected_signature": "b9ace2e4e48d59d9",
+  "content_hash": "8ac5c00a2f744db17ff02fdfd8444c0ca857b57581460c635dc52428a12b6364",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292335&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "007842",
@@ -55559,17 +55576,20 @@
   "doc_type": "국토교통부령",
   "emitted_signature": "bd8d00f479962e2b",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T12:56:19.208307+00:00",
-  "last_collected_at": "2026-08-23T13:03:51.152294+00:00",
+  "last_checked_at": "2026-12-01T16:08:08.293876+00:00",
+  "last_collected_at": "2026-12-01T16:12:44.158170+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "국토교통부",
   "mst": "292335",
   "name": "물류시설의 개발 및 운영에 관한 법률 시행규칙",
   "payload_law_id": "007842",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b9ace2e4e48d59d9"
  },
  "law:eflaw:007843": {
@@ -83608,14 +83628,14 @@
   "version_signature": "74c09c1d7343a111"
  },
  "law:eflaw:010697": {
-  "attempt_run": "01a1b180-40f",
+  "attempt_run": "01a2325c-f69",
   "attempts": 0,
   "body_stats": {
    "articles": 73,
-   "chars": 65715
+   "chars": 65761
   },
-  "collected_signature": "955a1fac2dda72be",
-  "content_hash": "09478c1e1738e37e25553bb5d5191fd79456bfef706d3446dfa4bd7ca6fbee44",
+  "collected_signature": "485d8b984fd20d2d",
+  "content_hash": "df86b92f245cc4d396bb1a9ef8864b718f752b5b57d04f62e039f7813afe4db8",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292375&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "010697",
@@ -83625,8 +83645,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:35:35.591422+00:00",
-  "last_collected_at": "2026-11-06T15:38:09.547708+00:00",
+  "last_checked_at": "2026-12-01T16:08:06.887875+00:00",
+  "last_collected_at": "2026-12-01T16:11:36.773574+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "문화체육관광부",
@@ -83636,7 +83656,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "485d8b984fd20d2d"
  },
@@ -93923,8 +93943,14 @@
   "version_signature": "9ead92470073ac1b"
  },
  "law:eflaw:011409": {
-  "collected_signature": "c1cb03c4571bcec2",
-  "content_hash": "794c688742e89ee66c6189839f329500871b4f9fa23e194c409d8e6dc0d33d4a",
+  "attempt_run": "01a2325c-f67",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 23,
+   "chars": 11579
+  },
+  "collected_signature": "94b10a4f74cdc72c",
+  "content_hash": "66eb12fc123d3f10b885afcd392e4e4c4db4682410d3deafc8a0cabcbcf2ab66",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286137&type=HTML&mobileYn=&efYd=20260603",
   "doc_domain": "law",
   "doc_id": "011409",
@@ -93932,17 +93958,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "c1cb03c4571bcec2",
   "enforcement_date": "20260603",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T13:09:23.493429+00:00",
-  "last_collected_at": "2026-08-23T13:11:42.640583+00:00",
+  "last_checked_at": "2026-12-01T16:08:05.220960+00:00",
+  "last_collected_at": "2026-12-01T16:11:30.902190+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "기후에너지환경부",
   "mst": "286137",
   "name": "물의 재이용 촉진 및 지원에 관한 법률 시행령",
   "payload_law_id": "011409",
+  "prev_name": null,
   "promulgation_date": "20260519",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "94b10a4f74cdc72c"
  },
  "law:eflaw:011410": {
@@ -134488,8 +134517,14 @@
   "version_signature": "5168722dd3310ed9"
  },
  "law:eflaw:014681": {
-  "collected_signature": "0d97bd1c4c651095",
-  "content_hash": "fee95a019d5dc079314bcb6b945acaf6313b9ff71ad10ae03f4807a8e73019d1",
+  "attempt_run": "01a2325c-f5e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 27,
+   "chars": 16537
+  },
+  "collected_signature": "2e7935ab87314ade",
+  "content_hash": "d34995d4e20d28f3cc528cf3c4ef67edc1fdc9fd1129e5eb03e270ab5c4c6dee",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=283777&type=HTML&mobileYn=&efYd=20260303",
   "doc_domain": "law",
   "doc_id": "014681",
@@ -134497,17 +134532,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "0d97bd1c4c651095",
   "enforcement_date": "20260303",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T13:25:09.897074+00:00",
-  "last_collected_at": "2026-08-23T13:27:53.172744+00:00",
+  "last_checked_at": "2026-12-01T16:08:03.370737+00:00",
+  "last_collected_at": "2026-12-01T16:12:28.540405+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "283777",
   "name": "미래자동차 부품산업의 전환촉진 및 생태계 육성에 관한 특별법 시행령",
   "payload_law_id": "014681",
+  "prev_name": null,
   "promulgation_date": "20260303",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "2e7935ab87314ade"
  },
  "law:eflaw:014682": {
