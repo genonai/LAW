@@ -31067,8 +31067,14 @@
   "version_signature": "4abea6f834b44137"
  },
  "law:eflaw:004049": {
-  "collected_signature": "ae7ac655c47a9cae",
-  "content_hash": "d3c3325e1f8b0b8e227037edea0e1dd946f424a7105f6d6976f9d1e08bf6f7f9",
+  "attempt_run": "01a232c2-645",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 52,
+   "chars": 26547
+  },
+  "collected_signature": "df7593fbb5bf5e06",
+  "content_hash": "b31cae6d1fcf48fa4093dfac7cd3f85d2897a55b50afa3f6c8b29756fe101735",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292259&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "004049",
@@ -31076,16 +31082,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "ae7ac655c47a9cae",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T00:37:48.430893+00:00",
-  "last_collected_at": "2026-08-25T00:47:04.801457+00:00",
+  "last_checked_at": "2026-12-01T17:58:51.252789+00:00",
+  "last_collected_at": "2026-12-01T18:06:08.279575+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292259",
   "name": "자유무역지역의 지정 및 운영에 관한 법률 시행령",
   "payload_law_id": "004049",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "df7593fbb5bf5e06"
  },
@@ -35530,14 +35539,14 @@
   "version_signature": "fd6edfe046bb5a99"
  },
  "law:eflaw:004920": {
-  "attempt_run": "01a1b332-447",
+  "attempt_run": "01a232c2-63a",
   "attempts": 0,
   "body_stats": {
    "articles": 450,
-   "chars": 676324
+   "chars": 677425
   },
-  "collected_signature": "814a9053b29bc861",
-  "content_hash": "bf03dd264cf820ccb7ce58957a09415419dd7ccfe8bf0583bf39cfe0d7ab2441",
+  "collected_signature": "4e58b5d7701f858f",
+  "content_hash": "f418612311a7fecfbb5a52381d40a7216eccc0d1532f312f83b2faeb2be1849c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288915&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "004920",
@@ -35547,8 +35556,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T23:29:40.465579+00:00",
-  "last_collected_at": "2026-11-07T00:16:01.445916+00:00",
+  "last_checked_at": "2026-12-01T17:58:50.289809+00:00",
+  "last_collected_at": "2026-12-01T18:44:01.877082+00:00",
   "last_git_error": "git add(작업트리 변경이 스테이징되지 않음) 실패(rc=0) /workspace/law_ai/data/LAW :: 조세특례제한법/시행령 — ",
   "last_git_error_at": "2026-11-06T01:15:59.061539+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
@@ -35560,7 +35569,7 @@
   "promulgation_date": "20260818",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "4e58b5d7701f858f"
  },
  "law:eflaw:004925": {
@@ -51163,8 +51172,14 @@
   "version_signature": "ebd20fc2f467a5d4"
  },
  "law:eflaw:007152": {
-  "collected_signature": "7ff6afa11afd7dee",
-  "content_hash": "2287be49ca14fceff16be66c996279bd329cd516ccd59dec685eba597e545722",
+  "attempt_run": "01a232c2-642",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 9,
+   "chars": 1732
+  },
+  "collected_signature": "ca5a1df09209f7f2",
+  "content_hash": "fbcf3f594a3e1db30211f89a00741d8e72e8a247b9b8bb8e015d2d3633c88ec7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292423&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "007152",
@@ -51172,16 +51187,19 @@
   "doc_type": "산업통상부령",
   "emitted_signature": "7ff6afa11afd7dee",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T04:09:14.326872+00:00",
-  "last_collected_at": "2026-08-25T04:09:56.207089+00:00",
+  "last_checked_at": "2026-12-01T17:58:54.365746+00:00",
+  "last_collected_at": "2026-12-01T17:59:54.545727+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292423",
   "name": "전자무역 촉진에 관한 법률 시행규칙",
   "payload_law_id": "007152",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "ca5a1df09209f7f2"
  },
@@ -57139,14 +57157,14 @@
   "version_signature": "82f9a1186b77df14"
  },
  "law:eflaw:008044": {
-  "attempt_run": "01a1c0d3-3f0",
+  "attempt_run": "01a232c2-640",
   "attempts": 0,
   "body_stats": {
    "articles": 71,
    "chars": 29612
   },
-  "collected_signature": "9a3f436a61683767",
-  "content_hash": "a27a8f377b04b0a7dd29097f09d0e69e2039f6b610465cd959e7ee77f1509053",
+  "collected_signature": "7a563ce41d1bf04b",
+  "content_hash": "8cd14a01e5146480436df29897ac6a227078432dfa646f75fc3ce02b39aba905",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292421&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "008044",
@@ -57156,8 +57174,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-09T15:00:34.019606+00:00",
-  "last_collected_at": "2026-11-09T15:05:17.855176+00:00",
+  "last_checked_at": "2026-12-01T17:58:52.133506+00:00",
+  "last_collected_at": "2026-12-01T18:05:01.331908+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292421",
@@ -57166,8 +57184,8 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "7a563ce41d1bf04b"
  },
  "law:eflaw:008058": {
@@ -63895,14 +63913,14 @@
   "version_signature": "99927f131b0b9847"
  },
  "law:eflaw:009338": {
-  "attempt_run": "01a1b302-195",
+  "attempt_run": "01a232c2-646",
   "attempts": 0,
   "body_stats": {
    "articles": 64,
    "chars": 20615
   },
-  "collected_signature": "340ef8178db339ef",
-  "content_hash": "e8078d4225014ecd59a24d2efc83ea6f3b26a4f7bde479c2004f339d4a23ec3b",
+  "collected_signature": "b14c89423eb5f916",
+  "content_hash": "fb697c3ea39b6575dfd7ed2ed896e4e14aa8e5c4d91997507a6522177ec743f7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292285&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "009338",
@@ -63912,8 +63930,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:37:02.272372+00:00",
-  "last_collected_at": "2026-11-06T22:43:08.921356+00:00",
+  "last_checked_at": "2026-12-01T17:58:52.900650+00:00",
+  "last_collected_at": "2026-12-01T18:04:06.925815+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "공정거래위원회",
   "mst": "292285",
@@ -63922,8 +63940,8 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b14c89423eb5f916"
  },
  "law:eflaw:009339": {
@@ -132425,8 +132443,14 @@
   "version_signature": "7541306b9899adec"
  },
  "law:eflaw:014532": {
-  "collected_signature": "fe0258fe0bf441d4",
-  "content_hash": "2e53a1507dd9348dd52dd9fdf70337979ec8a1703b383a9461e065ff1b6ef482",
+  "attempt_run": "01a232c2-63c",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 12,
+   "chars": 3517
+  },
+  "collected_signature": "2dda32a75ca6cca3",
+  "content_hash": "3f6ee72f9d317a2d498f20649c4ef2e6a23e0f84589ebab365dc45688f5d5e0b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292207&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "014532",
@@ -132434,16 +132458,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "fe0258fe0bf441d4",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T02:33:49.163772+00:00",
-  "last_collected_at": "2026-08-25T02:34:55.992209+00:00",
+  "last_checked_at": "2026-12-01T17:58:50.778063+00:00",
+  "last_collected_at": "2026-12-01T17:59:24.435513+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "재외동포청",
   "mst": "292207",
   "name": "재외동포기본법 시행령",
   "payload_law_id": "014532",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "2dda32a75ca6cca3"
  },
