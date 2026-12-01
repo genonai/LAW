@@ -26574,13 +26574,14 @@
   "version_signature": "d2f021fae578c1d9"
  },
  "law:eflaw:003395": {
+  "attempt_run": "01a23254-035",
   "attempts": 0,
   "body_stats": {
-   "articles": 123,
-   "chars": 57843
+   "articles": 124,
+   "chars": 58164
   },
-  "collected_signature": "3e21cb18d47b775f",
-  "content_hash": "4fe27f025773805d7f28fbb6c5f54bcbfa5d037d018dc898b2c70591038a85d9",
+  "collected_signature": "421fb340c6d62df2",
+  "content_hash": "460dc613213a06d5b6483a5f908e3196845f2ea617ba6fa3911c53f68522c057",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290387&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "003395",
@@ -26590,8 +26591,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T17:21:49.592825+00:00",
-  "last_collected_at": "2026-10-02T17:30:35.994632+00:00",
+  "last_checked_at": "2026-12-01T15:58:19.187421+00:00",
+  "last_collected_at": "2026-12-01T16:07:21.732969+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "경찰청",
   "mst": "290387",
@@ -26599,8 +26600,9 @@
   "payload_law_id": "003395",
   "prev_name": null,
   "promulgation_date": "20260929",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "421fb340c6d62df2"
  },
  "law:eflaw:003400": {
@@ -26657,8 +26659,14 @@
   "version_signature": "e89c8ba931b721ab"
  },
  "law:eflaw:003409": {
-  "collected_signature": "bb2a9c2c223b1ba8",
-  "content_hash": "50310297088a88aa0dfe6b56a1100357596f131454b23230cd3f448d86ee1ab5",
+  "attempt_run": "01a23254-02d",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 44,
+   "chars": 14815
+  },
+  "collected_signature": "cae4d5d162d403cd",
+  "content_hash": "6e66814323dd30db97bbc46fe993857c3f44eccd6ba3c55189393622a79eec65",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285987&type=HTML&mobileYn=&efYd=20260512",
   "doc_domain": "law",
   "doc_id": "003409",
@@ -26666,17 +26674,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "bb2a9c2c223b1ba8",
   "enforcement_date": "20260512",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T09:30:49.790506+00:00",
-  "last_collected_at": "2026-08-23T09:34:06.945248+00:00",
+  "last_checked_at": "2026-12-01T15:58:18.279070+00:00",
+  "last_collected_at": "2026-12-01T16:03:07.444149+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "문화체육관광부",
   "mst": "285987",
   "name": "도서관법 시행령",
   "payload_law_id": "003409",
+  "prev_name": null,
   "promulgation_date": "20260512",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "cae4d5d162d403cd"
  },
  "law:eflaw:003414": {
@@ -26703,14 +26714,14 @@
   "version_signature": "fd4653583bc0d25f"
  },
  "law:eflaw:003420": {
-  "attempt_run": "01a22cdb-67c",
+  "attempt_run": "01a23254-039",
   "attempts": 0,
   "body_stats": {
    "articles": 53,
-   "chars": 23056
+   "chars": 23184
   },
-  "collected_signature": "f249a92140d3decb",
-  "content_hash": "e82f605302080424effe5f9e5ac941bb23ef353fe8337ecb8b3529ff990e2cd2",
+  "collected_signature": "8c9a8ae7e5ea4b4f",
+  "content_hash": "8367e85b18a9a0386ae2ca1402533990b737474c7c9d6c406eb619a4c6b43b98",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292239&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "003420",
@@ -26720,8 +26731,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-30T14:28:26.984324+00:00",
-  "last_collected_at": "2026-11-30T14:34:44.912500+00:00",
+  "last_checked_at": "2026-12-01T15:58:17.579490+00:00",
+  "last_collected_at": "2026-12-01T16:04:26.535999+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292239",
@@ -26730,7 +26741,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "8c9a8ae7e5ea4b4f"
  },
@@ -50525,13 +50536,14 @@
   "version_signature": "f9c510e1c0c7de73"
  },
  "law:eflaw:007095": {
+  "attempt_run": "01a23254-031",
   "attempts": 0,
   "body_stats": {
    "articles": 118,
-   "chars": 56348
+   "chars": 56539
   },
-  "collected_signature": "182319ece465a740",
-  "content_hash": "e64cc533493d02f8283994382d774781915bbdd73279ed7168efc75cf503c1aa",
+  "collected_signature": "784ebc35dff81ce7",
+  "content_hash": "c1c51252ae2acf53690583875bb0212b3fc4c5b25b826fc45179144123def713",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292389&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "007095",
@@ -50541,8 +50553,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T16:00:57.838087+00:00",
-  "last_collected_at": "2026-09-18T16:01:56.320615+00:00",
+  "last_checked_at": "2026-12-01T15:58:16.980555+00:00",
+  "last_collected_at": "2026-12-01T16:07:00.698949+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
@@ -50551,7 +50563,8 @@
   "payload_law_id": "007095",
   "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "784ebc35dff81ce7"
  },
@@ -112412,8 +112425,14 @@
   "version_signature": "7e2dd7b5d6cbbbec"
  },
  "law:eflaw:012703": {
-  "collected_signature": "628428dc695102bf",
-  "content_hash": "6f5c0959353a69796bb7e0362bfbafcd653cd40b7d2b68889936d3c7b6d4bfd0",
+  "attempt_run": "01a23254-033",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 26,
+   "chars": 8590
+  },
+  "collected_signature": "c3cd90f1452d7138",
+  "content_hash": "b620d27d83c7b19a2e7e7f9e6c58905c6e0a5e786074cf7223d05984a49c5694",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292279&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "012703",
@@ -112421,16 +112440,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "628428dc695102bf",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T08:08:29.505472+00:00",
-  "last_collected_at": "2026-08-23T08:09:28.211562+00:00",
+  "last_checked_at": "2026-12-01T15:58:20.177353+00:00",
+  "last_collected_at": "2026-12-01T16:00:51.011568+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "공정거래위원회",
   "mst": "292279",
   "name": "대리점거래의 공정화에 관한 법률 시행령",
   "payload_law_id": "012703",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "c3cd90f1452d7138"
  },
@@ -133739,8 +133761,14 @@
   "version_signature": "8ee9217624826bd1"
  },
  "law:eflaw:014642": {
-  "collected_signature": "059db157260145fa",
-  "content_hash": "a028b7655a1a701e9405b502174c790ca1b6bb721af358819bb51781fc76883a",
+  "attempt_run": "01a23254-02b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 31,
+   "chars": 14496
+  },
+  "collected_signature": "37d29a435ac10ed6",
+  "content_hash": "41dd83dbef1c54ec2798fe5b77b15b8bc467d4d8720cb80a62ae8114b2aff5b7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287403&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "014642",
@@ -133748,17 +133776,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "059db157260145fa",
   "enforcement_date": "20260701",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T10:43:07.857045+00:00",
-  "last_collected_at": "2026-08-23T10:47:02.417234+00:00",
+  "last_checked_at": "2026-12-01T15:58:16.533917+00:00",
+  "last_collected_at": "2026-12-01T16:02:48.087760+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "국토교통부",
   "mst": "287403",
   "name": "도심융합특구 조성 및 육성에 관한 특별법 시행령",
   "payload_law_id": "014642",
+  "prev_name": null,
   "promulgation_date": "20260630",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "37d29a435ac10ed6"
  },
  "law:eflaw:014643": {
