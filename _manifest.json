@@ -21219,13 +21219,14 @@
   "version_signature": "3247f164545be852"
  },
  "law:eflaw:002351": {
+  "attempt_run": "01a2327d-25a",
   "attempts": 0,
   "body_stats": {
    "articles": 161,
-   "chars": 83029
+   "chars": 83034
   },
-  "collected_signature": "9de965e27f23dd48",
-  "content_hash": "4c6a5f843e0f7cb3a49ecd6327cabb743c9fe251d0cc51f5e6c1eca6da9f0a97",
+  "collected_signature": "6592ea2c856bac81",
+  "content_hash": "ad247efe45fc931cd751cafaf227bc88842f0785ad462bc09410929a30febb16",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288883&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "002351",
@@ -21235,8 +21236,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T16:15:52.449746+00:00",
-  "last_collected_at": "2026-09-18T16:27:44.841495+00:00",
+  "last_checked_at": "2026-12-01T16:43:13.796618+00:00",
+  "last_collected_at": "2026-12-01T16:55:53.810999+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "288883",
@@ -21244,8 +21245,9 @@
   "payload_law_id": "002351",
   "prev_name": null,
   "promulgation_date": "20260818",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "6592ea2c856bac81"
  },
  "law:eflaw:002357": {
@@ -29337,8 +29339,14 @@
   "version_signature": "f86ca67a9eed3453"
  },
  "law:eflaw:003778": {
-  "collected_signature": "87a3e9649c276850",
-  "content_hash": "e495f1e090dd0224118a100ce6aba941cdded87216c97ecca60b029969f9e601",
+  "attempt_run": "01a2327d-255",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 84,
+   "chars": 36750
+  },
+  "collected_signature": "fb5d4d44f9c3453d",
+  "content_hash": "7fe9c46d397f01c383f0df51e4fb17316ad078001f450dfc41c06ff5703740bc",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292245&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "003778",
@@ -29346,16 +29354,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "87a3e9649c276850",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T22:46:56.083834+00:00",
-  "last_collected_at": "2026-08-23T22:53:12.749215+00:00",
+  "last_checked_at": "2026-12-01T16:43:12.865412+00:00",
+  "last_collected_at": "2026-12-01T16:51:54.300696+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292245",
   "name": "산업기술혁신 촉진법 시행령",
   "payload_law_id": "003778",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "fb5d4d44f9c3453d"
  },
@@ -46262,8 +46273,14 @@
   "version_signature": "beb3c3388258d491"
  },
  "law:eflaw:006335": {
-  "collected_signature": "4646a405c6dcb200",
-  "content_hash": "777d948b1687d6db347a7ba137fe62c7648868208ac693ee552e5b792d101033",
+  "attempt_run": "01a2327d-25f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 87,
+   "chars": 28055
+  },
+  "collected_signature": "5816c1030fe6895f",
+  "content_hash": "9a7cfdb6350da35ef925b04f9567385577a3f66a49d1a283364fac4b392c09e9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292395&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "006335",
@@ -46271,16 +46288,19 @@
   "doc_type": "산업통상부령",
   "emitted_signature": "4646a405c6dcb200",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T23:33:54.181243+00:00",
-  "last_collected_at": "2026-08-23T23:45:01.045322+00:00",
+  "last_checked_at": "2026-12-01T16:43:15.311415+00:00",
+  "last_collected_at": "2026-12-01T16:50:23.197381+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292395",
   "name": "산업집적활성화 및 공장설립에 관한 법률 시행규칙",
   "payload_law_id": "006335",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "5816c1030fe6895f"
  },
@@ -52755,8 +52775,14 @@
   "version_signature": "52e2f63164775ca2"
  },
  "law:eflaw:007359": {
-  "collected_signature": "2b581376064601bb",
-  "content_hash": "1011bbec4541252b0b7a57f9febb45f653e321cd760dc42a3e3e23e3b4a6dcf1",
+  "attempt_run": "01a2327d-25d",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 24,
+   "chars": 9003
+  },
+  "collected_signature": "e29103ac9585b37b",
+  "content_hash": "1faedc2570008559e50cafba0d3edb26fb4081c3310af53be0fa8e0b714545f9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292393&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "007359",
@@ -52764,16 +52790,19 @@
   "doc_type": "산업통상부령",
   "emitted_signature": "2b581376064601bb",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T22:46:56.766614+00:00",
-  "last_collected_at": "2026-08-23T22:51:32.815153+00:00",
+  "last_checked_at": "2026-12-01T16:43:14.406992+00:00",
+  "last_collected_at": "2026-12-01T16:46:41.742846+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292393",
   "name": "산업기술혁신 촉진법 시행규칙",
   "payload_law_id": "007359",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "e29103ac9585b37b"
  },
@@ -96164,8 +96193,14 @@
   "version_signature": "20d67136383b10a1"
  },
  "law:eflaw:011526": {
-  "collected_signature": "3bb2123a1697e91d",
-  "content_hash": "a7dc08d29e56fab90551fdf272269599b34d6b54585e9ad84464d06e4cf5866d",
+  "attempt_run": "01a2327d-252",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 37,
+   "chars": 12591
+  },
+  "collected_signature": "684b84a90e126283",
+  "content_hash": "21f493b12b277bd49284f887f3867b9fe7dccda40b35ef5bd3a0676ec6ac03f0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292243&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "011526",
@@ -96173,16 +96208,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "3bb2123a1697e91d",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T20:37:36.145502+00:00",
-  "last_collected_at": "2026-08-23T20:41:17.366700+00:00",
+  "last_checked_at": "2026-12-01T16:43:12.314375+00:00",
+  "last_collected_at": "2026-12-01T16:48:22.472479+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292243",
   "name": "뿌리산업 진흥과 첨단화에 관한 법률 시행령",
   "payload_law_id": "011526",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "684b84a90e126283"
  },
@@ -115408,13 +115446,14 @@
   "version_signature": "9d2d3e80f43e49ec"
  },
  "law:eflaw:013079": {
+  "attempt_run": "01a2327d-258",
   "attempts": 0,
   "body_stats": {
    "articles": 74,
    "chars": 40953
   },
-  "collected_signature": "185ac86e41373162",
-  "content_hash": "bc12a48f7651676ebf621f05b6096f93e7ae4a2183dcd030d9bbcf0c0f35035d",
+  "collected_signature": "9c8564b83daea61f",
+  "content_hash": "b6916cf9128d7a4ffbab6efcad678250e504160d76b7ec0a978e4624e02cacd6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288817&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "013079",
@@ -115424,8 +115463,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T16:08:29.747071+00:00",
-  "last_collected_at": "2026-09-18T16:15:30.862305+00:00",
+  "last_checked_at": "2026-12-01T16:43:16.234753+00:00",
+  "last_collected_at": "2026-12-01T16:54:05.502661+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "국토교통부",
   "mst": "288817",
@@ -115433,8 +115472,9 @@
   "payload_law_id": "013079",
   "prev_name": null,
   "promulgation_date": "20260818",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "9c8564b83daea61f"
  },
  "law:eflaw:013080": {
