@@ -23088,6 +23088,19 @@
       "source_version_uid": "002813:289701:20261001",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20261001"
+    },
+    {
+      "promulgation_date": "20261130",
+      "promulgation_no": "36867",
+      "addendum_key": "2026113036867",
+      "content": "부칙 <제36867호,2026.11.30>\n제1조(시행일) 이 영은 2026년 12월 1일부터 시행한다.\n제2조(희귀난치성질환을 가진 사람에 대한 본인일부부담금의 부담률에 관한 적용례) 별표 2 제1호가목1), 같은 표 제3호나목, 나목의2, 같은 호 라목2), 같은 호 거목 및 러목의 개정규정은 이 영 시행 이후 실시하는 요양급여부터 적용한다.",
+      "provision_id": "law:국민건강보험법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292081",
+      "source_version_uid": "002813:292081:20261201",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261201",
+      "enforcement_date": "20261201"
     }
   ],
   "appendices": [
@@ -23659,8 +23672,10 @@
   "provision_id": "law:국민건강보험법시행령#DOC",
   "addendum_provision_id": "law:국민건강보험법시행령#ADDENDUM",
   "amendment_provision_id": "law:국민건강보험법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261201"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json"
 }
