@@ -72312,13 +72312,14 @@
   "version_signature": "1e754a2285292c6d"
  },
  "law:eflaw:009968": {
+  "attempt_run": "01a232ec-d01",
   "attempts": 0,
   "body_stats": {
    "articles": 32,
-   "chars": 40920
+   "chars": 40950
   },
-  "collected_signature": "d053c6671f392a7e",
-  "content_hash": "5a3b34e184aa836bc9514d2963956390a85fd918318ce91b6b38a0521f011224",
+  "collected_signature": "0716d26478244b9a",
+  "content_hash": "4346f54686f8c4d987f5f3cbc1c2562c80aafd6ddd270852e1dc79de233afd49",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290557&type=HTML&mobileYn=&efYd=20261001",
   "doc_domain": "law",
   "doc_id": "009968",
@@ -72328,8 +72329,8 @@
   "enforcement_date": "20261001",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-01T17:35:16.779677+00:00",
-  "last_collected_at": "2026-10-01T17:44:21.783492+00:00",
+  "last_checked_at": "2026-12-01T18:45:11.195804+00:00",
+  "last_collected_at": "2026-12-01T18:50:52.931231+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "재정경제부",
   "mst": "290557",
@@ -72337,8 +72338,9 @@
   "payload_law_id": "009968",
   "prev_name": null,
   "promulgation_date": "20260930",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "0716d26478244b9a"
  },
  "law:eflaw:009970": {
@@ -86298,8 +86300,14 @@
   "version_signature": "09e3a1f85356f461"
  },
  "law:eflaw:010849": {
-  "collected_signature": "6d9ac57016f1dc06",
-  "content_hash": "9abfce253259341f042ebae68c4f88ba0b635cb385dacc83e6b471c0272283c4",
+  "attempt_run": "01a232ec-d15",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 18,
+   "chars": 5897
+  },
+  "collected_signature": "2d5208f303ae7549",
+  "content_hash": "d37216972fd17b374e6656c763021ce599cf33ad3eb691dd688f6506594d6015",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292425&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "010849",
@@ -86307,16 +86315,19 @@
   "doc_type": "산업통상부령",
   "emitted_signature": "6d9ac57016f1dc06",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T12:42:13.207848+00:00",
-  "last_collected_at": "2026-08-25T12:45:00.583042+00:00",
+  "last_checked_at": "2026-12-01T18:45:11.658596+00:00",
+  "last_collected_at": "2026-12-01T18:47:24.183923+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292425",
   "name": "지능형 로봇 개발 및 보급 촉진법 시행규칙",
   "payload_law_id": "010849",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "2d5208f303ae7549"
  },
@@ -104483,8 +104494,14 @@
   "version_signature": "89f82c70d8bfcf17"
  },
  "law:eflaw:012103": {
-  "collected_signature": "2e51474715a21ed4",
-  "content_hash": "109aadf1c18e687a455682c8e0ab54ddb9020b118fe59c7ab1cc1776322e6728",
+  "attempt_run": "01a232ec-d10",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 33,
+   "chars": 11118
+  },
+  "collected_signature": "a18086ae120eba3b",
+  "content_hash": "430d0e7cc4497959a5c4ee71c931e27bf26a8f21c321d98bfc75fecc3f7190b3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292261&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "012103",
@@ -104492,16 +104509,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "2e51474715a21ed4",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T11:52:52.846670+00:00",
-  "last_collected_at": "2026-08-25T11:54:23.648721+00:00",
+  "last_checked_at": "2026-12-01T18:45:14.856726+00:00",
+  "last_collected_at": "2026-12-01T18:48:42.880840+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292261",
   "name": "중견기업 성장촉진 및 경쟁력 강화에 관한 특별법 시행령",
   "payload_law_id": "012103",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "a18086ae120eba3b"
  },
@@ -107929,14 +107949,14 @@
   "version_signature": "c6040d498d419917"
  },
  "law:eflaw:012323": {
-  "attempt_run": "01a17df9-b92",
+  "attempt_run": "01a232ec-d04",
   "attempts": 0,
   "body_stats": {
    "articles": 34,
    "chars": 19907
   },
-  "collected_signature": "16bb01a3c7d1ca0c",
-  "content_hash": "d8e7600433f95778146ad83c2e7df66675bcf67c374cc5ed6d73b49e0319cf53",
+  "collected_signature": "34e2a11dabbb1611",
+  "content_hash": "79299fdd90fee60997e054f6ac60622b778c33d5d4462ee84f9d145f140c29ab",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291481&type=HTML&mobileYn=&efYd=20261027",
   "doc_domain": "law",
   "doc_id": "012323",
@@ -107946,8 +107966,8 @@
   "enforcement_date": "20261027",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-27T15:28:00.968352+00:00",
-  "last_collected_at": "2026-10-27T15:28:36.343799+00:00",
+  "last_checked_at": "2026-12-01T18:45:12.540369+00:00",
+  "last_collected_at": "2026-12-01T18:49:53.630752+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "국토교통부",
   "mst": "291481",
@@ -107957,7 +107977,7 @@
   "promulgation_date": "20261027",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "34e2a11dabbb1611"
  },
  "law:eflaw:012324": {
@@ -128104,8 +128124,14 @@
   "version_signature": "130d0fd9183d2bd7"
  },
  "law:eflaw:014225": {
-  "collected_signature": "a5c916d6004930e2",
-  "content_hash": "2a9479fbcf0912f9f21ada1a6d247c5b567c14db6cde6121b2e54a83a49a3539",
+  "attempt_run": "01a232ec-d0c",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 12,
+   "chars": 4174
+  },
+  "collected_signature": "2e798081fc3b8dd1",
+  "content_hash": "e8433d206bcc4be8598945417af4e7a8952841967a174cf1523db163ef20f68d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285415&type=HTML&mobileYn=&efYd=20260407",
   "doc_domain": "law",
   "doc_id": "014225",
@@ -128113,17 +128139,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "a5c916d6004930e2",
   "enforcement_date": "20260407",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T12:33:43.053053+00:00",
-  "last_collected_at": "2026-08-25T12:34:16.553721+00:00",
+  "last_checked_at": "2026-12-01T18:45:13.136306+00:00",
+  "last_collected_at": "2026-12-01T18:46:52.480592+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "행정안전부",
   "mst": "285415",
   "name": "중앙지방협력회의의 구성 및 운영에 관한 법률 시행령",
   "payload_law_id": "014225",
+  "prev_name": null,
   "promulgation_date": "20260407",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "2e798081fc3b8dd1"
  },
  "law:eflaw:014226": {
@@ -134728,8 +134757,14 @@
   "version_signature": "6311d146381f975f"
  },
  "law:eflaw:014675": {
-  "collected_signature": "04ec172fc523848d",
-  "content_hash": "7866e186e6585c4fde4959b16bca9ef8b38aebd0d9bf86352b26885256fb088d",
+  "attempt_run": "01a232ec-d07",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 21,
+   "chars": 8914
+  },
+  "collected_signature": "6fef1bd6a52cbbf4",
+  "content_hash": "8ec8ca4a283cf2eea241ef1db2515de011f880488318b0a775caa572aa4cc2a0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=263357&type=HTML&mobileYn=&efYd=20240627",
   "doc_domain": "law",
   "doc_id": "014675",
@@ -134737,17 +134772,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "04ec172fc523848d",
   "enforcement_date": "20240627",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T11:55:21.629291+00:00",
-  "last_collected_at": "2026-08-25T11:56:39.080517+00:00",
+  "last_checked_at": "2026-12-01T18:45:14.069164+00:00",
+  "last_collected_at": "2026-12-01T18:48:00.484602+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "행정안전부",
   "mst": "263357",
   "name": "중부내륙연계발전지역 지원에 관한 특별법 시행령",
   "payload_law_id": "014675",
+  "prev_name": null,
   "promulgation_date": "20240625",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "6fef1bd6a52cbbf4"
  },
  "law:eflaw:014676": {
