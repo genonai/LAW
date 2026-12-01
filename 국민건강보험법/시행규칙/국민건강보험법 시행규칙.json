@@ -7297,7 +7297,7 @@
             "reference_id": "admrul:요양급여비용청구방법,심사청구서명세서서식및작성요령#DOC",
             "target_repo": "ADMRUL",
             "target_git_path_guess": "요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령.json",
-            "target_git_path": "요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령.json",
+            "target_git_path": "요양급여비용 청구방법, 심사청구서ㆍ명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서ㆍ명세서서식 및 작성요령.json",
             "target_source_repository": "ADMRUL",
             "target_doc_target": "admrul",
             "target_doc_kind": "행정규칙"
@@ -7327,7 +7327,7 @@
             "reference_id": "admrul:요양급여비용청구방법,심사청구서명세서서식및작성요령#DOC",
             "target_repo": "ADMRUL",
             "target_git_path_guess": "요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령.json",
-            "target_git_path": "요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령.json",
+            "target_git_path": "요양급여비용 청구방법, 심사청구서ㆍ명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서ㆍ명세서서식 및 작성요령.json",
             "target_source_repository": "ADMRUL"
           }
         ],
@@ -7925,7 +7925,7 @@
             "reference_id": "admrul:요양급여비용청구방법,심사청구서명세서서식및작성요령#DOC",
             "target_repo": "ADMRUL",
             "target_git_path_guess": "요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령.json",
-            "target_git_path": "요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령.json",
+            "target_git_path": "요양급여비용 청구방법, 심사청구서ㆍ명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서ㆍ명세서서식 및 작성요령.json",
             "target_source_repository": "ADMRUL",
             "target_doc_target": "admrul",
             "target_doc_kind": "행정규칙"
@@ -7955,7 +7955,7 @@
             "reference_id": "admrul:요양급여비용청구방법,심사청구서명세서서식및작성요령#DOC",
             "target_repo": "ADMRUL",
             "target_git_path_guess": "요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령.json",
-            "target_git_path": "요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령.json",
+            "target_git_path": "요양급여비용 청구방법, 심사청구서ㆍ명세서서식 및 작성요령/요양급여비용 청구방법, 심사청구서ㆍ명세서서식 및 작성요령.json",
             "target_source_repository": "ADMRUL"
           }
         ],
@@ -11765,10 +11765,10 @@
             "target_url": "https://www.law.go.kr/학칙공단/건강보험심사평가원 정관",
             "resolve_method": "render",
             "source_provision_id": "law:국민건강보험법시행규칙#JO0033",
-            "reference_id": "SchlPubRul:건강보험심사평가원정관#DOC",
+            "reference_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
             "target_repo": "SCHLPUBRUL",
             "target_git_path_guess": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
-            "target_git_path": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
+            "target_git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
             "target_source_repository": "SCHLPUBRUL",
             "target_doc_target": "pi",
             "target_doc_kind": "공단정관",
@@ -11786,8 +11786,16 @@
                 "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142085#DOC",
                 "is_current": true,
                 "enforcement_date": "20250124"
+              },
+              {
+                "git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
+                "is_current": true,
+                "enforcement_date": "20260401"
               }
-            ]
+            ],
+            "target_candidates": 3
           },
           {
             "relation_type": "delegation",
@@ -11811,10 +11819,10 @@
               "target_url": "https://www.law.go.kr/학칙공단/건강보험심사평가원 정관"
             },
             "source_provision_id": "law:국민건강보험법시행규칙#JO0033",
-            "reference_id": "SchlPubRul:건강보험심사평가원정관#DOC",
+            "reference_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
             "target_repo": "SCHLPUBRUL",
             "target_git_path_guess": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
-            "target_git_path": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
+            "target_git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
             "target_source_repository": "SCHLPUBRUL",
             "target_candidate_paths": [
               {
@@ -11830,8 +11838,16 @@
                 "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142085#DOC",
                 "is_current": true,
                 "enforcement_date": "20250124"
+              },
+              {
+                "git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
+                "is_current": true,
+                "enforcement_date": "20260401"
               }
-            ]
+            ],
+            "target_candidates": 3
           }
         ],
         "revision_type": "일부개정",
@@ -12018,10 +12034,10 @@
             "target_url": "https://www.law.go.kr/학칙공단/건강보험심사평가원 정관",
             "resolve_method": "render",
             "source_provision_id": "law:국민건강보험법시행규칙#JO0036",
-            "reference_id": "SchlPubRul:건강보험심사평가원정관#DOC",
+            "reference_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
             "target_repo": "SCHLPUBRUL",
             "target_git_path_guess": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
-            "target_git_path": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
+            "target_git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
             "target_source_repository": "SCHLPUBRUL",
             "target_doc_target": "pi",
             "target_doc_kind": "공단정관",
@@ -12039,8 +12055,16 @@
                 "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142085#DOC",
                 "is_current": true,
                 "enforcement_date": "20250124"
+              },
+              {
+                "git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
+                "is_current": true,
+                "enforcement_date": "20260401"
               }
-            ]
+            ],
+            "target_candidates": 3
           },
           {
             "relation_type": "delegation",
@@ -12064,10 +12088,10 @@
               "target_url": "https://www.law.go.kr/학칙공단/건강보험심사평가원 정관"
             },
             "source_provision_id": "law:국민건강보험법시행규칙#JO0036",
-            "reference_id": "SchlPubRul:건강보험심사평가원정관#DOC",
+            "reference_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
             "target_repo": "SCHLPUBRUL",
             "target_git_path_guess": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
-            "target_git_path": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
+            "target_git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
             "target_source_repository": "SCHLPUBRUL",
             "target_candidate_paths": [
               {
@@ -12083,8 +12107,16 @@
                 "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142085#DOC",
                 "is_current": true,
                 "enforcement_date": "20250124"
+              },
+              {
+                "git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
+                "is_current": true,
+                "enforcement_date": "20260401"
               }
-            ]
+            ],
+            "target_candidates": 3
           },
           {
             "relation_type": "delegation",
@@ -12108,10 +12140,10 @@
               "target_url": "https://www.law.go.kr/학칙공단/건강보험심사평가원 정관"
             },
             "source_provision_id": "law:국민건강보험법시행규칙#JO0036",
-            "reference_id": "SchlPubRul:건강보험심사평가원정관#DOC",
+            "reference_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
             "target_repo": "SCHLPUBRUL",
             "target_git_path_guess": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
-            "target_git_path": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
+            "target_git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
             "target_source_repository": "SCHLPUBRUL",
             "target_candidate_paths": [
               {
@@ -12127,8 +12159,16 @@
                 "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142085#DOC",
                 "is_current": true,
                 "enforcement_date": "20250124"
+              },
+              {
+                "git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
+                "is_current": true,
+                "enforcement_date": "20260401"
               }
-            ]
+            ],
+            "target_candidates": 3
           },
           {
             "relation_type": "delegation",
@@ -12152,10 +12192,10 @@
               "target_url": "https://www.law.go.kr/학칙공단/건강보험심사평가원 정관"
             },
             "source_provision_id": "law:국민건강보험법시행규칙#JO0036",
-            "reference_id": "SchlPubRul:건강보험심사평가원정관#DOC",
+            "reference_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
             "target_repo": "SCHLPUBRUL",
             "target_git_path_guess": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
-            "target_git_path": "건강보험심사평가원 정관/건강보험심사평가원 정관.json",
+            "target_git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
             "target_source_repository": "SCHLPUBRUL",
             "target_candidate_paths": [
               {
@@ -12171,8 +12211,16 @@
                 "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142085#DOC",
                 "is_current": true,
                 "enforcement_date": "20250124"
+              },
+              {
+                "git_path": "건강보험심사평가원 정관/pi_2142087/건강보험심사평가원 정관.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:건강보험심사평가원정관:pi_2142087#DOC",
+                "is_current": true,
+                "enforcement_date": "20260401"
               }
-            ]
+            ],
+            "target_candidates": 3
           }
         ],
         "revision_type": "일부개정",
@@ -26513,6 +26561,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "국민건강보험법/시행규칙/국민건강보험법 시행규칙.json",
-  "_schlpub_id_suffix": "시행규칙"
+  "git_path": "국민건강보험법/시행규칙/국민건강보험법 시행규칙.json"
 }
