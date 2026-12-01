@@ -29203,8 +29203,14 @@
   "version_signature": "980e61a321a5a093"
  },
  "law:eflaw:003751": {
-  "collected_signature": "8b999bfff1b79a6b",
-  "content_hash": "3442945ec4980d7b1fe763bd77f88837e3ca2859711a56172ee5dff536bbda2c",
+  "attempt_run": "01a23318-e9f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 121,
+   "chars": 44605
+  },
+  "collected_signature": "0f03987c8c3b20aa",
+  "content_hash": "ebdde7c2dda0aad4b4c4d1832688f9ebd3467035c2487d4a09949f9079a22e8d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284897&type=HTML&mobileYn=&efYd=20260324",
   "doc_domain": "law",
   "doc_id": "003751",
@@ -29212,17 +29218,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "8b999bfff1b79a6b",
   "enforcement_date": "20260324",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T21:46:19.023142+00:00",
-  "last_collected_at": "2026-08-25T21:54:10.712678+00:00",
+  "last_checked_at": "2026-12-01T19:33:20.862411+00:00",
+  "last_collected_at": "2026-12-01T19:37:49.761081+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "교육부",
   "mst": "284897",
   "name": "평생교육법 시행령",
   "payload_law_id": "003751",
+  "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "0f03987c8c3b20aa"
  },
  "law:eflaw:003754": {
@@ -37545,13 +37554,14 @@
   "version_signature": "e077ec6d0b734228"
  },
  "law:eflaw:005299": {
+  "attempt_run": "01a23318-eaf",
   "attempts": 0,
   "body_stats": {
    "articles": 12,
-   "chars": 5053
+   "chars": 5427
   },
-  "collected_signature": "c7fdba45e2f9c39f",
-  "content_hash": "9d29ca76d2623033465fd422576853e32f5311f3f31aef9e88061cb5e02be579",
+  "collected_signature": "515a60d3bd7eefd4",
+  "content_hash": "519b620cffc63543c3b4bd41ce8c078c4f2a69f61f243d1f74132540edc819a0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292211&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "005299",
@@ -37561,8 +37571,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-01T17:54:34.449943+00:00",
-  "last_collected_at": "2026-10-01T17:56:29.958059+00:00",
+  "last_checked_at": "2026-12-01T19:33:23.692323+00:00",
+  "last_collected_at": "2026-12-01T19:35:17.049252+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "통일부",
   "mst": "292211",
@@ -37570,7 +37580,8 @@
   "payload_law_id": "005299",
   "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "515a60d3bd7eefd4"
  },
@@ -79015,13 +79026,14 @@
   "version_signature": "c2b2e49a31aae288"
  },
  "law:eflaw:010400": {
+  "attempt_run": "01a23318-ea8",
   "attempts": 0,
   "body_stats": {
    "articles": 33,
-   "chars": 14428
+   "chars": 14547
   },
-  "collected_signature": "61059fa5ec540c48",
-  "content_hash": "80099713ecd7d9fd6a8aa6baf4186daacd0b0eb6976c56f11f2eb39a6b53db81",
+  "collected_signature": "30df865fcc51cd71",
+  "content_hash": "20a97de8783ce9c19849018620d3f81380b43379502ab0eec9c5bfd7ec629d5b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292269&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "010400",
@@ -79031,8 +79043,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-22T15:43:24.833914+00:00",
-  "last_collected_at": "2026-10-22T15:44:47.596627+00:00",
+  "last_checked_at": "2026-12-01T19:33:21.270248+00:00",
+  "last_collected_at": "2026-12-01T19:36:34.492237+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "고용노동부,산업통상부",
   "mst": "292269",
@@ -79040,7 +79052,8 @@
   "payload_law_id": "010400",
   "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "30df865fcc51cd71"
  },
@@ -79601,13 +79614,14 @@
   "version_signature": "b43681a7c90cdcd7"
  },
  "law:eflaw:010427": {
+  "attempt_run": "01a23318-eac",
   "attempts": 0,
   "body_stats": {
    "articles": 9,
    "chars": 3511
   },
-  "collected_signature": "bc9d7f3bc2d8d9b3",
-  "content_hash": "f8f891a095a07bc691c307c3340de93c4389597320cf0dbd53d572e9d78cc0a8",
+  "collected_signature": "7baf83704db77c13",
+  "content_hash": "8a7bd8847d2cd23051ed38f5f1e7d94fa6608aef6b44aeff2e98476ce09e61b8",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292429&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "010427",
@@ -79617,8 +79631,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-22T15:43:24.919327+00:00",
-  "last_collected_at": "2026-10-22T15:44:15.158295+00:00",
+  "last_checked_at": "2026-12-01T19:33:22.603751+00:00",
+  "last_collected_at": "2026-12-01T19:35:12.351027+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "고용노동부,산업통상부",
   "mst": "292429",
@@ -79626,7 +79640,8 @@
   "payload_law_id": "010427",
   "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "7baf83704db77c13"
  },
@@ -98657,8 +98672,14 @@
   "version_signature": "2920be6e1e81deb7"
  },
  "law:eflaw:011656": {
-  "collected_signature": "b30f8a8d5eb20065",
-  "content_hash": "e07193b99cac2b41d71e08a389a9f6219ef9e0d544b6efd5b9e3dd2a6eb65e6e",
+  "attempt_run": "01a23318-eaa",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 7,
+   "chars": 996
+  },
+  "collected_signature": "93acf0d76e45fbd5",
+  "content_hash": "5d1cf171c010fe6ab1d6d64188760810a4c1f802bb4dbb1039e9424d663c3082",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292267&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "011656",
@@ -98666,16 +98687,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "b30f8a8d5eb20065",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T20:42:28.630415+00:00",
-  "last_collected_at": "2026-08-25T20:45:19.986729+00:00",
+  "last_checked_at": "2026-12-01T19:33:24.582107+00:00",
+  "last_collected_at": "2026-12-01T19:34:09.903398+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부,외교부",
   "mst": "292267",
   "name": "통상조약의 체결절차 및 이행에 관한 법률 시행령",
   "payload_law_id": "011656",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "93acf0d76e45fbd5"
  },
@@ -112581,8 +112605,14 @@
   "version_signature": "bb23a0a3a72fadcc"
  },
  "law:eflaw:012679": {
-  "collected_signature": "a4167dfe0c56988f",
-  "content_hash": "10570b0d768c7af1430058137d7f1b65e34af5c55d6bfdc9b32c498dc6b27983",
+  "attempt_run": "01a23318-ea3",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 10,
+   "chars": 4587
+  },
+  "collected_signature": "dbb723291c475407",
+  "content_hash": "f2e6972758a57dc80a46c9eb8abdf3851ecedb0071193a692468958993c877eb",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292265&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "012679",
@@ -112590,16 +112620,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "a4167dfe0c56988f",
   "enforcement_date": "20261201",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T20:17:17.001490+00:00",
-  "last_collected_at": "2026-08-25T20:18:36.919858+00:00",
+  "last_checked_at": "2026-12-01T19:33:21.919409+00:00",
+  "last_collected_at": "2026-12-01T19:34:23.477543+00:00",
   "last_seen_at": "2026-12-01T15:00:36.852184+00:00",
   "ministry": "산업통상부",
   "mst": "292265",
   "name": "탄소소재 융복합기술 개발 및 기반 조성 지원에 관한 법률 시행령",
   "payload_law_id": "012679",
+  "prev_name": null,
   "promulgation_date": "20261201",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "dbb723291c475407"
  },
