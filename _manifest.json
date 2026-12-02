@@ -32578,8 +32578,14 @@
   "version_signature": "42bdd67346047831"
  },
  "law:eflaw:004273": {
-  "collected_signature": "174eec3097449d4b",
-  "content_hash": "237938f71be07704498dbc8d7749f19ea6bf3d324bb960e084054462cce9e421",
+  "attempt_run": "01a2374e-d7e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 70,
+   "chars": 44702
+  },
+  "collected_signature": "abc133166deeb307",
+  "content_hash": "506db7fe79d3652246fc4c29726609e6eeddb33470d0e334555214ffd23a3a41",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285607&type=HTML&mobileYn=&efYd=20260428",
   "doc_domain": "law",
   "doc_id": "004273",
@@ -32587,17 +32593,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "174eec3097449d4b",
   "enforcement_date": "20260428",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T14:22:54.983085+00:00",
-  "last_collected_at": "2026-08-24T14:31:28.202941+00:00",
+  "last_checked_at": "2026-12-02T15:10:45.510528+00:00",
+  "last_collected_at": "2026-12-02T15:20:20.704748+00:00",
   "last_seen_at": "2026-12-02T15:00:37.863933+00:00",
   "ministry": "재정경제부",
   "mst": "285607",
   "name": "외국환거래법 시행령",
   "payload_law_id": "004273",
+  "prev_name": null,
   "promulgation_date": "20260428",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "abc133166deeb307"
  },
  "law:eflaw:004280": {
@@ -35557,14 +35566,14 @@
   "version_signature": "fd6edfe046bb5a99"
  },
  "law:eflaw:004920": {
-  "attempt_run": "01a232c2-63a",
+  "attempt_run": "01a2374e-d82",
   "attempts": 0,
   "body_stats": {
    "articles": 450,
    "chars": 677425
   },
-  "collected_signature": "4e58b5d7701f858f",
-  "content_hash": "f418612311a7fecfbb5a52381d40a7216eccc0d1532f312f83b2faeb2be1849c",
+  "collected_signature": "502bbc740932d53c",
+  "content_hash": "f63a4ee0b45deda89fc04a33a4ecc1f3bd803db75e3344522985743607cda62c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288915&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "004920",
@@ -35574,8 +35583,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T17:58:50.289809+00:00",
-  "last_collected_at": "2026-12-01T18:44:01.877082+00:00",
+  "last_checked_at": "2026-12-02T15:10:46.639698+00:00",
+  "last_collected_at": "2026-12-02T16:05:38.705511+00:00",
   "last_git_error": "git add(작업트리 변경이 스테이징되지 않음) 실패(rc=0) /workspace/law_ai/data/LAW :: 조세특례제한법/시행령 — ",
   "last_git_error_at": "2026-11-06T01:15:59.061539+00:00",
   "last_seen_at": "2026-12-02T15:00:37.863933+00:00",
@@ -35587,7 +35596,7 @@
   "promulgation_date": "20260818",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "502bbc740932d53c"
  },
  "law:eflaw:004925": {
@@ -62899,14 +62908,14 @@
   "version_signature": "337bd9bd835f2ace"
  },
  "law:eflaw:009256": {
-  "attempt_run": "01a1b3a4-d6a",
+  "attempt_run": "01a2374e-d7c",
   "attempts": 0,
   "body_stats": {
    "articles": 48,
    "chars": 27878
   },
-  "collected_signature": "7a97cc7cd3ad7fc4",
-  "content_hash": "c0e43db98dbd892e2e9b72781bcc9d69081adc416359cf62e18c9fa59b7ffff3",
+  "collected_signature": "c2327ead288ec1f5",
+  "content_hash": "794a31200ac94459799201a990dffeeeb5d18f30d19bd5f0ceb0da02e29f9f08",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290511&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "009256",
@@ -62916,8 +62925,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T01:34:50.088409+00:00",
-  "last_collected_at": "2026-11-07T01:42:40.954972+00:00",
+  "last_checked_at": "2026-12-02T15:10:43.956778+00:00",
+  "last_collected_at": "2026-12-02T15:17:38.419390+00:00",
   "last_seen_at": "2026-12-02T15:00:37.863933+00:00",
   "ministry": "금융위원회,법무부",
   "mst": "290511",
@@ -62927,7 +62936,7 @@
   "promulgation_date": "20260929",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "c2327ead288ec1f5"
  },
  "law:eflaw:009258": {
@@ -92295,14 +92304,14 @@
   "version_signature": "0925bddb10820014"
  },
  "law:eflaw:011278": {
-  "attempt_run": "01a232f2-a7f",
+  "attempt_run": "01a2374e-d81",
   "attempts": 0,
   "body_stats": {
    "articles": 178,
    "chars": 116042
   },
-  "collected_signature": "0136ecdc8e2106e6",
-  "content_hash": "20ba83ddcea2ddef0823e9fb4a871b063baf1cf67bc52c8e4be655eec207d4c8",
+  "collected_signature": "b172755ba69e93c1",
+  "content_hash": "7d0536efaff15d04596cd476f2c87a0ca806642e2cba6d2ceb1de88df4c560c9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288917&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "011278",
@@ -92312,8 +92321,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T18:51:36.096432+00:00",
-  "last_collected_at": "2026-12-01T19:16:38.430315+00:00",
+  "last_checked_at": "2026-12-02T15:10:44.727676+00:00",
+  "last_collected_at": "2026-12-02T15:48:50.190184+00:00",
   "last_seen_at": "2026-12-02T15:00:37.863933+00:00",
   "ministry": "행정안전부",
   "mst": "288917",
@@ -92323,7 +92332,7 @@
   "promulgation_date": "20260818",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "b172755ba69e93c1"
  },
  "law:eflaw:011279": {
@@ -122108,8 +122117,14 @@
   "version_signature": "b7a501a1a6aba42c"
  },
  "law:eflaw:013808": {
-  "collected_signature": "568a203efcdf981e",
-  "content_hash": "4564a710e24fad5198754a32ce0409d73dbf0486d8b02d6ce7c61aa581fc57b9",
+  "attempt_run": "01a2374e-d86",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 4,
+   "chars": 915
+  },
+  "collected_signature": "1a5445575ff74115",
+  "content_hash": "96e6fc5e054fa5440b64cb05a73f682d19eb5964d0294f9c725059378a5900ed",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=219965&type=HTML&mobileYn=&efYd=20200702",
   "doc_domain": "law",
   "doc_id": "013808",
@@ -122117,17 +122132,20 @@
   "doc_type": "행정안전부령",
   "emitted_signature": "568a203efcdf981e",
   "enforcement_date": "20200702",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T16:30:39.122999+00:00",
-  "last_collected_at": "2026-08-25T16:30:47.849319+00:00",
+  "last_checked_at": "2026-12-02T15:10:47.595905+00:00",
+  "last_collected_at": "2026-12-02T15:11:20.044219+00:00",
   "last_seen_at": "2026-12-02T15:00:37.863933+00:00",
   "ministry": "행정안전부",
   "mst": "219965",
   "name": "지역사랑상품권 이용 활성화에 관한 법률 시행규칙",
   "payload_law_id": "013808",
+  "prev_name": null,
   "promulgation_date": "20200701",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "1a5445575ff74115"
  },
  "law:eflaw:013809": {
