@@ -14641,6 +14641,19 @@
       "source_version_uid": "003751:284897:20260324",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260324"
+    },
+    {
+      "promulgation_date": "20261201",
+      "promulgation_no": "36871",
+      "addendum_key": "2026120136871",
+      "content": "부칙 <제36871호,2026.12.1>\n이 영은 2026년 12월 3일부터 시행한다.",
+      "provision_id": "law:평생교육법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292201",
+      "source_version_uid": "003751:292201:20261203",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261203",
+      "enforcement_date": "20261203"
     }
   ],
   "appendices": [
@@ -15647,8 +15660,10 @@
   "provision_id": "law:평생교육법시행령#DOC",
   "addendum_provision_id": "law:평생교육법시행령#ADDENDUM",
   "amendment_provision_id": "law:평생교육법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261203"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "평생교육법/시행령/평생교육법 시행령.json"
 }
