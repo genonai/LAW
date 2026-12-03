@@ -314,6 +314,19 @@
       "source_version_uid": "015123:285981:20260512",
       "source_revision_type": "제정",
       "version_enforcement_date": "20260512"
+    },
+    {
+      "promulgation_date": "20261202",
+      "promulgation_no": "36903",
+      "addendum_key": "2026120236903",
+      "content": "부칙(생명안전기본법 시행령) <제36903호,2026.12.2>\n제1조(시행일) 이 영은 2026년 12월 3일부터 시행한다. <단서 생략>\n제2조(다른 법령의 폐지) 「국민생명안전위원회의 설치 및 운영에 관한 규정」을 폐지한다.\n제3조부터 제6조까지 생략",
+      "provision_id": "law:국민생명안전위원회의설치및운영에관한규정#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292447",
+      "source_version_uid": "015123:292447:20261203",
+      "source_revision_type": "타법폐지",
+      "version_enforcement_date": "20261203",
+      "enforcement_date": "20261203"
     }
   ],
   "appendices": [],
@@ -345,8 +358,14 @@
   "provision_id": "law:국민생명안전위원회의설치및운영에관한규정#DOC",
   "addendum_provision_id": "law:국민생명안전위원회의설치및운영에관한규정#ADDENDUM",
   "amendment_provision_id": "law:국민생명안전위원회의설치및운영에관한규정#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261203"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20261203",
+    "revision_type": "타법폐지"
+  },
+  "version_count": 2,
   "git_path": "국민생명안전위원회의 설치 및 운영에 관한 규정/법률/국민생명안전위원회의 설치 및 운영에 관한 규정.json"
 }
