@@ -6640,14 +6640,14 @@
   "version_signature": "c5b3d128991b6024"
  },
  "law:eflaw:000886": {
-  "attempt_run": "01a1f979-4ba",
+  "attempt_run": "01a23c80-b99",
   "attempts": 0,
   "body_stats": {
    "articles": 43,
-   "chars": 16715
+   "chars": 16872
   },
-  "collected_signature": "680a4231de344239",
-  "content_hash": "1577a91226bba15afd3a94ad05a5a895863eb957ad167672bd2f1d3e3af2f24a",
+  "collected_signature": "11c8938242c2b1df",
+  "content_hash": "edd5b3bae7e31490d8b0de2fb49464cb18be88e56ad6c575ae0d21b4c91171a1",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286357&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "000886",
@@ -6657,8 +6657,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-20T15:00:38.818547+00:00",
-  "last_collected_at": "2026-11-20T15:01:34.137868+00:00",
+  "last_checked_at": "2026-12-03T15:23:23.190260+00:00",
+  "last_collected_at": "2026-12-03T15:24:09.449584+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "교육부",
   "mst": "286357",
@@ -6667,7 +6667,7 @@
   "prev_name": null,
   "promulgation_date": "20260602",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "11c8938242c2b1df"
  },
@@ -21689,14 +21689,14 @@
   "version_signature": "e9762d7d7de2f289"
  },
  "law:eflaw:002413": {
-  "attempt_run": "01a23233-b33",
+  "attempt_run": "01a23c80-b92",
   "attempts": 0,
   "body_stats": {
    "articles": 108,
-   "chars": 52043
+   "chars": 53285
   },
-  "collected_signature": "86ea4e7f532fc19f",
-  "content_hash": "51a58967f3ab064a7eca128c9d740165127f99038f95291b5b88ebedd52c079b",
+  "collected_signature": "02288945b05b16ac",
+  "content_hash": "a62e3c0298703d3f576eec003b18f2d04abeb6b0baa6b281daa541d9a1ed958c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292193&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "002413",
@@ -21706,8 +21706,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T15:23:02.477436+00:00",
-  "last_collected_at": "2026-12-01T15:27:40.101469+00:00",
+  "last_checked_at": "2026-12-03T15:23:20.108836+00:00",
+  "last_collected_at": "2026-12-03T15:28:07.421249+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "문화체육관광부",
   "mst": "292193",
@@ -21716,7 +21716,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "02288945b05b16ac"
  },
@@ -22045,14 +22045,14 @@
   "version_signature": "4cd07bdbe2ad5515"
  },
  "law:eflaw:002566": {
-  "attempt_run": "01a23233-b28",
+  "attempt_run": "01a23c80-b8f",
   "attempts": 0,
   "body_stats": {
    "articles": 33,
-   "chars": 12118
+   "chars": 12528
   },
-  "collected_signature": "1ff243812993f6d1",
-  "content_hash": "6b61dacaf96e7944a9c081e9742aa6f5c7cf5791e5cbbe7531ca81a71b11feeb",
+  "collected_signature": "f669caafea475ce9",
+  "content_hash": "ccf4de09eb48248561798c95b723ccb679b37ec3de03a143f6aea22168594553",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292199&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "002566",
@@ -22062,8 +22062,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T15:22:58.903183+00:00",
-  "last_collected_at": "2026-12-01T15:25:36.252726+00:00",
+  "last_checked_at": "2026-12-03T15:23:21.866879+00:00",
+  "last_collected_at": "2026-12-03T15:25:34.483039+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "교육부",
   "mst": "292199",
@@ -22072,7 +22072,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "f669caafea475ce9"
  },
@@ -87374,8 +87374,14 @@
   "version_signature": "c03c1d25e2ce4fa7"
  },
  "law:eflaw:010916": {
-  "collected_signature": "d82c778f002672be",
-  "content_hash": "d37d7137949b915bbf96985d2c94b7204cbed18b3f116b97da16497b9908fff4",
+  "attempt_run": "01a23c80-b94",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 52,
+   "chars": 18277
+  },
+  "collected_signature": "bf20c0f275d55cd7",
+  "content_hash": "ef26dc239ed3c2dd6ed1716770097e397f30b5439656d3c98388159f0ffa8c25",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=280073&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "010916",
@@ -87383,16 +87389,19 @@
   "doc_type": "법률",
   "emitted_signature": "d82c778f002672be",
   "enforcement_date": "20261203",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T18:37:04.648911+00:00",
-  "last_collected_at": "2026-08-22T18:39:29.528217+00:00",
+  "last_checked_at": "2026-12-03T15:23:19.330933+00:00",
+  "last_collected_at": "2026-12-03T15:24:50.792962+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "국토교통부",
   "mst": "280073",
   "name": "국가공간정보 기본법",
   "payload_law_id": "010916",
+  "prev_name": null,
   "promulgation_date": "20251202",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "bf20c0f275d55cd7"
  },
@@ -89039,14 +89048,14 @@
   "version_signature": "a10e792496a12cf8"
  },
  "law:eflaw:011060": {
-  "attempt_run": "01a20e12-928",
+  "attempt_run": "01a23c80-b97",
   "attempts": 0,
   "body_stats": {
    "articles": 37,
-   "chars": 14726
+   "chars": 16196
   },
-  "collected_signature": "78a580cb93b4d524",
-  "content_hash": "11bd63244279edf2c5b954e876cae96faf696aafd85c2ef27f8f82d2c55db949",
+  "collected_signature": "e8e9dd3793b078a9",
+  "content_hash": "84509e0f82f648088c62b95a6a68be2560af90184797d680b8d2b2bdf88e7d4c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291989&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "011060",
@@ -89056,8 +89065,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-24T15:00:28.191994+00:00",
-  "last_collected_at": "2026-11-24T15:04:39.651798+00:00",
+  "last_checked_at": "2026-12-03T15:23:21.028253+00:00",
+  "last_collected_at": "2026-12-03T15:27:03.817787+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "국토교통부",
   "mst": "291989",
@@ -89066,7 +89075,7 @@
   "prev_name": null,
   "promulgation_date": "20261124",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "e8e9dd3793b078a9"
  },
@@ -90082,14 +90091,14 @@
   "version_signature": "3cd5f1e1dd2d5091"
  },
  "law:eflaw:011132": {
-  "attempt_run": "01a20e12-92d",
+  "attempt_run": "01a23c80-b8d",
   "attempts": 0,
   "body_stats": {
-   "articles": 26,
-   "chars": 7027
+   "articles": 23,
+   "chars": 6364
   },
-  "collected_signature": "d663c778747cab53",
-  "content_hash": "570576c6806874a6869ae4df4774ac8605f34c5839e872b6e4f7d15e2bd85712",
+  "collected_signature": "1b416b8f133baafc",
+  "content_hash": "ea66985a572f2eaeeeb0af7d5d8acbc09982ddbf9c219188401cb1fb808b0b42",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291991&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "011132",
@@ -90099,8 +90108,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-24T15:00:28.731909+00:00",
-  "last_collected_at": "2026-11-24T15:01:20.546737+00:00",
+  "last_checked_at": "2026-12-03T15:23:18.911202+00:00",
+  "last_collected_at": "2026-12-03T15:23:57.838930+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "국토교통부",
   "mst": "291991",
@@ -90109,7 +90118,7 @@
   "prev_name": null,
   "promulgation_date": "20261124",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "1b416b8f133baafc"
  },
