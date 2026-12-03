@@ -522,7 +522,14 @@
         "changed": "N",
         "article_key": "0006001",
         "images": [],
-        "provision_id": "law:보조금관리에관한법률시행령#JO0006"
+        "provision_id": "law:보조금관리에관한법률시행령#JO0006",
+        "scheduled": [
+          {
+            "enforcement_date": "20261203",
+            "change": "개정",
+            "content": "제6조(보조사업의 존속기간 설정 제외대상 사업) 법 제15조제1항에서 \"대통령령으로 정하는 보조사업\"이란 다음 각 호의 어느 하나에 해당하는 사업을 말한다. <개정 2014.11.28, 2016.4.28, 2023.7.7, 2025.12.30, 2026.12.1>\n1. 「국가재정법」 제7조제2항제4호의2에 따른 의무지출 사업\n2. 「국가재정법」 제38조에 따른 예비타당성조사 또는 「지방재정법」 제37조에 따른 재정투자사업 심사 결과 사업타당성이 인정되어 진행 중인 계속사업\n3. 「지방자치분권 및 균형성장에 관한 특별법」 제86조에 따라 포괄보조금으로 편성한 사업\n4. 그 밖에 존속기간의 설정 취지에 적합하지 아니한 사업으로서 보조사업의 존속기간을 3년 이내로 한정할 필요가 없다고 기획예산처장관이 인정하는 사업"
+          }
+        ]
       },
       {
         "article_no": "제6조의2",
@@ -7541,6 +7548,19 @@
       "source_version_uid": "003650:288975:20260825",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260825"
+    },
+    {
+      "promulgation_date": "20261201",
+      "promulgation_no": "36878",
+      "addendum_key": "2026120136878",
+      "content": "부칙(지방자치분권 및 균형성장에 관한 특별법 시행령) <제36878호,2026.12.1>\n제1조(시행일) 이 영은 2026년 12월 3일부터 시행한다. <단서 생략>\n제2조(다른 법령의 개정) ①부터 <19>까지 생략\n<20> 보조금 관리에 관한 법률 시행령 일부를 다음과 같이 개정한다.\n제6조제3호 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을 \"「지방자치분권 및 균형성장에 관한 특별법」\"으로 한다.\n<21>부터 <50>까지 생략\n제3조 생략",
+      "provision_id": "law:보조금관리에관한법률시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292123",
+      "source_version_uid": "003650:292123:20261203",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20261203",
+      "enforcement_date": "20261203"
     }
   ],
   "appendices": [
@@ -7978,8 +7998,10 @@
   "provision_id": "law:보조금관리에관한법률시행령#DOC",
   "addendum_provision_id": "law:보조금관리에관한법률시행령#ADDENDUM",
   "amendment_provision_id": "law:보조금관리에관한법률시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261203"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "보조금 관리에 관한 법률/시행령/보조금 관리에 관한 법률 시행령.json"
 }
