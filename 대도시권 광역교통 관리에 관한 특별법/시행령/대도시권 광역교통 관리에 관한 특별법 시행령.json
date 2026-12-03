@@ -8708,7 +8708,14 @@
         "changed": "N",
         "article_key": "0017021",
         "images": [],
-        "provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0017_02"
+        "provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0017_02",
+        "scheduled": [
+          {
+            "enforcement_date": "20261203",
+            "change": "개정",
+            "content": "제17조의2(부담금의 납입) 시ㆍ도지사는 징수된 부담금중 「지방자치분권 및 균형성장에 관한 특별법」에 따른 지역균형발전특별회계의 지역지원계정에 귀속되는 분을 부담금을 수납한 날이 속하는 분기의 다음달 10일까지 한국은행(국고대리점을 포함한다) 또는 체신관서에 납입해야 한다. <개정 2005.6.30, 2012.8.22, 2014.3.11, 2018.9.18, 2023.5.9, 2023.7.7, 2026.12.1>"
+          }
+        ]
       },
       {
         "article_no": "제17조의3",
@@ -11196,6 +11203,19 @@
       "source_version_uid": "003305:287113:20260701",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260701"
+    },
+    {
+      "promulgation_date": "20261201",
+      "promulgation_no": "36878",
+      "addendum_key": "2026120136878",
+      "content": "부칙(지방자치분권 및 균형성장에 관한 특별법 시행령) <제36878호,2026.12.1>\n제1조(시행일) 이 영은 2026년 12월 3일부터 시행한다. <단서 생략>\n제2조(다른 법령의 개정) ①부터 ⑭까지 생략\n⑮ 대도시권 광역교통 관리에 관한 특별법 시행령 일부를 다음과 같이 개정한다.\n제17조의2 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을 \"「지방자치분권 및 균형성장에 관한 특별법」\"으로 한다.\n<16>부터 <50>까지 생략\n제3조 생략",
+      "provision_id": "law:대도시권광역교통관리에관한특별법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292113",
+      "source_version_uid": "003305:292113:20261203",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20261203",
+      "enforcement_date": "20261203"
     }
   ],
   "appendices": [
@@ -11847,8 +11867,10 @@
   "provision_id": "law:대도시권광역교통관리에관한특별법시행령#DOC",
   "addendum_provision_id": "law:대도시권광역교통관리에관한특별법시행령#ADDENDUM",
   "amendment_provision_id": "law:대도시권광역교통관리에관한특별법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261203"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "대도시권 광역교통 관리에 관한 특별법/시행령/대도시권 광역교통 관리에 관한 특별법 시행령.json"
 }
