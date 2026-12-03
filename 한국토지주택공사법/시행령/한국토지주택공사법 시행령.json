@@ -2734,7 +2734,14 @@
         "changed": "N",
         "article_key": "0033001",
         "images": [],
-        "provision_id": "law:한국토지주택공사법시행령#JO0033"
+        "provision_id": "law:한국토지주택공사법시행령#JO0033",
+        "scheduled": [
+          {
+            "enforcement_date": "20261203",
+            "change": "개정",
+            "content": "제33조(토지의 매매와 관리의 수탁기준 등)\n① 법 제15조에 따라 공사가 매매와 관리를 수탁할 수 있는 토지의 수탁가격은 위탁자와 합의하여 정한다.\n② 공사가 매매와 관리를 수탁할 수 있는 토지의 규모는 제30조에 따른 토지의 규모로 한다.\n③ 공사가 「지방자치분권 및 균형성장에 관한 특별법」에 따라 토지의 사용, 임대, 처분 등을 수탁하는 경우 그 수탁의 기준과 수수료의 요율은 같은 법에서 정하는 바에 따른다. <개정 2023.7.7, 2026.12.1>"
+          }
+        ]
       },
       {
         "article_no": "제34조",
@@ -4652,6 +4659,19 @@
       "source_version_uid": "011077:281303:20260102",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260102"
+    },
+    {
+      "promulgation_date": "20261201",
+      "promulgation_no": "36878",
+      "addendum_key": "2026120136878",
+      "content": "부칙(지방자치분권 및 균형성장에 관한 특별법 시행령) <제36878호,2026.12.1>\n제1조(시행일) 이 영은 2026년 12월 3일부터 시행한다. <단서 생략>\n제2조(다른 법령의 개정) ①부터 <47>까지 생략\n<48> 한국토지주택공사법 시행령 일부를 다음과 같이 개정한다.\n제33조제3항 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을 \"「지방자치분권 및 균형성장에 관한 특별법」\"으로 한다.\n<49> 및 <50> 생략\n제3조 생략",
+      "provision_id": "law:한국토지주택공사법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292179",
+      "source_version_uid": "011077:292179:20261203",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20261203",
+      "enforcement_date": "20261203"
     }
   ],
   "appendices": [
@@ -4731,8 +4751,10 @@
   "provision_id": "law:한국토지주택공사법시행령#DOC",
   "addendum_provision_id": "law:한국토지주택공사법시행령#ADDENDUM",
   "amendment_provision_id": "law:한국토지주택공사법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261203"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "한국토지주택공사법/시행령/한국토지주택공사법 시행령.json"
 }
