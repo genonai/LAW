@@ -11068,14 +11068,14 @@
   "version_signature": "29e7f228b177ade3"
  },
  "law:eflaw:001359": {
-  "attempt_run": "01a1b190-d62",
+  "attempt_run": "01a23cb1-a87",
   "attempts": 0,
   "body_stats": {
    "articles": 51,
-   "chars": 16997
+   "chars": 17011
   },
-  "collected_signature": "5c6b9cd141f5b2eb",
-  "content_hash": "cc4b6eff608770b1061c3b3b92918bf13bda2a53fc86a29c0e15b14fd02e9d80",
+  "collected_signature": "49ed556da091e848",
+  "content_hash": "250e62e2f43f0a652442b8963b5dcc3d5159e010dd349e631ef2dc487db58811",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286421&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "001359",
@@ -11085,8 +11085,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:53:46.256558+00:00",
-  "last_collected_at": "2026-11-06T15:56:09.805230+00:00",
+  "last_checked_at": "2026-12-03T16:16:48.999332+00:00",
+  "last_collected_at": "2026-12-03T16:19:15.958841+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "행정안전부",
   "mst": "286421",
@@ -11095,7 +11095,7 @@
   "prev_name": null,
   "promulgation_date": "20260602",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "49ed556da091e848"
  },
@@ -32961,14 +32961,14 @@
   "version_signature": "b8334e4b306e410f"
  },
  "law:eflaw:004387": {
-  "attempt_run": "01a2325c-f6b",
+  "attempt_run": "01a23cb1-a89",
   "attempts": 0,
   "body_stats": {
    "articles": 71,
-   "chars": 36369
+   "chars": 36498
   },
-  "collected_signature": "b1144998b35d598f",
-  "content_hash": "69296af600b40e9699d78541d0d8e2475a1baa7956383a18bdd15f3e3d031398",
+  "collected_signature": "cc8a25778579d541",
+  "content_hash": "714cdda2dee4850452f9613e2c08cddb84ebba798df125e5f4c8e67654a5ab65",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292301&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "004387",
@@ -32978,8 +32978,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T16:08:04.008369+00:00",
-  "last_collected_at": "2026-12-01T16:14:04.441927+00:00",
+  "last_checked_at": "2026-12-03T16:16:47.869287+00:00",
+  "last_collected_at": "2026-12-03T16:24:30.160025+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "국토교통부",
   "mst": "292301",
@@ -32988,7 +32988,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "cc8a25778579d541"
  },
@@ -41579,8 +41579,14 @@
   "version_signature": "c7305a6fadb19297"
  },
  "law:eflaw:005783": {
-  "collected_signature": "19631b6c85728349",
-  "content_hash": "6ff38760ef320cf26c1365c94edddc2026765a853d661caaa908f3cab95e2af3",
+  "attempt_run": "01a23cb1-a8b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 17,
+   "chars": 9691
+  },
+  "collected_signature": "e7007c5c44c55b4d",
+  "content_hash": "c3e7ed902132cf6832243e90aa193647244bdd49e9f24445927b0f2ccda96f21",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292439&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "005783",
@@ -41588,16 +41594,19 @@
   "doc_type": "대법원규칙",
   "emitted_signature": "19631b6c85728349",
   "enforcement_date": "20261203",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T15:12:34.260140+00:00",
-  "last_collected_at": "2026-08-23T15:16:09.603253+00:00",
+  "last_checked_at": "2026-12-03T16:16:49.690539+00:00",
+  "last_collected_at": "2026-12-03T16:19:55.944307+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "대법원",
   "mst": "292439",
   "name": "법관 및 법원공무원 명예퇴직수당 등 지급규칙",
   "payload_law_id": "005783",
+  "prev_name": null,
   "promulgation_date": "20261203",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "e7007c5c44c55b4d"
  },
@@ -41841,14 +41850,14 @@
   "version_signature": "f03a7073599fd69f"
  },
  "law:eflaw:005805": {
-  "attempt_run": "01a1b195-5cb",
+  "attempt_run": "01a23cb1-a80",
   "attempts": 0,
   "body_stats": {
    "articles": 205,
-   "chars": 86181
+   "chars": 86350
   },
-  "collected_signature": "dd7f939cb1345bf5",
-  "content_hash": "5a7cdb0022e05c13858cd8ce0cc745ec99197d103035fdd2eeef8b3015cfb32a",
+  "collected_signature": "c17b466c0e09f77e",
+  "content_hash": "ab249dbd0bb227a4224f96e90805b48f50e1129400af2b31ac4a5cde1f5e037f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292437&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "005805",
@@ -41858,8 +41867,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:58:38.549523+00:00",
-  "last_collected_at": "2026-11-06T16:03:15.002784+00:00",
+  "last_checked_at": "2026-12-03T16:16:45.936635+00:00",
+  "last_collected_at": "2026-12-03T16:24:28.068318+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "대법원",
   "mst": "292437",
@@ -41868,8 +41877,8 @@
   "prev_name": null,
   "promulgation_date": "20261203",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "c17b466c0e09f77e"
  },
  "law:eflaw:005809": {
@@ -55916,14 +55925,14 @@
   "version_signature": "2a2abada74c06b29"
  },
  "law:eflaw:007842": {
-  "attempt_run": "01a2325c-f65",
+  "attempt_run": "01a23cb1-a85",
   "attempts": 0,
   "body_stats": {
    "articles": 57,
-   "chars": 19456
+   "chars": 19666
   },
-  "collected_signature": "b9ace2e4e48d59d9",
-  "content_hash": "8ac5c00a2f744db17ff02fdfd8444c0ca857b57581460c635dc52428a12b6364",
+  "collected_signature": "584672a9b7136ab5",
+  "content_hash": "8ac188acc93534fc320cd324bd6c4bfc1d87f6e12d6da173e6ba061572af8111",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292335&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "007842",
@@ -55933,8 +55942,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T16:08:08.293876+00:00",
-  "last_collected_at": "2026-12-01T16:12:44.158170+00:00",
+  "last_checked_at": "2026-12-03T16:16:46.443503+00:00",
+  "last_collected_at": "2026-12-03T16:21:53.585401+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "국토교통부",
   "mst": "292335",
@@ -55943,7 +55952,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "584672a9b7136ab5"
  },
@@ -135192,14 +135201,14 @@
   "version_signature": "5168722dd3310ed9"
  },
  "law:eflaw:014681": {
-  "attempt_run": "01a2325c-f5e",
+  "attempt_run": "01a23cb1-a83",
   "attempts": 0,
   "body_stats": {
    "articles": 27,
-   "chars": 16537
+   "chars": 16550
   },
-  "collected_signature": "2e7935ab87314ade",
-  "content_hash": "d34995d4e20d28f3cc528cf3c4ef67edc1fdc9fd1129e5eb03e270ab5c4c6dee",
+  "collected_signature": "afd1e811e1811b95",
+  "content_hash": "d6d9122de5a281fd8db7243458071878bfdfcc78635128cda1aa43437fbc492d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292119&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "014681",
@@ -135209,8 +135218,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T16:08:03.370737+00:00",
-  "last_collected_at": "2026-12-01T16:12:28.540405+00:00",
+  "last_checked_at": "2026-12-03T16:16:47.175414+00:00",
+  "last_collected_at": "2026-12-03T16:22:13.940541+00:00",
   "last_seen_at": "2026-12-03T15:00:27.644702+00:00",
   "ministry": "산업통상부",
   "mst": "292119",
@@ -135219,7 +135228,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "afd1e811e1811b95"
  },
