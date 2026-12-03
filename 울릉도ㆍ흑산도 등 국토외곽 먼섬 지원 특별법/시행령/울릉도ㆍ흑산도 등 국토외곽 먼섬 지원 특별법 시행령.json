@@ -910,7 +910,14 @@
         "changed": "N",
         "article_key": "0009001",
         "images": [],
-        "provision_id": "law:울릉도흑산도등국토외곽먼섬지원특별법시행령#JO0009"
+        "provision_id": "law:울릉도흑산도등국토외곽먼섬지원특별법시행령#JO0009",
+        "scheduled": [
+          {
+            "enforcement_date": "20261203",
+            "change": "개정",
+            "content": "제9조(생활인구 확대 지원) 법 제12조에서 \"「지방자치분권 및 균형성장에 관한 특별법」 제21조의 시책에 따른 사업 등 대통령령으로 정하는 사업\"이란 다음 각 호의 사업을 말한다. <개정 2026.12.1>\n1. 「지방자치분권 및 균형성장에 관한 특별법」 제21조의 시책에 따른 사업\n2. 국토외곽 먼섬 지역의 주거환경을 개선하기 위한 사업\n3. 관광객 편의를 도모하기 위한 시설의 확충 및 관광산업을 육성하기 위한 사업"
+          }
+        ]
       }
     ]
   },
@@ -938,6 +945,19 @@
       "source_version_uid": "014807:281533:20260102",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260102"
+    },
+    {
+      "promulgation_date": "20261201",
+      "promulgation_no": "36878",
+      "addendum_key": "2026120136878",
+      "content": "부칙(지방자치분권 및 균형성장에 관한 특별법 시행령) <제36878호,2026.12.1>\n제1조(시행일) 이 영은 2026년 12월 3일부터 시행한다. <단서 생략>\n제2조(다른 법령의 개정) ①부터 <28>까지 생략\n<29> 울릉도ㆍ흑산도 등 국토외곽 먼섬 지원 특별법 시행령 일부를 다음과 같이 개정한다.\n제9조 각 호 외의 부분 및 같은 조 제1호 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을 각각 \"「지방자치분권 및 균형성장에 관한 특별법」\"으로 한다.\n<30>부터 <50>까지 생략\n제3조 생략",
+      "provision_id": "law:울릉도흑산도등국토외곽먼섬지원특별법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292141",
+      "source_version_uid": "014807:292141:20261203",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20261203",
+      "enforcement_date": "20261203"
     }
   ],
   "appendices": [],
@@ -973,8 +993,10 @@
   "provision_id": "law:울릉도흑산도등국토외곽먼섬지원특별법시행령#DOC",
   "addendum_provision_id": "law:울릉도흑산도등국토외곽먼섬지원특별법시행령#ADDENDUM",
   "amendment_provision_id": "law:울릉도흑산도등국토외곽먼섬지원특별법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261203"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "울릉도ㆍ흑산도 등 국토외곽 먼섬 지원 특별법/시행령/울릉도ㆍ흑산도 등 국토외곽 먼섬 지원 특별법 시행령.json"
 }
