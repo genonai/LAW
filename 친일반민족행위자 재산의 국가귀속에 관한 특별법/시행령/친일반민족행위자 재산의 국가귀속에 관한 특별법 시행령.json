@@ -1404,6 +1404,19 @@
       "source_version_uid": "010230:280997:20260102",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260102"
+    },
+    {
+      "promulgation_date": "20261201",
+      "promulgation_no": "36876",
+      "addendum_key": "2026120136876",
+      "content": "부칙(친일반민족행위자 재산의 국가귀속 등에 관한 특별법 시행령) <제36876호,2026.12.1>\n제1조(시행일) 이 영은 2026년 12월 3일부터 시행한다.\n제2조(다른 법령의 폐지) 친일반민족행위자 재산의 국가귀속에 관한 특별법 시행령을 폐지한다.\n제3조 및 제4조 생략",
+      "provision_id": "law:친일반민족행위자재산의국가귀속에관한특별법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292215",
+      "source_version_uid": "010230:292215:20261203",
+      "source_revision_type": "타법폐지",
+      "version_enforcement_date": "20261203",
+      "enforcement_date": "20261203"
     }
   ],
   "appendices": [
@@ -1483,8 +1496,14 @@
   "provision_id": "law:친일반민족행위자재산의국가귀속에관한특별법시행령#DOC",
   "addendum_provision_id": "law:친일반민족행위자재산의국가귀속에관한특별법시행령#ADDENDUM",
   "amendment_provision_id": "law:친일반민족행위자재산의국가귀속에관한특별법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261203"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20261203",
+    "revision_type": "타법폐지"
+  },
+  "version_count": 2,
   "git_path": "친일반민족행위자 재산의 국가귀속에 관한 특별법/시행령/친일반민족행위자 재산의 국가귀속에 관한 특별법 시행령.json"
 }
