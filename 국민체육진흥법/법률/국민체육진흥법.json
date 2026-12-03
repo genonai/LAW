@@ -91,7 +91,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "law:초중등교육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json"
+            "target_git_path_guess": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json",
+            "target_git_path": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -110,7 +112,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "law:고등교육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "고등교육법/법률/고등교육법.json"
+            "target_git_path_guess": "고등교육법/법률/고등교육법.json",
+            "target_git_path": "고등교육법/법률/고등교육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -129,7 +133,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "law:태권도진흥및태권도공원조성등에관한법률#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "태권도 진흥 및 태권도공원 조성 등에 관한 법률/법률/태권도 진흥 및 태권도공원 조성 등에 관한 법률.json"
+            "target_git_path_guess": "태권도 진흥 및 태권도공원 조성 등에 관한 법률/법률/태권도 진흥 및 태권도공원 조성 등에 관한 법률.json",
+            "target_git_path": "태권도 진흥 및 태권도공원 조성 등에 관한 법률/법률/태권도 진흥 및 태권도공원 조성 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -148,7 +154,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "law:태권도진흥및태권도공원조성등에관한법률#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "태권도 진흥 및 태권도공원 조성 등에 관한 법률/법률/태권도 진흥 및 태권도공원 조성 등에 관한 법률.json"
+            "target_git_path_guess": "태권도 진흥 및 태권도공원 조성 등에 관한 법률/법률/태권도 진흥 및 태권도공원 조성 등에 관한 법률.json",
+            "target_git_path": "태권도 진흥 및 태권도공원 조성 등에 관한 법률/법률/태권도 진흥 및 태권도공원 조성 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -167,7 +175,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "law:전통무예진흥법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "전통무예진흥법/법률/전통무예진흥법.json"
+            "target_git_path_guess": "전통무예진흥법/법률/전통무예진흥법.json",
+            "target_git_path": "전통무예진흥법/법률/전통무예진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -186,7 +196,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "law:스포츠산업진흥법#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json"
+            "target_git_path_guess": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json",
+            "target_git_path": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -205,7 +217,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "law:체육시설의설치이용에관한법률#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "체육시설의 설치ㆍ이용에 관한 법률/법률/체육시설의 설치ㆍ이용에 관한 법률.json"
+            "target_git_path_guess": "체육시설의 설치ㆍ이용에 관한 법률/법률/체육시설의 설치ㆍ이용에 관한 법률.json",
+            "target_git_path": "체육시설의 설치ㆍ이용에 관한 법률/법률/체육시설의 설치ㆍ이용에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -224,7 +238,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "admrul:금지목록#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "금지목록/금지목록.json"
+            "target_git_path_guess": "금지목록/금지목록.json",
+            "target_git_path": "금지목록/금지목록.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -243,7 +261,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "admrul:도핑행위#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "도핑 행위/도핑 행위.json"
+            "target_git_path_guess": "도핑 행위/도핑 행위.json",
+            "target_git_path": "도핑 행위/도핑 행위.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -262,7 +284,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "admrul:금지목록#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "금지목록/금지목록.json"
+            "target_git_path_guess": "금지목록/금지목록.json",
+            "target_git_path": "금지목록/금지목록.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -281,7 +307,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "admrul:도핑행위#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "도핑 행위/도핑 행위.json"
+            "target_git_path_guess": "도핑 행위/도핑 행위.json",
+            "target_git_path": "도핑 행위/도핑 행위.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -302,7 +332,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "admrul:도핑행위#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "도핑 행위/도핑 행위.json"
+            "target_git_path_guess": "도핑 행위/도핑 행위.json",
+            "target_git_path": "도핑 행위/도핑 행위.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -328,7 +360,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "admrul:금지목록#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "금지목록/금지목록.json"
+            "target_git_path_guess": "금지목록/금지목록.json",
+            "target_git_path": "금지목록/금지목록.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -349,7 +383,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "admrul:금지목록#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "금지목록/금지목록.json"
+            "target_git_path_guess": "금지목록/금지목록.json",
+            "target_git_path": "금지목록/금지목록.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -368,7 +404,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0002",
             "reference_id": "law:국민체육진흥법시행령#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -451,7 +489,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006",
             "reference_id": "law:국민체육진흥법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -485,7 +525,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_02",
             "reference_id": "law:전자상거래등에서의소비자보호에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자상거래 등에서의 소비자보호에 관한 법률/법률/전자상거래 등에서의 소비자보호에 관한 법률.json"
+            "target_git_path_guess": "전자상거래 등에서의 소비자보호에 관한 법률/법률/전자상거래 등에서의 소비자보호에 관한 법률.json",
+            "target_git_path": "전자상거래 등에서의 소비자보호에 관한 법률/법률/전자상거래 등에서의 소비자보호에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -504,7 +546,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_02",
             "reference_id": "law:전자상거래등에서의소비자보호에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자상거래 등에서의 소비자보호에 관한 법률/법률/전자상거래 등에서의 소비자보호에 관한 법률.json"
+            "target_git_path_guess": "전자상거래 등에서의 소비자보호에 관한 법률/법률/전자상거래 등에서의 소비자보호에 관한 법률.json",
+            "target_git_path": "전자상거래 등에서의 소비자보호에 관한 법률/법률/전자상거래 등에서의 소비자보호에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -523,7 +567,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_02",
             "reference_id": "law:국민체육진흥법시행령#JO0004_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2026.2.27]",
@@ -558,7 +604,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_03",
             "reference_id": "law:부정경쟁방지및영업비밀보호에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "부정경쟁방지 및 영업비밀보호에 관한 법률/법률/부정경쟁방지 및 영업비밀보호에 관한 법률.json"
+            "target_git_path_guess": "부정경쟁방지 및 영업비밀보호에 관한 법률/법률/부정경쟁방지 및 영업비밀보호에 관한 법률.json",
+            "target_git_path": "부정경쟁방지 및 영업비밀보호에 관한 법률/법률/부정경쟁방지 및 영업비밀보호에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -577,7 +625,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_03",
             "reference_id": "law:부정경쟁방지및영업비밀보호에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "부정경쟁방지 및 영업비밀보호에 관한 법률/법률/부정경쟁방지 및 영업비밀보호에 관한 법률.json"
+            "target_git_path_guess": "부정경쟁방지 및 영업비밀보호에 관한 법률/법률/부정경쟁방지 및 영업비밀보호에 관한 법률.json",
+            "target_git_path": "부정경쟁방지 및 영업비밀보호에 관한 법률/법률/부정경쟁방지 및 영업비밀보호에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -596,7 +646,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_03",
             "reference_id": "law:개인정보보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json"
+            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -615,7 +667,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_03",
             "reference_id": "law:개인정보보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json"
+            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -634,7 +688,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_03",
             "reference_id": "law:개인정보보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json"
+            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -653,7 +709,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_03",
             "reference_id": "law:개인정보보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json"
+            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -672,7 +730,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_03",
             "reference_id": "law:국민체육진흥법시행령#JO0004_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -691,7 +751,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_03",
             "reference_id": "law:국민체육진흥법시행령#JO0004_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2026.2.27]",
@@ -726,7 +788,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_04",
             "reference_id": "law:국세기본법#JO0081_13",
             "target_repo": "LAW",
-            "target_git_path_guess": "국세기본법/법률/국세기본법.json"
+            "target_git_path_guess": "국세기본법/법률/국세기본법.json",
+            "target_git_path": "국세기본법/법률/국세기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -745,7 +809,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0006_04",
             "reference_id": "law:국민체육진흥법시행령#JO0004_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2026.2.27]",
@@ -822,7 +888,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0010",
             "reference_id": "law:국민체육진흥법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -841,7 +909,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0010",
             "reference_id": "law:국민체육진흥법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -860,7 +930,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0010",
             "reference_id": "law:국민체육진흥법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -879,7 +951,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0010",
             "reference_id": "law:국민체육진흥법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -928,7 +1002,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0010_03",
             "reference_id": "law:국민체육진흥법시행규칙#JO0003_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -947,7 +1023,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0010_03",
             "reference_id": "law:국민체육진흥법시행규칙#JO0003_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.8.18]",
@@ -989,7 +1067,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0010_04",
             "reference_id": "law:국민체육진흥법시행규칙#JO0003_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.12.8]",
@@ -1024,7 +1104,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0010_05",
             "reference_id": "law:국민체육진흥법시행규칙#JO0003_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1043,7 +1125,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0010_05",
             "reference_id": "law:국민체육진흥법시행규칙#JO0003_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.12.8]",
@@ -1078,7 +1162,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1097,7 +1183,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1116,7 +1204,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1135,7 +1225,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1154,7 +1246,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1173,7 +1267,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1192,7 +1288,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0010_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1211,7 +1309,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0010_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1230,7 +1330,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1249,7 +1351,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1268,7 +1372,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1287,7 +1393,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1306,7 +1414,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1325,7 +1435,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1344,7 +1456,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0009_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1363,7 +1477,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011",
             "reference_id": "law:국민체육진흥법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -1397,7 +1513,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_02",
             "reference_id": "law:고등교육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "고등교육법/법률/고등교육법.json"
+            "target_git_path_guess": "고등교육법/법률/고등교육법.json",
+            "target_git_path": "고등교육법/법률/고등교육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1416,7 +1534,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1435,7 +1555,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1454,7 +1576,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_02",
             "reference_id": "law:국민체육진흥법시행령#JO0010_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1473,7 +1597,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_02",
             "reference_id": "law:국민체육진흥법시행령#JO0010_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1492,7 +1618,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_02",
             "reference_id": "law:국민체육진흥법시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1511,7 +1639,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_02",
             "reference_id": "law:국민체육진흥법시행령#JO0011_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1530,7 +1660,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_02",
             "reference_id": "law:국민체육진흥법시행령#JO0011_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2012.2.17]",
@@ -1565,7 +1697,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_03",
             "reference_id": "law:국민체육진흥법시행규칙#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2012.2.17]",
@@ -1600,7 +1734,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_04",
             "reference_id": "law:국민체육진흥법#JO0011_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1619,7 +1755,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_04",
             "reference_id": "law:국민체육진흥법#JO0011_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1638,7 +1776,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_04",
             "reference_id": "law:국민체육진흥법#JO0011_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1657,7 +1797,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_04",
             "reference_id": "law:국민체육진흥법#JO0011_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1676,7 +1818,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_04",
             "reference_id": "law:국민체육진흥법#JO0011_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1695,7 +1839,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_04",
             "reference_id": "law:국민체육진흥법시행규칙#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2012.2.17]",
@@ -1730,7 +1876,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:성폭력범죄의처벌등에관한특례법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "성폭력범죄의 처벌 등에 관한 특례법/법률/성폭력범죄의 처벌 등에 관한 특례법.json"
+            "target_git_path_guess": "성폭력범죄의 처벌 등에 관한 특례법/법률/성폭력범죄의 처벌 등에 관한 특례법.json",
+            "target_git_path": "성폭력범죄의 처벌 등에 관한 특례법/법률/성폭력범죄의 처벌 등에 관한 특례법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1749,7 +1897,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:아동청소년의성보호에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "아동ㆍ청소년의 성보호에 관한 법률/법률/아동ㆍ청소년의 성보호에 관한 법률.json"
+            "target_git_path_guess": "아동ㆍ청소년의 성보호에 관한 법률/법률/아동ㆍ청소년의 성보호에 관한 법률.json",
+            "target_git_path": "아동ㆍ청소년의 성보호에 관한 법률/법률/아동ㆍ청소년의 성보호에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1768,7 +1918,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:아동청소년의성보호에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "아동ㆍ청소년의 성보호에 관한 법률/법률/아동ㆍ청소년의 성보호에 관한 법률.json"
+            "target_git_path_guess": "아동ㆍ청소년의 성보호에 관한 법률/법률/아동ㆍ청소년의 성보호에 관한 법률.json",
+            "target_git_path": "아동ㆍ청소년의 성보호에 관한 법률/법률/아동ㆍ청소년의 성보호에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1787,7 +1939,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:아동복지법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "아동복지법/법률/아동복지법.json"
+            "target_git_path_guess": "아동복지법/법률/아동복지법.json",
+            "target_git_path": "아동복지법/법률/아동복지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1806,7 +1960,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:아동복지법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "아동복지법/법률/아동복지법.json"
+            "target_git_path_guess": "아동복지법/법률/아동복지법.json",
+            "target_git_path": "아동복지법/법률/아동복지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1825,7 +1981,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:장애인복지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "장애인복지법/법률/장애인복지법.json"
+            "target_git_path_guess": "장애인복지법/법률/장애인복지법.json",
+            "target_git_path": "장애인복지법/법률/장애인복지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1844,7 +2002,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:장애인복지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "장애인복지법/법률/장애인복지법.json"
+            "target_git_path_guess": "장애인복지법/법률/장애인복지법.json",
+            "target_git_path": "장애인복지법/법률/장애인복지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1863,7 +2023,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:노인복지법#JO0001_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "노인복지법/법률/노인복지법.json"
+            "target_git_path_guess": "노인복지법/법률/노인복지법.json",
+            "target_git_path": "노인복지법/법률/노인복지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1882,7 +2044,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:노인복지법#JO0001_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "노인복지법/법률/노인복지법.json"
+            "target_git_path_guess": "노인복지법/법률/노인복지법.json",
+            "target_git_path": "노인복지법/법률/노인복지법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1901,7 +2065,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:형법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "형법/법률/형법.json"
+            "target_git_path_guess": "형법/법률/형법.json",
+            "target_git_path": "형법/법률/형법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1920,7 +2086,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:형법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "형법/법률/형법.json"
+            "target_git_path_guess": "형법/법률/형법.json",
+            "target_git_path": "형법/법률/형법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1939,7 +2107,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1958,7 +2128,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1977,7 +2149,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -1996,7 +2170,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2015,7 +2191,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_05",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2012.2.17]",
@@ -2050,7 +2228,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_06",
             "reference_id": "law:국민체육진흥법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2069,7 +2249,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_06",
             "reference_id": "law:국민체육진흥법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2088,7 +2270,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_06",
             "reference_id": "law:국민체육진흥법시행규칙#JO0022_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2107,7 +2291,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0011_06",
             "reference_id": "law:국민체육진흥법시행규칙#JO0022_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.12.8]",
@@ -2142,7 +2328,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012",
             "reference_id": "law:국민체육진흥법#JO0012_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2161,7 +2349,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012",
             "reference_id": "law:국민체육진흥법#JO0011_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2180,7 +2370,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012",
             "reference_id": "law:국민체육진흥법#JO0011_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2199,7 +2391,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012",
             "reference_id": "law:국민체육진흥법#JO0011_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2218,7 +2412,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012",
             "reference_id": "law:국민체육진흥법시행규칙#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2237,7 +2433,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012",
             "reference_id": "law:국민체육진흥법시행규칙#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.2.17]",
@@ -2272,7 +2470,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012_02",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2291,7 +2491,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012_02",
             "reference_id": "law:국민체육진흥법#JO0012_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2310,7 +2512,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012_02",
             "reference_id": "law:고등교육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "고등교육법/법률/고등교육법.json"
+            "target_git_path_guess": "고등교육법/법률/고등교육법.json",
+            "target_git_path": "고등교육법/법률/고등교육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2329,7 +2533,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012_02",
             "reference_id": "law:국민체육진흥법시행령#JO0011_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2348,7 +2554,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012_02",
             "reference_id": "law:국민체육진흥법시행령#JO0011_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2367,7 +2575,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012_02",
             "reference_id": "law:국민체육진흥법시행령#JO0011_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2386,7 +2596,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012_02",
             "reference_id": "law:국민체육진흥법시행령#JO0011_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.12.8]",
@@ -2421,7 +2633,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0012_03",
             "reference_id": "law:국민체육진흥법시행령#JO0011_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.12.8]",
@@ -2456,7 +2670,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0013",
             "reference_id": "law:체육시설의설치이용에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "체육시설의 설치ㆍ이용에 관한 법률/법률/체육시설의 설치ㆍ이용에 관한 법률.json"
+            "target_git_path_guess": "체육시설의 설치ㆍ이용에 관한 법률/법률/체육시설의 설치ㆍ이용에 관한 법률.json",
+            "target_git_path": "체육시설의 설치ㆍ이용에 관한 법률/법률/체육시설의 설치ㆍ이용에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -2490,7 +2706,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0013_02",
             "reference_id": "law:국민체육진흥법시행령#JO0011_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2509,7 +2727,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0013_02",
             "reference_id": "law:국민체육진흥법시행령#JO0011_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2023.9.14]",
@@ -2551,7 +2771,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0013_03",
             "reference_id": "law:국민체육진흥법시행령#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.11.11]",
@@ -2634,7 +2856,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0014",
             "reference_id": "law:국민체육진흥법시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2653,7 +2877,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0014",
             "reference_id": "law:국민체육진흥법시행령#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2020.2.4]",
@@ -2724,7 +2950,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0014_04",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2743,7 +2971,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0014_04",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2762,7 +2992,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0014_04",
             "reference_id": "law:국민체육진흥법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2781,7 +3013,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0014_04",
             "reference_id": "law:국민체육진흥법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2800,7 +3034,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0014_04",
             "reference_id": "law:국민체육진흥법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -2819,7 +3055,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0014_04",
             "reference_id": "law:국민체육진흥법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2022.1.18]",
@@ -2882,7 +3120,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0016_02",
             "reference_id": "law:국민체육진흥법시행령#JO0016_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2901,7 +3141,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0016_02",
             "reference_id": "law:국민체육진흥법시행령#JO0016_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2920,7 +3162,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0016_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0027_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2939,7 +3183,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0016_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0027_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2958,7 +3204,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0016_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0027_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2014.5.28]",
@@ -2993,7 +3241,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0017",
             "reference_id": "law:통계법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "통계법/법률/통계법.json"
+            "target_git_path_guess": "통계법/법률/통계법.json",
+            "target_git_path": "통계법/법률/통계법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3012,7 +3262,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0017",
             "reference_id": "law:통계법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "통계법/법률/통계법.json"
+            "target_git_path_guess": "통계법/법률/통계법.json",
+            "target_git_path": "통계법/법률/통계법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3031,7 +3283,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0017",
             "reference_id": "law:국민체육진흥법시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3050,7 +3304,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0017",
             "reference_id": "law:국민체육진흥법시행령#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -3099,7 +3355,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_02",
             "reference_id": "law:국민체육진흥법#JO0018_13",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.2.4][제목개정 2020.8.18]",
@@ -3134,7 +3392,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_03",
             "reference_id": "law:보조금관리에관한법률#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json"
+            "target_git_path_guess": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
+            "target_git_path": "보조금 관리에 관한 법률/법률/보조금 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3153,7 +3413,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_03",
             "reference_id": "law:지방재정법#JO0032_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방재정법/법률/지방재정법.json"
+            "target_git_path_guess": "지방재정법/법률/지방재정법.json",
+            "target_git_path": "지방재정법/법률/지방재정법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3172,7 +3434,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_03",
             "reference_id": "law:국민체육진흥법시행령#JO0018_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.2.4]",
@@ -3207,7 +3471,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_04",
             "reference_id": "law:국민체육진흥법#JO0018_14",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3226,7 +3492,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_04",
             "reference_id": "law:국민체육진흥법시행규칙#JO0030_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.8.18][종전 제18조의4는 제18조의9로 이동 <2020.8.18>]",
@@ -3261,7 +3529,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_05",
             "reference_id": "law:국민체육진흥법#JO0018_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3280,7 +3550,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_05",
             "reference_id": "law:국민체육진흥법#JO0018_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3299,7 +3571,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_05",
             "reference_id": "law:국민체육진흥법#JO0018_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3318,7 +3592,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_05",
             "reference_id": "law:국민체육진흥법#JO0018_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3337,7 +3613,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_05",
             "reference_id": "law:국민체육진흥법시행규칙#JO0030_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.8.18][종전 제18조의5는 제18조의10으로 이동 <2020.8.18>]",
@@ -3372,7 +3650,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_06",
             "reference_id": "law:공익신고자보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익신고자 보호법/법률/공익신고자 보호법.json"
+            "target_git_path_guess": "공익신고자 보호법/법률/공익신고자 보호법.json",
+            "target_git_path": "공익신고자 보호법/법률/공익신고자 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3391,7 +3671,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_06",
             "reference_id": "law:공익신고자보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공익신고자 보호법/법률/공익신고자 보호법.json"
+            "target_git_path_guess": "공익신고자 보호법/법률/공익신고자 보호법.json",
+            "target_git_path": "공익신고자 보호법/법률/공익신고자 보호법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.8.18][종전 제18조의6은 제18조의11로 이동 <2020.8.18>]",
@@ -3441,7 +3723,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_08",
             "reference_id": "law:국민체육진흥법#JO0018_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3460,7 +3744,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_08",
             "reference_id": "law:국민체육진흥법#JO0018_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3479,7 +3765,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_08",
             "reference_id": "law:국민체육진흥법#JO0018_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3498,7 +3786,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_08",
             "reference_id": "law:국민체육진흥법#JO0018_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3517,7 +3807,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_08",
             "reference_id": "law:국민체육진흥법#JO0018_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3536,7 +3828,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_08",
             "reference_id": "law:국민체육진흥법#JO0018_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.8.18][종전 제18조의8은 제18조의13으로 이동 <2020.8.18>]",
@@ -3571,7 +3865,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3590,7 +3886,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3609,7 +3907,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3628,7 +3928,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3647,7 +3949,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법#JO0018_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -3666,7 +3970,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법#JO0018_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3685,7 +3991,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법시행령#JO0018_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3704,7 +4012,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법시행령#JO0018_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3723,7 +4033,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법시행령#JO0018_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3742,7 +4054,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법시행령#JO0018_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3761,7 +4075,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법시행령#JO0018_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3780,7 +4096,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법시행령#JO0018_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3799,7 +4117,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_09",
             "reference_id": "law:국민체육진흥법시행령#JO0018_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.2.4][제목개정 2025.1.31][제18조의4에서 이동 <2020.8.18>]",
@@ -3834,7 +4154,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_10",
             "reference_id": "law:국민체육진흥법시행령#JO0018_10",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3853,7 +4175,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_10",
             "reference_id": "law:국민체육진흥법시행령#JO0018_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.2.4][제목개정 2020.8.18][제18조의5에서 이동 <2020.8.18>]",
@@ -3888,7 +4212,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_11",
             "reference_id": "law:국민체육진흥법시행규칙#JO0030_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.2.4][제18조의6에서 이동 <2020.8.18>]",
@@ -3937,7 +4263,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_13",
             "reference_id": "law:학교체육진흥법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "학교체육 진흥법/법률/학교체육 진흥법.json"
+            "target_git_path_guess": "학교체육 진흥법/법률/학교체육 진흥법.json",
+            "target_git_path": "학교체육 진흥법/법률/학교체육 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3956,7 +4284,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_13",
             "reference_id": "law:학교체육진흥법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "학교체육 진흥법/법률/학교체육 진흥법.json"
+            "target_git_path_guess": "학교체육 진흥법/법률/학교체육 진흥법.json",
+            "target_git_path": "학교체육 진흥법/법률/학교체육 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3975,7 +4305,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_13",
             "reference_id": "law:학교체육진흥법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "학교체육 진흥법/법률/학교체육 진흥법.json"
+            "target_git_path_guess": "학교체육 진흥법/법률/학교체육 진흥법.json",
+            "target_git_path": "학교체육 진흥법/법률/학교체육 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -3994,7 +4326,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_13",
             "reference_id": "law:학교체육진흥법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "학교체육 진흥법/법률/학교체육 진흥법.json"
+            "target_git_path_guess": "학교체육 진흥법/법률/학교체육 진흥법.json",
+            "target_git_path": "학교체육 진흥법/법률/학교체육 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4013,7 +4347,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_13",
             "reference_id": "law:학교폭력예방및대책에관한법률#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "학교폭력예방 및 대책에 관한 법률/법률/학교폭력예방 및 대책에 관한 법률.json"
+            "target_git_path_guess": "학교폭력예방 및 대책에 관한 법률/법률/학교폭력예방 및 대책에 관한 법률.json",
+            "target_git_path": "학교폭력예방 및 대책에 관한 법률/법률/학교폭력예방 및 대책에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4032,7 +4368,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_13",
             "reference_id": "law:학교폭력예방및대책에관한법률#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "학교폭력예방 및 대책에 관한 법률/법률/학교폭력예방 및 대책에 관한 법률.json"
+            "target_git_path_guess": "학교폭력예방 및 대책에 관한 법률/법률/학교폭력예방 및 대책에 관한 법률.json",
+            "target_git_path": "학교폭력예방 및 대책에 관한 법률/법률/학교폭력예방 및 대책에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4051,7 +4389,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_13",
             "reference_id": "law:국민체육진흥법시행규칙#JO0030_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.2.4][제18조의8에서 이동 <2020.8.18>]",
@@ -4086,7 +4426,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_14",
             "reference_id": "law:국민체육진흥법시행규칙#JO0030_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.8.18]",
@@ -4121,7 +4463,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_15",
             "reference_id": "law:개인정보보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json"
+            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4140,7 +4484,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_15",
             "reference_id": "law:개인정보보호법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json"
+            "target_git_path_guess": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_git_path": "개인정보 보호법/법률/개인정보 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4159,7 +4505,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_15",
             "reference_id": "law:국민체육진흥법시행령#JO0018_11",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.8.18][제목개정 2023.3.14]",
@@ -4194,7 +4542,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_16",
             "reference_id": "law:국민체육진흥법시행규칙#JO0030_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.8.18]",
@@ -4229,7 +4579,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0018_17",
             "reference_id": "law:국민체육진흥법시행규칙#JO0030_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.12.8]",
@@ -4264,7 +4616,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0019",
             "reference_id": "law:사행산업통합감독위원회법#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "사행산업통합감독위원회법/법률/사행산업통합감독위원회법.json"
+            "target_git_path_guess": "사행산업통합감독위원회법/법률/사행산업통합감독위원회법.json",
+            "target_git_path": "사행산업통합감독위원회법/법률/사행산업통합감독위원회법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4283,7 +4637,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0019",
             "reference_id": "law:국민체육진흥법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -4317,7 +4673,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:사행산업통합감독위원회법#JO0014_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "사행산업통합감독위원회법/법률/사행산업통합감독위원회법.json"
+            "target_git_path_guess": "사행산업통합감독위원회법/법률/사행산업통합감독위원회법.json",
+            "target_git_path": "사행산업통합감독위원회법/법률/사행산업통합감독위원회법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4336,7 +4694,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:복권및복권기금법#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "복권 및 복권기금법/법률/복권 및 복권기금법.json"
+            "target_git_path_guess": "복권 및 복권기금법/법률/복권 및 복권기금법.json",
+            "target_git_path": "복권 및 복권기금법/법률/복권 및 복권기금법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4355,7 +4715,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:복권및복권기금법#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "복권 및 복권기금법/법률/복권 및 복권기금법.json"
+            "target_git_path_guess": "복권 및 복권기금법/법률/복권 및 복권기금법.json",
+            "target_git_path": "복권 및 복권기금법/법률/복권 및 복권기금법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4374,7 +4736,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:국민체육진흥법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4393,7 +4757,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:국민체육진흥법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4412,7 +4778,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:국민체육진흥법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4431,7 +4799,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:국민체육진흥법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4450,7 +4820,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:국민체육진흥법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4469,7 +4841,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:국민체육진흥법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4488,7 +4862,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:국민체육진흥법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4507,7 +4883,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0020",
             "reference_id": "law:국민체육진흥법시행령#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[2024.10.22. 법률 제20490호에 의하여 2019.12.27. 헌법재판소에서 위헌 결정된 이 조 제1항 제3호를 삭제함.]",
@@ -4542,7 +4920,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0021",
             "reference_id": "law:국민체육진흥법시행령#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -4577,7 +4957,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:사행산업통합감독위원회법#JO0014_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "사행산업통합감독위원회법/법률/사행산업통합감독위원회법.json"
+            "target_git_path_guess": "사행산업통합감독위원회법/법률/사행산업통합감독위원회법.json",
+            "target_git_path": "사행산업통합감독위원회법/법률/사행산업통합감독위원회법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4596,7 +4978,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4615,7 +4999,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4634,7 +5020,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0013_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4653,7 +5041,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:스포츠산업진흥법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json"
+            "target_git_path_guess": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json",
+            "target_git_path": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4672,7 +5062,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:스포츠산업진흥법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json"
+            "target_git_path_guess": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json",
+            "target_git_path": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4691,7 +5083,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4710,7 +5104,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4729,7 +5125,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4748,7 +5146,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4767,7 +5167,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4786,7 +5188,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4805,7 +5209,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -4824,7 +5230,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:스포츠산업진흥법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json"
+            "target_git_path_guess": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json",
+            "target_git_path": "스포츠산업 진흥법/법률/스포츠산업 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -4843,7 +5251,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4862,7 +5272,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법시행령#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4881,7 +5293,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법시행령#JO0023_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4900,7 +5314,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법시행령#JO0023_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4919,7 +5335,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법시행령#JO0023_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4938,7 +5356,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법시행령#JO0023_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4957,7 +5377,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022",
             "reference_id": "law:국민체육진흥법시행규칙#JO0031_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -4998,7 +5420,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_02",
             "reference_id": "law:국민체육진흥법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -5017,7 +5441,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_02",
             "reference_id": "law:국민체육진흥법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -5036,7 +5462,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_02",
             "reference_id": "law:국민체육진흥법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5055,7 +5483,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_02",
             "reference_id": "law:전자정부법#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자정부법/법률/전자정부법.json"
+            "target_git_path_guess": "전자정부법/법률/전자정부법.json",
+            "target_git_path": "전자정부법/법률/전자정부법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5074,7 +5504,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_02",
             "reference_id": "law:전자정부법#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자정부법/법률/전자정부법.json"
+            "target_git_path_guess": "전자정부법/법률/전자정부법.json",
+            "target_git_path": "전자정부법/법률/전자정부법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5093,7 +5525,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_02",
             "reference_id": "law:사회복지사업법#JO0006_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "사회복지사업법/법률/사회복지사업법.json"
+            "target_git_path_guess": "사회복지사업법/법률/사회복지사업법.json",
+            "target_git_path": "사회복지사업법/법률/사회복지사업법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5112,7 +5546,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_02",
             "reference_id": "law:사회복지사업법#JO0006_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "사회복지사업법/법률/사회복지사업법.json"
+            "target_git_path_guess": "사회복지사업법/법률/사회복지사업법.json",
+            "target_git_path": "사회복지사업법/법률/사회복지사업법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5131,7 +5567,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_02",
             "reference_id": "law:국민체육진흥법시행령#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2012.2.17]",
@@ -5166,7 +5604,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_03",
             "reference_id": "law:국민체육진흥법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5185,7 +5625,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_03",
             "reference_id": "admrul:국민체육진흥계정사업집행및성과관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민체육진흥계정 사업 집행 및 성과관리 지침/국민체육진흥계정 사업 집행 및 성과관리 지침.json"
+            "target_git_path_guess": "국민체육진흥계정 사업 집행 및 성과관리 지침/국민체육진흥계정 사업 집행 및 성과관리 지침.json",
+            "target_git_path": "국민체육진흥계정 사업 집행 및 성과관리 지침/국민체육진흥계정 사업 집행 및 성과관리 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5206,7 +5650,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_03",
             "reference_id": "admrul:국민체육진흥계정사업집행및성과관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민체육진흥계정 사업 집행 및 성과관리 지침/국민체육진흥계정 사업 집행 및 성과관리 지침.json"
+            "target_git_path_guess": "국민체육진흥계정 사업 집행 및 성과관리 지침/국민체육진흥계정 사업 집행 및 성과관리 지침.json",
+            "target_git_path": "국민체육진흥계정 사업 집행 및 성과관리 지침/국민체육진흥계정 사업 집행 및 성과관리 지침.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -5225,7 +5671,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0022_03",
             "reference_id": "law:국민체육진흥법시행령#JO0023_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2022.2.3]",
@@ -5274,7 +5722,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0024",
             "reference_id": "law:국민체육진흥법#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5293,7 +5743,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0024",
             "reference_id": "law:국민체육진흥법시행령#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -5327,7 +5779,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0025",
             "reference_id": "law:국민체육진흥법시행령#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5346,7 +5800,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0025",
             "reference_id": "law:국민체육진흥법시행령#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -5380,7 +5836,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0026",
             "reference_id": "law:정보통신망이용촉진및정보보호등에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json"
+            "target_git_path_guess": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json",
+            "target_git_path": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5399,7 +5857,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0026",
             "reference_id": "law:정보통신망이용촉진및정보보호등에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json"
+            "target_git_path_guess": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json",
+            "target_git_path": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5418,7 +5878,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0026",
             "reference_id": "law:정보통신망이용촉진및정보보호등에관한법률#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json"
+            "target_git_path_guess": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json",
+            "target_git_path": "정보통신망 이용촉진 및 정보보호 등에 관한 법률/법률/정보통신망 이용촉진 및 정보보호 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.2.17]",
@@ -5453,7 +5915,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0027",
             "reference_id": "law:국민체육진흥법시행령#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -5487,7 +5951,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0028",
             "reference_id": "law:국민체육진흥법시행규칙#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2022.1.18]",
@@ -5522,7 +5988,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0029",
             "reference_id": "law:국민체육진흥법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -5541,7 +6009,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0029",
             "reference_id": "law:국민체육진흥법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -5560,7 +6030,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0029",
             "reference_id": "law:국민체육진흥법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -5579,7 +6051,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0029",
             "reference_id": "law:국민체육진흥법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -5613,7 +6087,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:국민체육진흥법#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5632,7 +6108,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:소득세법#JO0084",
             "target_repo": "LAW",
-            "target_git_path_guess": "소득세법/법률/소득세법.json"
+            "target_git_path_guess": "소득세법/법률/소득세법.json",
+            "target_git_path": "소득세법/법률/소득세법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5651,7 +6129,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:소득세법#JO0084",
             "target_repo": "LAW",
-            "target_git_path_guess": "소득세법/법률/소득세법.json"
+            "target_git_path_guess": "소득세법/법률/소득세법.json",
+            "target_git_path": "소득세법/법률/소득세법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5670,7 +6150,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:주민등록법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "주민등록법/법률/주민등록법.json"
+            "target_git_path_guess": "주민등록법/법률/주민등록법.json",
+            "target_git_path": "주민등록법/법률/주민등록법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5689,7 +6171,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:주민등록법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "주민등록법/법률/주민등록법.json"
+            "target_git_path_guess": "주민등록법/법률/주민등록법.json",
+            "target_git_path": "주민등록법/법률/주민등록법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5708,7 +6192,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:출입국관리법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5727,7 +6213,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:출입국관리법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5746,7 +6234,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:소득세법#JO0084",
             "target_repo": "LAW",
-            "target_git_path_guess": "소득세법/법률/소득세법.json"
+            "target_git_path_guess": "소득세법/법률/소득세법.json",
+            "target_git_path": "소득세법/법률/소득세법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5765,7 +6255,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:소득세법#JO0084",
             "target_repo": "LAW",
-            "target_git_path_guess": "소득세법/법률/소득세법.json"
+            "target_git_path_guess": "소득세법/법률/소득세법.json",
+            "target_git_path": "소득세법/법률/소득세법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5784,7 +6276,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:주민등록법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "주민등록법/법률/주민등록법.json"
+            "target_git_path_guess": "주민등록법/법률/주민등록법.json",
+            "target_git_path": "주민등록법/법률/주민등록법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5803,7 +6297,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:주민등록법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "주민등록법/법률/주민등록법.json"
+            "target_git_path_guess": "주민등록법/법률/주민등록법.json",
+            "target_git_path": "주민등록법/법률/주민등록법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5822,7 +6318,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:출입국관리법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -5841,7 +6339,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:출입국관리법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json"
+            "target_git_path_guess": "출입국관리법/법률/출입국관리법.json",
+            "target_git_path": "출입국관리법/법률/출입국관리법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5860,7 +6360,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:국민체육진흥법시행령#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5879,7 +6381,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030",
             "reference_id": "law:국민체육진흥법시행령#JO0037",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2022.1.18]",
@@ -5914,7 +6418,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030_02",
             "reference_id": "law:국민체육진흥법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -5933,7 +6439,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0030_02",
             "reference_id": "law:국민체육진흥법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2022.1.18]",
@@ -5982,7 +6490,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0032",
             "reference_id": "law:국민체육진흥법시행령#JO0039",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6001,7 +6511,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0032",
             "reference_id": "law:국민체육진흥법시행령#JO0040",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6035,7 +6547,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "SchlPubRul:(대한체육회)마케팅규정#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(대한체육회) 마케팅규정/(대한체육회) 마케팅규정.json"
+            "target_git_path_guess": "(대한체육회) 마케팅규정/(대한체육회) 마케팅규정.json",
+            "target_git_path": "(대한체육회) 마케팅규정/(대한체육회) 마케팅규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6054,7 +6570,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "SchlPubRul:대한체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json"
+            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json",
+            "target_git_path": "대한체육회 정관/대한체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6073,7 +6593,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "SchlPubRul:대한체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json"
+            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json",
+            "target_git_path": "대한체육회 정관/대한체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6092,7 +6616,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "SchlPubRul:대한체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json"
+            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json",
+            "target_git_path": "대한체육회 정관/대한체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6111,7 +6639,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "law:국민체육진흥법시행령#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6131,7 +6661,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "SchlPubRul:(대한체육회)마케팅규정#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(대한체육회) 마케팅규정/(대한체육회) 마케팅규정.json"
+            "target_git_path_guess": "(대한체육회) 마케팅규정/(대한체육회) 마케팅규정.json",
+            "target_git_path": "(대한체육회) 마케팅규정/(대한체육회) 마케팅규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6151,7 +6685,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "SchlPubRul:대한체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json"
+            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json",
+            "target_git_path": "대한체육회 정관/대한체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6171,7 +6709,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "SchlPubRul:대한체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json"
+            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json",
+            "target_git_path": "대한체육회 정관/대한체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6191,7 +6733,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "SchlPubRul:대한체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json"
+            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json",
+            "target_git_path": "대한체육회 정관/대한체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6211,7 +6757,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0033",
             "reference_id": "SchlPubRul:대한체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json"
+            "target_git_path_guess": "대한체육회 정관/대한체육회 정관.json",
+            "target_git_path": "대한체육회 정관/대한체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           }
         ],
         "note": "[제목개정 2020.12.8]",
@@ -6276,7 +6826,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6295,7 +6849,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6314,7 +6872,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6333,7 +6895,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6352,7 +6918,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6371,7 +6941,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "law:국민체육진흥법시행령#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6391,7 +6963,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6411,7 +6987,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6430,7 +7010,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6450,7 +7034,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6469,7 +7057,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           },
           {
             "relation_type": "delegation",
@@ -6488,7 +7080,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0034",
             "reference_id": "SchlPubRul:대한장애인체육회정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json"
+            "target_git_path_guess": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_git_path": "대한장애인체육회 정관/대한장애인체육회 정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "pi",
+            "target_doc_kind": "공단정관"
           }
         ],
         "revision_type": "일부개정",
@@ -6522,7 +7118,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0034_02",
             "reference_id": "law:형의실효등에관한법률#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "형의 실효 등에 관한 법률/법률/형의 실효 등에 관한 법률.json"
+            "target_git_path_guess": "형의 실효 등에 관한 법률/법률/형의 실효 등에 관한 법률.json",
+            "target_git_path": "형의 실효 등에 관한 법률/법률/형의 실효 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6541,7 +7139,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0034_02",
             "reference_id": "law:국민체육진흥법시행령#JO0042",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6560,7 +7160,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0034_02",
             "reference_id": "law:국민체육진흥법시행령#JO0042",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6579,7 +7181,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0034_02",
             "reference_id": "law:국민체육진흥법시행령#JO0042",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.11.11]",
@@ -6614,7 +7218,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0035",
             "reference_id": "law:국민체육진흥법시행령#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6648,7 +7254,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0035_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0039_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2015.5.18]",
@@ -6683,7 +7291,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0035_03",
             "reference_id": "law:국민체육진흥법시행령#JO0042_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.11.11]",
@@ -6718,7 +7328,11 @@
             "source_provision_id": "law:국민체육진흥법#JO0036",
             "reference_id": "admrul:서울올림픽기념국민체육진흥공단의체육진흥사업시행에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정/서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정.json"
+            "target_git_path_guess": "서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정/서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정.json",
+            "target_git_path": "서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정/서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -6744,7 +7358,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0036",
             "reference_id": "admrul:서울올림픽기념국민체육진흥공단의체육진흥사업시행에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정/서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정.json"
+            "target_git_path_guess": "서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정/서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정.json",
+            "target_git_path": "서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정/서울올림픽기념국민체육진흥공단의 체육진흥사업 시행에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -6793,7 +7409,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0037_02",
             "reference_id": "law:고등교육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "고등교육법/법률/고등교육법.json"
+            "target_git_path_guess": "고등교육법/법률/고등교육법.json",
+            "target_git_path": "고등교육법/법률/고등교육법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2026.6.2]",
@@ -6842,7 +7460,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0039",
             "reference_id": "law:국민체육진흥법시행령#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6932,7 +7552,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0043_02",
             "reference_id": "law:국민체육진흥법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -6951,7 +7573,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0043_02",
             "reference_id": "law:국민체육진흥법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -6970,7 +7594,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0043_02",
             "reference_id": "law:국민체육진흥법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2019.1.15]",
@@ -7019,7 +7645,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045",
             "reference_id": "law:국민체육진흥법#JO0011_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7038,7 +7666,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045",
             "reference_id": "law:국민체육진흥법#JO0011_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7057,7 +7687,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045",
             "reference_id": "law:국민체육진흥법#JO0016_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7076,7 +7708,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045",
             "reference_id": "law:국민체육진흥법#JO0016_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7095,7 +7729,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045",
             "reference_id": "law:국민체육진흥법#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7114,7 +7750,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045",
             "reference_id": "law:국민체육진흥법#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.2.17]",
@@ -7149,7 +7787,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_02",
             "reference_id": "law:국민체육진흥법#JO0006_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7168,7 +7808,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_02",
             "reference_id": "law:국민체육진흥법#JO0006_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -7187,7 +7829,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_02",
             "reference_id": "law:국민체육진흥법시행령#JO0043_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -7206,7 +7850,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0040",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -7225,7 +7871,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -7244,7 +7892,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0042",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -7263,7 +7913,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -7282,7 +7934,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_02",
             "reference_id": "law:국민체육진흥법시행규칙#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json"
+            "target_git_path_guess": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_git_path": "국민체육진흥법/시행규칙/국민체육진흥법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2012.2.17]",
@@ -7317,7 +7971,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_03",
             "reference_id": "law:국민체육진흥법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7336,7 +7992,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_03",
             "reference_id": "law:국민체육진흥법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7355,7 +8013,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_03",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7374,7 +8034,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_03",
             "reference_id": "law:국민체육진흥법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7393,7 +8055,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_03",
             "reference_id": "law:국민체육진흥법#JO0014_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -7412,7 +8076,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0045_03",
             "reference_id": "law:형의실효등에관한법률#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "형의 실효 등에 관한 법률/법률/형의 실효 등에 관한 법률.json"
+            "target_git_path_guess": "형의 실효 등에 관한 법률/법률/형의 실효 등에 관한 법률.json",
+            "target_git_path": "형의 실효 등에 관한 법률/법률/형의 실효 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.2.4]",
@@ -7447,7 +8113,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0046",
             "reference_id": "law:국민체육진흥법시행령#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -7481,7 +8149,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0046_02",
             "reference_id": "law:국민체육진흥법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7500,7 +8170,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0046_02",
             "reference_id": "law:국민체육진흥법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2014.12.23]",
@@ -7535,7 +8207,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0046_03",
             "reference_id": "law:형법#JO0127",
             "target_repo": "LAW",
-            "target_git_path_guess": "형법/법률/형법.json"
+            "target_git_path_guess": "형법/법률/형법.json",
+            "target_git_path": "형법/법률/형법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -7554,7 +8228,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0046_03",
             "reference_id": "law:형법#JO0129",
             "target_repo": "LAW",
-            "target_git_path_guess": "형법/법률/형법.json"
+            "target_git_path_guess": "형법/법률/형법.json",
+            "target_git_path": "형법/법률/형법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7573,7 +8249,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0046_03",
             "reference_id": "law:국민체육진흥법#JO0018_10",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7592,7 +8270,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0046_03",
             "reference_id": "law:국민체육진흥법#JO0018_10",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7611,7 +8291,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0046_03",
             "reference_id": "law:국민체육진흥법#JO0046",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.8.18]",
@@ -7646,7 +8328,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0047",
             "reference_id": "law:국민체육진흥법#JO0014_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7665,7 +8349,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0047",
             "reference_id": "law:국민체육진흥법#JO0014_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -7684,7 +8370,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0047",
             "reference_id": "law:초중등교육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json"
+            "target_git_path_guess": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json",
+            "target_git_path": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7703,7 +8391,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0047",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7722,7 +8412,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0047",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.2.17]",
@@ -7757,7 +8449,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0014_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -7776,7 +8470,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:초중등교육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json"
+            "target_git_path_guess": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json",
+            "target_git_path": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7795,7 +8491,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0014_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -7814,7 +8512,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:초중등교육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json"
+            "target_git_path_guess": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json",
+            "target_git_path": "초ㆍ중등교육법/법률/초ㆍ중등교육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7833,7 +8533,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7852,7 +8554,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7871,7 +8575,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7890,7 +8596,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7909,7 +8617,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7928,7 +8638,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7947,7 +8659,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7966,7 +8680,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0035_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -7985,7 +8701,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0048",
             "reference_id": "law:국민체육진흥법#JO0035_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.2.17]",
@@ -8020,7 +8738,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8039,7 +8759,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8058,7 +8780,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8077,7 +8801,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049",
             "reference_id": "law:국민체육진흥법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8096,7 +8822,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049",
             "reference_id": "law:국민체육진흥법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8115,7 +8843,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049",
             "reference_id": "law:국민체육진흥법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.2.17]",
@@ -8150,7 +8880,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049_02",
             "reference_id": "law:국민체육진흥법#JO0006_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8169,7 +8901,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049_02",
             "reference_id": "law:국민체육진흥법#JO0006_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8188,7 +8922,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049_02",
             "reference_id": "law:국민체육진흥법#JO0018_10",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8207,7 +8943,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0049_02",
             "reference_id": "law:국민체육진흥법#JO0018_10",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2016.12.20]",
@@ -8256,7 +8994,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0051",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8275,7 +9015,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0051",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8294,7 +9036,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0051",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8313,7 +9057,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0051",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8332,7 +9078,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0051",
             "reference_id": "law:국민체육진흥법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8351,7 +9099,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0051",
             "reference_id": "law:국민체육진흥법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8370,7 +9120,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0051",
             "reference_id": "law:국민체육진흥법#JO0049_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8389,7 +9141,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0051",
             "reference_id": "law:국민체육진흥법#JO0049_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.2.17]",
@@ -8424,7 +9178,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0052",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8443,7 +9199,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0052",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8462,7 +9220,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0052",
             "reference_id": "law:국민체육진흥법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8481,7 +9241,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0052",
             "reference_id": "law:국민체육진흥법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -8515,7 +9277,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0053",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8534,7 +9298,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0053",
             "reference_id": "law:국민체육진흥법#JO0048",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8553,7 +9319,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0053",
             "reference_id": "law:국민체육진흥법#JO0049",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.2.17]",
@@ -8588,7 +9356,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0054",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8607,7 +9377,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0054",
             "reference_id": "law:국민체육진흥법#JO0047",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.2.17]",
@@ -8642,7 +9414,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0018_13",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8661,7 +9435,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0018_13",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8680,7 +9456,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0018_13",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8699,7 +9477,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0030_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8718,7 +9498,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0030_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8737,7 +9519,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0006_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8756,7 +9540,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0006_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8775,7 +9561,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0018_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8794,7 +9582,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0018_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8813,7 +9603,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0018_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8832,7 +9624,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0018_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8851,7 +9645,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0018_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8870,7 +9666,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0018_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8889,7 +9687,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8908,7 +9708,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0030",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8927,7 +9729,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8946,7 +9750,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8965,7 +9771,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -8984,7 +9792,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9003,7 +9813,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9022,7 +9834,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0029",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9041,7 +9855,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9060,7 +9876,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9079,7 +9897,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9098,7 +9918,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0011_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9117,7 +9939,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0011_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9136,7 +9960,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0042",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9155,7 +9981,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9174,7 +10002,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9193,7 +10023,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "internal_ref",
@@ -9212,7 +10044,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json"
+            "target_git_path_guess": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_git_path": "국민체육진흥법/법률/국민체육진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -9231,7 +10065,9 @@
             "source_provision_id": "law:국민체육진흥법#JO0055",
             "reference_id": "law:국민체육진흥법시행령#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json"
+            "target_git_path_guess": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_git_path": "국민체육진흥법/시행령/국민체육진흥법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
