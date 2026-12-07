@@ -28346,14 +28346,14 @@
   "version_signature": "6e18cfd6d04b91bc"
  },
  "law:eflaw:003626": {
-  "attempt_run": "01a23263-113",
+  "attempt_run": "01a25109-59f",
   "attempts": 0,
   "body_stats": {
    "articles": 286,
    "chars": 187546
   },
-  "collected_signature": "e952dbd17ae07398",
-  "content_hash": "ca54b89adf561c05457ad3795ee4c19b4eb9d1e049029e22e89e0094140f8133",
+  "collected_signature": "7a085b8eed2d179e",
+  "content_hash": "14b8019c2dce3d202827cbfa0eb4dbf638d85cad2aed5333dce79f37232a4085",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292209&type=HTML&mobileYn=&efYd=20261201",
   "doc_domain": "law",
   "doc_id": "003626",
@@ -28363,8 +28363,8 @@
   "enforcement_date": "20261201",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T16:14:44.101405+00:00",
-  "last_collected_at": "2026-12-01T16:34:00.045423+00:00",
+  "last_checked_at": "2026-12-07T15:04:58.701273+00:00",
+  "last_collected_at": "2026-12-07T15:19:17.857108+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-07T15:00:25.722100+00:00",
   "ministry": "국방부,병무청",
@@ -28375,7 +28375,7 @@
   "promulgation_date": "20261201",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "7a085b8eed2d179e"
  },
  "law:eflaw:003632": {
@@ -29518,14 +29518,14 @@
   "version_signature": "808fe92c1a693715"
  },
  "law:eflaw:003786": {
-  "attempt_run": "01a1b1ea-202",
+  "attempt_run": "01a25109-5a2",
   "attempts": 0,
   "body_stats": {
    "articles": 125,
    "chars": 55710
   },
-  "collected_signature": "deb1d5cf8487200b",
-  "content_hash": "3d2a19dbcae77e70ef15176a4e5ea1b5add1dae7b2eb5ecad7008bcabca43d9c",
+  "collected_signature": "d7dc15483c751adc",
+  "content_hash": "dd536320c8fc66a0f3882f5c31c1577e6ec792aa7f5a4a52296bceb9a074f5d6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288347&type=HTML&mobileYn=&efYd=20260801",
   "doc_domain": "law",
   "doc_id": "003786",
@@ -29535,8 +29535,8 @@
   "enforcement_date": "20260801",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T17:31:17.748508+00:00",
-  "last_collected_at": "2026-11-06T17:42:01.261558+00:00",
+  "last_checked_at": "2026-12-07T15:04:57.680884+00:00",
+  "last_collected_at": "2026-12-07T15:15:28.280899+00:00",
   "last_seen_at": "2026-12-07T15:00:25.722100+00:00",
   "ministry": "고용노동부",
   "mst": "288347",
@@ -29546,7 +29546,7 @@
   "promulgation_date": "20260728",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "d7dc15483c751adc"
  },
  "law:eflaw:003788": {
@@ -37359,8 +37359,14 @@
   "version_signature": "ffa6d4ba4889a615"
  },
  "law:eflaw:005247": {
-  "collected_signature": "7ecc8409a0d9ac84",
-  "content_hash": "947f60588f4dabeec24c86e64c080fdeef4193f2e7afdff4b343b5b2898b8216",
+  "attempt_run": "01a25109-59d",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 27,
+   "chars": 5257
+  },
+  "collected_signature": "70055f78911c6a29",
+  "content_hash": "eb44cd77c7c10a068b50a6f67dda041790a34aad985b79944794dc50af34ceff",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=206564&type=HTML&mobileYn=&efYd=20190101",
   "doc_domain": "law",
   "doc_id": "005247",
@@ -37368,17 +37374,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "7ecc8409a0d9ac84",
   "enforcement_date": "20190101",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T19:11:06.087905+00:00",
-  "last_collected_at": "2026-08-25T19:12:29.395846+00:00",
+  "last_checked_at": "2026-12-07T15:04:59.910961+00:00",
+  "last_collected_at": "2026-12-07T15:06:35.036582+00:00",
   "last_seen_at": "2026-12-07T15:00:25.722100+00:00",
   "ministry": "고용노동부",
   "mst": "206564",
   "name": "최저임금법 시행령",
   "payload_law_id": "005247",
+  "prev_name": null,
   "promulgation_date": "20181231",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "70055f78911c6a29"
  },
  "law:eflaw:005249": {
@@ -59553,8 +59562,14 @@
   "version_signature": "22116e795f7cbeeb"
  },
  "law:eflaw:008565": {
-  "collected_signature": "5f7411aff058fa94",
-  "content_hash": "b89c764df3af24fc7c2d851dc71e4a44d69dcf8e426634dbc6621ed706b5c562",
+  "attempt_run": "01a25109-59a",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 44,
+   "chars": 19310
+  },
+  "collected_signature": "f27bbfffcf1cc80f",
+  "content_hash": "3bb8d26a50efbf54c339a07468b398737f2ef9cfd93a2a15697bdd3027534114",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292559&type=HTML&mobileYn=&efYd=20261207",
   "doc_domain": "law",
   "doc_id": "008565",
@@ -59562,16 +59577,19 @@
   "doc_type": "교육부령",
   "emitted_signature": "5f7411aff058fa94",
   "enforcement_date": "20261207",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T21:46:18.056210+00:00",
-  "last_collected_at": "2026-08-25T21:50:25.108232+00:00",
+  "last_checked_at": "2026-12-07T15:04:58.084407+00:00",
+  "last_collected_at": "2026-12-07T15:09:03.442936+00:00",
   "last_seen_at": "2026-12-07T15:00:25.722100+00:00",
   "ministry": "교육부",
   "mst": "292559",
   "name": "평생교육법 시행규칙",
   "payload_law_id": "008565",
+  "prev_name": null,
   "promulgation_date": "20261207",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "f27bbfffcf1cc80f"
  },
@@ -130574,8 +130592,14 @@
   "version_signature": "a7c06b0beb850e19"
  },
  "law:eflaw:014371": {
-  "collected_signature": "e241bdfbbc8ceb85",
-  "content_hash": "244c5bdc4beff8dbdc4c7e96f51145b72b16422235fc3c6f4aee741392ea288a",
+  "attempt_run": "01a25109-598",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 30,
+   "chars": 14743
+  },
+  "collected_signature": "a0bf4af36ce177fa",
+  "content_hash": "89719aad80b58cbef35bf49543ff6b1dc6d5577ff006e0ea32587ec896ccc2be",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284943&type=HTML&mobileYn=&efYd=20260324",
   "doc_domain": "law",
   "doc_id": "014371",
@@ -130583,17 +130607,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "e241bdfbbc8ceb85",
   "enforcement_date": "20260324",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T18:59:09.338126+00:00",
-  "last_collected_at": "2026-08-24T19:01:38.764231+00:00",
+  "last_checked_at": "2026-12-07T15:04:57.238428+00:00",
+  "last_collected_at": "2026-12-07T15:08:51.132395+00:00",
   "last_seen_at": "2026-12-07T15:00:25.722100+00:00",
   "ministry": "성평등가족부",
   "mst": "284943",
   "name": "인신매매등방지 및 피해자보호 등에 관한 법률 시행령",
   "payload_law_id": "014371",
+  "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "a0bf4af36ce177fa"
  },
  "law:eflaw:014372": {
