@@ -1239,14 +1239,14 @@
   "version_signature": "5c34aa9e8512b409"
  },
  "law:eflaw:000128": {
-  "attempt_run": "01a1b2b7-694",
+  "attempt_run": "01a25673-392",
   "attempts": 0,
   "body_stats": {
    "articles": 41,
-   "chars": 17628
+   "chars": 17642
   },
-  "collected_signature": "819d9990a27a3dd6",
-  "content_hash": "f478ad89e185c842d7f485bc53e5cd36b0ae4f9d140bd4bfabb978474dfffef1",
+  "collected_signature": "7bb7ee6b5f1cc2ae",
+  "content_hash": "3477e1a7251839690aeff67bb2ec8e222400b0f9ef8eea002d5ab6ff2103137b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285383&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "000128",
@@ -1256,8 +1256,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T21:15:27.982342+00:00",
-  "last_collected_at": "2026-11-06T21:19:29.521291+00:00",
+  "last_checked_at": "2026-12-08T16:18:41.903715+00:00",
+  "last_collected_at": "2026-12-08T16:22:13.097412+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "285383",
@@ -1266,7 +1266,7 @@
   "prev_name": null,
   "promulgation_date": "20260407",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "7bb7ee6b5f1cc2ae"
  },
@@ -34081,9 +34081,14 @@
   "version_signature": "d39c8763fe54b604"
  },
  "law:eflaw:004601": {
-  "attempts": 1,
-  "collected_signature": "9cb0935913a83607",
-  "content_hash": "a6b93bf097072e0f2161da6c1e4ca42065cae6f9520adc6e037418672e271250",
+  "attempt_run": "01a25673-39b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 15,
+   "chars": 7652
+  },
+  "collected_signature": "8aa68e17ae1e518b",
+  "content_hash": "a133a70766ee6b4bea784cd112ed4af125d54f7caeae3367a8b8126c1b121c22",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292511&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "004601",
@@ -34091,16 +34096,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "9cb0935913a83607",
   "enforcement_date": "20261208",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-27T08:35:02.273691+00:00",
-  "last_collected_at": "2026-08-27T08:28:17.784168+00:00",
+  "last_checked_at": "2026-12-08T16:18:46.163909+00:00",
+  "last_collected_at": "2026-12-08T16:21:33.523651+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "금융위원회",
   "mst": "292511",
   "name": "자산유동화에 관한 법률 시행령",
   "payload_law_id": "004601",
+  "prev_name": null,
   "promulgation_date": "20261208",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "8aa68e17ae1e518b"
  },
@@ -56477,9 +56485,14 @@
   "version_signature": "5dab64a9b6f93f21"
  },
  "law:eflaw:007898": {
+  "attempt_run": "01a25673-399",
   "attempts": 0,
-  "collected_signature": "f4e1fa9c9cbb5db4",
-  "content_hash": "e2366a013f50410ea6b75b339184cc605b4e56d4b946e9dd49a9889dbe1ddb7f",
+  "body_stats": {
+   "articles": 34,
+   "chars": 15411
+  },
+  "collected_signature": "21a742532f6526e6",
+  "content_hash": "a2c206c2082a406deb8f9771e8f211bd8485332264ff5a820f35a4176249aa14",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292613&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "007898",
@@ -56487,16 +56500,19 @@
   "doc_type": "고용노동부령",
   "emitted_signature": "f4e1fa9c9cbb5db4",
   "enforcement_date": "20261208",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-27T08:20:13.395307+00:00",
-  "last_collected_at": "2026-08-27T08:34:18.503895+00:00",
+  "last_checked_at": "2026-12-08T16:18:43.754288+00:00",
+  "last_collected_at": "2026-12-08T16:23:01.628676+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "292613",
   "name": "임금채권보장법 시행규칙",
   "payload_law_id": "007898",
+  "prev_name": null,
   "promulgation_date": "20261208",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "21a742532f6526e6"
  },
@@ -57656,8 +57672,14 @@
   "version_signature": "8c65f668cd8bbf64"
  },
  "law:eflaw:008122": {
-  "collected_signature": "8e84c3da0c055713",
-  "content_hash": "6400db4ad3760b0d743627ed50499ba03ad81cf90547b13c94602ff32f680e98",
+  "attempt_run": "01a25673-39d",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 36,
+   "chars": 8915
+  },
+  "collected_signature": "a53ade25a9c5cb5d",
+  "content_hash": "9c1b63c9444a89ea76a2aa79348f3136e1aa8172e83223f99eba060b207b8183",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292655&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "008122",
@@ -57665,16 +57687,19 @@
   "doc_type": "재정경제부령",
   "emitted_signature": "8e84c3da0c055713",
   "enforcement_date": "20261208",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T05:39:34.661791+00:00",
-  "last_collected_at": "2026-08-25T05:40:50.416603+00:00",
+  "last_checked_at": "2026-12-08T16:18:42.850316+00:00",
+  "last_collected_at": "2026-12-08T16:19:11.941863+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "재정경제부",
   "mst": "292655",
   "name": "정부유가증권취급규칙",
   "payload_law_id": "008122",
+  "prev_name": null,
   "promulgation_date": "20261208",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "a53ade25a9c5cb5d"
  },
@@ -75527,14 +75552,14 @@
   "version_signature": "e7db3a80134168b5"
  },
  "law:eflaw:010162": {
-  "attempt_run": "01a23d1f-e27",
+  "attempt_run": "01a25673-397",
   "attempts": 0,
   "body_stats": {
    "articles": 494,
-   "chars": 211710
+   "chars": 211724
   },
-  "collected_signature": "c5714e676dc88f25",
-  "content_hash": "27056bdaf156b22b7ebb58ccd28a81ce0878411359450cdc588be591abe226e3",
+  "collected_signature": "2be1ca0ae5b1f27b",
+  "content_hash": "f9f577ae335efa6b659902b0fe2e2255f89d9d12a83c3f80e6868e63f5b8d39a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285385&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "010162",
@@ -75544,8 +75569,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T18:17:10.235963+00:00",
-  "last_collected_at": "2026-12-03T18:57:19.863591+00:00",
+  "last_checked_at": "2026-12-08T16:18:44.685605+00:00",
+  "last_collected_at": "2026-12-08T16:46:38.546785+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "국토교통부,행정안전부",
   "mst": "285385",
@@ -75554,8 +75579,8 @@
   "prev_name": null,
   "promulgation_date": "20260407",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 17,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "2be1ca0ae5b1f27b"
  },
  "law:eflaw:010163": {
@@ -86159,14 +86184,14 @@
   "version_signature": "34445d4d7d69f1b9"
  },
  "law:eflaw:010817": {
-  "attempt_run": "01a1dab4-d2b",
+  "attempt_run": "01a25673-394",
   "attempts": 0,
   "body_stats": {
    "articles": 557,
    "chars": 468582
   },
-  "collected_signature": "2033ac0148e0cc2c",
-  "content_hash": "3065d4008eabdfe9e757dc7fcda42627f6b18bfe08b81f16555ce3e53482cb6d",
+  "collected_signature": "c89fe2f285d52d27",
+  "content_hash": "4fb773e6cac4a8c2b7c602b7e519e5a07bd8ef32fa2b1f15c2e98ecbd237ed8c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291669&type=HTML&mobileYn=&efYd=20261113",
   "doc_domain": "law",
   "doc_id": "010817",
@@ -86176,8 +86201,8 @@
   "enforcement_date": "20261113",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-14T15:37:26.573668+00:00",
-  "last_collected_at": "2026-11-14T16:17:15.079793+00:00",
+  "last_checked_at": "2026-12-08T16:18:42.369175+00:00",
+  "last_collected_at": "2026-12-08T17:04:22.814378+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "금융위원회",
   "mst": "291669",
@@ -86187,7 +86212,7 @@
   "promulgation_date": "20261110",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "c89fe2f285d52d27"
  },
  "law:eflaw:010818": {
