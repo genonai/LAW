@@ -964,6 +964,19 @@
       "source_version_uid": "003057:290371:20261002",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20261002"
+    },
+    {
+      "promulgation_date": "20261207",
+      "promulgation_no": "36905",
+      "addendum_key": "2026120736905",
+      "content": "부칙(노동감독관 직무집행법 시행령) <제36905호,2026.12.7>\n제1조(시행일) 이 영은 2026년 12월 8일부터 시행한다.\n제2조(다른 법령의 폐지) 「근로감독관규정」을 폐지한다.\n제3조 및 제4조 생략",
+      "provision_id": "law:근로감독관규정#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292351",
+      "source_version_uid": "003057:292351:20261208",
+      "source_revision_type": "타법폐지",
+      "version_enforcement_date": "20261208",
+      "enforcement_date": "20261208"
     }
   ],
   "appendices": [],
@@ -999,8 +1012,14 @@
   "provision_id": "law:근로감독관규정#DOC",
   "addendum_provision_id": "law:근로감독관규정#ADDENDUM",
   "amendment_provision_id": "law:근로감독관규정#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261208"
+  ],
+  "has_future": true,
+  "repeal_scheduled": {
+    "enforcement_date": "20261208",
+    "revision_type": "타법폐지"
+  },
+  "version_count": 2,
   "git_path": "근로감독관규정/법률/근로감독관규정.json"
 }
