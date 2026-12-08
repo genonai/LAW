@@ -17641,13 +17641,14 @@
   "version_signature": "ed40150a188b3b24"
  },
  "law:eflaw:001872": {
+  "attempt_run": "01a25635-5cc",
   "attempts": 0,
   "body_stats": {
    "articles": 133,
-   "chars": 39167
+   "chars": 38006
   },
-  "collected_signature": "0974e8e3e7563dd6",
-  "content_hash": "22c00c7ff6af17d9dc2eb66a69025c204d605f255511b90078a880f3deefa7a4",
+  "collected_signature": "7c3e902ff92aeffd",
+  "content_hash": "8dde32e82d79a42f9f873f3dff7ec572832c2a766ff0f1b35c559ca2176e361a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285279&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "001872",
@@ -17657,8 +17658,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-08T00:56:05.642916+00:00",
-  "last_collected_at": "2026-10-08T01:00:21.056552+00:00",
+  "last_checked_at": "2026-12-08T15:11:09.712085+00:00",
+  "last_collected_at": "2026-12-08T15:15:46.050098+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "285279",
@@ -17666,8 +17667,9 @@
   "payload_law_id": "001872",
   "prev_name": null,
   "promulgation_date": "20260407",
-  "status": "pending",
-  "version_count": 5,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "7c3e902ff92aeffd"
  },
  "law:eflaw:001962": {
@@ -24553,13 +24555,14 @@
   "version_signature": "59fca7e0e29f1fb1"
  },
  "law:eflaw:003027": {
+  "attempt_run": "01a25635-5d1",
   "attempts": 0,
   "body_stats": {
    "articles": 61,
-   "chars": 28125
+   "chars": 28129
   },
-  "collected_signature": "5d7190e07d1313d0",
-  "content_hash": "1b6279281529786a2fac69906069d9fd7c898e79d76499056e5ef94c135a4a3a",
+  "collected_signature": "3c7252a0dbc877f2",
+  "content_hash": "3febb23746462ad0706923de064504a7cb7faa5823ae2d50916051cd9f31c230",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290367&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "003027",
@@ -24569,8 +24572,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T17:03:59.799058+00:00",
-  "last_collected_at": "2026-10-02T17:08:17.608835+00:00",
+  "last_checked_at": "2026-12-08T15:11:09.038640+00:00",
+  "last_collected_at": "2026-12-08T15:16:41.793122+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "국방부",
   "mst": "290367",
@@ -24578,8 +24581,9 @@
   "payload_law_id": "003027",
   "prev_name": null,
   "promulgation_date": "20260929",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "3c7252a0dbc877f2"
  },
  "law:eflaw:003030": {
@@ -24762,14 +24766,14 @@
   "version_signature": "54be28ab177479e1"
  },
  "law:eflaw:003058": {
-  "attempt_run": "01a25105-3c3",
+  "attempt_run": "01a25635-5cb",
   "attempts": 0,
   "body_stats": {
    "articles": 80,
-   "chars": 23723
+   "chars": 23059
   },
-  "collected_signature": "042c10f5d325e74b",
-  "content_hash": "b9030bd4421fa774a8f50a604313a07023a0fd2ba4ea46ac56f16a826bd29f52",
+  "collected_signature": "f59d3324eaf5d63c",
+  "content_hash": "59fa9b3b22e85de3f42f79221fdb7450329c65c2e35ac817afe282590e67f14d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292561&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "003058",
@@ -24779,8 +24783,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-07T15:00:31.590084+00:00",
-  "last_collected_at": "2026-12-07T15:04:04.604639+00:00",
+  "last_checked_at": "2026-12-08T15:11:07.743459+00:00",
+  "last_collected_at": "2026-12-08T15:16:45.242176+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "292561",
@@ -24789,7 +24793,7 @@
   "prev_name": null,
   "promulgation_date": "20261207",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "f59d3324eaf5d63c"
  },
@@ -49326,8 +49330,14 @@
   "version_signature": "ecc829dbf35007bf"
  },
  "law:eflaw:006859": {
-  "collected_signature": "c5fc1360071caa83",
-  "content_hash": "bc77b6f89871ff51cb3f682c4ee38510c7985d06af89fec6e8620b1a8c2278ed",
+  "attempt_run": "01a25635-5d5",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 23,
+   "chars": 6031
+  },
+  "collected_signature": "8dc2df1b19f7c018",
+  "content_hash": "b0a419d9c06425aa211236196c3fdf26497c5ed90b33289bdb07d58d362a6acd",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292661&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "006859",
@@ -49335,16 +49345,19 @@
   "doc_type": "고용노동부령",
   "emitted_signature": "c5fc1360071caa83",
   "enforcement_date": "20261208",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T02:15:57.617470+00:00",
-  "last_collected_at": "2026-08-23T02:17:27.455094+00:00",
+  "last_checked_at": "2026-12-08T15:11:11.633176+00:00",
+  "last_collected_at": "2026-12-08T15:13:52.794926+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "292661",
   "name": "근로기준법 시행규칙",
   "payload_law_id": "006859",
+  "prev_name": null,
   "promulgation_date": "20261208",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "8dc2df1b19f7c018"
  },
@@ -81386,8 +81399,14 @@
   "version_signature": "acded179972d5908"
  },
  "law:eflaw:010516": {
-  "collected_signature": "3b66ca4b9106095d",
-  "content_hash": "dfba6951bb6c87981a0217327c03d9957bacfe6d8ac737227d95fc7e99a9e508",
+  "attempt_run": "01a25635-5d2",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 42,
+   "chars": 15920
+  },
+  "collected_signature": "9538d680202368d6",
+  "content_hash": "ec9055f81e5299d99facbd52f649229ffd710e4bb07c5e3ec261c7ca90b212e3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=263453&type=HTML&mobileYn=&efYd=20240702",
   "doc_domain": "law",
   "doc_id": "010516",
@@ -81395,17 +81414,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "3b66ca4b9106095d",
   "enforcement_date": "20240702",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T01:42:12.465164+00:00",
-  "last_collected_at": "2026-08-23T01:44:01.904113+00:00",
+  "last_checked_at": "2026-12-08T15:11:08.188901+00:00",
+  "last_collected_at": "2026-12-08T15:13:55.358679+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "국방부",
   "mst": "263453",
   "name": "군인 징계령",
   "payload_law_id": "010516",
+  "prev_name": null,
   "promulgation_date": "20240702",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "9538d680202368d6"
  },
  "law:eflaw:010519": {
@@ -111812,14 +111834,14 @@
   "version_signature": "ea5f74df890ee068"
  },
  "law:eflaw:012591": {
-  "attempt_run": "01a1a1ed-03c",
+  "attempt_run": "01a25635-5cf",
   "attempts": 0,
   "body_stats": {
-   "articles": 54,
-   "chars": 24550
+   "articles": 55,
+   "chars": 25433
   },
-  "collected_signature": "ef7c130c3f29958d",
-  "content_hash": "bc539d7e4d52f46f142901cd9a4a98616fd62cd8829c5c8d0c61368d27dbafc2",
+  "collected_signature": "34219e175683160d",
+  "content_hash": "1940b2b1281ca5185fa3ecc722d394f0112c69fd9b5514e7fedeaf5a73226f95",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291543&type=HTML&mobileYn=&efYd=20261103",
   "doc_domain": "law",
   "doc_id": "012591",
@@ -111829,8 +111851,8 @@
   "enforcement_date": "20261103",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-03T15:00:27.836134+00:00",
-  "last_collected_at": "2026-11-03T15:05:29.852514+00:00",
+  "last_checked_at": "2026-12-08T15:11:10.547061+00:00",
+  "last_collected_at": "2026-12-08T15:15:39.610113+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "국방부",
   "mst": "291543",
@@ -111840,7 +111862,7 @@
   "promulgation_date": "20261103",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "34219e175683160d"
  },
  "law:eflaw:012592": {
