@@ -24913,14 +24913,14 @@
   "version_signature": "c7ec2ea33072fbe9"
  },
  "law:eflaw:003086": {
-  "attempt_run": "01a23c8f-af1",
+  "attempt_run": "01a2563b-05f",
   "attempts": 0,
   "body_stats": {
    "articles": 16,
-   "chars": 7526
+   "chars": 7530
   },
-  "collected_signature": "48f8d1fc76c82d76",
-  "content_hash": "14041885c31e87d8adb80108f8c2d675a009a6ff2f577291874389f4993706fb",
+  "collected_signature": "fd6c074dc8a1f5e8",
+  "content_hash": "56a4f6c0ab6e6ddfea549b40232c259d8003e281d57befd9e19edb4d2e7a8cf1",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292497&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "003086",
@@ -24930,8 +24930,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T15:39:43.277819+00:00",
-  "last_collected_at": "2026-12-03T15:42:23.288228+00:00",
+  "last_checked_at": "2026-12-08T15:17:21.715576+00:00",
+  "last_collected_at": "2026-12-08T15:19:59.743097+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "금융위원회",
   "mst": "292497",
@@ -24940,7 +24940,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "fd6c074dc8a1f5e8"
  },
@@ -61661,8 +61661,14 @@
   "version_signature": "efd8afc4fa966906"
  },
  "law:eflaw:009155": {
-  "collected_signature": "aed2250d90e453db",
-  "content_hash": "6a0d417ed1fc176dd45567436a4cb889020b657a5f5e4a0be377c12aad24f664",
+  "attempt_run": "01a2563b-065",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 79,
+   "chars": 50616
+  },
+  "collected_signature": "d26c417f8fdb580b",
+  "content_hash": "304e55122625c0530c9ae2398014a115b0f7b81c9a96792c6192054d0cea50b9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=278145&type=HTML&mobileYn=&efYd=20251001",
   "doc_domain": "law",
   "doc_id": "009155",
@@ -61670,17 +61676,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "aed2250d90e453db",
   "enforcement_date": "20251001",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T02:54:43.537422+00:00",
-  "last_collected_at": "2026-08-23T03:06:35.501306+00:00",
+  "last_checked_at": "2026-12-08T15:17:20.541988+00:00",
+  "last_collected_at": "2026-12-08T15:23:16.953652+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "금융위원회",
   "mst": "278145",
   "name": "금융지주회사법 시행령",
   "payload_law_id": "009155",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "d26c417f8fdb580b"
  },
  "law:eflaw:009156": {
@@ -63228,13 +63237,14 @@
   "version_signature": "5ba7173485ed8295"
  },
  "law:eflaw:009267": {
+  "attempt_run": "01a2563b-061",
   "attempts": 0,
   "body_stats": {
    "articles": 38,
-   "chars": 9402
+   "chars": 9442
   },
-  "collected_signature": "3cb1208686d4e586",
-  "content_hash": "525f9f4311db83a01bf0a941212938fc733a068663106339e977764483de7a9b",
+  "collected_signature": "166664df758d2179",
+  "content_hash": "1911ea1917268897703f1771b762d49003b4105a587eab2cf62cb8a27d93c14c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292609&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "009267",
@@ -63244,8 +63254,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-14T15:00:19.083512+00:00",
-  "last_collected_at": "2026-10-14T15:02:56.832217+00:00",
+  "last_checked_at": "2026-12-08T15:17:19.213154+00:00",
+  "last_collected_at": "2026-12-08T15:20:20.740579+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "292609",
@@ -63253,7 +63263,8 @@
   "payload_law_id": "009267",
   "prev_name": null,
   "promulgation_date": "20261208",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "166664df758d2179"
  },
@@ -78491,8 +78502,14 @@
   "version_signature": "c7e4380757b76189"
  },
  "law:eflaw:010356": {
-  "collected_signature": "f686b93288ba9059",
-  "content_hash": "1380f5ccc81de5c9c5993a5ce2be11a33c157286d6aa751741860ee905fb4c50",
+  "attempt_run": "01a2563b-066",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 26,
+   "chars": 7621
+  },
+  "collected_signature": "3334673d8c1a0c74",
+  "content_hash": "026ff673ceb2f16257aafdf50372429622a04950b8ea1fbde923c290e1c7e807",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285375&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "010356",
@@ -78500,16 +78517,19 @@
   "doc_type": "법률",
   "emitted_signature": "f686b93288ba9059",
   "enforcement_date": "20261208",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T03:06:52.041960+00:00",
-  "last_collected_at": "2026-08-23T03:08:08.990006+00:00",
+  "last_checked_at": "2026-12-08T15:17:22.760663+00:00",
+  "last_collected_at": "2026-12-08T15:18:31.049107+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "285375",
   "name": "기간제 및 단시간근로자 보호 등에 관한 법률",
   "payload_law_id": "010356",
+  "prev_name": null,
   "promulgation_date": "20260407",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "3334673d8c1a0c74"
  },
@@ -118031,8 +118051,14 @@
   "version_signature": "25f20b544f1b7155"
  },
  "law:eflaw:013456": {
-  "collected_signature": "9cdd23954e6866e5",
-  "content_hash": "a68597059ab9df3468054fedabb09a4afc0836a725c4ced914cadb17ee5b9f52",
+  "attempt_run": "01a2563b-063",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 12,
+   "chars": 5955
+  },
+  "collected_signature": "9f52e4570111d3bb",
+  "content_hash": "d9d987036735aae41c364dcf9e11bd39dd8ba453cd1acde9af649861949150c8",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292499&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "013456",
@@ -118040,16 +118066,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "9cdd23954e6866e5",
   "enforcement_date": "20261208",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T02:54:43.936605+00:00",
-  "last_collected_at": "2026-08-23T03:02:39.433720+00:00",
+  "last_checked_at": "2026-12-08T15:17:19.935621+00:00",
+  "last_collected_at": "2026-12-08T15:20:09.768105+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "금융위원회",
   "mst": "292499",
   "name": "금융혁신지원 특별법 시행령",
   "payload_law_id": "013456",
+  "prev_name": null,
   "promulgation_date": "20261208",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "9f52e4570111d3bb"
  },
@@ -141495,13 +141524,14 @@
   "version_signature": "46f867f72e4fc55c"
  },
  "law:eflaw:015101": {
+  "attempt_run": "01a2563b-05d",
   "attempts": 0,
   "body_stats": {
    "articles": 43,
    "chars": 13218
   },
-  "collected_signature": "445538684d70b502",
-  "content_hash": "e89584b3f66285c9c70655b5710afe295ebadb3138dbb20879d102caf5abbdd4",
+  "collected_signature": "329f23c8d536d44b",
+  "content_hash": "7cdb8defdbdedc51da7f608b1d3797d38477a4a9f4ad78746d33b2084a09401b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285371&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "015101",
@@ -141511,8 +141541,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-29T16:30:00.733958+00:00",
-  "last_collected_at": "2026-09-29T16:30:03.531972+00:00",
+  "last_checked_at": "2026-12-08T15:17:18.772193+00:00",
+  "last_collected_at": "2026-12-08T15:19:42.112442+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "285371",
@@ -141520,7 +141550,8 @@
   "payload_law_id": "015101",
   "prev_name": null,
   "promulgation_date": "20260407",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "329f23c8d536d44b"
  },
