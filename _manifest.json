@@ -61289,8 +61289,14 @@
   "version_signature": "cae24ef1afe925b9"
  },
  "law:eflaw:008761": {
-  "collected_signature": "5e34e6e38e4578f7",
-  "content_hash": "92c1b454c6a6a0529dee62d1fa380718332ad8c3dd832b7ace4f6f2ffb163a85",
+  "attempt_run": "01a256a8-527",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 10,
+   "chars": 2110
+  },
+  "collected_signature": "4538b00696e5876f",
+  "content_hash": "3a41aeb40d427ea51f1a2d29156ec075e402e369bd31f6d17f6ce9692018ab53",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292657&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "008761",
@@ -61298,16 +61304,19 @@
   "doc_type": "재정경제부령",
   "emitted_signature": "5e34e6e38e4578f7",
   "enforcement_date": "20261208",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T13:05:07.698220+00:00",
-  "last_collected_at": "2026-08-26T13:05:50.676194+00:00",
+  "last_checked_at": "2026-12-08T17:16:41.749468+00:00",
+  "last_collected_at": "2026-12-08T17:16:59.606021+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "재정경제부",
   "mst": "292657",
   "name": "회계관계공무원직인규칙",
   "payload_law_id": "008761",
+  "prev_name": null,
   "promulgation_date": "20261208",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "4538b00696e5876f"
  },
@@ -80345,14 +80354,14 @@
   "version_signature": "d8086a4f2c08e62e"
  },
  "law:eflaw:010443": {
-  "attempt_run": "01a1b3d5-a71",
+  "attempt_run": "01a256a8-529",
   "attempts": 0,
   "body_stats": {
    "articles": 29,
-   "chars": 10131
+   "chars": 10148
   },
-  "collected_signature": "2953bd7b1004b988",
-  "content_hash": "113292369103722d96d1b0919d7e5d167e370586b7a34ca695960f83a0fb0582",
+  "collected_signature": "550e5f98fcde771b",
+  "content_hash": "4b350c2cab90680cb57ce23228777c6edde3ebccc5580fd2a678cc9d664eb4fc",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285391&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "010443",
@@ -80362,8 +80371,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T02:28:06.337340+00:00",
-  "last_collected_at": "2026-11-07T02:28:52.948795+00:00",
+  "last_checked_at": "2026-12-08T17:16:42.321142+00:00",
+  "last_collected_at": "2026-12-08T17:17:05.764830+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "국무조정실",
   "mst": "285391",
@@ -80372,7 +80381,7 @@
   "prev_name": null,
   "promulgation_date": "20260407",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "550e5f98fcde771b"
  },
