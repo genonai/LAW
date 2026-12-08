@@ -1271,14 +1271,14 @@
   "version_signature": "7bb7ee6b5f1cc2ae"
  },
  "law:eflaw:000129": {
-  "attempt_run": "01a1b390-95e",
+  "attempt_run": "01a2569d-e2f",
   "attempts": 0,
   "body_stats": {
    "articles": 34,
-   "chars": 8239
+   "chars": 8322
   },
-  "collected_signature": "2522646ab78d14ec",
-  "content_hash": "ec811563d5a40272c885d0f187f4007d65021177fdfe567d4738cea55896e5be",
+  "collected_signature": "90483a412c406557",
+  "content_hash": "f5c42d3ee865785286ac2e48b1a2dca6213b7e15e2acd1ae877fabac9c70b39d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285389&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "000129",
@@ -1288,8 +1288,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T01:12:43.674964+00:00",
-  "last_collected_at": "2026-11-07T01:14:17.565217+00:00",
+  "last_checked_at": "2026-12-08T17:05:21.434631+00:00",
+  "last_collected_at": "2026-12-08T17:06:27.359423+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "285389",
@@ -1298,7 +1298,7 @@
   "prev_name": null,
   "promulgation_date": "20260407",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "90483a412c406557"
  },
@@ -5952,14 +5952,14 @@
   "version_signature": "698822b48fae1095"
  },
  "law:eflaw:000816": {
-  "attempt_run": "01a1b38c-26c",
+  "attempt_run": "01a2569d-e2a",
   "attempts": 0,
   "body_stats": {
    "articles": 91,
-   "chars": 20413
+   "chars": 20455
   },
-  "collected_signature": "8fe74013783d913b",
-  "content_hash": "08ab4b8fcda109261d0c371b9bb6d2ea510e570257c0e5427189444f3a1e95f7",
+  "collected_signature": "407fda0879b72998",
+  "content_hash": "3dd9a057f61a20a09de6a024b7e8d16f90d903b6e6e28693cd281a811a75226c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285387&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "000816",
@@ -5969,8 +5969,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T01:07:51.952463+00:00",
-  "last_collected_at": "2026-11-07T01:10:24.376114+00:00",
+  "last_checked_at": "2026-12-08T17:05:20.342983+00:00",
+  "last_collected_at": "2026-12-08T17:07:20.280663+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "성평등가족부",
   "mst": "285387",
@@ -5979,8 +5979,8 @@
   "prev_name": null,
   "promulgation_date": "20260407",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "407fda0879b72998"
  },
  "law:eflaw:000820": {
@@ -37418,14 +37418,14 @@
   "version_signature": "ffa6d4ba4889a615"
  },
  "law:eflaw:005247": {
-  "attempt_run": "01a25109-59d",
+  "attempt_run": "01a2569d-e1a",
   "attempts": 0,
   "body_stats": {
    "articles": 27,
-   "chars": 5257
+   "chars": 5395
   },
-  "collected_signature": "70055f78911c6a29",
-  "content_hash": "eb44cd77c7c10a068b50a6f67dda041790a34aad985b79944794dc50af34ceff",
+  "collected_signature": "6e3d64349ed9ec1c",
+  "content_hash": "8693eb93f1d90ff5d1f88708bbbd42f8a06356f07250c5cfe4ace6326a405a67",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292365&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "005247",
@@ -37435,8 +37435,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-07T15:04:59.910961+00:00",
-  "last_collected_at": "2026-12-07T15:06:35.036582+00:00",
+  "last_checked_at": "2026-12-08T17:05:17.635150+00:00",
+  "last_collected_at": "2026-12-08T17:05:59.835184+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "고용노동부",
   "mst": "292365",
@@ -37445,7 +37445,7 @@
   "prev_name": null,
   "promulgation_date": "20261207",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "6e3d64349ed9ec1c"
  },
@@ -72865,8 +72865,14 @@
   "version_signature": "7a408dacd6cc98e6"
  },
  "law:eflaw:009993": {
-  "collected_signature": "773d97c4bb45c546",
-  "content_hash": "697b2126784646340edf25b75bfb473a9809eb5c90df8e4a2d2960f524d2024b",
+  "attempt_run": "01a2569d-e1e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 88,
+   "chars": 24782
+  },
+  "collected_signature": "4afec6937646e8f6",
+  "content_hash": "d40f770e255fc05f134dcd45ba5bfb8897ca0f87fc7a6dcc2f6cdef5318d753a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284881&type=HTML&mobileYn=&efYd=20260324",
   "doc_domain": "law",
   "doc_id": "009993",
@@ -72874,17 +72880,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "773d97c4bb45c546",
   "enforcement_date": "20260324",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T17:56:46.431273+00:00",
-  "last_collected_at": "2026-08-25T18:03:03.076153+00:00",
+  "last_checked_at": "2026-12-08T17:05:19.477107+00:00",
+  "last_collected_at": "2026-12-08T17:09:51.378940+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "국토교통부",
   "mst": "284881",
   "name": "철도안전법 시행령",
   "payload_law_id": "009993",
+  "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "4afec6937646e8f6"
  },
  "law:eflaw:009994": {
@@ -73407,8 +73416,14 @@
   "version_signature": "7aeb783d2bcb3a36"
  },
  "law:eflaw:010019": {
-  "collected_signature": "da13eb2bb78d293e",
-  "content_hash": "2ec48b8415a274e8e1c523293f6c477f82a0857b2523233aaf0062403c02db25",
+  "attempt_run": "01a2569d-e22",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 179,
+   "chars": 83440
+  },
+  "collected_signature": "f9cb22eb44c12786",
+  "content_hash": "4c306422752fce33e4645f20bbb9dc570cf6f97939fd26349ff72f2351e3f275",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285103&type=HTML&mobileYn=&efYd=20260324",
   "doc_domain": "law",
   "doc_id": "010019",
@@ -73416,17 +73431,20 @@
   "doc_type": "국토교통부령",
   "emitted_signature": "da13eb2bb78d293e",
   "enforcement_date": "20260324",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T17:56:44.564886+00:00",
-  "last_collected_at": "2026-08-25T18:09:15.182215+00:00",
+  "last_checked_at": "2026-12-08T17:05:18.099123+00:00",
+  "last_collected_at": "2026-12-08T17:12:43.951587+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "국토교통부",
   "mst": "285103",
   "name": "철도안전법 시행규칙",
   "payload_law_id": "010019",
+  "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "f9cb22eb44c12786"
  },
  "law:eflaw:010020": {
@@ -110454,8 +110472,14 @@
   "version_signature": "7a6c542a559016a9"
  },
  "law:eflaw:012482": {
-  "collected_signature": "5a876c980e8899fe",
-  "content_hash": "5a15bcbfc169a1683f07c14bed37b9f99a092b56f5929a79c0134beeb1cbc1bb",
+  "attempt_run": "01a2569d-e28",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 13,
+   "chars": 5071
+  },
+  "collected_signature": "8d8be683f8da35ef",
+  "content_hash": "2fd7ccef1c97d354e4aa7ec2d1ec235411fa4021a36970a3d84a1bd5231e6f42",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292569&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "012482",
@@ -110463,17 +110487,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "5a876c980e8899fe",
   "enforcement_date": "20261208",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T17:23:09.465611+00:00",
-  "last_collected_at": "2026-08-25T17:25:06.826366+00:00",
+  "last_checked_at": "2026-12-08T17:05:18.678167+00:00",
+  "last_collected_at": "2026-12-08T17:07:25.281956+00:00",
   "last_seen_at": "2026-12-08T15:00:26.594297+00:00",
   "ministry": "농림축산식품부",
   "mst": "292569",
   "name": "차산업 발전 및 차문화 진흥에 관한 법률 시행령",
   "payload_law_id": "012482",
+  "prev_name": null,
   "promulgation_date": "20261208",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "8d8be683f8da35ef"
  },
  "law:eflaw:012483": {
