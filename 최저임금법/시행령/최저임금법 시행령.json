@@ -1566,7 +1566,14 @@
         "changed": "N",
         "article_key": "0020001",
         "images": [],
-        "provision_id": "law:최저임금법시행령#JO0020"
+        "provision_id": "law:최저임금법시행령#JO0020",
+        "scheduled": [
+          {
+            "enforcement_date": "20261208",
+            "change": "개정",
+            "content": "제20조(노동감독관의 사무 집행) 법 제26조제1항에 따라 노동감독관이 법의 시행에 관한 사무를 할 때에는 「노동감독관 직무집행법」 제2조제1호가목에 따른 중앙노동감독관은 고용노동부장관 또는 지방고용노동관서의 장의, 같은 호 나목에 따른 지방노동감독관은 시ㆍ도지사의 지휘ㆍ감독을 각각 받아야 한다. <개정 2010.7.12, 2026.12.7>"
+          }
+        ]
       },
       {
         "article_no": "제21조",
@@ -1639,7 +1646,14 @@
         "changed": "N",
         "article_key": "0021001",
         "images": [],
-        "provision_id": "law:최저임금법시행령#JO0021"
+        "provision_id": "law:최저임금법시행령#JO0021",
+        "scheduled": [
+          {
+            "enforcement_date": "20261208",
+            "change": "개정",
+            "content": "제21조(증표) 법 제26조제3항의 증표는 「노동감독관 직무집행법 시행령」 제10조(같은 영 제18조에서 준용하는 경우를 포함한다)에 따른 증표로 한다. <개정 2026.12.7>"
+          }
+        ]
       },
       {
         "article_no": "제21조의2",
@@ -2116,6 +2130,19 @@
       "source_version_uid": "005247:206564:20190101",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20190101"
+    },
+    {
+      "promulgation_date": "20261207",
+      "promulgation_no": "36905",
+      "addendum_key": "2026120736905",
+      "content": "부칙(노동감독관 직무집행법 시행령) <제36905호,2026.12.7>\n제1조(시행일) 이 영은 2026년 12월 8일부터 시행한다.\n제2조 및 제3조 생략\n제4조(다른 법령의 개정) ①부터 ⑥까지 생략\n⑦ 최저임금법 시행령 일부를 다음과 같이 개정한다.\n제20조의 제목 중 \"근로감독관\"을 \"노동감독관\"으로 하고, 같은 조 제목 외의 부분 중 \"근로감독관\"을 \"노동감독관\"으로, \"소속 지방고용노동관서의 장의 지휘ㆍ감독을 받아야\"를 \"「노동감독관 직무집행법」 제2조제1호가목에 따른 중앙노동감독관은 고용노동부장관 또는 지방고용노동관서의 장의, 같은 호 나목에 따른 지방노동감독관은 시ㆍ도지사의 지휘ㆍ감독을 각각 받아야\"로 한다.\n제21조 중 \"「근로감독관규정」 제7조\"를 \"「노동감독관 직무집행법 시행령」 제10조(같은 영 제18조에서 준용하는 경우를 포함한다)\"로 한다.\n별표 제2호다목의 위반행위란 중 \"근로감독관\"을 \"노동감독관\"으로 한다.",
+      "provision_id": "law:최저임금법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292365",
+      "source_version_uid": "005247:292365:20261208",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20261208",
+      "enforcement_date": "20261208"
     }
   ],
   "appendices": [
@@ -2191,8 +2218,10 @@
   "provision_id": "law:최저임금법시행령#DOC",
   "addendum_provision_id": "law:최저임금법시행령#ADDENDUM",
   "amendment_provision_id": "law:최저임금법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261208"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "최저임금법/시행령/최저임금법 시행령.json"
 }
