@@ -36,7 +36,7 @@
     "연락부서": {
       "부서단위": {
         "부서연락처": "044-202-7072,7556",
-        "부서키": "436273",
+        "부서키": "440069",
         "부서명": "퇴직연금복지과",
         "소관부처명": "고용노동부",
         "소관부처코드": "1492000"
@@ -87,69 +87,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제5조",
             "target_article_title": "도산등사실인정의 요건ㆍ절차",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제5조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0002",
             "reference_id": "law:임금채권보장법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "별지 제1호서식",
-            "line_text": "① 「임금채권보장법 시행령」(이하 \"영\"이라 한다) 제5조에 따른 도산등사실인정(이하 \"도산등사실인정\"이라 한다)을 신청하려는 사람은 별지 제1호서식의 도산등사실인정 신청서를 퇴직 당시의 사업장을 관할하는 지방고용노동청장 또는 지청장(이하 \"관할지방고용노동관서의 장\"이라 한다)에게 제출하여야 한다. <개정 2015.6.30>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지1",
-            "target_article_title": "도산등사실인정 신청서",
-            "appendix_no": "1",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0002",
-            "target_unit": "FORM0001",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0001",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식1_도산등사실인정 신청서.hwp",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조",
-            "link_text": "별지 제6호의2서식",
-            "line_text": "2. 별지 제6호의2서식의 대지급금 관련업무 공인노무사 지원신청서[(「임금채권보장법」(이하 \"법\"이라 한다) 제7조제2항에 따른 체불 임금등 대지급금(이하 \"대지급금\"이라 한다) 관련업무 지원 대상으로서 같은 조 제5항에 따라 공인노무사의 지원을 받으려는 경우만 해당한다]",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의2",
-            "target_article_title": "대지급금 관련업무 공인노무사 지원신청서",
-            "appendix_no": "6",
-            "appendix_branch": "2",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0002",
-            "target_unit": "FORM0006_02",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_02",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의2_대지급금 관련업무 공인노무사 지원신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -168,9 +112,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0002",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -189,9 +131,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0002",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -210,9 +150,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0002",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -231,9 +169,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0002",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -282,36 +218,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0004",
             "reference_id": "law:임금채권보장법시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제4조",
-            "source_clause": "제4조",
-            "link_text": "별지 제2호서식",
-            "line_text": "제4조(도산등사실인정의 통지) 관할지방고용노동관서의 장은 제2조에 따른 도산등사실인정의 신청에 대하여 도산등사실인정 여부를 결정하였을 때에는 지체 없이 별지 제2호서식의 통지서에 따라 그 내용을 신청인에게 통지하여야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지2",
-            "target_article_title": "도산등사실 (인정, 불인정) 통지서",
-            "appendix_no": "2",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0004",
-            "target_unit": "FORM0002",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0002",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식2_도산등사실 (인정, 불인정) 통지서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -340,15 +247,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제9조",
             "target_article_title": "대지급금의 청구와 지급",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -361,15 +266,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제9조",
             "target_article_title": "대지급금의 청구와 지급",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -382,15 +285,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제9조",
             "target_article_title": "대지급금의 청구와 지급",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -409,9 +310,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -430,9 +329,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -451,36 +348,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "별지 제3호서식",
-            "line_text": "① 영 제9조제1항제1호에 따라 법 제7조제1항제1호부터 제3호까지의 규정에 따른 대지급금(이하 \"도산대지급금\"이라 한다)의 지급을 청구하려는 사람은 별지 제3호서식의 도산대지급금 지급청구서를 관할지방고용노동관서의 장을 거쳐 「산업재해보상보험법」에 따른 근로복지공단(이하 \"공단\"이라 한다)에 제출해야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지3",
-            "target_article_title": "도산대지급금 지급청구서",
-            "appendix_no": "3",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
-            "target_unit": "FORM0003",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0003",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식3_도산대지급금 지급청구서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -493,15 +361,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제9조",
             "target_article_title": "대지급금의 청구와 지급",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -514,15 +380,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제9조",
             "target_article_title": "대지급금의 청구와 지급",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -535,15 +399,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제9조",
             "target_article_title": "대지급금의 청구와 지급",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -562,9 +424,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -583,9 +443,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -604,9 +462,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -625,9 +481,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -646,36 +500,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제5조",
-            "source_clause": "제5조",
-            "link_text": "별지 제3호의2서식",
-            "line_text": "② 영 제9조제1항제2호부터 제4호까지의 규정에 따라 법 제7조제1항제4호ㆍ제5호 및 법 제7조의2제1항에 따른 대지급금(이하 \"간이대지급금\"이라 한다)의 지급을 청구하려는 사람은 별지 제3호의2서식의 간이대지급금 지급청구서에 다음 각 호의 구분에 따른 서류를 첨부하여 공단에 제출해야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지3의2",
-            "target_article_title": "간이대지급금 지급청구서",
-            "appendix_no": "3",
-            "appendix_branch": "2",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
-            "target_unit": "FORM0003_02",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0003_02",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식3의2_간이대지급금 지급청구서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -694,9 +519,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -715,9 +538,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -736,9 +557,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -757,9 +576,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -778,9 +595,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -799,9 +614,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -820,9 +633,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -841,9 +652,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -862,9 +671,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -883,9 +690,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -904,9 +709,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -925,9 +728,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -946,9 +747,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -967,9 +766,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -988,9 +785,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1009,9 +804,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1030,9 +823,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1051,9 +842,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1072,9 +861,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1093,9 +880,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1114,9 +899,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1135,9 +918,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1156,9 +937,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1177,9 +956,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1198,9 +975,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1219,9 +994,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1240,9 +1013,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1261,9 +1032,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1282,9 +1051,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1303,9 +1070,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1324,9 +1089,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1345,9 +1108,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0005",
             "reference_id": "law:임금채권보장법시행규칙#JO0009_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2021.10.14]",
@@ -1376,15 +1137,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제10조",
             "target_article_title": "파산선고등 대지급금 지급 사유의 확인 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제10조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0006",
             "reference_id": "law:임금채권보장법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1397,15 +1156,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제10조",
             "target_article_title": "파산선고등 대지급금 지급 사유의 확인 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제10조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0006",
             "reference_id": "law:임금채권보장법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1424,9 +1181,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0006",
             "reference_id": "law:임금채권보장법시행규칙#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1445,36 +1200,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0006",
             "reference_id": "law:임금채권보장법시행규칙#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제6조",
-            "source_clause": "제6조",
-            "link_text": "별지 제4호서식",
-            "line_text": "제6조(확인의 신청) 영 제10조제1항에 따라 확인을 받으려는 사람은 제5조제1항에 따라 도산대지급금 지급 청구를 할 때 별지 제4호서식의 대지급금 등 확인신청서를 같은 항에 따른 도산대지급금 지급청구서와 함께 관할지방고용노동관서의 장에게 제출해야 한다. <개정 2015.6.30, 2021.10.14>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지4",
-            "target_article_title": "대지급금 등 확인신청서",
-            "appendix_no": "4",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0006",
-            "target_unit": "FORM0004",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0004",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식4_대지급금 등 확인신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -1509,9 +1235,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0007",
             "reference_id": "law:임금채권보장법시행규칙#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "citation",
@@ -1524,15 +1248,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제10조",
             "target_article_title": "파산선고등 대지급금 지급 사유의 확인 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제10조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0007",
             "reference_id": "law:임금채권보장법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1545,69 +1267,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제10조",
             "target_article_title": "파산선고등 대지급금 지급 사유의 확인 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제10조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0007",
             "reference_id": "law:임금채권보장법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "별지 제5호서식",
-            "line_text": "① 제6조에 따른 확인신청서를 접수한 관할지방고용노동관서의 장은 영 제10조제1항 각 호에 따른 확인사항에 대하여 사실 확인을 한 후 그 결과를 별지 제5호서식의 확인통지서에 따라 신청인에게 통지하여야 한다. 다만, 확인사항에 대한 사실 확인이 불가능한 경우에는 별지 제5호의2서식의 확인 불가 통지서에 따라 그 사유를 통지하여야 한다. <개정 2015.6.30>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지5",
-            "target_article_title": "대지급금 등 확인통지서",
-            "appendix_no": "5",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0007",
-            "target_unit": "FORM0005",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0005",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식5_대지급금 등 확인통지서.hwp",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제7조",
-            "source_clause": "제7조",
-            "link_text": "별지 제5호의2서식",
-            "line_text": "① 제6조에 따른 확인신청서를 접수한 관할지방고용노동관서의 장은 영 제10조제1항 각 호에 따른 확인사항에 대하여 사실 확인을 한 후 그 결과를 별지 제5호서식의 확인통지서에 따라 신청인에게 통지하여야 한다. 다만, 확인사항에 대한 사실 확인이 불가능한 경우에는 별지 제5호의2서식의 확인 불가 통지서에 따라 그 사유를 통지하여야 한다. <개정 2015.6.30>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지5의2",
-            "target_article_title": "확인 불가 통지서",
-            "appendix_no": "5",
-            "appendix_branch": "2",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0007",
-            "target_unit": "FORM0005_02",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0005_02",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식5의2_확인 불가 통지서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -1642,9 +1308,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행규칙#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1663,9 +1327,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행규칙#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1684,9 +1346,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행규칙#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1705,9 +1365,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행규칙#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "citation",
@@ -1720,15 +1378,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제7조",
             "target_article_title": "대지급금 지급대상 근로자",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제7조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1741,15 +1397,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제7조",
             "target_article_title": "대지급금 지급대상 근로자",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제7조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1762,15 +1416,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제7조",
             "target_article_title": "대지급금 지급대상 근로자",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제7조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행령#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1783,15 +1435,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제9조",
             "target_article_title": "대지급금의 청구와 지급",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1804,15 +1454,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제9조",
             "target_article_title": "대지급금의 청구와 지급",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1825,15 +1473,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제9조",
             "target_article_title": "대지급금의 청구와 지급",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제9조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행령#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1852,9 +1498,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1873,9 +1517,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1894,9 +1536,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1915,9 +1555,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1936,9 +1574,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1957,9 +1593,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -1972,15 +1606,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제8조",
             "target_article_title": "사업주의 기준",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제8조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -1993,42 +1625,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제8조",
             "target_article_title": "사업주의 기준",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제8조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
             "reference_id": "law:임금채권보장법시행령#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조",
-            "source_clause": "제8조",
-            "link_text": "별지 제6호서식",
-            "line_text": "③ 제1항 또는 제2항에 따라 공단이 대지급금 지급 여부를 결정한 경우에는 별지 제6호서식의 대지급금 지급ㆍ일부지급ㆍ부지급 통지서에 대지급금 지급ㆍ일부지급ㆍ부지급 결정 내용을 적어 해당 사업주(대지급금을 지급 또는 일부지급하기로 결정한 경우로 한정한다) 및 청구인에게 우편으로 통지해야 한다. 다만, 공단이 대지급금을 지급하기로 결정한 경우에는 우편 또는 문자메시지 중 청구인이 원하는 방법으로 청구인에게 대지급금 지급결정 사실을 통지할 수 있다. <개정 2021.10.14>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6",
-            "target_article_title": "대지급금(지급, 일부지급, 부지급) 통지서",
-            "appendix_no": "6",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008",
-            "target_unit": "FORM0006",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6_대지급금(지급, 일부지급, 부지급) 통지서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.12.30][제목개정 2021.10.14]",
@@ -2063,9 +1666,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_02",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2084,9 +1685,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_02",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2099,15 +1698,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제5조",
             "target_article_title": "도산등사실인정의 요건ㆍ절차",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제5조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_02",
             "reference_id": "law:임금채권보장법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2120,15 +1717,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제5조",
             "target_article_title": "도산등사실인정의 요건ㆍ절차",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제5조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_02",
             "reference_id": "law:임금채권보장법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2141,15 +1736,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제5조",
             "target_article_title": "도산등사실인정의 요건ㆍ절차",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제5조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_02",
             "reference_id": "law:임금채권보장법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -2162,15 +1755,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제5조",
             "target_article_title": "도산등사실인정의 요건ㆍ절차",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제5조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_02",
             "reference_id": "law:임금채권보장법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -2189,11 +1780,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_02",
             "reference_id": "admrul:체불임금등대지급금관련업무지원대상이되는퇴직한근로자의퇴직전월평균보수액#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "체불 임금등 대지급금 관련업무 지원대상이 되는 퇴직한 근로자의 퇴직 전 월평균보수액/체불 임금등 대지급금 관련업무 지원대상이 되는 퇴직한 근로자의 퇴직 전 월평균보수액.json",
-            "target_git_path": "체불 임금등 대지급금 관련업무 지원대상이 되는 퇴직한 근로자의 퇴직 전 월평균보수액/체불 임금등 대지급금 관련업무 지원대상이 되는 퇴직한 근로자의 퇴직 전 월평균보수액.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "체불 임금등 대지급금 관련업무 지원대상이 되는 퇴직한 근로자의 퇴직 전 월평균보수액/체불 임금등 대지급금 관련업무 지원대상이 되는 퇴직한 근로자의 퇴직 전 월평균보수액.json"
           },
           {
             "relation_type": "delegation",
@@ -2248,9 +1835,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_03",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2269,9 +1854,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_03",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2290,9 +1873,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_03",
             "reference_id": "law:공인노무사법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공인노무사법/법률/공인노무사법.json",
-            "target_git_path": "공인노무사법/법률/공인노무사법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공인노무사법/법률/공인노무사법.json"
           },
           {
             "relation_type": "citation",
@@ -2311,9 +1892,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_03",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2332,36 +1911,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_03",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의3",
-            "source_clause": "제8조의3",
-            "link_text": "별지 제6호의2서식",
-            "line_text": "② 법 제7조제5항에 따른 지원을 받으려는 퇴직한 근로자는 별지 제6호의2서식의 대지급금 관련업무 공인노무사 지원신청서에 신청인의 퇴직 전 월평균보수를 확인할 수 있는 자료로서 다음 각 호의 어느 하나에 해당하는 서류를 첨부하여 관할지방노동관서의 장에게 제출해야 한다. 다만, 「전자정부법」 제36조제1항에 따른 행정정보 공동이용을 통하여 제1호부터 제3호까지의 어느 하나에 해당하는 정보를 확인할 수 있는 경우에는 그 확인으로 첨부서류를 갈음할 수 있다. <개정 2015.6.30, 2020.8.12, 2021.10.14, 2023.3.8>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의2",
-            "target_article_title": "대지급금 관련업무 공인노무사 지원신청서",
-            "appendix_no": "6",
-            "appendix_branch": "2",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_03",
-            "target_unit": "FORM0006_02",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_02",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의2_대지급금 관련업무 공인노무사 지원신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2380,9 +1930,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_03",
             "reference_id": "law:전자정부법#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자정부법/법률/전자정부법.json",
-            "target_git_path": "전자정부법/법률/전자정부법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "전자정부법/법률/전자정부법.json"
           },
           {
             "relation_type": "citation",
@@ -2401,9 +1949,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_03",
             "reference_id": "law:전자정부법#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자정부법/법률/전자정부법.json",
-            "target_git_path": "전자정부법/법률/전자정부법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "전자정부법/법률/전자정부법.json"
           }
         ],
         "note": "[본조신설 2011.11.28][제목개정 2021.10.14]",
@@ -2438,9 +1984,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_04",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2459,9 +2003,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_04",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2480,9 +2022,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_04",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2501,36 +2041,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_04",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의4",
-            "source_clause": "제8조의4",
-            "link_text": "별지 제6호의3서식",
-            "line_text": "② 법 제7조제6항에 따라 비용을 지원받으려는 공인노무사는 지원 활동이 종료된 날부터 다음 달 말일까지 별지 제6호의3서식의 대지급금 관련업무 지원비용청구서에 본인 명의의 통장 사본을 첨부하여 관할지방고용노동관서의 장에게 제출해야 한다. <개정 2015.6.30, 2021.10.14>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의3",
-            "target_article_title": "대지급금 관련업무 지원비용청구서",
-            "appendix_no": "6",
-            "appendix_branch": "3",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_04",
-            "target_unit": "FORM0006_03",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_03",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의3_대지급금 관련업무 지원비용청구서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "delegation",
@@ -2549,11 +2060,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_04",
             "reference_id": "admrul:공인노무사에게지원하는체불임금등대지급금관련업무지원금액#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json",
-            "target_git_path": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json"
           },
           {
             "relation_type": "delegation",
@@ -2572,11 +2079,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_04",
             "reference_id": "admrul:공인노무사에게지원하는체불임금등대지급금관련업무지원금액#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json",
-            "target_git_path": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json"
           },
           {
             "relation_type": "delegation",
@@ -2595,11 +2098,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_04",
             "reference_id": "admrul:공인노무사에게지원하는체불임금등대지급금관련업무지원금액#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json",
-            "target_git_path": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json"
           },
           {
             "relation_type": "delegation",
@@ -2618,11 +2117,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_04",
             "reference_id": "admrul:공인노무사에게지원하는체불임금등대지급금관련업무지원금액#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json",
-            "target_git_path": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액/공인노무사에게 지원하는 체불 임금등 대지급금 관련업무 지원금액.json"
           },
           {
             "relation_type": "delegation",
@@ -2731,9 +2226,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_06",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2752,9 +2245,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_06",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2773,9 +2264,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_06",
             "reference_id": "law:임금채권보장법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           }
         ],
         "note": "[전문개정 2023.3.8]",
@@ -2810,9 +2299,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -2831,9 +2318,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2852,9 +2337,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2873,9 +2356,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2894,9 +2375,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2915,9 +2394,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2936,9 +2413,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2957,9 +2432,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2978,9 +2451,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -2999,9 +2470,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3020,9 +2489,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3041,9 +2508,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_07",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           }
         ],
         "note": "[본조신설 2012.6.15][제목개정 2021.6.9]",
@@ -3078,9 +2543,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_08",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -3099,36 +2562,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_08",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의8",
-            "source_clause": "제8조의8",
-            "link_text": "별지 제6호의4서식",
-            "line_text": "① 법 제7조의3제1항에 따라 체불 임금등을 지급하는 데 필요한 비용을 융자받으려는 사업주는 별지 제6호의4서식의 융자대상사업주 확인신청서에 다음 각 호의 자료를 첨부하여 관할지방고용노동관서의 장에게 제출해야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의4",
-            "target_article_title": "융자대상사업주 확인신청서",
-            "appendix_no": "6",
-            "appendix_branch": "4",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_08",
-            "target_unit": "FORM0006_04",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_04",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의4_융자대상사업주 확인신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -3147,36 +2581,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_08",
             "reference_id": "law:임금채권보장법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의8",
-            "source_clause": "제8조의8",
-            "link_text": "별지 제6호의5서식",
-            "line_text": "② 관할지방고용노동관서의 장은 제1항에 따라 융자대상사업주 확인신청서를 제출받은 날부터 25일 이내에 다음 각 호의 사항을 확인하여 그 신청이 적합하다고 인정되면 별지 제6호의5서식의 융자대상사업주 확인통지서에 따라 그 내용을 사업주에게 알려야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의5",
-            "target_article_title": "(융자대상사업주, 특별융자대상사업주) 확인통지서",
-            "appendix_no": "6",
-            "appendix_branch": "5",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_08",
-            "target_unit": "FORM0006_05",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_05",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의5_(융자대상사업주, 특별융자대상사업주) 확인통지서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3195,9 +2600,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_08",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3216,36 +2619,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_08",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의8",
-            "source_clause": "제8조의8",
-            "link_text": "별지 제6호의6서식",
-            "line_text": "③ 융자대상사업주는 제2항에 따라 융자대상사업주 확인통지서를 받은 날부터 45일 이내에 별지 제6호의6서식의 융자대상사업주 융자신청서에 제2항에 따른 융자대상사업주 확인통지서를 첨부하여 공단에 제출해야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의6",
-            "target_article_title": "(융자대상사업주, 특별융자대상사업주) 융자신청서",
-            "appendix_no": "6",
-            "appendix_branch": "6",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_08",
-            "target_unit": "FORM0006_06",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_06",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의6_(융자대상사업주, 특별융자대상사업주) 융자신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2026.8.20]",
@@ -3280,9 +2654,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3301,9 +2673,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3322,9 +2692,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3343,36 +2711,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의9",
-            "source_clause": "제8조의9",
-            "link_text": "별지 제6호의7서식",
-            "line_text": "② 제1항에 따라 특별융자를 신청하려는 사업주는 별지 제6호의7서식의 특별융자대상사업주 확인신청서에 다음 각 호의 자료를 첨부하여 관할지방고용노동관서의 장에게 제출해야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의7",
-            "target_article_title": "특별융자대상사업주 확인신청서",
-            "appendix_no": "6",
-            "appendix_branch": "7",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
-            "target_unit": "FORM0006_07",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_07",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의7_특별융자대상사업주 확인신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3391,9 +2730,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3412,63 +2749,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의9",
-            "source_clause": "제8조의9",
-            "link_text": "별지 제6호의5서식",
-            "line_text": "③ 관할지방고용노동관서의 장은 제2항에 따라 특별융자대상사업주 확인신청서를 제출받은 날부터 30일 이내에 다음 각 호의 사항을 확인하여 그 신청이 적합하다고 인정되면 별지 제6호의5서식의 특별융자대상사업주 확인통지서에 따라 그 내용을 사업주에게 알려야 한다. 다만, 사실관계의 확인에 시간이 걸리는 등 부득이한 사정이 있는 경우에는 30일의 범위에서 한 차례만 그 기간을 연장할 수 있다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의5",
-            "target_article_title": "(융자대상사업주, 특별융자대상사업주) 확인통지서",
-            "appendix_no": "6",
-            "appendix_branch": "5",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
-            "target_unit": "FORM0006_05",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_05",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의5_(융자대상사업주, 특별융자대상사업주) 확인통지서.hwp",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의9",
-            "source_clause": "제8조의9",
-            "link_text": "별지 제6호의6서식",
-            "line_text": "④ 특별융자대상사업주는 제3항에 따라 특별융자대상사업주 확인통지서를 받은 날부터 45일 이내에 별지 제6호의6서식의 특별융자대상사업주 융자신청서에 제3항에 따른 특별융자대상사업주 확인통지서를 첨부하여 공단에 제출해야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의6",
-            "target_article_title": "(융자대상사업주, 특별융자대상사업주) 융자신청서",
-            "appendix_no": "6",
-            "appendix_branch": "6",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
-            "target_unit": "FORM0006_06",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_06",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의6_(융자대상사업주, 특별융자대상사업주) 융자신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3487,9 +2768,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_10",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3508,9 +2787,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_10",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3529,9 +2806,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_10",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -3550,11 +2825,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "admrul:체불청산지원사업주특별융자심사업무처리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "체불청산지원 사업주 특별융자 심사 업무 처리규정/체불청산지원 사업주 특별융자 심사 업무 처리규정.json",
-            "target_git_path": "체불청산지원 사업주 특별융자 심사 업무 처리규정/체불청산지원 사업주 특별융자 심사 업무 처리규정.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "체불청산지원 사업주 특별융자 심사 업무 처리규정/체불청산지원 사업주 특별융자 심사 업무 처리규정.json"
           },
           {
             "relation_type": "delegation",
@@ -3575,9 +2846,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_09",
             "reference_id": "admrul:체불청산지원사업주특별융자심사업무처리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "체불청산지원 사업주 특별융자 심사 업무 처리규정/체불청산지원 사업주 특별융자 심사 업무 처리규정.json",
-            "target_git_path": "체불청산지원 사업주 특별융자 심사 업무 처리규정/체불청산지원 사업주 특별융자 심사 업무 처리규정.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "체불청산지원 사업주 특별융자 심사 업무 처리규정/체불청산지원 사업주 특별융자 심사 업무 처리규정.json"
           }
         ],
         "note": "[전문개정 2026.8.20]",
@@ -3612,9 +2881,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -3633,9 +2900,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3654,9 +2919,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3675,9 +2938,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3696,9 +2957,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3717,9 +2976,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3738,9 +2995,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3759,9 +3014,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3780,9 +3033,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3801,9 +3052,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3822,9 +3071,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3843,9 +3090,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_10",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           }
         ],
         "note": "[본조신설 2012.6.15][제목개정 2021.6.9]",
@@ -3880,9 +3125,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_11",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3901,9 +3144,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_11",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3922,9 +3163,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_11",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3943,9 +3182,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_11",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3964,9 +3201,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_11",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -3985,9 +3220,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_11",
             "reference_id": "law:임금채권보장법시행규칙#JO0008_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           }
         ],
         "note": "[본조신설 2012.6.15][제목개정 2021.6.9]",
@@ -4022,9 +3255,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -4043,9 +3274,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -4058,15 +3287,13 @@
             "target_law_name": "고용보험법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "286253",
+            "target_mst": "284449",
             "target_url": "https://www.law.go.kr/법령/고용보험법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "law:고용보험법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/법률/고용보험법.json",
-            "target_git_path": "고용보험법/법률/고용보험법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "고용보험법/법률/고용보험법.json"
           },
           {
             "relation_type": "citation",
@@ -4079,15 +3306,13 @@
             "target_law_name": "고용보험법",
             "target_article_no": "제2조",
             "target_article_title": "정의",
-            "target_mst": "286253",
+            "target_mst": "284449",
             "target_url": "https://www.law.go.kr/법령/고용보험법/제2조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "law:고용보험법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/법률/고용보험법.json",
-            "target_git_path": "고용보험법/법률/고용보험법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "고용보험법/법률/고용보험법.json"
           },
           {
             "relation_type": "citation",
@@ -4106,9 +3331,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "law:통계법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "통계법/법률/통계법.json",
-            "target_git_path": "통계법/법률/통계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "통계법/법률/통계법.json"
           },
           {
             "relation_type": "citation",
@@ -4127,9 +3350,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "law:통계법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "통계법/법률/통계법.json",
-            "target_git_path": "통계법/법률/통계법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "통계법/법률/통계법.json"
           },
           {
             "relation_type": "citation",
@@ -4148,9 +3369,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -4169,9 +3388,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -4190,9 +3407,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "delegation",
@@ -4211,11 +3426,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:한국표준산업분류#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "한국표준산업분류/한국표준산업분류.json",
-            "target_git_path": "한국표준산업분류/한국표준산업분류.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "한국표준산업분류/한국표준산업분류.json"
           },
           {
             "relation_type": "delegation",
@@ -4234,11 +3445,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4257,11 +3464,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4280,11 +3483,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4303,11 +3502,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4326,11 +3521,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4349,11 +3540,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL",
-            "target_doc_target": "admrul",
-            "target_doc_kind": "행정규칙"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4379,9 +3566,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:한국표준산업분류#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "한국표준산업분류/한국표준산업분류.json",
-            "target_git_path": "한국표준산업분류/한국표준산업분류.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "한국표준산업분류/한국표준산업분류.json"
           },
           {
             "relation_type": "delegation",
@@ -4407,9 +3592,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4435,9 +3618,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4463,9 +3644,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4491,9 +3670,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4519,9 +3696,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           },
           {
             "relation_type": "delegation",
@@ -4547,9 +3722,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_12",
             "reference_id": "admrul:임금등체불근로자생계비융자사업고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_git_path": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "임금등 체불 근로자 생계비 융자사업 고시/임금등 체불 근로자 생계비 융자사업 고시.json"
           }
         ],
         "note": "[본조신설 2021.6.9]",
@@ -4584,9 +3757,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_13",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -4605,36 +3776,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_13",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의13",
-            "source_clause": "제8조의13",
-            "link_text": "별지 제6호의8서식",
-            "line_text": "제8조의13(변제금의 납부통지) 법 제8조의2제1항에 따른 변제금의 납부통지는 별지 제6호의8서식에 따른다. <개정 2026.8.20>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의8",
-            "target_article_title": "변제금 납부통지서",
-            "appendix_no": "6",
-            "appendix_branch": "8",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_13",
-            "target_unit": "FORM0006_08",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_08",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의8_변제금 납부통지서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           }
         ],
         "note": "[본조신설 2026.5.12]",
@@ -4669,9 +3811,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -4690,9 +3830,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -4705,15 +3843,13 @@
             "target_law_name": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률",
             "target_article_no": "제27조",
             "target_article_title": "징수금의 통지 및 독촉",
-            "target_mst": "285369",
+            "target_mst": "284441",
             "target_url": "https://www.law.go.kr/법령/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/제27조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
             "reference_id": "law:고용보험및산업재해보상보험의보험료징수등에관한법률#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json",
-            "target_git_path": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -4726,42 +3862,13 @@
             "target_law_name": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률",
             "target_article_no": "제27조",
             "target_article_title": "징수금의 통지 및 독촉",
-            "target_mst": "285369",
+            "target_mst": "284441",
             "target_url": "https://www.law.go.kr/법령/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/제27조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
             "reference_id": "law:고용보험및산업재해보상보험의보험료징수등에관한법률#JO0027",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json",
-            "target_git_path": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의14",
-            "source_clause": "제8조의14",
-            "link_text": "별지 제6호의9서식",
-            "line_text": "① 법 제8조의2제2항에 따라 준용되는 「고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률」(이하 \"고용산재보험료징수법\"이라 한다) 제27조제3항에 따른 변제금의 납부독촉은 별지 제6호의9서식에 따른다. <개정 2026.8.20>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의9",
-            "target_article_title": "변제금 독촉장",
-            "appendix_no": "6",
-            "appendix_branch": "9",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
-            "target_unit": "FORM0006_09",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_09",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의9_변제금 독촉장.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -4780,9 +3887,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -4801,9 +3906,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -4816,15 +3919,13 @@
             "target_law_name": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률",
             "target_article_no": "제27조의2",
             "target_article_title": "납부기한 전 징수",
-            "target_mst": "285369",
+            "target_mst": "284441",
             "target_url": "https://www.law.go.kr/법령/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/제27조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
             "reference_id": "law:고용보험및산업재해보상보험의보험료징수등에관한법률#JO0027_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json",
-            "target_git_path": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -4837,42 +3938,13 @@
             "target_law_name": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률",
             "target_article_no": "제27조의2",
             "target_article_title": "납부기한 전 징수",
-            "target_mst": "285369",
+            "target_mst": "284441",
             "target_url": "https://www.law.go.kr/법령/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/제27조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
             "reference_id": "law:고용보험및산업재해보상보험의보험료징수등에관한법률#JO0027_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json",
-            "target_git_path": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제8조의14",
-            "source_clause": "제8조의14",
-            "link_text": "별지 제6호의10서식",
-            "line_text": "② 법 제8조의2제2항에 따라 준용되는 고용산재보험료징수법 제27조의2제2항에 따른 변제금의 납부 기한 전 징수 통지는 별지 제6호의10서식에 따른다. <개정 2026.8.20>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지6의10",
-            "target_article_title": "변제금의 납부 기한 전 징수통지서",
-            "appendix_no": "6",
-            "appendix_branch": "10",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0008_14",
-            "target_unit": "FORM0006_10",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0006_10",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식6의10_변제금의 납부 기한 전 징수통지서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률/법률/고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률.json"
           }
         ],
         "note": "[본조신설 2026.5.12]",
@@ -4901,15 +3973,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제15조",
             "target_article_title": "부담금의 경감 절차",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제15조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0009",
             "reference_id": "law:임금채권보장법시행령#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -4922,42 +3992,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제15조",
             "target_article_title": "부담금의 경감 절차",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제15조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0009",
             "reference_id": "law:임금채권보장법시행령#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조",
-            "source_clause": "제9조",
-            "link_text": "별지 제7호서식",
-            "line_text": "① 영 제15조제2항에 따라 부담금을 경감받으려는 사업주는 별지 제7호서식의 부담금 경감신청서에 퇴직보험 등의 가입 사실을 증명하는 서류를 첨부하여 공단에 제출하여야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지7",
-            "target_article_title": "부담금 경감 신청서",
-            "appendix_no": "7",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0009",
-            "target_unit": "FORM0007",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0007",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식7_부담금 경감 신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -4970,15 +4011,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제15조",
             "target_article_title": "부담금의 경감 절차",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제15조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0009",
             "reference_id": "law:임금채권보장법시행령#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -4991,42 +4030,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제15조",
             "target_article_title": "부담금의 경감 절차",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제15조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0009",
             "reference_id": "law:임금채권보장법시행령#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조",
-            "source_clause": "제9조",
-            "link_text": "별지 제8호서식",
-            "line_text": "② 영 제15조제3항에 따른 부담금 경감 내역의 통지는 별지 제8호서식의 부담금 경감 내역 통지서에 따른다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지8",
-            "target_article_title": "부담금 경감내역 통지서",
-            "appendix_no": "8",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0009",
-            "target_unit": "FORM0008",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0008",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식8_부담금 경감내역 통지서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -5061,9 +4071,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0009_02",
             "reference_id": "law:임금채권보장법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5082,63 +4090,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0009_02",
             "reference_id": "law:임금채권보장법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조의2",
-            "source_clause": "제9조의2",
-            "link_text": "별지 제7호의2서식",
-            "line_text": "① 법 제12조제1항에 따라 체불 임금등과 체불사업주 등을 증명하는 서류(이하 \"체불 임금등ㆍ사업주 확인서\"라 한다)의 발급을 신청하려는 사람은 별지 제7호의2서식의 체불 임금등ㆍ사업주 확인서 발급신청서를 관할지방고용노동관서의 장에게 제출하여야 한다. 다만, 체불 임금등과 체불사업주 등을 확인하는 근로감독사무 처리과정에서 체불 임금등ㆍ사업주 확인서 발급을 희망하는 의사가 확인된 경우에는 체불 임금등ㆍ사업주 확인서 발급의 신청이 있는 것으로 본다. <개정 2016.2.3, 2020.8.12>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지7의2",
-            "target_article_title": "체불 임금등ㆍ사업주 확인서 발급신청서",
-            "appendix_no": "7",
-            "appendix_branch": "2",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0009_02",
-            "target_unit": "FORM0007_02",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0007_02",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식7의2_체불 임금등ㆍ사업주 확인서 발급신청서.hwp",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제9조의2",
-            "source_clause": "제9조의2",
-            "link_text": "별지 제7호의3서식",
-            "line_text": "② 제1항에 따라 체불 임금등ㆍ사업주 확인서 발급을 신청받은 관할지방고용노동관서의 장은 다음 각 호의 사항이 근로감독사무 처리과정에서 모두 확인된 경우에는 신청일(체불 임금등과 체불사업주 등을 확인하는 근로감독사무 처리과정에서 발급 신청서를 제출하거나 발급을 희망하는 의사가 확인된 경우에는 근로감독사무 처리를 완료한 날을 말한다)부터 3일 이내에 별지 제7호의3서식의 체불 임금등ㆍ사업주 확인서를 발급해야 한다. <개정 2016.2.3, 2020.8.12, 2021.10.14, 2026.5.12>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지7의3",
-            "target_article_title": "체불 임금등ㆍ사업주 확인서 (퇴직자용, 재직자용)",
-            "appendix_no": "7",
-            "appendix_branch": "3",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0009_02",
-            "target_unit": "FORM0007_03",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0007_03",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식7의3_체불 임금등ㆍ사업주 확인서 (퇴직자용, 재직자용).hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           }
         ],
         "note": "[본조신설 2015.6.30]",
@@ -5167,42 +4119,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제19조",
             "target_article_title": "재산목록의 기재사항",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제19조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0010",
             "reference_id": "law:임금채권보장법시행령#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제10조",
-            "source_clause": "제10조",
-            "link_text": "별지 제9호서식",
-            "line_text": "제10조(재산목록의 제출) 영 제19조에 따른 재산목록의 제출은 별지 제9호서식의 재산목록에 따른다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지9",
-            "target_article_title": "재산목록",
-            "appendix_no": "9",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0010",
-            "target_unit": "FORM0009",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0009",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식9_재산목록.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -5237,9 +4160,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5258,9 +4179,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5279,9 +4198,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5300,36 +4217,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조",
-            "source_clause": "제11조",
-            "link_text": "별지 제10호서식",
-            "line_text": "① 법 제14조제2항에 따른 대지급금 또는 융자금의 환수 및 같은 조 제3항에 따른 추가 징수의 통지는 별지 제10호서식의 대지급금 또는 융자금의 환수 및 부당이득 추가 징수 통지서에 따른다. <개정 2012.6.15, 2014.9.25, 2020.8.12, 2021.10.14>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지10",
-            "target_article_title": "(대지급금, 융자금) 환수 및 부당이득 추가 징수 통지서",
-            "appendix_no": "10",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
-            "target_unit": "FORM0010",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0010",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식10_(대지급금, 융자금) 환수 및 부당이득 추가 징수 통지서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5348,9 +4236,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5369,9 +4255,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5390,9 +4274,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5411,36 +4293,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조",
-            "source_clause": "제11조",
-            "link_text": "별지 제11호서식",
-            "line_text": "④ 법 제14조제4항에 따라 부정행위를 한 사람이 연대하여 책임을 지는 경우 연대책임자에 대한 대지급금 또는 융자금의 환수 및 추가 징수 요구는 별지 제11호서식의 대지급금 또는 융자금 연대 환수 또는 추가 징수 통지서에 따른다. <신설 2021.10.14>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지11",
-            "target_article_title": "(대지급금, 융자금) 연대 (환수, 추가 징수) 통지서",
-            "appendix_no": "11",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0011",
-            "target_unit": "FORM0011",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0011",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식11_(대지급금, 융자금) 연대 (환수, 추가 징수) 통지서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           }
         ],
         "note": "[전문개정 2010.12.30][제목개정 2020.8.12]",
@@ -5469,15 +4322,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제20조의2",
             "target_article_title": "대지급금 부정수급사실의 신고 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제20조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_02",
             "reference_id": "law:임금채권보장법시행령#JO0020_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -5490,42 +4341,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제20조의2",
             "target_article_title": "대지급금 부정수급사실의 신고 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제20조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_02",
             "reference_id": "law:임금채권보장법시행령#JO0020_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조의2",
-            "source_clause": "제11조의2",
-            "link_text": "별지 제12호서식",
-            "line_text": "① 영 제20조의2제1항에 따른 부정수급사실의 신고는 별지 제12호서식의 대지급금 부정수급 신고 및 포상금 지급신청서에 따른다. <개정 2021.10.14>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지12",
-            "target_article_title": "대지급금 부정수급 신고 및 포상금 지급신청서",
-            "appendix_no": "12",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0011_02",
-            "target_unit": "FORM0012",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0012",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식12_대지급금 부정수급 신고 및 포상금 지급신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -5538,15 +4360,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제20조의2",
             "target_article_title": "대지급금 부정수급사실의 신고 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제20조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_02",
             "reference_id": "law:임금채권보장법시행령#JO0020_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -5559,15 +4379,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제20조의2",
             "target_article_title": "대지급금 부정수급사실의 신고 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제20조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_02",
             "reference_id": "law:임금채권보장법시행령#JO0020_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -5580,15 +4398,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제20조의2",
             "target_article_title": "대지급금 부정수급사실의 신고 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제20조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_02",
             "reference_id": "law:임금채권보장법시행령#JO0020_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -5601,15 +4417,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제20조의2",
             "target_article_title": "대지급금 부정수급사실의 신고 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제20조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_02",
             "reference_id": "law:임금채권보장법시행령#JO0020_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -5622,42 +4436,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제20조의2",
             "target_article_title": "대지급금 부정수급사실의 신고 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제20조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_02",
             "reference_id": "law:임금채권보장법시행령#JO0020_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제11조의2",
-            "source_clause": "제11조의2",
-            "link_text": "별지 제12호서식",
-            "line_text": "① 영 제20조의2제1항에 따른 부정수급사실의 신고는 별지 제12호서식의 대지급금 부정수급 신고 및 포상금 지급신청서에 따른다. <개정 2021.10.14>",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지12",
-            "target_article_title": "대지급금 부정수급 신고 및 포상금 지급신청서",
-            "appendix_no": "12",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0011_02",
-            "target_unit": "FORM0012",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0012",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식12_대지급금 부정수급 신고 및 포상금 지급신청서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -5686,15 +4471,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제22조",
             "target_article_title": "기금의 관리ㆍ운용 등",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제22조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_03",
             "reference_id": "law:임금채권보장법시행령#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -5707,15 +4490,13 @@
             "target_law_name": "산업재해보상보험법 시행령",
             "target_article_no": "제91조",
             "target_article_title": "기금의 회계기관 등",
-            "target_mst": "287491",
+            "target_mst": "294001",
             "target_url": "https://www.law.go.kr/법령/산업재해보상보험법 시행령/제91조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_03",
             "reference_id": "law:산업재해보상보험법시행령#JO0091",
             "target_repo": "LAW",
-            "target_git_path_guess": "산업재해보상보험법/시행령/산업재해보상보험법 시행령.json",
-            "target_git_path": "산업재해보상보험법/시행령/산업재해보상보험법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "산업재해보상보험법/시행령/산업재해보상보험법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -5728,15 +4509,13 @@
             "target_law_name": "산업재해보상보험법 시행령",
             "target_article_no": "제91조",
             "target_article_title": "기금의 회계기관 등",
-            "target_mst": "287491",
+            "target_mst": "294001",
             "target_url": "https://www.law.go.kr/법령/산업재해보상보험법 시행령/제91조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0011_03",
             "reference_id": "law:산업재해보상보험법시행령#JO0091",
             "target_repo": "LAW",
-            "target_git_path_guess": "산업재해보상보험법/시행령/산업재해보상보험법 시행령.json",
-            "target_git_path": "산업재해보상보험법/시행령/산업재해보상보험법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "산업재해보상보험법/시행령/산업재해보상보험법 시행령.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -5771,9 +4550,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012",
             "reference_id": "law:임금채권보장법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5792,9 +4569,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012",
             "reference_id": "law:임금채권보장법#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5813,9 +4588,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012",
             "reference_id": "law:임금채권보장법시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5834,9 +4607,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012",
             "reference_id": "law:임금채권보장법시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           },
           {
             "relation_type": "internal_ref",
@@ -5855,9 +4626,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012",
             "reference_id": "law:임금채권보장법시행규칙#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -5892,9 +4661,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:신용정보의이용및보호에관한법률#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "신용정보의 이용 및 보호에 관한 법률/법률/신용정보의 이용 및 보호에 관한 법률.json",
-            "target_git_path": "신용정보의 이용 및 보호에 관한 법률/법률/신용정보의 이용 및 보호에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "신용정보의 이용 및 보호에 관한 법률/법률/신용정보의 이용 및 보호에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -5913,9 +4680,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:신용정보의이용및보호에관한법률#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "신용정보의 이용 및 보호에 관한 법률/법률/신용정보의 이용 및 보호에 관한 법률.json",
-            "target_git_path": "신용정보의 이용 및 보호에 관한 법률/법률/신용정보의 이용 및 보호에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "신용정보의 이용 및 보호에 관한 법률/법률/신용정보의 이용 및 보호에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -5934,9 +4699,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:신용정보의이용및보호에관한법률#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "신용정보의 이용 및 보호에 관한 법률/법률/신용정보의 이용 및 보호에 관한 법률.json",
-            "target_git_path": "신용정보의 이용 및 보호에 관한 법률/법률/신용정보의 이용 및 보호에 관한 법률.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "신용정보의 이용 및 보호에 관한 법률/법률/신용정보의 이용 및 보호에 관한 법률.json"
           },
           {
             "relation_type": "citation",
@@ -5955,9 +4718,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5976,9 +4737,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -5997,9 +4756,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6018,9 +4775,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6039,9 +4794,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6060,9 +4813,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6081,9 +4832,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6102,9 +4851,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6123,9 +4870,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6144,9 +4889,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6165,9 +4908,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6186,36 +4927,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "appendix_ref",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제12조의2",
-            "source_clause": "제12조의2",
-            "link_text": "별지 제13호서식",
-            "line_text": "④ 공단은 법 제23조의3제1항 본문에 따라 종합신용정보집중기관에 미회수자료를 제공한 경우에는 같은 조 제2항에 따라 별지 제13호서식의 미회수자료 제공사실 통보서에 그 사실을 적어 지체 없이 해당 사업주에게 알려야 한다.",
-            "target_law_name": "임금채권보장법 시행규칙",
-            "target_article_no": "별지13",
-            "target_article_title": "미회수자료 제공사실 통보서",
-            "appendix_no": "13",
-            "appendix_branch": "",
-            "appendix_kind": "별지",
-            "appendix_found": true,
-            "target_mst": "292613",
-            "target_url": "https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=292613&bylNo=&bylBrNo=",
-            "resolve_method": "pop",
-            "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
-            "target_unit": "FORM0013",
-            "reference_id": "law:임금채권보장법시행규칙#FORM0013",
-            "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_path": "임금채권보장법/시행규칙/임금채권보장법 시행규칙.json",
-            "target_git_file_path": "임금채권보장법/시행규칙/서식/서식13_미회수자료 제공사실 통보서.hwp",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6228,15 +4940,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제23조의2",
             "target_article_title": "미회수된 대지급금 자료의 제공 제외 사유",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제23조의2",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0012_02",
             "reference_id": "law:임금채권보장법시행령#JO0023_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           }
         ],
         "note": "[본조신설 2024.8.6]",
@@ -6265,15 +4975,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제24조",
             "target_article_title": "권한의 위임ㆍ위탁",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제24조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -6286,15 +4994,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제24조",
             "target_article_title": "권한의 위임ㆍ위탁",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제24조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -6313,9 +5019,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6334,9 +5038,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6355,9 +5057,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6376,9 +5076,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6397,9 +5095,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6418,9 +5114,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6439,9 +5133,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6460,9 +5152,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6481,9 +5171,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6502,9 +5190,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법#JO0023_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6517,15 +5203,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제24조",
             "target_article_title": "권한의 위임ㆍ위탁",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제24조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -6538,15 +5222,13 @@
             "target_law_name": "임금채권보장법 시행령",
             "target_article_no": "제24조",
             "target_article_title": "권한의 위임ㆍ위탁",
-            "target_mst": "291781",
+            "target_mst": "291177",
             "target_url": "https://www.law.go.kr/법령/임금채권보장법 시행령/제24조",
             "resolve_method": "pop",
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "law:임금채권보장법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_git_path": "임금채권보장법/시행령/임금채권보장법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/시행령/임금채권보장법 시행령.json"
           },
           {
             "relation_type": "delegation",
@@ -6565,11 +5247,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "SchlPubRul:(근로복지공단)임금채권보장업무규정#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(근로복지공단) 임금채권보장업무규정/(근로복지공단) 임금채권보장업무규정.json",
-            "target_git_path": "(근로복지공단) 임금채권보장업무규정/(근로복지공단) 임금채권보장업무규정.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "(근로복지공단) 임금채권보장업무규정/(근로복지공단) 임금채권보장업무규정.json"
           },
           {
             "relation_type": "delegation",
@@ -6588,11 +5266,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "SchlPubRul:(근로복지공단)체불청산지원사업주및체불근로자생계비융자사업운영규정#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정/(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정.json",
-            "target_git_path": "(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정/(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정/(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정.json"
           },
           {
             "relation_type": "delegation",
@@ -6612,11 +5286,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "SchlPubRul:(근로복지공단)임금채권보장업무규정#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(근로복지공단) 임금채권보장업무규정/(근로복지공단) 임금채권보장업무규정.json",
-            "target_git_path": "(근로복지공단) 임금채권보장업무규정/(근로복지공단) 임금채권보장업무규정.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "(근로복지공단) 임금채권보장업무규정/(근로복지공단) 임금채권보장업무규정.json"
           },
           {
             "relation_type": "delegation",
@@ -6636,11 +5306,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0013",
             "reference_id": "SchlPubRul:(근로복지공단)체불청산지원사업주및체불근로자생계비융자사업운영규정#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정/(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정.json",
-            "target_git_path": "(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정/(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정/(근로복지공단) 체불청산지원 사업주 및 체불 근로자 생계비 융자사업 운영규정.json"
           }
         ],
         "note": "[전문개정 2010.12.30]",
@@ -6675,9 +5341,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0014",
             "reference_id": "law:임금채권보장법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6696,9 +5360,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0014",
             "reference_id": "law:임금채권보장법#JO0007_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6717,9 +5379,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0014",
             "reference_id": "law:임금채권보장법#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6738,9 +5398,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0014",
             "reference_id": "law:임금채권보장법#JO0008_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6759,9 +5417,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0014",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6780,9 +5436,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0014",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6801,9 +5455,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0014",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           },
           {
             "relation_type": "citation",
@@ -6822,9 +5474,7 @@
             "source_provision_id": "law:임금채권보장법시행규칙#JO0014",
             "reference_id": "law:임금채권보장법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json",
-            "target_git_path": "임금채권보장법/법률/임금채권보장법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "임금채권보장법/법률/임금채권보장법.json"
           }
         ],
         "note": "[전문개정 2021.10.14]",
@@ -8351,15 +7001,14 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 287,
+    "relations_total": 257,
     "by_category": {
-      "법령": 258,
+      "법령": 228,
       "행정규칙": 25,
       "학칙공단": 4
     },
     "by_relation_type": {
       "citation": 179,
-      "appendix_ref": 30,
       "internal_ref": 49,
       "delegation": 29
     },
@@ -8372,9 +7021,9 @@
     "ordinance_docs_total": 0,
     "addenda_count": 31,
     "appendices_count": 26,
-    "pop_miss": 86,
+    "pop_miss": 116,
     "pop_miss_by_reason": {
-      "target_name_missing": 86
+      "target_name_missing": 116
     },
     "pop_skipped_addendum": 0
   },
