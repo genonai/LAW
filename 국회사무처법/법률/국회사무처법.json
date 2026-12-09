@@ -579,7 +579,9 @@
             "source_provision_id": "law:국회사무처법#JO0008",
             "reference_id": "law:전문위원임용자격에관한규칙#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문위원임용자격에관한규칙/법률/전문위원임용자격에관한규칙.json"
+            "target_git_path_guess": "전문위원임용자격에관한규칙/법률/전문위원임용자격에관한규칙.json",
+            "target_git_path": "전문위원 임용자격에 관한 규칙/법률/전문위원 임용자격에 관한 규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -598,7 +600,8 @@
             "source_provision_id": "law:국회사무처법#JO0008",
             "reference_id": "law:전문위원임용자격에관한규칙#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "전문위원임용자격에관한규칙/법률/전문위원임용자격에관한규칙.json"
+            "target_git_path_guess": "전문위원임용자격에관한규칙/법률/전문위원임용자격에관한규칙.json",
+            "target_missing_unit": true
           }
         ],
         "note": "[전문개정 2018.6.12]",
@@ -1118,6 +1121,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "국회사무처법/법률/국회사무처법.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "국회사무처법/법률/국회사무처법.json"
 }
