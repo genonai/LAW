@@ -43989,19 +43989,33 @@
   "version_signature": "3c47bc15e0b6e24d"
  },
  "law:eflaw:006030": {
+  "attempt_run": "01a25b5d-ac7",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 2,
+   "chars": 822
+  },
+  "collected_signature": "31e579af927a3249",
+  "content_hash": "fa2f330daa6a315653503803bc99c2c7ca699548a9dc57eb9946189c056b8407",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292637&type=HTML&mobileYn=&efYd=20261204",
   "doc_domain": "law",
   "doc_id": "006030",
   "doc_target": "eflaw",
   "doc_type": "국회규칙",
   "enforcement_date": "20261204",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-09T15:13:16.752198+00:00",
+  "last_collected_at": "2026-12-09T15:13:41.774185+00:00",
   "last_seen_at": "2026-12-09T15:00:32.459116+00:00",
   "ministry": "국회",
   "mst": "292637",
   "name": "전문위원 임용자격에 관한 규칙",
+  "payload_law_id": "006030",
+  "prev_name": null,
   "promulgation_date": "20261204",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "31e579af927a3249"
  },
@@ -56324,8 +56338,14 @@
   "version_signature": "9721dde85697db44"
  },
  "law:eflaw:007863": {
-  "collected_signature": "73b7c1d497a07c90",
-  "content_hash": "2062811af0f229babb0d077baa41e2d72ae5a06ce5a7e5b8fc5dc36a781a458a",
+  "attempt_run": "01a25b5d-ac3",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 149,
+   "chars": 66614
+  },
+  "collected_signature": "c2a23021a7673318",
+  "content_hash": "b74226541b5eee88cd9b8e853f2c3d721bcc7b484345d9283d7b35b6e9dee782",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286963&type=HTML&mobileYn=&efYd=20260612",
   "doc_domain": "law",
   "doc_id": "007863",
@@ -56333,17 +56353,20 @@
   "doc_type": "보건복지부령",
   "emitted_signature": "73b7c1d497a07c90",
   "enforcement_date": "20260612",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T17:48:45.875833+00:00",
-  "last_collected_at": "2026-08-24T18:09:27.811857+00:00",
+  "last_checked_at": "2026-12-09T15:13:19.894832+00:00",
+  "last_collected_at": "2026-12-09T15:25:29.048204+00:00",
   "last_seen_at": "2026-12-09T15:00:32.459116+00:00",
   "ministry": "보건복지부,질병관리청",
   "mst": "286963",
   "name": "의료법 시행규칙",
   "payload_law_id": "007863",
+  "prev_name": null,
   "promulgation_date": "20260612",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "c2a23021a7673318"
  },
  "law:eflaw:007867": {
@@ -69947,9 +69970,14 @@
   "version_signature": "e0aa71b0d3582665"
  },
  "law:eflaw:009740": {
-  "attempts": 1,
-  "collected_signature": "2922c59eb639fa42",
-  "content_hash": "9762655288ce2bf1efe93bad5d929fe9f74c9b86f14c9d2ba825cd6b2bbbfe47",
+  "attempt_run": "01a25b5d-ac5",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 97,
+   "chars": 75296
+  },
+  "collected_signature": "d7e8d1e3b6a93f85",
+  "content_hash": "88e7645e8501df5bc7b80514a97d3781f306f63e51e4bb1a639397120b840996",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287877&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "009740",
@@ -69957,17 +69985,20 @@
   "doc_type": "총리령",
   "emitted_signature": "2922c59eb639fa42",
   "enforcement_date": "20260701",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-27T08:07:35.891630+00:00",
-  "last_collected_at": "2026-08-27T08:06:17.270953+00:00",
+  "last_checked_at": "2026-12-09T15:13:17.484797+00:00",
+  "last_collected_at": "2026-12-09T15:29:06.090680+00:00",
   "last_seen_at": "2026-12-09T15:00:32.459116+00:00",
   "ministry": "식품의약품안전처",
   "mst": "287877",
   "name": "의료기기법 시행규칙",
   "payload_law_id": "009740",
+  "prev_name": null,
   "promulgation_date": "20260701",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "d7e8d1e3b6a93f85"
  },
  "law:eflaw:009741": {
@@ -74426,14 +74457,14 @@
   "version_signature": "1efdd98f6b5e086e"
  },
  "law:eflaw:010071": {
-  "attempt_run": "01a1b3a0-f06",
+  "attempt_run": "01a25b5d-ac9",
   "attempts": 0,
   "body_stats": {
    "articles": 29,
    "chars": 11263
   },
-  "collected_signature": "b0e2d0d419d041d3",
-  "content_hash": "ae2d6b234b77f4fd17062a4cb2c17e38cc32dba7b73f31ac174f8c951dfad97c",
+  "collected_signature": "053db104edef5085",
+  "content_hash": "9d66181bbaf79c4029d13b497b1088bba3767166c896e383fe9ce6ce3a07b28e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289517&type=HTML&mobileYn=&efYd=20261209",
   "doc_domain": "law",
   "doc_id": "010071",
@@ -74443,8 +74474,8 @@
   "enforcement_date": "20261209",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T01:30:32.867701+00:00",
-  "last_collected_at": "2026-11-07T01:32:03.304397+00:00",
+  "last_checked_at": "2026-12-09T15:13:16.031556+00:00",
+  "last_collected_at": "2026-12-09T15:14:08.428868+00:00",
   "last_seen_at": "2026-12-09T15:00:32.459116+00:00",
   "ministry": "국토교통부",
   "mst": "289517",
@@ -74453,8 +74484,8 @@
   "prev_name": null,
   "promulgation_date": "20260908",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "053db104edef5085"
  },
  "law:eflaw:010073": {
@@ -81570,14 +81601,14 @@
   "version_signature": "e7cb8b737c692f04"
  },
  "law:eflaw:010513": {
-  "attempt_run": "01a1daa6-811",
+  "attempt_run": "01a25b5d-acb",
   "attempts": 0,
   "body_stats": {
    "articles": 599,
-   "chars": 371038
+   "chars": 371702
   },
-  "collected_signature": "da4b166a9a33ca34",
-  "content_hash": "8c9516c9e8d176e196e333b7f8acb1bf69f674753f86f52ffca2fbd74af70cca",
+  "collected_signature": "9d9f003dccd78b13",
+  "content_hash": "1c4b7f090618b65787c0459ed212f00550fa258cf23ec10e14b4cd4efe234fc3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289411&type=HTML&mobileYn=&efYd=20261209",
   "doc_domain": "law",
   "doc_id": "010513",
@@ -81587,8 +81618,8 @@
   "enforcement_date": "20261209",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-14T15:21:47.844812+00:00",
-  "last_collected_at": "2026-11-14T15:36:44.350779+00:00",
+  "last_checked_at": "2026-12-09T15:13:18.551947+00:00",
+  "last_collected_at": "2026-12-09T16:03:41.256765+00:00",
   "last_seen_at": "2026-12-09T15:00:32.459116+00:00",
   "ministry": "금융위원회",
   "mst": "289411",
@@ -81597,8 +81628,8 @@
   "prev_name": null,
   "promulgation_date": "20260908",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "9d9f003dccd78b13"
  },
  "law:eflaw:010514": {
@@ -86303,14 +86334,14 @@
   "version_signature": "34445d4d7d69f1b9"
  },
  "law:eflaw:010817": {
-  "attempt_run": "01a25673-394",
+  "attempt_run": "01a25b5d-ac1",
   "attempts": 0,
   "body_stats": {
    "articles": 557,
-   "chars": 468582
+   "chars": 466627
   },
-  "collected_signature": "c89fe2f285d52d27",
-  "content_hash": "4fb773e6cac4a8c2b7c602b7e519e5a07bd8ef32fa2b1f15c2e98ecbd237ed8c",
+  "collected_signature": "badb21784cc4fb16",
+  "content_hash": "615ed3169ffecabd114bd1afcb7d64d6ef029ef1f0d8a0f996def0c2369f5967",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292487&type=HTML&mobileYn=&efYd=20261209",
   "doc_domain": "law",
   "doc_id": "010817",
@@ -86320,8 +86351,8 @@
   "enforcement_date": "20261209",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T16:18:42.369175+00:00",
-  "last_collected_at": "2026-12-08T17:04:22.814378+00:00",
+  "last_checked_at": "2026-12-09T15:13:15.546919+00:00",
+  "last_collected_at": "2026-12-09T17:29:01.961293+00:00",
   "last_seen_at": "2026-12-09T15:00:32.459116+00:00",
   "ministry": "금융위원회",
   "mst": "292487",
@@ -86330,7 +86361,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "badb21784cc4fb16"
  },
