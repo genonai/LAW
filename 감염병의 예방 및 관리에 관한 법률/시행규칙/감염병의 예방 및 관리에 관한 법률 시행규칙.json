@@ -9095,7 +9095,14 @@
         "changed": "N",
         "article_key": "0032001",
         "images": [],
-        "provision_id": "law:감염병의예방및관리에관한법률시행규칙#JO0032"
+        "provision_id": "law:감염병의예방및관리에관한법률시행규칙#JO0032",
+        "scheduled": [
+          {
+            "enforcement_date": "20261210",
+            "change": "개정",
+            "content": "제32조(감염병환자등의 입원 통지 등)\n① 질병관리청장, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장은 법 제43조 및 제43조의2에 따라 입원ㆍ격리 및 입원해제ㆍ격리해제 통지를 하는 경우에는 별지 제22호서식의 입원ㆍ격리 및 입원해제ㆍ격리해제 통지서를 발급해야 한다. <개정 2020.9.11, 2023.12.29, 2026.12.3>\n② 질병관리청장, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장은 제1항에 따른 통지를 받은 입원ㆍ격리 또는 입원해제ㆍ격리해제 대상자와 그 보호자가 요청하는 경우 별지 제22호의2서식의 입원ㆍ격리 사실확인서를 발급해야 한다. <신설 2023.12.29, 2026.12.3>"
+          }
+        ]
       },
       {
         "article_no": "제33조",
@@ -17345,8 +17352,10 @@
   "provision_id": "law:감염병의예방및관리에관한법률시행규칙#DOC",
   "addendum_provision_id": "law:감염병의예방및관리에관한법률시행규칙#ADDENDUM",
   "amendment_provision_id": "law:감염병의예방및관리에관한법률시행규칙#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20261210"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "감염병의 예방 및 관리에 관한 법률/시행규칙/감염병의 예방 및 관리에 관한 법률 시행규칙.json"
 }
