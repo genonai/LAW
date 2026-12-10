@@ -7349,8 +7349,14 @@
   "version_signature": "82dbeaef441b9042"
  },
  "law:eflaw:000936": {
-  "collected_signature": "ec47da9db6e93247",
-  "content_hash": "f3a7780b42d44e77e3b21bb0e8c878c8954f6e3243344b2acc7fe5895c1601ff",
+  "attempt_run": "01a26080-4e1",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 40,
+   "chars": 7437
+  },
+  "collected_signature": "53d83f885cb5123a",
+  "content_hash": "623ffed0157ebbad81829040513f0c923167cf0bb3ecb6bad23e52fcefecc618",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286491&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "000936",
@@ -7358,16 +7364,19 @@
   "doc_type": "법률",
   "emitted_signature": "ec47da9db6e93247",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T01:30:23.130217+00:00",
-  "last_collected_at": "2026-08-23T01:32:41.753696+00:00",
+  "last_checked_at": "2026-12-10T15:09:13.092430+00:00",
+  "last_collected_at": "2026-12-10T15:10:23.934129+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "286491",
   "name": "군수품관리법",
   "payload_law_id": "000936",
+  "prev_name": null,
   "promulgation_date": "20260609",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "53d83f885cb5123a"
  },
@@ -22684,8 +22693,14 @@
   "version_signature": "a73673ca339bec44"
  },
  "law:eflaw:002652": {
-  "collected_signature": "44d56400050c8dbd",
-  "content_hash": "6c12c389bde572e75aaf89684d02a1bb975ab8c79e5135a30bc6afd454ed6907",
+  "attempt_run": "01a26080-4dd",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 153,
+   "chars": 95098
+  },
+  "collected_signature": "80d81da60fa7c4f9",
+  "content_hash": "44124e693c36a03172b0f76957e972a420c311c761f9ce454c5f5dafecc0673d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292671&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "002652",
@@ -22693,17 +22708,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "44d56400050c8dbd",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T19:04:15.715574+00:00",
-  "last_collected_at": "2026-08-22T19:18:40.034154+00:00",
+  "last_checked_at": "2026-12-10T15:09:11.344317+00:00",
+  "last_collected_at": "2026-12-10T15:14:30.821345+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "재정경제부,조달청",
   "mst": "292671",
   "name": "국가를 당사자로 하는 계약에 관한 법률 시행령",
   "payload_law_id": "002652",
+  "prev_name": null,
   "promulgation_date": "20261210",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "80d81da60fa7c4f9"
  },
  "law:eflaw:002653": {
@@ -81711,14 +81729,14 @@
   "version_signature": "acded179972d5908"
  },
  "law:eflaw:010516": {
-  "attempt_run": "01a25635-5d2",
+  "attempt_run": "01a26080-4e6",
   "attempts": 0,
   "body_stats": {
    "articles": 42,
-   "chars": 15920
+   "chars": 16543
   },
-  "collected_signature": "9538d680202368d6",
-  "content_hash": "ec9055f81e5299d99facbd52f649229ffd710e4bb07c5e3ec261c7ca90b212e3",
+  "collected_signature": "078a77f4122a81d7",
+  "content_hash": "734e126561ef9ba24a93321712c9f1c36ffa62e98904e024ff1fe28fecf41625",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292585&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "010516",
@@ -81728,8 +81746,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T15:11:08.188901+00:00",
-  "last_collected_at": "2026-12-08T15:13:55.358679+00:00",
+  "last_checked_at": "2026-12-10T15:09:14.128266+00:00",
+  "last_collected_at": "2026-12-10T15:11:01.265152+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "292585",
@@ -81738,7 +81756,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "078a77f4122a81d7"
  },
@@ -142839,8 +142857,14 @@
   "version_signature": "e7a00aecdb22046a"
  },
  "law:eflaw:015146": {
+  "attempt_run": "01a26080-4df",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 27,
+   "chars": 12415
+  },
   "collected_signature": "28d6442dd1b3acfe",
-  "content_hash": "0c68d79b65b85b83e16c42786da4e2b5f6b5547ede52c0b8b9dcaf4b05fa9e4e",
+  "content_hash": "8c79940cd66243c7de60858f731264cfbdcc8a58e30eaff4880bdbb32c29a447",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286713&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "015146",
@@ -142848,16 +142872,19 @@
   "doc_type": "법률",
   "emitted_signature": "28d6442dd1b3acfe",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T22:32:52.796736+00:00",
-  "last_collected_at": "2026-08-22T22:32:55.319300+00:00",
+  "last_checked_at": "2026-12-10T15:09:11.768848+00:00",
+  "last_collected_at": "2026-12-10T15:09:48.340776+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "286713",
   "name": "국방반도체 육성 및 지원에 관한 법률",
   "payload_law_id": "015146",
+  "prev_name": null,
   "promulgation_date": "20260609",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "28d6442dd1b3acfe"
  },
@@ -144753,14 +144780,14 @@
   "version_signature": "c095546d51933201"
  },
  "law:eflaw:015259": {
-  "attempt_run": "01a25630-ced",
+  "attempt_run": "01a26080-4e3",
   "attempts": 0,
   "body_stats": {
    "articles": 30,
    "chars": 17622
   },
   "collected_signature": "3f17f599696875fd",
-  "content_hash": "67ef09947a93e625ca61a1d22a4b5af836497e3932f002a859e5e4a2820d6eb0",
+  "content_hash": "a8060875912a4cd38ec50e663af486ea873ba5bd7c6a59e6edc4f91556a0f163",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292367&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "015259",
@@ -144770,8 +144797,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T15:06:13.430031+00:00",
-  "last_collected_at": "2026-12-08T15:06:17.728775+00:00",
+  "last_checked_at": "2026-12-10T15:09:12.316072+00:00",
+  "last_collected_at": "2026-12-10T15:11:26.409684+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "292367",
@@ -144780,7 +144807,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "3f17f599696875fd"
  },
@@ -144849,14 +144876,14 @@
   "version_signature": "314c7fc9d428d651"
  },
  "law:eflaw:015264": {
-  "attempt_run": "01a25630-cec",
+  "attempt_run": "01a26080-4e4",
   "attempts": 0,
   "body_stats": {
    "articles": 8,
    "chars": 2077
   },
   "collected_signature": "ebc2104847dc5629",
-  "content_hash": "43f254077925b8f0297c5f85adc1f67ad5160771237872b56bb22621d8361479",
+  "content_hash": "be57ab708081ed4c90fc5035a78d7c069b2f4b54ec5073cc5024b0eb2d009f8b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292659&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "015264",
@@ -144866,8 +144893,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T15:06:11.028221+00:00",
-  "last_collected_at": "2026-12-08T15:06:15.720320+00:00",
+  "last_checked_at": "2026-12-10T15:09:15.229852+00:00",
+  "last_collected_at": "2026-12-10T15:10:19.347566+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "292659",
@@ -144876,7 +144903,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "ebc2104847dc5629"
  },
