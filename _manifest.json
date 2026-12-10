@@ -2414,14 +2414,14 @@
   "version_signature": "c8fda70aa32cf1e5"
  },
  "law:eflaw:000218": {
-  "attempt_run": "01a1b2a9-9ad",
+  "attempt_run": "01a260af-b38",
   "attempts": 0,
   "body_stats": {
    "articles": 106,
-   "chars": 45012
+   "chars": 45037
   },
-  "collected_signature": "688a235f479b08ee",
-  "content_hash": "bb1f96a9127bb2604bec247f357bae6edc0b2920e74ebf875ffa7b097c63f8ca",
+  "collected_signature": "10700c3d0d4ad08f",
+  "content_hash": "378e70c74c45576712641baa21f1360bcafce86be1d24d4f125d46de47a53b37",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286763&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "000218",
@@ -2431,8 +2431,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T21:00:22.873042+00:00",
-  "last_collected_at": "2026-11-06T21:04:45.778700+00:00",
+  "last_checked_at": "2026-12-10T16:01:01.854989+00:00",
+  "last_collected_at": "2026-12-10T16:07:03.027280+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "보건복지부",
   "mst": "286763",
@@ -2441,8 +2441,8 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "10700c3d0d4ad08f"
  },
  "law:eflaw:000219": {
@@ -16576,14 +16576,14 @@
   "version_signature": "e21f9cd7a60cec69"
  },
  "law:eflaw:001788": {
-  "attempt_run": "01a1d074-961",
+  "attempt_run": "01a260af-b3d",
   "attempts": 0,
   "body_stats": {
    "articles": 156,
-   "chars": 77832
+   "chars": 77900
   },
-  "collected_signature": "b9eb92b430ebdad5",
-  "content_hash": "8811270ee6b579c348a996a4553439dfa2ff8ab2f5250da2204ea31b280139c0",
+  "collected_signature": "0ca30c68ba307e6b",
+  "content_hash": "4d63259939d544fa4cd06ac871fb4a8d449c1ae76bc3fdcead9e35603218db96",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286719&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "001788",
@@ -16593,8 +16593,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-12T15:51:04.670403+00:00",
-  "last_collected_at": "2026-11-12T15:57:22.324445+00:00",
+  "last_checked_at": "2026-12-10T16:00:58.011987+00:00",
+  "last_collected_at": "2026-12-10T16:10:41.249285+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "보건복지부,질병관리청",
   "mst": "286719",
@@ -16603,8 +16603,8 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 5,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "0ca30c68ba307e6b"
  },
  "law:eflaw:001790": {
@@ -56390,14 +56390,14 @@
   "version_signature": "9721dde85697db44"
  },
  "law:eflaw:007863": {
-  "attempt_run": "01a25b5d-ac3",
+  "attempt_run": "01a260af-b36",
   "attempts": 0,
   "body_stats": {
    "articles": 149,
-   "chars": 66614
+   "chars": 66705
   },
-  "collected_signature": "c2a23021a7673318",
-  "content_hash": "b74226541b5eee88cd9b8e853f2c3d721bcc7b484345d9283d7b35b6e9dee782",
+  "collected_signature": "697a36c1fb2e1afc",
+  "content_hash": "0e893107630e13ce3d7901d99c5ec3d1974b9a0ab68192e615a455210f15fd7f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292627&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "007863",
@@ -56407,8 +56407,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-09T15:13:19.894832+00:00",
-  "last_collected_at": "2026-12-09T15:25:29.048204+00:00",
+  "last_checked_at": "2026-12-10T16:00:57.504440+00:00",
+  "last_collected_at": "2026-12-10T16:13:31.847135+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "보건복지부,질병관리청",
   "mst": "292627",
@@ -56417,7 +56417,7 @@
   "prev_name": null,
   "promulgation_date": "20261209",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "697a36c1fb2e1afc"
  },
@@ -66549,14 +66549,14 @@
   "version_signature": "0505a551e982d9ed"
  },
  "law:eflaw:009514": {
-  "attempt_run": "01a1b2ae-5a9",
+  "attempt_run": "01a260af-b3f",
   "attempts": 0,
   "body_stats": {
    "articles": 103,
-   "chars": 63889
+   "chars": 64488
   },
-  "collected_signature": "7877c366eea89c6e",
-  "content_hash": "1d6c686dbe53362065f07e7b64eb897808f631855156a29b443f1760e2d394d9",
+  "collected_signature": "cc4031d51608202f",
+  "content_hash": "b38fa47dd5dcf2060fee8b0a79f3fade2882c92bdc3f61aa662689897a926f5b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286715&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "009514",
@@ -66566,8 +66566,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T21:05:37.794511+00:00",
-  "last_collected_at": "2026-11-06T21:10:51.724448+00:00",
+  "last_checked_at": "2026-12-10T16:00:58.715865+00:00",
+  "last_collected_at": "2026-12-10T16:07:56.043999+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "보건복지부,식품의약품안전처",
   "mst": "286715",
@@ -66576,8 +66576,8 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 6,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "cc4031d51608202f"
  },
  "law:eflaw:009516": {
@@ -66963,14 +66963,14 @@
   "version_signature": "a0ee3f44d7a6ac8b"
  },
  "law:eflaw:009542": {
-  "attempt_run": "01a1b297-2c6",
+  "attempt_run": "01a260af-b3a",
   "attempts": 0,
   "body_stats": {
    "articles": 45,
    "chars": 16459
   },
-  "collected_signature": "3831341268758a5f",
-  "content_hash": "7f6a5788eb2572feefb03cc37fd8b1b70e674f9e70fd4039bba83451ef6d5210",
+  "collected_signature": "d2eccd7cbfb971e4",
+  "content_hash": "038aa761438d652fe9991c4daf47af873f72f5f1d8d72748cd30f2ca02f236e6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286817&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "009542",
@@ -66980,8 +66980,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:40:16.278319+00:00",
-  "last_collected_at": "2026-11-06T20:43:17.959449+00:00",
+  "last_checked_at": "2026-12-10T16:00:59.440135+00:00",
+  "last_collected_at": "2026-12-10T16:02:45.094209+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "고용노동부",
   "mst": "286817",
@@ -66990,8 +66990,8 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "d2eccd7cbfb971e4"
  },
  "law:eflaw:009543": {
@@ -70042,14 +70042,14 @@
   "version_signature": "e0aa71b0d3582665"
  },
  "law:eflaw:009740": {
-  "attempt_run": "01a25b5d-ac5",
+  "attempt_run": "01a260af-b3b",
   "attempts": 0,
   "body_stats": {
    "articles": 97,
-   "chars": 75296
+   "chars": 75555
   },
-  "collected_signature": "d7e8d1e3b6a93f85",
-  "content_hash": "88e7645e8501df5bc7b80514a97d3781f306f63e51e4bb1a639397120b840996",
+  "collected_signature": "49dd4ecd8f065516",
+  "content_hash": "543af5953533a1bc6af972e02ff87373875386d9ed9cdfac90247594e4c20423",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292663&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "009740",
@@ -70059,8 +70059,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-09T15:13:17.484797+00:00",
-  "last_collected_at": "2026-12-09T15:29:06.090680+00:00",
+  "last_checked_at": "2026-12-10T16:01:00.651439+00:00",
+  "last_collected_at": "2026-12-10T16:13:54.806743+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "식품의약품안전처",
   "mst": "292663",
@@ -70069,7 +70069,7 @@
   "prev_name": null,
   "promulgation_date": "20261209",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "49dd4ecd8f065516"
  },
