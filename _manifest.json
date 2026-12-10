@@ -2024,14 +2024,14 @@
   "version_signature": "14604a903de8fa95"
  },
  "law:eflaw:000184": {
-  "attempt_run": "01a1b3ba-971",
+  "attempt_run": "01a260bf-f4b",
   "attempts": 0,
   "body_stats": {
    "articles": 53,
-   "chars": 18730
+   "chars": 18887
   },
-  "collected_signature": "5db354eaa09fdd5f",
-  "content_hash": "aa4a958721e48f428516454a5a024eb87b294ca5e5eae262320512893be508d7",
+  "collected_signature": "45e681d58bd150c0",
+  "content_hash": "15e0711892ec36d924dadd65d7425f4bfa65226f4e9a87e1fbc3d60015e9531b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286821&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "000184",
@@ -2041,8 +2041,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T01:58:34.477328+00:00",
-  "last_collected_at": "2026-11-07T02:00:25.229017+00:00",
+  "last_checked_at": "2026-12-10T16:18:44.880290+00:00",
+  "last_collected_at": "2026-12-10T16:20:04.654970+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:26.471052+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
@@ -2053,7 +2053,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "45e681d58bd150c0"
  },
@@ -3365,14 +3365,14 @@
   "version_signature": "1b139643a735f069"
  },
  "law:eflaw:000325": {
-  "attempt_run": "01a1b3bd-770",
+  "attempt_run": "01a260bf-f4d",
   "attempts": 0,
   "body_stats": {
    "articles": 27,
-   "chars": 6589
+   "chars": 6495
   },
-  "collected_signature": "8182115431a4b764",
-  "content_hash": "5e0f2bb1daf98a213fc1c205f204657f12008e13bb5d011bab7edf8835a509d9",
+  "collected_signature": "83e38dd36ca6e989",
+  "content_hash": "5ab9b6734b812c9d5e391fe06b61769fbbeb4996aa297e952acaee73c2cad037",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286709&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "000325",
@@ -3382,8 +3382,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T02:01:41.599393+00:00",
-  "last_collected_at": "2026-11-07T02:02:22.444700+00:00",
+  "last_checked_at": "2026-12-10T16:18:43.768485+00:00",
+  "last_collected_at": "2026-12-10T16:20:03.302321+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "우주항공청",
   "mst": "286709",
@@ -3392,7 +3392,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "83e38dd36ca6e989"
  },
@@ -39527,14 +39527,14 @@
   "version_signature": "d71f4688e8e73c9b"
  },
  "law:eflaw:005518": {
-  "attempt_run": "01a256a5-781",
+  "attempt_run": "01a260bf-f4e",
   "attempts": 0,
   "body_stats": {
    "articles": 29,
-   "chars": 6938
+   "chars": 6970
   },
-  "collected_signature": "b4c8c00f88572970",
-  "content_hash": "071273c64d310ca9bdb67169ce81f9a74fa7f18e7808e8b5f29d2c00742fd5ca",
+  "collected_signature": "5d4a60df380b6d64",
+  "content_hash": "947de719e5eb5e45d9d2dcdad70777e4304dd2a8b904c710a4b7ab7d4f5e81d6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292591&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "005518",
@@ -39544,8 +39544,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T17:13:34.832853+00:00",
-  "last_collected_at": "2026-12-08T17:15:01.145397+00:00",
+  "last_checked_at": "2026-12-10T16:18:46.657185+00:00",
+  "last_collected_at": "2026-12-10T16:20:17.987487+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "우주항공청",
   "mst": "292591",
@@ -39554,7 +39554,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "5d4a60df380b6d64"
  },
@@ -51520,9 +51520,14 @@
   "version_signature": "66caca5b81340ff8"
  },
  "law:eflaw:007138": {
+  "attempt_run": "01a260bf-f46",
   "attempts": 0,
-  "collected_signature": "ebd20fc2f467a5d4",
-  "content_hash": "9d9207a1dc728cddde921e5d1e451b48764ecf56bbd45765943123d4c4799de7",
+  "body_stats": {
+   "articles": 25,
+   "chars": 10269
+  },
+  "collected_signature": "25c225c85769735d",
+  "content_hash": "86b877c6eff04fc7b611471870b3fd288298abcaea2d9adca76cf2120f304abb",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292693&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "007138",
@@ -51530,9 +51535,10 @@
   "doc_type": "성평등가족부령",
   "emitted_signature": "ebd20fc2f467a5d4",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-27T08:39:01.799368+00:00",
-  "last_collected_at": "2026-08-27T08:45:04.369389+00:00",
+  "last_checked_at": "2026-12-10T16:18:45.478245+00:00",
+  "last_collected_at": "2026-12-10T16:20:41.285547+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:32.969542+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
@@ -51540,8 +51546,10 @@
   "mst": "292693",
   "name": "한부모가족지원법 시행규칙",
   "payload_law_id": "007138",
+  "prev_name": null,
   "promulgation_date": "20261210",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "25c225c85769735d"
  },
@@ -59869,14 +59877,14 @@
   "version_signature": "f27bbfffcf1cc80f"
  },
  "law:eflaw:008567": {
-  "attempt_run": "01a1d07f-346",
+  "attempt_run": "01a260bf-f45",
   "attempts": 0,
   "body_stats": {
    "articles": 158,
-   "chars": 101699
+   "chars": 101689
   },
-  "collected_signature": "7d32c069e180732f",
-  "content_hash": "36ac0c185ed4419f5b9b5a6e31d820e87e155e2a804868433cccee6d073907cf",
+  "collected_signature": "862f503021fe8a26",
+  "content_hash": "6b6dd8331a15f00a9743bcd1c383121917c749d08c632e8ec344bda08cfd4f77",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291947&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "008567",
@@ -59886,8 +59894,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-12T16:02:43.228501+00:00",
-  "last_collected_at": "2026-11-12T16:17:58.950343+00:00",
+  "last_checked_at": "2026-12-10T16:18:42.689086+00:00",
+  "last_collected_at": "2026-12-10T16:26:15.120766+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "기후에너지환경부",
@@ -59897,8 +59905,8 @@
   "prev_name": null,
   "promulgation_date": "20261112",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "862f503021fe8a26"
  },
  "law:eflaw:008570": {
@@ -80128,8 +80136,14 @@
   "version_signature": "c02e1065000a384e"
  },
  "law:eflaw:010423": {
-  "collected_signature": "f80527ea82f14e93",
-  "content_hash": "915d72303f31c2f32c96ff412e2de0305d4174167b7d464a6b302c8026b08d23",
+  "attempt_run": "01a260bf-f49",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 51,
+   "chars": 14595
+  },
+  "collected_signature": "39061aa04fb5ef14",
+  "content_hash": "72ee49aa073edde760450d582dd31de369a37d8821b375eeb70a362d1c887736",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=282101&type=HTML&mobileYn=&efYd=20251226",
   "doc_domain": "law",
   "doc_id": "010423",
@@ -80137,17 +80151,20 @@
   "doc_type": "해양수산부령",
   "emitted_signature": "f80527ea82f14e93",
   "enforcement_date": "20251226",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T08:34:52.553399+00:00",
-  "last_collected_at": "2026-08-26T08:40:46.264337+00:00",
+  "last_checked_at": "2026-12-10T16:18:43.084606+00:00",
+  "last_collected_at": "2026-12-10T16:21:51.507581+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "해양수산부",
   "mst": "282101",
   "name": "해양생태계의 보전 및 관리에 관한 법률 시행규칙",
   "payload_law_id": "010423",
+  "prev_name": null,
   "promulgation_date": "20251226",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "39061aa04fb5ef14"
  },
  "law:eflaw:010425": {
