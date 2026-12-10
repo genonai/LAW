@@ -14224,13 +14224,14 @@
   "version_signature": "2024dde2ff9c517a"
  },
  "law:eflaw:001627": {
+  "attempt_run": "01a26085-b71",
   "attempts": 0,
   "body_stats": {
    "articles": 56,
-   "chars": 23966
+   "chars": 24218
   },
-  "collected_signature": "42382508fb01ada0",
-  "content_hash": "58c86dea2e01599582b7839ff209919db915dd238f4d081789d78bdff652b5a6",
+  "collected_signature": "d7f660a951f4e0da",
+  "content_hash": "6de3ade0db06f3df8bacb2592c786da7e4786e12248e3a3b4a24276a3b8b78d2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286749&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "001627",
@@ -14240,8 +14241,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T16:56:44.978567+00:00",
-  "last_collected_at": "2026-10-02T17:00:37.914790+00:00",
+  "last_checked_at": "2026-12-10T15:15:07.091272+00:00",
+  "last_collected_at": "2026-12-10T15:18:09.145997+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "286749",
@@ -14249,7 +14250,8 @@
   "payload_law_id": "001627",
   "prev_name": null,
   "promulgation_date": "20260609",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "d7f660a951f4e0da"
  },
@@ -14277,13 +14279,14 @@
   "version_signature": "838b1220ab5b59f4"
  },
  "law:eflaw:001629": {
+  "attempt_run": "01a26085-b74",
   "attempts": 0,
   "body_stats": {
    "articles": 112,
-   "chars": 50741
+   "chars": 51203
   },
-  "collected_signature": "8d4d4d0c2b3bbd57",
-  "content_hash": "2be2fcf3e75b984a8646384e9707a284fa07549b8a1ccb5fc7bb1c05aa327a6e",
+  "collected_signature": "9cf333b5b5e8b061",
+  "content_hash": "c6e4c73cafdb6d4b76b64df998b4c0f69543c17f4bb28d7d443bcf810318539d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290773&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "001629",
@@ -14293,8 +14296,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T16:56:44.651946+00:00",
-  "last_collected_at": "2026-10-02T17:01:34.426572+00:00",
+  "last_checked_at": "2026-12-10T15:15:08.116325+00:00",
+  "last_collected_at": "2026-12-10T15:19:20.772565+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "290773",
@@ -14302,7 +14305,8 @@
   "payload_law_id": "001629",
   "prev_name": null,
   "promulgation_date": "20260804",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "9cf333b5b5e8b061"
  },
@@ -24575,14 +24579,14 @@
   "version_signature": "59fca7e0e29f1fb1"
  },
  "law:eflaw:003027": {
-  "attempt_run": "01a25635-5d1",
+  "attempt_run": "01a26085-b70",
   "attempts": 0,
   "body_stats": {
    "articles": 61,
-   "chars": 28129
+   "chars": 28967
   },
-  "collected_signature": "3c7252a0dbc877f2",
-  "content_hash": "3febb23746462ad0706923de064504a7cb7faa5823ae2d50916051cd9f31c230",
+  "collected_signature": "65ea9c06b0d45b8a",
+  "content_hash": "c09d9be62b5bae459f861ac79167acff651af13a172fc98cc95f85564be60a63",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292369&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "003027",
@@ -24592,8 +24596,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T15:11:09.038640+00:00",
-  "last_collected_at": "2026-12-08T15:16:41.793122+00:00",
+  "last_checked_at": "2026-12-10T15:15:08.988506+00:00",
+  "last_collected_at": "2026-12-10T15:20:02.818306+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "292369",
@@ -24602,7 +24606,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "65ea9c06b0d45b8a"
  },
@@ -83055,8 +83059,14 @@
   "version_signature": "329e01feaf6fd740"
  },
  "law:eflaw:010595": {
-  "collected_signature": "d3f3a15b45f18335",
-  "content_hash": "63e1295acd1200a914e3447af6060482d97bef14cae0b15df134f6ff3c13327b",
+  "attempt_run": "01a26085-b6b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 20,
+   "chars": 6884
+  },
+  "collected_signature": "7c3dfd8a73226af5",
+  "content_hash": "e83ab86ff8e671b6c93c75f0b576cec153194749d856a2c2264263e4dcd45327",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286699&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "010595",
@@ -83064,16 +83074,19 @@
   "doc_type": "법률",
   "emitted_signature": "d3f3a15b45f18335",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T01:42:11.333535+00:00",
-  "last_collected_at": "2026-08-23T01:43:32.456622+00:00",
+  "last_checked_at": "2026-12-10T15:15:05.849650+00:00",
+  "last_collected_at": "2026-12-10T15:16:54.532576+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "286699",
   "name": "군인복지기본법",
   "payload_law_id": "010595",
+  "prev_name": null,
   "promulgation_date": "20260609",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "7c3dfd8a73226af5"
  },
@@ -110206,8 +110219,14 @@
   "version_signature": "d92364a179b3c073"
  },
  "law:eflaw:012438": {
-  "collected_signature": "1fc39746618d1bb9",
-  "content_hash": "04aa207a2eaf15ad4f63f30c0c08ce6c338b83248099beac6835befa2603dd0b",
+  "attempt_run": "01a26085-b75",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 62,
+   "chars": 14992
+  },
+  "collected_signature": "c1920702d502c2bd",
+  "content_hash": "6cec5e6339d21f58570c8ab193ed7757c3ba142b9050e85b8bd7e1dbb8d639ed",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286751&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "012438",
@@ -110215,16 +110234,19 @@
   "doc_type": "법률",
   "emitted_signature": "1fc39746618d1bb9",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T01:58:53.906145+00:00",
-  "last_collected_at": "2026-08-23T02:00:06.435971+00:00",
+  "last_checked_at": "2026-12-10T15:15:10.374198+00:00",
+  "last_collected_at": "2026-12-10T15:16:33.984820+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "286751",
   "name": "군인의 지위 및 복무에 관한 기본법",
   "payload_law_id": "012438",
+  "prev_name": null,
   "promulgation_date": "20260609",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "c1920702d502c2bd"
  },
@@ -112225,14 +112247,14 @@
   "version_signature": "ea5f74df890ee068"
  },
  "law:eflaw:012591": {
-  "attempt_run": "01a25635-5cf",
+  "attempt_run": "01a26085-b6c",
   "attempts": 0,
   "body_stats": {
    "articles": 55,
-   "chars": 25433
+   "chars": 25450
   },
-  "collected_signature": "34219e175683160d",
-  "content_hash": "1940b2b1281ca5185fa3ecc722d394f0112c69fd9b5514e7fedeaf5a73226f95",
+  "collected_signature": "2cb5a630ca225edf",
+  "content_hash": "cb599503336a13e271eb79ce824a31367eaab5927da418d0c4344abfabddc6e0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292583&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "012591",
@@ -112242,8 +112264,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T15:11:10.547061+00:00",
-  "last_collected_at": "2026-12-08T15:15:39.610113+00:00",
+  "last_checked_at": "2026-12-10T15:15:06.351422+00:00",
+  "last_collected_at": "2026-12-10T15:19:19.457066+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
   "mst": "292583",
@@ -112252,7 +112274,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "2cb5a630ca225edf"
  },
