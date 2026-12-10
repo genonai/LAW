@@ -14072,14 +14072,14 @@
   "version_signature": "a2b30b06c6836e6d"
  },
  "law:eflaw:001619": {
-  "attempt_run": "01a1b297-2c1",
+  "attempt_run": "01a260a7-39a",
   "attempts": 0,
   "body_stats": {
    "articles": 29,
-   "chars": 11413
+   "chars": 11457
   },
-  "collected_signature": "7c7d3012701dd769",
-  "content_hash": "b12ef16d0c04a4ee0694638306521ac7890b800c2d5e65a3a2bffa7685ff0f60",
+  "collected_signature": "7840cc60fe5f3fa8",
+  "content_hash": "f11ec06d442079c7fa5e26e4451f731f57884a6a4bcd8149637bc589f0c639a6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286865&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "001619",
@@ -14089,8 +14089,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:40:15.563010+00:00",
-  "last_collected_at": "2026-11-06T20:42:18.283476+00:00",
+  "last_checked_at": "2026-12-10T15:51:46.444872+00:00",
+  "last_collected_at": "2026-12-10T15:53:05.821329+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
@@ -14100,7 +14100,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "7840cc60fe5f3fa8"
  },
@@ -40281,14 +40281,14 @@
   "version_signature": "9ae5299f8ef5b750"
  },
  "law:eflaw:005634": {
-  "attempt_run": "01a25669-b12",
+  "attempt_run": "01a260a7-396",
   "attempts": 0,
   "body_stats": {
    "articles": 46,
-   "chars": 21187
+   "chars": 21277
   },
-  "collected_signature": "b35a3b0e4c1ca6a9",
-  "content_hash": "0e6b74e01307185fc52678eb5b59e5e169bf171ad60a938bf2366f780fd23825",
+  "collected_signature": "a9018b053e7d80d7",
+  "content_hash": "39daa8925ddf0bf6df8776d5b8b339da047edb719fef8c7978ef7ac7d8c262e0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292589&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "005634",
@@ -40298,8 +40298,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T16:08:20.798506+00:00",
-  "last_collected_at": "2026-12-08T16:11:26.901865+00:00",
+  "last_checked_at": "2026-12-10T15:51:44.042352+00:00",
+  "last_collected_at": "2026-12-10T15:56:22.686585+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부",
@@ -40309,7 +40309,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "a9018b053e7d80d7"
  },
@@ -69124,14 +69124,14 @@
   "version_signature": "ab8184748e810f78"
  },
  "law:eflaw:009683": {
-  "attempt_run": "01a1b27d-0f1",
+  "attempt_run": "01a260a7-392",
   "attempts": 0,
   "body_stats": {
    "articles": 139,
-   "chars": 74624
+   "chars": 75498
   },
-  "collected_signature": "c34086714de44c1d",
-  "content_hash": "0fee39f8a1d7e8d07e41bee99453f7462e5343a53afc634792622726136bf756",
+  "collected_signature": "5742ccef908cdb34",
+  "content_hash": "48cf700f24eab6ad8ce07f5e05fc36f765bd3ccae14faaf3c718844fdcd8fe85",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286743&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "009683",
@@ -69141,8 +69141,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:11:43.348893+00:00",
-  "last_collected_at": "2026-11-06T20:18:32.811970+00:00",
+  "last_checked_at": "2026-12-10T15:51:43.203363+00:00",
+  "last_collected_at": "2026-12-10T15:58:41.465600+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "기후에너지환경부",
   "mst": "286743",
@@ -69151,7 +69151,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "5742ccef908cdb34"
  },
@@ -71670,8 +71670,14 @@
   "version_signature": "33c499ea21af10af"
  },
  "law:eflaw:009890": {
-  "collected_signature": "41bf54ad7a42e8b0",
-  "content_hash": "9faf5491d681fc6a9d164a7a30b4bcde28b0f89ad8623229bb54902b4a86059d",
+  "attempt_run": "01a260a7-394",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 144,
+   "chars": 60457
+  },
+  "collected_signature": "a13f8a51ba943410",
+  "content_hash": "ac697e989f9a9cdb0b183655ee8182858b7a0ad3824cab6bb594ab4fa6555824",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292709&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "009890",
@@ -71679,16 +71685,19 @@
   "doc_type": "기후에너지환경부령",
   "emitted_signature": "41bf54ad7a42e8b0",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T10:49:53.195339+00:00",
-  "last_collected_at": "2026-08-24T11:08:30.560748+00:00",
+  "last_checked_at": "2026-12-10T15:51:41.895306+00:00",
+  "last_collected_at": "2026-12-10T16:00:15.576912+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "기후에너지환경부",
   "mst": "292709",
   "name": "야생생물 보호 및 관리에 관한 법률 시행규칙",
   "payload_law_id": "009890",
+  "prev_name": null,
   "promulgation_date": "20261210",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "a13f8a51ba943410"
  },
@@ -71716,14 +71725,14 @@
   "version_signature": "28f377e0021af416"
  },
  "law:eflaw:009892": {
-  "attempt_run": "01a232ae-7db",
+  "attempt_run": "01a260a7-39b",
   "attempts": 0,
   "body_stats": {
    "articles": 60,
-   "chars": 24148
+   "chars": 24184
   },
-  "collected_signature": "1c07a95b93a499b5",
-  "content_hash": "b75943c3a525973cba0a1d4d8695860cdfdbf6b88b81cf6841c45f8ce05650d1",
+  "collected_signature": "6bef371c6dd0f9fb",
+  "content_hash": "0d27e850a69c266a9f24d3b6e8458262e2d2a4c0b87759f126a880c68744927c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292299&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "009892",
@@ -71733,8 +71742,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T17:37:07.710341+00:00",
-  "last_collected_at": "2026-12-01T17:44:58.077436+00:00",
+  "last_checked_at": "2026-12-10T15:51:42.418937+00:00",
+  "last_collected_at": "2026-12-10T15:59:11.436758+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "기후에너지환경부",
   "mst": "292299",
@@ -71743,7 +71752,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "6bef371c6dd0f9fb"
  },
@@ -118016,14 +118025,14 @@
   "version_signature": "6e78b204dbc32ed6"
  },
  "law:eflaw:013219": {
-  "attempt_run": "01a1b292-5dd",
+  "attempt_run": "01a260a7-398",
   "attempts": 0,
   "body_stats": {
    "articles": 23,
-   "chars": 7125
+   "chars": 7258
   },
-  "collected_signature": "46d29f0133cb8ea6",
-  "content_hash": "9057e56ebce9fd679fcbed35f81d5f659daa6cbbaaeff035d2475b6845d58fe2",
+  "collected_signature": "4ce7e57889819caf",
+  "content_hash": "8a6ebc1654d03266a8581d2eac7084b27a668b810eb4b19738408cf0777036fb",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286783&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "013219",
@@ -118033,8 +118042,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:35:01.424990+00:00",
-  "last_collected_at": "2026-11-06T20:35:55.800530+00:00",
+  "last_checked_at": "2026-12-10T15:51:44.812265+00:00",
+  "last_collected_at": "2026-12-10T15:52:27.834855+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "성평등가족부",
   "mst": "286783",
@@ -118043,7 +118052,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "4ce7e57889819caf"
  },
