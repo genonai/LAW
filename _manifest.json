@@ -51838,8 +51838,14 @@
   "version_signature": "f6ba87728e33b74b"
  },
  "law:eflaw:007196": {
-  "collected_signature": "5089518464756632",
-  "content_hash": "2cab81beb820f8846516539d8f1efc1f54d852716bab0b6b7b9e19f32611eae7",
+  "attempt_run": "01a26097-4a5",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 26,
+   "chars": 7673
+  },
+  "collected_signature": "8f2a5fabc8791419",
+  "content_hash": "df637275fd99f984f52195c2db8b945dc2e0e78cdf0d0b5dba98eb817492c021",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292705&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "007196",
@@ -51847,16 +51853,19 @@
   "doc_type": "총리령",
   "emitted_signature": "5089518464756632",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T14:24:07.110044+00:00",
-  "last_collected_at": "2026-08-23T14:29:42.216459+00:00",
+  "last_checked_at": "2026-12-10T15:34:19.401829+00:00",
+  "last_collected_at": "2026-12-10T15:36:51.946249+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "공정거래위원회",
   "mst": "292705",
   "name": "방문판매 등에 관한 법률 시행규칙",
   "payload_law_id": "007196",
+  "prev_name": null,
   "promulgation_date": "20261210",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "8f2a5fabc8791419"
  },
@@ -92025,14 +92034,14 @@
   "version_signature": "b406f010f11fb1e9"
  },
  "law:eflaw:011209": {
-  "attempt_run": "01a1b180-412",
+  "attempt_run": "01a26097-4a0",
   "attempts": 0,
   "body_stats": {
    "articles": 29,
-   "chars": 16631
+   "chars": 17452
   },
-  "collected_signature": "096ba20a3f8052c0",
-  "content_hash": "90f8ed080f9db115916bff69a42a9560166f4a5b2fc1b2512b9932f26a770614",
+  "collected_signature": "1d83e696add531d5",
+  "content_hash": "c05f163ff2e31d3a1604e904b5a1804c07c87493e225e93b873efb7afc52a2bf",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286775&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "011209",
@@ -92042,8 +92051,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:35:36.147296+00:00",
-  "last_collected_at": "2026-11-06T15:37:49.918328+00:00",
+  "last_checked_at": "2026-12-10T15:34:21.704086+00:00",
+  "last_collected_at": "2026-12-10T15:37:05.084909+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "기후에너지환경부",
   "mst": "286775",
@@ -92052,7 +92061,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "1d83e696add531d5"
  },
@@ -94929,14 +94938,14 @@
   "version_signature": "9ead92470073ac1b"
  },
  "law:eflaw:011409": {
-  "attempt_run": "01a2325c-f67",
+  "attempt_run": "01a26097-4a7",
   "attempts": 0,
   "body_stats": {
    "articles": 23,
-   "chars": 11579
+   "chars": 11953
   },
-  "collected_signature": "94b10a4f74cdc72c",
-  "content_hash": "66eb12fc123d3f10b885afcd392e4e4c4db4682410d3deafc8a0cabcbcf2ab66",
+  "collected_signature": "5da38c3b634150ae",
+  "content_hash": "1bfc7050c58897b9bf092cf606ad651e03e76e4a068ceabdf3493cc9105a6ced",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292297&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "011409",
@@ -94946,8 +94955,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T16:08:05.220960+00:00",
-  "last_collected_at": "2026-12-01T16:11:30.902190+00:00",
+  "last_checked_at": "2026-12-10T15:34:20.192625+00:00",
+  "last_collected_at": "2026-12-10T15:37:18.879044+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "기후에너지환경부",
   "mst": "292297",
@@ -94956,13 +94965,19 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "5da38c3b634150ae"
  },
  "law:eflaw:011410": {
-  "collected_signature": "6acff9c53b99e625",
-  "content_hash": "53aefd70b53f88e6326688cf84bc5864a013fac90f606f6e23ed79f2c56e58b6",
+  "attempt_run": "01a26097-4a3",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 23,
+   "chars": 8613
+  },
+  "collected_signature": "60d07b97f8c51df0",
+  "content_hash": "10346042d0af75701175c1471bbe972813b9bd631eeaaa1df40fb3e249997bd5",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292721&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "011410",
@@ -94970,16 +94985,19 @@
   "doc_type": "기후에너지환경부령",
   "emitted_signature": "6acff9c53b99e625",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T13:09:25.344909+00:00",
-  "last_collected_at": "2026-08-23T13:14:02.170901+00:00",
+  "last_checked_at": "2026-12-10T15:34:18.088113+00:00",
+  "last_collected_at": "2026-12-10T15:36:15.381175+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "기후에너지환경부",
   "mst": "292721",
   "name": "물의 재이용 촉진 및 지원에 관한 법률 시행규칙",
   "payload_law_id": "011410",
+  "prev_name": null,
   "promulgation_date": "20261210",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "60d07b97f8c51df0"
  },
@@ -110205,14 +110223,14 @@
   "version_signature": "63e6cb1950ad4730"
  },
  "law:eflaw:012437": {
-  "attempt_run": "01a1b195-5cd",
+  "attempt_run": "01a26097-49e",
   "attempts": 0,
   "body_stats": {
    "articles": 30,
-   "chars": 12681
+   "chars": 12684
   },
-  "collected_signature": "9b1f172f260453ca",
-  "content_hash": "4175b9011b10336eb04026644c128732699faeb62f514d3b0f433ce352e135aa",
+  "collected_signature": "d92364a179b3c073",
+  "content_hash": "09f1205cb8483e5e69f2c288e7f584aa1922f1c5f7bfc49f24b61e411e15df10",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286753&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "012437",
@@ -110222,8 +110240,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:58:42.878835+00:00",
-  "last_collected_at": "2026-11-06T16:00:22.832935+00:00",
+  "last_checked_at": "2026-12-10T15:34:17.620833+00:00",
+  "last_collected_at": "2026-12-10T15:35:59.593774+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "국방부,방위사업청",
   "mst": "286753",
@@ -110232,7 +110250,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "d92364a179b3c073"
  },
@@ -139570,14 +139588,14 @@
   "version_signature": "8b057eb5146c1da5"
  },
  "law:eflaw:014931": {
-  "attempt_run": "01a1b190-d5e",
+  "attempt_run": "01a26097-4a9",
   "attempts": 0,
   "body_stats": {
    "articles": 31,
-   "chars": 12684
+   "chars": 12829
   },
-  "collected_signature": "4f63741d794f3122",
-  "content_hash": "35bb053cd78cecfbfe716358de8e269addb68195c855ef739b9ad8518299def2",
+  "collected_signature": "e1ce358b4ec962b9",
+  "content_hash": "bf28f3038e4a19b2475955061435d18912f0f1a1c6d773b887fc7153fb25a969",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286823&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "014931",
@@ -139587,8 +139605,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:53:42.203792+00:00",
-  "last_collected_at": "2026-11-06T15:55:47.953067+00:00",
+  "last_checked_at": "2026-12-10T15:34:18.593967+00:00",
+  "last_collected_at": "2026-12-10T15:36:55.682689+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "방송미디어통신위원회",
   "mst": "286823",
@@ -139597,7 +139615,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "e1ce358b4ec962b9"
  },
