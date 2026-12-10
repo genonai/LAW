@@ -16220,14 +16220,14 @@
   "version_signature": "1b6b58bd91043cfd"
  },
  "law:eflaw:001765": {
-  "attempt_run": "01a1b37e-5b4",
+  "attempt_run": "01a260bb-f11",
   "attempts": 0,
   "body_stats": {
    "articles": 67,
-   "chars": 17996
+   "chars": 19018
   },
-  "collected_signature": "e4f30196f9f68001",
-  "content_hash": "1df6be8ef815011c48f2c82c33e1d68069d365ec66ea8d8adb00dc44dc31b3ae",
+  "collected_signature": "9fd723491665bebe",
+  "content_hash": "bc59c158012bd1d8a3043a2a7065b79d0a2b490dc1f0f3cbdedb8f191e7694f3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286819&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "001765",
@@ -16237,8 +16237,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T00:52:45.339442+00:00",
-  "last_collected_at": "2026-11-07T00:55:01.685769+00:00",
+  "last_checked_at": "2026-12-10T16:14:20.059854+00:00",
+  "last_collected_at": "2026-12-10T16:16:50.363764+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "고용노동부",
   "mst": "286819",
@@ -16247,7 +16247,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "9fd723491665bebe"
  },
@@ -36839,14 +36839,14 @@
   "version_signature": "d86cfc2066038228"
  },
  "law:eflaw:005146": {
-  "attempt_run": "01a20e19-511",
+  "attempt_run": "01a260bb-f14",
   "attempts": 0,
   "body_stats": {
    "articles": 50,
-   "chars": 14464
+   "chars": 15370
   },
-  "collected_signature": "80e4ce28a6b0c321",
-  "content_hash": "a8849b0fcb7641be67fd419f95153329d101366e0555e0c65a562747223c837c",
+  "collected_signature": "f78bec34045ff525",
+  "content_hash": "f02af455f2d511974abbf82f336a20b9af023f25306924991e28e7588b7c1a8a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291933&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "005146",
@@ -36856,8 +36856,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-24T15:07:51.817574+00:00",
-  "last_collected_at": "2026-11-24T15:11:49.306044+00:00",
+  "last_checked_at": "2026-12-10T16:14:20.862608+00:00",
+  "last_collected_at": "2026-12-10T16:18:02.764985+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "고용노동부",
   "mst": "291933",
@@ -36866,7 +36866,7 @@
   "prev_name": null,
   "promulgation_date": "20261124",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "f78bec34045ff525"
  },
@@ -64815,8 +64815,14 @@
   "version_signature": "5b464fa52d84de0b"
  },
  "law:eflaw:009356": {
-  "collected_signature": "732638f5a70d69a0",
-  "content_hash": "1f013dc31c09d3fda19851e68677fb92e7ef3900db806f8138fc3471b7cfd002",
+  "attempt_run": "01a260bb-f0f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 17,
+   "chars": 6397
+  },
+  "collected_signature": "088b03e760c88c38",
+  "content_hash": "25d833c74eb1e7f77926811ac0e0581f1eea550c2aac63f76aea52e3c68d1e00",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292707&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "009356",
@@ -64824,16 +64830,19 @@
   "doc_type": "총리령",
   "emitted_signature": "732638f5a70d69a0",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T04:19:04.294296+00:00",
-  "last_collected_at": "2026-08-25T04:21:14.496047+00:00",
+  "last_checked_at": "2026-12-10T16:14:23.712976+00:00",
+  "last_collected_at": "2026-12-10T16:15:57.001743+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "공정거래위원회",
   "mst": "292707",
   "name": "전자상거래 등에서의 소비자보호에 관한 법률 시행규칙",
   "payload_law_id": "009356",
+  "prev_name": null,
   "promulgation_date": "20261210",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "088b03e760c88c38"
  },
@@ -80429,14 +80438,14 @@
   "version_signature": "8fbd928d7238b284"
  },
  "law:eflaw:010437": {
-  "attempt_run": "01a1b2ed-238",
+  "attempt_run": "01a260bb-f0d",
   "attempts": 0,
   "body_stats": {
    "articles": 64,
-   "chars": 28356
+   "chars": 28939
   },
-  "collected_signature": "b12d46cb78918b42",
-  "content_hash": "0ffeb30805077b051cabe92b4c8e91dd450f268e1120556e934993764513d317",
+  "collected_signature": "9fa27b44319521bc",
+  "content_hash": "069359df433c922fc933d9887f275d3ee2eab687c6404bc674985a361b6f089a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286767&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "010437",
@@ -80446,8 +80455,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:14:12.380508+00:00",
-  "last_collected_at": "2026-11-06T22:17:13.998148+00:00",
+  "last_checked_at": "2026-12-10T16:14:19.629634+00:00",
+  "last_collected_at": "2026-12-10T16:17:43.613707+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "기후에너지환경부",
   "mst": "286767",
@@ -80456,7 +80465,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "9fa27b44319521bc"
  },
@@ -83539,8 +83548,14 @@
   "version_signature": "a17a9ec172edf934"
  },
  "law:eflaw:010622": {
-  "collected_signature": "81519b4f0654af88",
-  "content_hash": "d0276bdf77a7c30a880b39d4a3ec55fb56df37c232e61ab5c98b93541935d451",
+  "attempt_run": "01a260bb-f17",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 30,
+   "chars": 11798
+  },
+  "collected_signature": "addaf4993274feab",
+  "content_hash": "f40ab481c693f882982a1bf11646732e9e9adb6a1355435147508848b2a83f5b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292691&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "010622",
@@ -83548,16 +83563,19 @@
   "doc_type": "기후에너지환경부령",
   "emitted_signature": "81519b4f0654af88",
   "enforcement_date": "20261210",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T03:00:33.155176+00:00",
-  "last_collected_at": "2026-08-25T03:04:10.649479+00:00",
+  "last_checked_at": "2026-12-10T16:14:22.667662+00:00",
+  "last_collected_at": "2026-12-10T16:17:47.156379+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "기후에너지환경부",
   "mst": "292691",
   "name": "전기ㆍ전자제품 및 자동차의 자원순환에 관한 법률 시행규칙",
   "payload_law_id": "010622",
+  "prev_name": null,
   "promulgation_date": "20261210",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "addaf4993274feab"
  },
@@ -116449,14 +116467,14 @@
   "version_signature": "54926de2d7ee39ea"
  },
  "law:eflaw:013070": {
-  "attempt_run": "01a1b2e2-f75",
+  "attempt_run": "01a260bb-f0b",
   "attempts": 0,
   "body_stats": {
    "articles": 30,
-   "chars": 10095
+   "chars": 10099
   },
-  "collected_signature": "d99859c15a230899",
-  "content_hash": "55a6ead122613b219cad0b70a56cb1efc2747dbc553bc46089dee6ae380da998",
+  "collected_signature": "24cd924cfdebdeb2",
+  "content_hash": "145b783eaa8422cf1577317ed56a928d69a799f04c0969505cdbaa2e852fe4ee",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286717&type=HTML&mobileYn=&efYd=20261210",
   "doc_domain": "law",
   "doc_id": "013070",
@@ -116466,8 +116484,8 @@
   "enforcement_date": "20261210",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:03:04.133664+00:00",
-  "last_collected_at": "2026-11-06T22:06:20.979144+00:00",
+  "last_checked_at": "2026-12-10T16:14:21.952738+00:00",
+  "last_collected_at": "2026-12-10T16:17:11.084077+00:00",
   "last_seen_at": "2026-12-10T15:00:27.367016+00:00",
   "ministry": "보건복지부",
   "mst": "286717",
@@ -116476,7 +116494,7 @@
   "prev_name": null,
   "promulgation_date": "20260609",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "24cd924cfdebdeb2"
  },
