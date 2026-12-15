@@ -26003,13 +26003,14 @@
   "version_signature": "4b5fbe58a2992456"
  },
  "law:eflaw:003263": {
+  "attempt_run": "01a27a4a-997",
   "attempts": 0,
   "body_stats": {
    "articles": 100,
-   "chars": 71177
+   "chars": 71430
   },
-  "collected_signature": "fef9d8d6324e3834",
-  "content_hash": "c45d9c42f7afb25a0f9606ef96aff3c4a60095b1abb924231fdabae60a2fb7e2",
+  "collected_signature": "5b09ff49d7b53113",
+  "content_hash": "4ab006495289ff20470f3ab7f04834729429eb580e1606711121bbafea3ba276",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292699&type=HTML&mobileYn=&efYd=20261215",
   "doc_domain": "law",
   "doc_id": "003263",
@@ -26019,8 +26020,8 @@
   "enforcement_date": "20261215",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T15:55:48.875659+00:00",
-  "last_collected_at": "2026-09-18T15:56:56.411382+00:00",
+  "last_checked_at": "2026-12-15T15:20:39.286914+00:00",
+  "last_collected_at": "2026-12-15T15:30:49.102121+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "농림축산식품부",
@@ -26029,8 +26030,9 @@
   "payload_law_id": "003263",
   "prev_name": null,
   "promulgation_date": "20261215",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "5b09ff49d7b53113"
  },
  "law:eflaw:003274": {
@@ -27011,8 +27013,14 @@
   "version_signature": "36e0cbd3668a8dad"
  },
  "law:eflaw:003438": {
-  "collected_signature": "9a3947d481831496",
-  "content_hash": "3d3ea847e87e0e0b0d7322ad729c76619b080183c6bc1f29c9c223e9e8c63457",
+  "attempt_run": "01a27a4a-99b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 60,
+   "chars": 16333
+  },
+  "collected_signature": "418a695ef1f3495f",
+  "content_hash": "7882f979f9ca46f78c7b39641445754ee8867effcc1457191ddb93915db8f4ee",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288725&type=HTML&mobileYn=&efYd=20260825",
   "doc_domain": "law",
   "doc_id": "003438",
@@ -27020,17 +27028,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "9a3947d481831496",
   "enforcement_date": "20260825",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-27T01:11:15.158009+00:00",
-  "last_collected_at": "2026-08-27T01:22:36.511023+00:00",
+  "last_checked_at": "2026-12-15T15:20:39.709633+00:00",
+  "last_collected_at": "2026-12-15T15:24:53.132559+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "국가보훈부",
   "mst": "288725",
   "name": "독립유공자예우에 관한 법률 시행령",
   "payload_law_id": "003438",
+  "prev_name": null,
   "promulgation_date": "20260825",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "418a695ef1f3495f"
  },
  "law:eflaw:003440": {
@@ -51673,8 +51684,14 @@
   "version_signature": "28a09fc197ff3b3d"
  },
  "law:eflaw:007165": {
-  "collected_signature": "1c91fa7d2b218c24",
-  "content_hash": "aae29f7cd1108a22b76efff097660e0f39516ca10628ca6ecc582c130680ca22",
+  "attempt_run": "01a27a4a-9a1",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 76,
+   "chars": 26343
+  },
+  "collected_signature": "9a66a991f9901555",
+  "content_hash": "880df17c9db25a19551746748d083cbfc50fe808ce7e41ad4d44c774ac500f03",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292731&type=HTML&mobileYn=&efYd=20261215",
   "doc_domain": "law",
   "doc_id": "007165",
@@ -51682,16 +51699,19 @@
   "doc_type": "문화체육관광부령",
   "emitted_signature": "1c91fa7d2b218c24",
   "enforcement_date": "20261215",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T12:43:09.554543+00:00",
-  "last_collected_at": "2026-08-23T12:47:08.410744+00:00",
+  "last_checked_at": "2026-12-15T15:20:40.212238+00:00",
+  "last_collected_at": "2026-12-15T15:26:13.179868+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "국가유산청",
   "mst": "292731",
   "name": "문화유산의 보존 및 활용에 관한 법률 시행규칙",
   "payload_law_id": "007165",
+  "prev_name": null,
   "promulgation_date": "20261215",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "9a66a991f9901555"
  },
@@ -99165,14 +99185,14 @@
   "version_signature": "14112f3ff47fe257"
  },
  "law:eflaw:011642": {
-  "attempt_run": "01a1b1d4-87a",
+  "attempt_run": "01a27a4a-99e",
   "attempts": 0,
   "body_stats": {
-   "articles": 105,
-   "chars": 44274
+   "articles": 106,
+   "chars": 44695
   },
-  "collected_signature": "3ec105fc6d7583d9",
-  "content_hash": "47b5dd9c1883cb9987f2fbaadc228fe255ace084b669217bac00bc76181e23bd",
+  "collected_signature": "11a6add1f18ea145",
+  "content_hash": "8240b2bceea8e533e67acaf98e3cbd8071318d831ee286df82ff2cbcfbd15b82",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288951&type=HTML&mobileYn=&efYd=20260825",
   "doc_domain": "law",
   "doc_id": "011642",
@@ -99182,8 +99202,8 @@
   "enforcement_date": "20260825",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T17:07:42.338145+00:00",
-  "last_collected_at": "2026-11-06T17:13:30.894837+00:00",
+  "last_checked_at": "2026-12-15T15:20:43.296335+00:00",
+  "last_collected_at": "2026-12-15T15:29:21.045569+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "국가보훈부",
   "mst": "288951",
@@ -99193,7 +99213,7 @@
   "promulgation_date": "20260825",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "11a6add1f18ea145"
  },
  "law:eflaw:011643": {
@@ -145196,36 +145216,64 @@
   "version_signature": "e9b5d982021289c7"
  },
  "law:eflaw:015271": {
+  "attempt_run": "01a27a4a-999",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 13,
+   "chars": 4761
+  },
+  "collected_signature": "ad416719d60b4af2",
+  "content_hash": "76b2c6cc0dfd4f22f43343cf3e5cb22c0ef04ccf37764f183a742488823c2e0f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292647&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "015271",
   "doc_target": "eflaw",
   "doc_type": "대통령령",
   "enforcement_date": "20261217",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-15T15:20:41.097459+00:00",
+  "last_collected_at": "2026-12-15T15:20:45.954621+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "해양수산부",
   "mst": "292647",
   "name": "북극항로 활용 촉진 및 연관산업 육성에 관한 특별법 시행령",
+  "payload_law_id": "015271",
+  "prev_name": null,
   "promulgation_date": "20261215",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "ad416719d60b4af2"
  },
  "law:eflaw:015272": {
+  "attempt_run": "01a27a4a-99d",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 7,
+   "chars": 2511
+  },
+  "collected_signature": "7caac5bb9d815ae6",
+  "content_hash": "957e46d32a4ece703d32112a9a556533a8e0458ee314694eb137d6add06ec67c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292681&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "015272",
   "doc_target": "eflaw",
   "doc_type": "대통령령",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-15T15:20:41.937652+00:00",
+  "last_collected_at": "2026-12-15T15:20:46.994337+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "식품의약품안전처",
   "mst": "292681",
   "name": "바이오의약품 위탁개발생산 기업 등의 규제지원에 관한 특별법 시행령",
+  "payload_law_id": "015272",
+  "prev_name": null,
   "promulgation_date": "20261215",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "7caac5bb9d815ae6"
  },
