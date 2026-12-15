@@ -34787,14 +34787,14 @@
   "version_signature": "d17df80098a63358"
  },
  "law:eflaw:004692": {
-  "attempt_run": "01a1c659-f48",
+  "attempt_run": "01a27a54-6fe",
   "attempts": 0,
   "body_stats": {
-   "articles": 99,
-   "chars": 36130
+   "articles": 100,
+   "chars": 36332
   },
-  "collected_signature": "ce5879ca00e9a37f",
-  "content_hash": "03936a34c86f17de54b6911db0e996346f49fa0754f9cfc28e91d461dacb4890",
+  "collected_signature": "b30c107b7b124300",
+  "content_hash": "acdcda2980283b15239764f258ae197c4bc370c2a528646abe5ef1cbfb49327e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291787&type=HTML&mobileYn=&efYd=20261110",
   "doc_domain": "law",
   "doc_id": "004692",
@@ -34804,8 +34804,8 @@
   "enforcement_date": "20261110",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-10T16:45:48.794554+00:00",
-  "last_collected_at": "2026-11-10T16:53:30.461140+00:00",
+  "last_checked_at": "2026-12-15T15:31:27.605020+00:00",
+  "last_collected_at": "2026-12-15T15:36:55.867446+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "기후에너지환경부",
   "mst": "291787",
@@ -34815,7 +34815,7 @@
   "promulgation_date": "20261110",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "b30c107b7b124300"
  },
  "law:eflaw:004698": {
@@ -58729,8 +58729,14 @@
   "version_signature": "e99e34576603ccb9"
  },
  "law:eflaw:008324": {
-  "collected_signature": "ec55c180647e9f73",
-  "content_hash": "fcc1d3a08b6a607294c1be7df7921ccb7c0854f6ebb6bcc7955b08eb1ac853bc",
+  "attempt_run": "01a27a54-6e2",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 13,
+   "chars": 4103
+  },
+  "collected_signature": "e184e350aaac7d47",
+  "content_hash": "a0251330738d5fb26cb3317f974fd722197e356ebee94c8119e84bf4e9fa8451",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292729&type=HTML&mobileYn=&efYd=20261215",
   "doc_domain": "law",
   "doc_id": "008324",
@@ -58738,16 +58744,19 @@
   "doc_type": "교육부령",
   "emitted_signature": "ec55c180647e9f73",
   "enforcement_date": "20261215",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T13:30:10.888737+00:00",
-  "last_collected_at": "2026-08-25T13:31:47.175103+00:00",
+  "last_checked_at": "2026-12-15T15:31:23.749095+00:00",
+  "last_collected_at": "2026-12-15T15:32:02.129261+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "교육부",
   "mst": "292729",
   "name": "지방교육재정교부금법 시행규칙",
   "payload_law_id": "008324",
+  "prev_name": null,
   "promulgation_date": "20261215",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "e184e350aaac7d47"
  },
@@ -106752,8 +106761,14 @@
   "version_signature": "92a0e3a075ba13a9"
  },
  "law:eflaw:012189": {
-  "collected_signature": "ded68d53e162231c",
-  "content_hash": "0c7e806e741e102d4f49eac4288eb480ce46939c8db6528c14978f82cae4c13f",
+  "attempt_run": "01a27a54-6f7",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 21,
+   "chars": 7585
+  },
+  "collected_signature": "c92467fed650dd9b",
+  "content_hash": "506df2cc56ca24577206a5fb968076ee3f911d7d04f6efe7ffc798391944c889",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292651&type=HTML&mobileYn=&efYd=20261215",
   "doc_domain": "law",
   "doc_id": "012189",
@@ -106761,16 +106776,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "ded68d53e162231c",
   "enforcement_date": "20261215",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T18:14:55.578139+00:00",
-  "last_collected_at": "2026-08-24T18:16:47.523133+00:00",
+  "last_checked_at": "2026-12-15T15:31:26.531100+00:00",
+  "last_collected_at": "2026-12-15T15:33:26.193539+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "식품의약품안전처",
   "mst": "292651",
   "name": "의약품 부작용 피해구제에 관한 규정",
   "payload_law_id": "012189",
+  "prev_name": null,
   "promulgation_date": "20261215",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "c92467fed650dd9b"
  },
@@ -111546,8 +111564,14 @@
   "version_signature": "0e5405a4a90f9883"
  },
  "law:eflaw:012518": {
-  "collected_signature": "f11e9a0bc0048013",
-  "content_hash": "56685af1661af4eac20744ce479c3198042fe542bb171e7a363e0fcd60e4d854",
+  "attempt_run": "01a27a54-6e4",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 57,
+   "chars": 16861
+  },
+  "collected_signature": "bbeeeb6eb90e2fbe",
+  "content_hash": "619cf05b343f1e90af3c5ea320cff4504caed9d2b8c8a8b73911940153aaa3a6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292701&type=HTML&mobileYn=&efYd=20261215",
   "doc_domain": "law",
   "doc_id": "012518",
@@ -111555,16 +111579,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "f11e9a0bc0048013",
   "enforcement_date": "20261215",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T22:16:21.440909+00:00",
-  "last_collected_at": "2026-08-23T22:22:57.895119+00:00",
+  "last_checked_at": "2026-12-15T15:31:24.224637+00:00",
+  "last_collected_at": "2026-12-15T15:35:51.489983+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "산림청",
   "mst": "292701",
   "name": "산림복지 진흥에 관한 법률 시행령",
   "payload_law_id": "012518",
+  "prev_name": null,
   "promulgation_date": "20261215",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "bbeeeb6eb90e2fbe"
  },
@@ -111750,8 +111777,14 @@
   "version_signature": "3c3b016c23281355"
  },
  "law:eflaw:012528": {
-  "collected_signature": "f5741e8f2f21f2e9",
-  "content_hash": "9eae10f5f489e4cfb4ad2000c70e88c1af006d28b6d7363cccc7fca3d7094e87",
+  "attempt_run": "01a27a54-6f3",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 30,
+   "chars": 11856
+  },
+  "collected_signature": "90b08a12ba53b9eb",
+  "content_hash": "6c16aac24d840adce46ce694697d23b8b23be147c6e972c7100d0ca51d0b7d46",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292745&type=HTML&mobileYn=&efYd=20261215",
   "doc_domain": "law",
   "doc_id": "012528",
@@ -111759,16 +111792,19 @@
   "doc_type": "농림축산식품부령",
   "emitted_signature": "f5741e8f2f21f2e9",
   "enforcement_date": "20261215",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T22:16:23.181569+00:00",
-  "last_collected_at": "2026-08-23T22:23:19.256412+00:00",
+  "last_checked_at": "2026-12-15T15:31:25.557385+00:00",
+  "last_collected_at": "2026-12-15T15:34:46.465164+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "산림청",
   "mst": "292745",
   "name": "산림복지 진흥에 관한 법률 시행규칙",
   "payload_law_id": "012528",
+  "prev_name": null,
   "promulgation_date": "20261215",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "90b08a12ba53b9eb"
  },
@@ -135567,13 +135603,14 @@
   "version_signature": "394424234774043f"
  },
  "law:eflaw:014661": {
+  "attempt_run": "01a27a54-6eb",
   "attempts": 0,
   "body_stats": {
-   "articles": 56,
-   "chars": 20478
+   "articles": 57,
+   "chars": 20683
   },
-  "collected_signature": "9f1e681528c835a6",
-  "content_hash": "1f9914b38e6ce0a9dec98aa05ecbe336cc1764be14fcfc9636fb65d16e51d5ce",
+  "collected_signature": "abd70b7ba7d7e038",
+  "content_hash": "2b86bc7c382214f4ce328c956ddc7e770e02e96b28c1aade7b04b3a41521967b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288879&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "014661",
@@ -135583,8 +135620,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T16:08:29.186445+00:00",
-  "last_collected_at": "2026-09-18T16:12:13.272482+00:00",
+  "last_checked_at": "2026-12-15T15:31:24.788721+00:00",
+  "last_collected_at": "2026-12-15T15:35:57.959969+00:00",
   "last_seen_at": "2026-12-15T15:00:28.711564+00:00",
   "ministry": "기후에너지환경부",
   "mst": "288879",
@@ -135592,8 +135629,9 @@
   "payload_law_id": "014661",
   "prev_name": null,
   "promulgation_date": "20260818",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "abd70b7ba7d7e038"
  },
  "law:eflaw:014662": {
