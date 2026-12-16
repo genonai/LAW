@@ -17311,14 +17311,14 @@
   "version_signature": "d36c127a2f85c675"
  },
  "law:eflaw:001854": {
-  "attempt_run": "01a1b2ed-23d",
+  "attempt_run": "01a27f62-69d",
   "attempts": 0,
   "body_stats": {
    "articles": 144,
-   "chars": 55306
+   "chars": 55660
   },
-  "collected_signature": "29a005156f475603",
-  "content_hash": "fc27c4c568bff1b308c8f6af0067cbac686d83a56358873384b7443da3845ee6",
+  "collected_signature": "ae80bd78e64aebcf",
+  "content_hash": "641383f8317f7613d27dce04cef35c66d914f0171fe2fcdb15117c9310d68343",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289751&type=HTML&mobileYn=&efYd=20261216",
   "doc_domain": "law",
   "doc_id": "001854",
@@ -17328,8 +17328,8 @@
   "enforcement_date": "20261216",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:14:10.380410+00:00",
-  "last_collected_at": "2026-11-06T22:20:02.878248+00:00",
+  "last_checked_at": "2026-12-16T15:04:46.980113+00:00",
+  "last_collected_at": "2026-12-16T15:10:38.442320+00:00",
   "last_seen_at": "2026-12-16T15:00:28.149796+00:00",
   "ministry": "기후에너지환경부",
   "mst": "289751",
@@ -17338,8 +17338,8 @@
   "prev_name": null,
   "promulgation_date": "20260915",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "ae80bd78e64aebcf"
  },
  "law:eflaw:001855": {
@@ -34787,14 +34787,14 @@
   "version_signature": "d17df80098a63358"
  },
  "law:eflaw:004692": {
-  "attempt_run": "01a27a54-6fe",
+  "attempt_run": "01a27f62-69a",
   "attempts": 0,
   "body_stats": {
    "articles": 100,
-   "chars": 36332
+   "chars": 36479
   },
-  "collected_signature": "b30c107b7b124300",
-  "content_hash": "acdcda2980283b15239764f258ae197c4bc370c2a528646abe5ef1cbfb49327e",
+  "collected_signature": "ad73eaa09c635b9a",
+  "content_hash": "b71fb2192b876838d6c4d62b641e00056f66a9c021accf2859f1976b24e8e244",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292641&type=HTML&mobileYn=&efYd=20261216",
   "doc_domain": "law",
   "doc_id": "004692",
@@ -34804,8 +34804,8 @@
   "enforcement_date": "20261216",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-15T15:31:27.605020+00:00",
-  "last_collected_at": "2026-12-15T15:36:55.867446+00:00",
+  "last_checked_at": "2026-12-16T15:04:48.688239+00:00",
+  "last_collected_at": "2026-12-16T15:11:55.041349+00:00",
   "last_seen_at": "2026-12-16T15:00:28.149796+00:00",
   "ministry": "기후에너지환경부",
   "mst": "292641",
@@ -34814,7 +34814,7 @@
   "prev_name": null,
   "promulgation_date": "20261215",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "ad73eaa09c635b9a"
  },
@@ -79199,8 +79199,14 @@
   "version_signature": "4e0b9a1d510050c7"
  },
  "law:eflaw:010366": {
-  "collected_signature": "8eec08f912609570",
-  "content_hash": "5f05925b432c50635f1a17fabea020373bc5f845d41eed565f1d0186e75d25b8",
+  "attempt_run": "01a27f62-6a1",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 64,
+   "chars": 41941
+  },
+  "collected_signature": "a9bf4b9d66fe1fc0",
+  "content_hash": "5db8ed1bc8e5c1cb5c9cbb4607c3d222547167db69a9df2535dc4ca939de3264",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285727&type=HTML&mobileYn=&efYd=20260428",
   "doc_domain": "law",
   "doc_id": "010366",
@@ -79208,17 +79214,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "8eec08f912609570",
   "enforcement_date": "20260428",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T04:09:15.700805+00:00",
-  "last_collected_at": "2026-08-25T04:18:27.090473+00:00",
+  "last_checked_at": "2026-12-16T15:04:50.078149+00:00",
+  "last_collected_at": "2026-12-16T15:12:38.921091+00:00",
   "last_seen_at": "2026-12-16T15:00:28.149796+00:00",
   "ministry": "금융위원회",
   "mst": "285727",
   "name": "전자금융거래법 시행령",
   "payload_law_id": "010366",
+  "prev_name": null,
   "promulgation_date": "20260428",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "a9bf4b9d66fe1fc0"
  },
  "law:eflaw:010367": {
@@ -132462,14 +132471,14 @@
   "version_signature": "67c69ef5a17a64ec"
  },
  "law:eflaw:014457": {
-  "attempt_run": "01a1b1da-548",
+  "attempt_run": "01a27f62-699",
   "attempts": 0,
   "body_stats": {
    "articles": 66,
-   "chars": 27933
+   "chars": 28313
   },
-  "collected_signature": "ec5aec8792688654",
-  "content_hash": "cd74aaf9ded4e3515c7a53238b689c9cb7d27bcecb15c6c877316a70edb297fb",
+  "collected_signature": "eb74856f95170810",
+  "content_hash": "861ce91a569faa4c6ef9119dc29cd9a26a24a6e57f717d874ef0e9097bb4de03",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289747&type=HTML&mobileYn=&efYd=20261216",
   "doc_domain": "law",
   "doc_id": "014457",
@@ -132479,8 +132488,8 @@
   "enforcement_date": "20261216",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T17:13:58.460696+00:00",
-  "last_collected_at": "2026-11-06T17:16:30.961252+00:00",
+  "last_checked_at": "2026-12-16T15:04:45.977300+00:00",
+  "last_collected_at": "2026-12-16T15:06:15.057695+00:00",
   "last_seen_at": "2026-12-16T15:00:28.149796+00:00",
   "ministry": "기후에너지환경부",
   "mst": "289747",
@@ -132489,7 +132498,7 @@
   "prev_name": null,
   "promulgation_date": "20260915",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "eb74856f95170810"
  },
@@ -135649,14 +135658,14 @@
   "version_signature": "394424234774043f"
  },
  "law:eflaw:014661": {
-  "attempt_run": "01a27a54-6eb",
+  "attempt_run": "01a27f62-6a3",
   "attempts": 0,
   "body_stats": {
    "articles": 57,
-   "chars": 20683
+   "chars": 20839
   },
-  "collected_signature": "abd70b7ba7d7e038",
-  "content_hash": "2b86bc7c382214f4ce328c956ddc7e770e02e96b28c1aade7b04b3a41521967b",
+  "collected_signature": "1e973897706c61be",
+  "content_hash": "615f0d7f232d0fc6a79c7c33cd3170ee32781f621148baf66b4458c82bfae674",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292673&type=HTML&mobileYn=&efYd=20261216",
   "doc_domain": "law",
   "doc_id": "014661",
@@ -135666,8 +135675,8 @@
   "enforcement_date": "20261216",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-15T15:31:24.788721+00:00",
-  "last_collected_at": "2026-12-15T15:35:57.959969+00:00",
+  "last_checked_at": "2026-12-16T15:04:47.808401+00:00",
+  "last_collected_at": "2026-12-16T15:10:01.018609+00:00",
   "last_seen_at": "2026-12-16T15:00:28.149796+00:00",
   "ministry": "기후에너지환경부",
   "mst": "292673",
@@ -135676,7 +135685,7 @@
   "prev_name": null,
   "promulgation_date": "20261215",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "1e973897706c61be"
  },
@@ -145452,19 +145461,33 @@
   "version_signature": "3b45cf0437eb3e1d"
  },
  "law:eflaw:015277": {
+  "attempt_run": "01a27f62-69f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 34,
+   "chars": 12888
+  },
+  "collected_signature": "c451f538070387df",
+  "content_hash": "72b7aaadab3fdd1652ed1123f5a22126eea757c8e2dd2f84f6c9bc0f25aeda66",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292793&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "015277",
   "doc_target": "eflaw",
   "doc_type": "대통령령",
   "enforcement_date": "20261217",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-16T15:04:46.380102+00:00",
+  "last_collected_at": "2026-12-16T15:04:51.381347+00:00",
   "last_seen_at": "2026-12-16T15:00:28.149796+00:00",
   "ministry": "농림축산식품부",
   "mst": "292793",
   "name": "영농형 태양광 발전사업의 활성화 및 지원에 관한 법률 시행령",
+  "payload_law_id": "015277",
+  "prev_name": null,
   "promulgation_date": "20261216",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "c451f538070387df"
  },
