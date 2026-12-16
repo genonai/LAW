@@ -8232,8 +8232,14 @@
   "version_signature": "299ac5dce10438b0"
  },
  "law:eflaw:001006": {
-  "collected_signature": "3257d2fecb77f0d6",
-  "content_hash": "3fa485f6815f02627333be552df8e8bc609499c472cee541b155d06c4bde601b",
+  "attempt_run": "01a27f6a-5ae",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 21,
+   "chars": 7040
+  },
+  "collected_signature": "f9804fceaaeadf29",
+  "content_hash": "212250fff24c1a5045393ae28f0f3625cabd233272d70ac30c96b4de23be0bd3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292781&type=HTML&mobileYn=&efYd=20261216",
   "doc_domain": "law",
   "doc_id": "001006",
@@ -8241,16 +8247,19 @@
   "doc_type": "법률",
   "emitted_signature": "3257d2fecb77f0d6",
   "enforcement_date": "20261216",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T13:30:12.246224+00:00",
-  "last_collected_at": "2026-08-25T13:33:47.416068+00:00",
+  "last_checked_at": "2026-12-16T15:13:27.688462+00:00",
+  "last_collected_at": "2026-12-16T15:13:51.953650+00:00",
   "last_seen_at": "2026-12-16T15:00:28.149796+00:00",
   "ministry": "행정안전부",
   "mst": "292781",
   "name": "지방교부세법",
   "payload_law_id": "001006",
+  "prev_name": null,
   "promulgation_date": "20261216",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "f9804fceaaeadf29"
  },
@@ -63362,14 +63371,14 @@
   "version_signature": "337bd9bd835f2ace"
  },
  "law:eflaw:009256": {
-  "attempt_run": "01a23d85-384",
+  "attempt_run": "01a27f6a-5a9",
   "attempts": 0,
   "body_stats": {
    "articles": 48,
    "chars": 27948
   },
-  "collected_signature": "3f7ef3ff662f228c",
-  "content_hash": "012ffb1935c0a9bd7f87d504cb6e0a45a4c6e65be355969d6ed0df88a9498205",
+  "collected_signature": "eaeec10985ea7345",
+  "content_hash": "ad2ca76d3bb4c0e357c41803249a0554095283d6cfb9e2f155fe8cb2255db503",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292457&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "009256",
@@ -63379,8 +63388,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T20:07:52.134329+00:00",
-  "last_collected_at": "2026-12-03T20:14:19.543644+00:00",
+  "last_checked_at": "2026-12-16T15:13:27.086866+00:00",
+  "last_collected_at": "2026-12-16T15:16:40.215867+00:00",
   "last_seen_at": "2026-12-16T15:00:28.149796+00:00",
   "ministry": "금융위원회,법무부",
   "mst": "292457",
@@ -63390,7 +63399,7 @@
   "promulgation_date": "20261202",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "eaeec10985ea7345"
  },
  "law:eflaw:009258": {
@@ -65359,9 +65368,14 @@
   "version_signature": "1e5c486ba490a917"
  },
  "law:eflaw:009380": {
+  "attempt_run": "01a27f6a-5ab",
   "attempts": 0,
-  "collected_signature": "ae76df9b62670b0a",
-  "content_hash": "361cc0f52d61dc60960e2607dfc849b624c713c432acc4be33c05c3ef670fb67",
+  "body_stats": {
+   "articles": 34,
+   "chars": 13984
+  },
+  "collected_signature": "629f9987d58f9d33",
+  "content_hash": "430928a6b6ccff97183d52343ffa8f701031b34864c85bb734aac1113cbe6493",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=280295&type=HTML&mobileYn=&efYd=20251216",
   "doc_domain": "law",
   "doc_id": "009380",
@@ -65369,9 +65383,10 @@
   "doc_type": "대통령령",
   "emitted_signature": "ae76df9b62670b0a",
   "enforcement_date": "20251216",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-27T08:47:17.366444+00:00",
-  "last_collected_at": "2026-08-27T08:49:34.739026+00:00",
+  "last_checked_at": "2026-12-16T15:13:26.467585+00:00",
+  "last_collected_at": "2026-12-16T15:15:03.391288+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:34.410792+00:00",
   "last_seen_at": "2026-12-16T15:00:28.149796+00:00",
@@ -65379,9 +65394,11 @@
   "mst": "280295",
   "name": "항공보안법 시행령",
   "payload_law_id": "009380",
+  "prev_name": null,
   "promulgation_date": "20251216",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "629f9987d58f9d33"
  },
  "law:eflaw:009381": {
