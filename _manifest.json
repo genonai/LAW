@@ -4141,13 +4141,14 @@
   "version_signature": "5104362ccb7a4378"
  },
  "law:eflaw:000479": {
+  "attempt_run": "01a28487-96c",
   "attempts": 0,
   "body_stats": {
    "articles": 88,
-   "chars": 50027
+   "chars": 50584
   },
-  "collected_signature": "7ab833fb958556f0",
-  "content_hash": "71a144394d0d116bdcf777699143a9a98f0bad38db1dd7bcf998a8ef0539169d",
+  "collected_signature": "6721184f52e0c1a9",
+  "content_hash": "337b14c99b3f3fed7d2324f0bae2d19ff51c4bd38fb5120e7074fc6c2ae13d14",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286901&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "000479",
@@ -4157,8 +4158,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T15:55:48.727932+00:00",
-  "last_collected_at": "2026-09-18T15:56:39.002947+00:00",
+  "last_checked_at": "2026-12-17T15:03:28.450875+00:00",
+  "last_collected_at": "2026-12-17T15:08:54.638814+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
@@ -4167,8 +4168,9 @@
   "payload_law_id": "000479",
   "prev_name": null,
   "promulgation_date": "20260616",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "6721184f52e0c1a9"
  },
  "law:eflaw:000497": {
@@ -63997,8 +63999,14 @@
   "version_signature": "ee414a1ab05fa09f"
  },
  "law:eflaw:009294": {
-  "collected_signature": "f3ccb351b65c350d",
-  "content_hash": "7dcb7fc8cbc22f1b1c38cb98c8027d7b780b88a30fdcae87067148d8d5b055e7",
+  "attempt_run": "01a28487-976",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 183,
+   "chars": 106451
+  },
+  "collected_signature": "30206f7a27435490",
+  "content_hash": "d6494c7463654bf0806cba70958783324351033bc92ff2a670c462765523a4cc",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286981&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "009294",
@@ -64006,17 +64014,20 @@
   "doc_type": "법률",
   "emitted_signature": "f3ccb351b65c350d",
   "enforcement_date": "20261217",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T00:17:19.814319+00:00",
-  "last_collected_at": "2026-08-23T00:35:40.839490+00:00",
+  "last_checked_at": "2026-12-17T15:03:32.120782+00:00",
+  "last_collected_at": "2026-12-17T15:13:58.410322+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "국토교통부",
   "mst": "286981",
   "name": "국토의 계획 및 이용에 관한 법률",
   "payload_law_id": "009294",
+  "prev_name": null,
   "promulgation_date": "20260616",
-  "status": "pending",
-  "version_count": 3,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "30206f7a27435490"
  },
  "law:eflaw:009295": {
@@ -111722,14 +111733,14 @@
   "version_signature": "b8dca5c66429e98d"
  },
  "law:eflaw:012522": {
-  "attempt_run": "01a25b52-3eb",
+  "attempt_run": "01a28487-970",
   "attempts": 0,
   "body_stats": {
    "articles": 93,
-   "chars": 51538
+   "chars": 52113
   },
-  "collected_signature": "cf7902e1a1e502fc",
-  "content_hash": "6a0d6db3e2073c3953faeeb1e4cffc72c8cd1037338ed94cbfc91c1e105dd02e",
+  "collected_signature": "9438f201a67ad887",
+  "content_hash": "2ee30f33dc9b82248af93b6ee9e07f89e428cc7dfd0c48f7427b456575657c4f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286979&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "012522",
@@ -111739,8 +111750,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-09T15:00:48.341534+00:00",
-  "last_collected_at": "2026-12-09T15:05:07.850880+00:00",
+  "last_checked_at": "2026-12-17T15:03:30.492169+00:00",
+  "last_collected_at": "2026-12-17T15:10:30.944754+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:43.439963+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
@@ -111751,8 +111762,8 @@
   "prev_name": null,
   "promulgation_date": "20260616",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "9438f201a67ad887"
  },
  "law:eflaw:012523": {
@@ -114780,14 +114791,14 @@
   "version_signature": "e17be4cf6ec48b76"
  },
  "law:eflaw:012844": {
-  "attempt_run": "01a27a38-27a",
+  "attempt_run": "01a28487-96d",
   "attempts": 0,
   "body_stats": {
    "articles": 71,
-   "chars": 33381
+   "chars": 33582
   },
-  "collected_signature": "2c89b88fd7e1d3cf",
-  "content_hash": "3041f27c5d032801b30e65b933ecad8fcafd10d783ebb53d6b74c5d66c939705",
+  "collected_signature": "6f997d4a4a8f979a",
+  "content_hash": "71e27e4b3e692ab0aef5f451d01762bd4f201f1350761ade111d3f6786e7c7e0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292645&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "012844",
@@ -114797,8 +114808,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-15T15:00:31.030966+00:00",
-  "last_collected_at": "2026-12-15T15:07:11.516659+00:00",
+  "last_checked_at": "2026-12-17T15:03:29.487703+00:00",
+  "last_collected_at": "2026-12-17T15:13:37.540078+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:44.264724+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
@@ -114809,7 +114820,7 @@
   "prev_name": null,
   "promulgation_date": "20261215",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "6f997d4a4a8f979a"
  },
@@ -114869,14 +114880,14 @@
   "version_signature": "33303161dc09495e"
  },
  "law:eflaw:012850": {
-  "attempt_run": "01a25b52-3e9",
+  "attempt_run": "01a28487-972",
   "attempts": 0,
   "body_stats": {
-   "articles": 65,
-   "chars": 31861
+   "articles": 66,
+   "chars": 32606
   },
-  "collected_signature": "003584170163194d",
-  "content_hash": "94cc8dd8e9234193cb6483a598de33736e989ab7d30c08359de6a6ad5ed90fcb",
+  "collected_signature": "c64f96c1bb68f295",
+  "content_hash": "55c8b54d635efc0d3d65d977602009640ac6d9253d605d7bb6524752d645a5ae",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292993&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "012850",
@@ -114886,8 +114897,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-09T15:00:47.218059+00:00",
-  "last_collected_at": "2026-12-09T15:05:50.888100+00:00",
+  "last_checked_at": "2026-12-17T15:03:31.358058+00:00",
+  "last_collected_at": "2026-12-17T15:13:35.173078+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:43.989834+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
@@ -114898,7 +114909,7 @@
   "prev_name": null,
   "promulgation_date": "20261217",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "c64f96c1bb68f295"
  },
@@ -117227,8 +117238,14 @@
   "version_signature": "264d8bd8724d4db7"
  },
  "law:eflaw:013114": {
-  "collected_signature": "8c286f2c41be289e",
-  "content_hash": "11c6ef5ec2895c64321cc96db0dff008583bc3ea19ad74801c5efd8f83c4fecf",
+  "attempt_run": "01a28487-975",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 34,
+   "chars": 13821
+  },
+  "collected_signature": "e9afc2c3ff2f67b5",
+  "content_hash": "25dace662a1b4e1534aebbdac1e6521b537fe67a818b0ee3bacd51b5f7d70cf9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286983&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "013114",
@@ -117236,16 +117253,19 @@
   "doc_type": "법률",
   "emitted_signature": "8c286f2c41be289e",
   "enforcement_date": "20261217",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T03:06:52.973244+00:00",
-  "last_collected_at": "2026-08-23T03:08:40.686549+00:00",
+  "last_checked_at": "2026-12-17T15:03:28.872354+00:00",
+  "last_collected_at": "2026-12-17T15:04:40.717827+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "국토교통부",
   "mst": "286983",
   "name": "기계설비법",
   "payload_law_id": "013114",
+  "prev_name": null,
   "promulgation_date": "20260616",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "e9afc2c3ff2f67b5"
  },
