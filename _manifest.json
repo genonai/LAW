@@ -16089,8 +16089,14 @@
   "version_signature": "4a4ea76f5f269fed"
  },
  "law:eflaw:001754": {
-  "collected_signature": "24cadd762faf9362",
-  "content_hash": "3bb50d11e2ca0ffb63afc89de0fda449a836ffe9f219b3e4e5698a0cdb722570",
+  "attempt_run": "01a28491-f31",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 71,
+   "chars": 34546
+  },
+  "collected_signature": "849d5d816be92881",
+  "content_hash": "736ebe1608f23afcd9e6945827e88f47961cfd0af01227e7fa7b90ba75fa2c49",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286985&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "001754",
@@ -16098,17 +16104,20 @@
   "doc_type": "법률",
   "emitted_signature": "24cadd762faf9362",
   "enforcement_date": "20261217",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T10:15:45.955984+00:00",
-  "last_collected_at": "2026-08-23T10:23:00.695371+00:00",
+  "last_checked_at": "2026-12-17T15:14:51.063218+00:00",
+  "last_collected_at": "2026-12-17T15:18:20.766740+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "국토교통부",
   "mst": "286985",
   "name": "도시교통정비 촉진법",
   "payload_law_id": "001754",
+  "prev_name": null,
   "promulgation_date": "20260616",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "849d5d816be92881"
  },
  "law:eflaw:001755": {
@@ -26014,14 +26023,14 @@
   "version_signature": "4b5fbe58a2992456"
  },
  "law:eflaw:003263": {
-  "attempt_run": "01a27a4a-997",
+  "attempt_run": "01a28491-f38",
   "attempts": 0,
   "body_stats": {
    "articles": 100,
-   "chars": 71430
+   "chars": 72286
   },
-  "collected_signature": "5b09ff49d7b53113",
-  "content_hash": "4ab006495289ff20470f3ab7f04834729429eb580e1606711121bbafea3ba276",
+  "collected_signature": "9a30882cf12ac376",
+  "content_hash": "6422106f10b8c9e64c92cd36564a4024e68e85da15e0a4b44d58ae31f17bb501",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292699&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "003263",
@@ -26031,8 +26040,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-15T15:20:39.286914+00:00",
-  "last_collected_at": "2026-12-15T15:30:49.102121+00:00",
+  "last_checked_at": "2026-12-17T15:14:49.343655+00:00",
+  "last_collected_at": "2026-12-17T15:23:47.389868+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
@@ -26042,7 +26051,7 @@
   "prev_name": null,
   "promulgation_date": "20261215",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "9a30882cf12ac376"
  },
@@ -50570,13 +50579,14 @@
   "version_signature": "d41ecf7e4903191a"
  },
  "law:eflaw:007009": {
+  "attempt_run": "01a28491-f2f",
   "attempts": 0,
   "body_stats": {
-   "articles": 87,
-   "chars": 40991
+   "articles": 88,
+   "chars": 41516
   },
-  "collected_signature": "ac14aa33641b3407",
-  "content_hash": "0aec1c6b9acd0e30dcdfd02401b873803d7666faed932ff031d73fe15a5a0db6",
+  "collected_signature": "bf8a5dda43721a61",
+  "content_hash": "159fb6a7295f7b389a3ac26f4a28a4a9b823f034a3f8f421a6f4297234f545e3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292765&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "007009",
@@ -50586,8 +50596,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-23T01:46:30.266950+00:00",
-  "last_collected_at": "2026-09-23T01:51:32.963166+00:00",
+  "last_checked_at": "2026-12-17T15:14:47.472470+00:00",
+  "last_collected_at": "2026-12-17T15:21:45.539613+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "292765",
@@ -50595,7 +50605,8 @@
   "payload_law_id": "007009",
   "prev_name": null,
   "promulgation_date": "20261217",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "bf8a5dda43721a61"
  },
@@ -131940,8 +131951,14 @@
   "version_signature": "238d09e09005e65a"
  },
  "law:eflaw:014414": {
-  "collected_signature": "6062bde6ed0fd8e3",
-  "content_hash": "ecc468ccc9ccfc46644dc55382f32f0101b14c88e8902d81a353cac381d53475",
+  "attempt_run": "01a28491-f33",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 49,
+   "chars": 28875
+  },
+  "collected_signature": "93ec8e1f891b346b",
+  "content_hash": "8daec89317c632bdade53a80f497fe417202685990ffdbee16de138679fb8e5e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286909&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "014414",
@@ -131949,17 +131966,20 @@
   "doc_type": "법률",
   "emitted_signature": "6062bde6ed0fd8e3",
   "enforcement_date": "20261217",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T06:52:59.966091+00:00",
-  "last_collected_at": "2026-08-23T07:01:35.123382+00:00",
+  "last_checked_at": "2026-12-17T15:14:50.021588+00:00",
+  "last_collected_at": "2026-12-17T15:19:27.350979+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "286909",
   "name": "농촌공간 재구조화 및 재생지원에 관한 법률",
   "payload_law_id": "014414",
+  "prev_name": null,
   "promulgation_date": "20260616",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "93ec8e1f891b346b"
  },
  "law:eflaw:014416": {
@@ -135204,14 +135224,14 @@
   "version_signature": "60824f4e4b64e746"
  },
  "law:eflaw:014636": {
-  "attempt_run": "01a25641-42c",
+  "attempt_run": "01a28491-f35",
   "attempts": 0,
   "body_stats": {
    "articles": 29,
-   "chars": 14947
+   "chars": 16132
   },
-  "collected_signature": "6b6a4982682ca339",
-  "content_hash": "e1bb942a701627a8824d6d59100af79ac81e9df0043e288166c83ccaf7546e8c",
+  "collected_signature": "b6b7906e55096d2d",
+  "content_hash": "ee88e0a79845b524e3d3eb9df31498d3cd402eab17e7ab93d7aad9a1ee6e32b3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292567&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "014636",
@@ -135221,8 +135241,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T15:24:11.022237+00:00",
-  "last_collected_at": "2026-12-08T15:27:25.787038+00:00",
+  "last_checked_at": "2026-12-17T15:14:48.472750+00:00",
+  "last_collected_at": "2026-12-17T15:19:03.136391+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "292567",
@@ -135231,7 +135251,7 @@
   "prev_name": null,
   "promulgation_date": "20261208",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "b6b7906e55096d2d"
  },
@@ -135767,14 +135787,14 @@
   "version_signature": "71356dfdc8bb5306"
  },
  "law:eflaw:014663": {
-  "attempt_run": "01a27f5e-81e",
+  "attempt_run": "01a28491-f37",
   "attempts": 0,
   "body_stats": {
    "articles": 12,
-   "chars": 2506
+   "chars": 2574
   },
-  "collected_signature": "769e27c112c3fdb7",
-  "content_hash": "198c8ed1b326b7df01ffb0593dabbaaf55308932218c59d98ee7a5d0d02f6dd1",
+  "collected_signature": "ef4762f4d19fceab",
+  "content_hash": "cc07e51e264248ccd54181f3f71830635f86a48aee14a5ee78eb0281b875b5fe",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292777&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "014663",
@@ -135784,8 +135804,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-16T15:00:33.157427+00:00",
-  "last_collected_at": "2026-12-16T15:01:55.028657+00:00",
+  "last_checked_at": "2026-12-17T15:14:47.876802+00:00",
+  "last_collected_at": "2026-12-17T15:15:41.939944+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "292777",
@@ -135794,7 +135814,7 @@
   "prev_name": null,
   "promulgation_date": "20261216",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "ef4762f4d19fceab"
  },
