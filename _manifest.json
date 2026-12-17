@@ -12809,14 +12809,14 @@
   "version_signature": "d56a69526f483efd"
  },
  "law:eflaw:001513": {
-  "attempt_run": "01a1b267-9a3",
+  "attempt_run": "01a284a5-02f",
   "attempts": 0,
   "body_stats": {
    "articles": 92,
-   "chars": 46634
+   "chars": 47171
   },
-  "collected_signature": "fe9bc703bd2da657",
-  "content_hash": "21f8837b33c5987ade83cb42866a2dca2889a12bcbc99c7e96b2fcf6d405d016",
+  "collected_signature": "a2a0a492f0f8ba17",
+  "content_hash": "6af837793464cfed345eb49ec4e004013b143474e0406ea00b0fca39a8dffdf9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286943&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "001513",
@@ -12826,8 +12826,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T19:48:18.118396+00:00",
-  "last_collected_at": "2026-11-06T19:52:27.172708+00:00",
+  "last_checked_at": "2026-12-17T15:35:38.377584+00:00",
+  "last_collected_at": "2026-12-17T15:39:35.953648+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "286943",
@@ -12836,8 +12836,8 @@
   "prev_name": null,
   "promulgation_date": "20260616",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "a2a0a492f0f8ba17"
  },
  "law:eflaw:001514": {
@@ -31495,14 +31495,14 @@
   "version_signature": "78e98e751511e8be"
  },
  "law:eflaw:004093": {
-  "attempt_run": "01a232ae-7d1",
+  "attempt_run": "01a284a5-029",
   "attempts": 0,
   "body_stats": {
    "articles": 17,
    "chars": 11314
   },
-  "collected_signature": "f8b4ff8d118dc0bf",
-  "content_hash": "232b77ff63f97e0327c2f2f082a1d31323cec5cd1021f9e4ed3b6537e4b1f65d",
+  "collected_signature": "ce9e0c4f1ebc7f7a",
+  "content_hash": "e4782bda765377f5a88f8903c5488051745f74bbeae8a614dc838ef4d2b2b603",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292293&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "004093",
@@ -31512,8 +31512,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T17:37:07.098459+00:00",
-  "last_collected_at": "2026-12-01T17:43:34.200808+00:00",
+  "last_checked_at": "2026-12-17T15:35:36.605456+00:00",
+  "last_collected_at": "2026-12-17T15:40:03.213297+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "292293",
@@ -31522,7 +31522,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "ce9e0c4f1ebc7f7a"
  },
@@ -54965,14 +54965,14 @@
   "version_signature": "45aa8c58f48371b6"
  },
  "law:eflaw:007628": {
-  "attempt_run": "01a2659e-b51",
+  "attempt_run": "01a284a5-02b",
   "attempts": 0,
   "body_stats": {
    "articles": 103,
-   "chars": 49347
+   "chars": 49444
   },
-  "collected_signature": "637dbb5bffeb398f",
-  "content_hash": "d50581c1c21e60bfea9b0c290c935e99fe1f0a5e258aa7db5786194a475181b6",
+  "collected_signature": "d9daa785aec197d2",
+  "content_hash": "4c955d700f4250bbc3856094064d0fc42931eea62d5e466afe84bbc1495c8476",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292723&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "007628",
@@ -54982,8 +54982,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-11T15:00:30.329827+00:00",
-  "last_collected_at": "2026-12-11T15:06:43.599647+00:00",
+  "last_checked_at": "2026-12-17T15:35:39.307537+00:00",
+  "last_collected_at": "2026-12-17T15:42:13.921063+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "292723",
@@ -54992,7 +54992,7 @@
   "prev_name": null,
   "promulgation_date": "20261211",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "d9daa785aec197d2"
  },
@@ -143319,8 +143319,14 @@
   "version_signature": "02d219456f0b608f"
  },
  "law:eflaw:015149": {
+  "attempt_run": "01a284a5-031",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 30,
+   "chars": 10786
+  },
   "collected_signature": "fa7b3ce63f8c47c9",
-  "content_hash": "2ffad2c12f552ec107e12b7b4dc44f1d49a10248a6ac7877b5b75eea0eb90ea3",
+  "content_hash": "ddd28419b394d7eec066469b048110feac6868ae223f082d31abda8de23d1891",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286945&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "015149",
@@ -143328,16 +143334,19 @@
   "doc_type": "법률",
   "emitted_signature": "fa7b3ce63f8c47c9",
   "enforcement_date": "20261217",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T13:17:47.067519+00:00",
-  "last_collected_at": "2026-08-24T13:17:50.346715+00:00",
+  "last_checked_at": "2026-12-17T15:35:40.681821+00:00",
+  "last_collected_at": "2026-12-17T15:37:30.331055+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "286945",
   "name": "영농형 태양광 발전사업의 활성화 및 지원에 관한 법률",
   "payload_law_id": "015149",
+  "prev_name": null,
   "promulgation_date": "20260616",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "fa7b3ce63f8c47c9"
  },
@@ -145556,14 +145565,14 @@
   "version_signature": "3b45cf0437eb3e1d"
  },
  "law:eflaw:015277": {
-  "attempt_run": "01a27f62-69f",
+  "attempt_run": "01a284a5-02e",
   "attempts": 0,
   "body_stats": {
    "articles": 34,
    "chars": 12888
   },
   "collected_signature": "c451f538070387df",
-  "content_hash": "72b7aaadab3fdd1652ed1123f5a22126eea757c8e2dd2f84f6c9bc0f25aeda66",
+  "content_hash": "3883c2047cfbcbe12e0450a5ce7e9e5e5ead33b8ddc4d3e347d7be00788a6b9d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292793&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "015277",
@@ -145573,8 +145582,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-16T15:04:46.380102+00:00",
-  "last_collected_at": "2026-12-16T15:04:51.381347+00:00",
+  "last_checked_at": "2026-12-17T15:35:37.065370+00:00",
+  "last_collected_at": "2026-12-17T15:38:36.520891+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "292793",
@@ -145583,7 +145592,7 @@
   "prev_name": null,
   "promulgation_date": "20261216",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "c451f538070387df"
  },
@@ -145620,19 +145629,33 @@
   "version_signature": "cc80f0ef0a812317"
  },
  "law:eflaw:015282": {
+  "attempt_run": "01a284a5-033",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 12,
+   "chars": 5652
+  },
+  "collected_signature": "cef02af4acc68d1f",
+  "content_hash": "47c87393903932c77e6d8a379eed4a2c8b03fa514160286084363a71da2f4de1",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292767&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "015282",
   "doc_target": "eflaw",
   "doc_type": "농림축산식품부령",
   "enforcement_date": "20261217",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-17T15:35:37.566765+00:00",
+  "last_collected_at": "2026-12-17T15:36:23.855633+00:00",
   "last_seen_at": "2026-12-17T15:00:26.935218+00:00",
   "ministry": "농림축산식품부",
   "mst": "292767",
   "name": "영농형 태양광 발전사업의 활성화 및 지원에 관한 법률 시행규칙",
+  "payload_law_id": "015282",
+  "prev_name": null,
   "promulgation_date": "20261217",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "cef02af4acc68d1f"
  },
