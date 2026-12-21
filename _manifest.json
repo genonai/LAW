@@ -31721,14 +31721,14 @@
   "version_signature": "e4d33b624a70c4b6"
  },
  "law:eflaw:004119": {
-  "attempt_run": "01a1b26d-021",
+  "attempt_run": "01a29922-6c8",
   "attempts": 0,
   "body_stats": {
    "articles": 11,
-   "chars": 11839
+   "chars": 11888
   },
-  "collected_signature": "f96121084a44d609",
-  "content_hash": "851efabec852de639b03cd412cfd88a8aef794d5d749cfdca56b9fb56a0ed187",
+  "collected_signature": "070ad2c9d5f1de16",
+  "content_hash": "bc65c9b9e4c91fc9fbfcf1a3ef9c0c715303b191a72f5c0e6ae5287f8b83fb6a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291167&type=HTML&mobileYn=&efYd=20261221",
   "doc_domain": "law",
   "doc_id": "004119",
@@ -31738,8 +31738,8 @@
   "enforcement_date": "20261221",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T19:54:11.133188+00:00",
-  "last_collected_at": "2026-11-06T20:01:29.142172+00:00",
+  "last_checked_at": "2026-12-21T15:05:00.325297+00:00",
+  "last_collected_at": "2026-12-21T15:09:19.791702+00:00",
   "last_seen_at": "2026-12-21T15:00:32.104241+00:00",
   "ministry": "지식재산처",
   "mst": "291167",
@@ -31748,7 +31748,7 @@
   "prev_name": null,
   "promulgation_date": "20261013",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "070ad2c9d5f1de16"
  },
@@ -38109,14 +38109,14 @@
   "version_signature": "39a2733aa07b4640"
  },
  "law:eflaw:005343": {
-  "attempt_run": "01a1b3a4-d65",
+  "attempt_run": "01a29922-6ca",
   "attempts": 0,
   "body_stats": {
    "articles": 27,
-   "chars": 21633
+   "chars": 21684
   },
-  "collected_signature": "47444fb09eb2f941",
-  "content_hash": "a85917b94048d89330c1576bfc73af81bfdb3fa937049726b8ccdd07ecbcfdf6",
+  "collected_signature": "4bac2aaa852d1bcd",
+  "content_hash": "3459aa083ab4a889eabd6c13d92847fef3266bd38dda311198a835b1d49f2951",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291085&type=HTML&mobileYn=&efYd=20261221",
   "doc_domain": "law",
   "doc_id": "005343",
@@ -38126,8 +38126,8 @@
   "enforcement_date": "20261221",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T01:34:47.178144+00:00",
-  "last_collected_at": "2026-11-07T01:41:32.342733+00:00",
+  "last_checked_at": "2026-12-21T15:05:00.879215+00:00",
+  "last_collected_at": "2026-12-21T15:09:22.664901+00:00",
   "last_seen_at": "2026-12-21T15:00:32.104241+00:00",
   "ministry": "지식재산처",
   "mst": "291085",
@@ -38136,7 +38136,7 @@
   "prev_name": null,
   "promulgation_date": "20261013",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "4bac2aaa852d1bcd"
  },
@@ -87711,13 +87711,14 @@
   "version_signature": "e2485db4411e2575"
  },
  "law:eflaw:010883": {
+  "attempt_run": "01a29922-6c0",
   "attempts": 0,
   "body_stats": {
-   "articles": 294,
-   "chars": 73130
+   "articles": 301,
+   "chars": 75216
   },
-  "collected_signature": "a4522cbbf223b4d4",
-  "content_hash": "ddffe7a900d4d65ec7447556cd0ade03195436f801b3d3bb8a17925f5deeca05",
+  "collected_signature": "a06e1f177c8a8726",
+  "content_hash": "108ef6df9ae8e477c90d2a6aec12ed6389dae197119b49b7100cbab1299dfd48",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292769&type=HTML&mobileYn=&efYd=20261221",
   "doc_domain": "law",
   "doc_id": "010883",
@@ -87727,8 +87728,8 @@
   "enforcement_date": "20261221",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T22:29:23.457646+00:00",
-  "last_collected_at": "2026-10-02T22:33:04.912283+00:00",
+  "last_checked_at": "2026-12-21T15:04:59.943779+00:00",
+  "last_collected_at": "2026-12-21T15:09:52.112283+00:00",
   "last_seen_at": "2026-12-21T15:00:32.104241+00:00",
   "ministry": "법무부",
   "mst": "292769",
@@ -87736,8 +87737,9 @@
   "payload_law_id": "010883",
   "prev_name": null,
   "promulgation_date": "20261221",
-  "status": "pending",
-  "version_count": 3,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "a06e1f177c8a8726"
  },
  "law:eflaw:010884": {
@@ -106949,8 +106951,14 @@
   "version_signature": "2aba43213f44cafa"
  },
  "law:eflaw:012194": {
-  "collected_signature": "c089524b3d20ac4d",
-  "content_hash": "303e1f4c1c5ec558bb2ab71682b2d7bbb6cc47a3bd308b60f56e542fdfb7ef98",
+  "attempt_run": "01a29922-6c2",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 17,
+   "chars": 7046
+  },
+  "collected_signature": "a9783f453f7db15d",
+  "content_hash": "848a5b471e2e86dff41b6ce1e75ac8d5db2c1afabd86e2fd7926ee0640365c34",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293003&type=HTML&mobileYn=&efYd=20261221",
   "doc_domain": "law",
   "doc_id": "012194",
@@ -106958,16 +106966,19 @@
   "doc_type": "총리령",
   "emitted_signature": "c089524b3d20ac4d",
   "enforcement_date": "20261221",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T18:14:54.553781+00:00",
-  "last_collected_at": "2026-08-24T18:15:54.966225+00:00",
+  "last_checked_at": "2026-12-21T15:05:02.256419+00:00",
+  "last_collected_at": "2026-12-21T15:06:23.024938+00:00",
   "last_seen_at": "2026-12-21T15:00:32.104241+00:00",
   "ministry": "식품의약품안전처",
   "mst": "293003",
   "name": "의약품 부작용 피해구제에 관한 규정 시행규칙",
   "payload_law_id": "012194",
+  "prev_name": null,
   "promulgation_date": "20261221",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "a9783f453f7db15d"
  },
