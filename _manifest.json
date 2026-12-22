@@ -13255,13 +13255,14 @@
   "version_signature": "49ff86d10259b9b0"
  },
  "law:eflaw:001556": {
+  "attempt_run": "01a29e4a-b0a",
   "attempts": 0,
   "body_stats": {
-   "articles": 424,
-   "chars": 208141
+   "articles": 427,
+   "chars": 209948
   },
-  "collected_signature": "713a43497f6a50ab",
-  "content_hash": "558c2e2735e4d1251acb158f8ec4c5c7d9b39f5e1de433136a3ed94eff396d3f",
+  "collected_signature": "4231fbbc7610d243",
+  "content_hash": "ead3fb2fa49e77dd76b30228dca9af70acfe32dd7a663655afd0912a5222ed7e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290673&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "001556",
@@ -13271,8 +13272,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T16:15:47.965093+00:00",
-  "last_collected_at": "2026-10-02T16:25:28.749177+00:00",
+  "last_checked_at": "2026-12-22T15:07:06.989929+00:00",
+  "last_collected_at": "2026-12-22T15:20:06.987399+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "재정경제부",
   "mst": "290673",
@@ -13280,8 +13281,9 @@
   "payload_law_id": "001556",
   "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 5,
+  "version_count": 1,
   "version_signature": "4231fbbc7610d243"
  },
  "law:eflaw:001561": {
@@ -17533,8 +17535,14 @@
   "version_signature": "980b19987bf6618b"
  },
  "law:eflaw:001865": {
-  "collected_signature": "faa7387a6d273a34",
-  "content_hash": "e57fb173eeeb1045f8ae03ee7123c88bec6539b8fbe64185659398b6c53d575b",
+  "attempt_run": "01a29e4a-b11",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 111,
+   "chars": 31782
+  },
+  "collected_signature": "c437ff3202ebde08",
+  "content_hash": "c5a46772adeba9b5331b010214f72cfe4ed8c67100e925e9dd742d014dd43551",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=283921&type=HTML&mobileYn=&efYd=20260310",
   "doc_domain": "law",
   "doc_id": "001865",
@@ -17542,17 +17550,20 @@
   "doc_type": "법률",
   "emitted_signature": "faa7387a6d273a34",
   "enforcement_date": "20260310",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T17:36:44.129554+00:00",
-  "last_collected_at": "2026-08-22T17:43:18.662501+00:00",
+  "last_checked_at": "2026-12-22T15:07:07.619066+00:00",
+  "last_collected_at": "2026-12-22T15:10:24.470214+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "산업통상부",
   "mst": "283921",
   "name": "광업법",
   "payload_law_id": "001865",
+  "prev_name": null,
   "promulgation_date": "20260310",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "c437ff3202ebde08"
  },
  "law:eflaw:001866": {
@@ -22716,8 +22727,14 @@
   "version_signature": "418979eaf046d841"
  },
  "law:eflaw:002649": {
-  "collected_signature": "a73673ca339bec44",
-  "content_hash": "0b926f17304bcea79bc8d5405ef50d2f878b05f47401237e7b5102fd3aca311c",
+  "attempt_run": "01a29e4a-b08",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 46,
+   "chars": 19774
+  },
+  "collected_signature": "d57e8c4a97175e3d",
+  "content_hash": "694717a180d98673a14c6689e2e6b1060284be685e675688db369bf4f8864aa0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292753&type=HTML&mobileYn=&efYd=20261222",
   "doc_domain": "law",
   "doc_id": "002649",
@@ -22725,17 +22742,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "a73673ca339bec44",
   "enforcement_date": "20261222",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T18:55:40.098959+00:00",
-  "last_collected_at": "2026-08-22T19:04:00.744376+00:00",
+  "last_checked_at": "2026-12-22T15:07:04.987931+00:00",
+  "last_collected_at": "2026-12-22T15:11:06.363602+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "고용노동부",
   "mst": "292753",
   "name": "국가기술자격법 시행령",
   "payload_law_id": "002649",
+  "prev_name": null,
   "promulgation_date": "20261222",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "d57e8c4a97175e3d"
  },
  "law:eflaw:002652": {
@@ -72662,8 +72682,14 @@
   "version_signature": "fcc5693182f6e04d"
  },
  "law:eflaw:009941": {
-  "collected_signature": "6ce1718a843d815b",
-  "content_hash": "a02a450ef92c3b4227fdbac0320fd57642991315590f621883bb60892dc99bcb",
+  "attempt_run": "01a29e4a-b0f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 58,
+   "chars": 19163
+  },
+  "collected_signature": "b4edb02c63fb972f",
+  "content_hash": "c2bab9f0070b92f4e1455e7014f492d3097c3450cc9c4988280bce07f89f0257",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=276467&type=HTML&mobileYn=&efYd=20251001",
   "doc_domain": "law",
   "doc_id": "009941",
@@ -72671,17 +72697,20 @@
   "doc_type": "법률",
   "emitted_signature": "6ce1718a843d815b",
   "enforcement_date": "20251001",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T17:26:26.691660+00:00",
-  "last_collected_at": "2026-08-22T17:31:05.768101+00:00",
+  "last_checked_at": "2026-12-22T15:07:08.967039+00:00",
+  "last_collected_at": "2026-12-22T15:10:07.251161+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "산업통상부",
   "mst": "276467",
   "name": "광산피해의 방지 및 복구에 관한 법률",
   "payload_law_id": "009941",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "b4edb02c63fb972f"
  },
  "law:eflaw:009942": {
@@ -120669,14 +120698,14 @@
   "version_signature": "07b5aa73fda5b072"
  },
  "law:eflaw:013639": {
-  "attempt_run": "01a23227-11a",
+  "attempt_run": "01a29e4a-b0e",
   "attempts": 0,
   "body_stats": {
    "articles": 33,
-   "chars": 15557
+   "chars": 15543
   },
-  "collected_signature": "45da4f92c47b51c2",
-  "content_hash": "fc35abfce1d78b935437ef3eae9637a32a4367650835b6e9c883e4aa627b5833",
+  "collected_signature": "234c37b38b44f277",
+  "content_hash": "2355446e7938a12c1fe8270d8cab4f841da212fae56a7706a5dfdebfdbfb8944",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292819&type=HTML&mobileYn=&efYd=20261222",
   "doc_domain": "law",
   "doc_id": "013639",
@@ -120686,8 +120715,8 @@
   "enforcement_date": "20261222",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T15:09:12.879220+00:00",
-  "last_collected_at": "2026-12-01T15:13:51.523822+00:00",
+  "last_checked_at": "2026-12-22T15:07:05.422865+00:00",
+  "last_collected_at": "2026-12-22T15:10:48.971231+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "국민권익위원회",
   "mst": "292819",
@@ -120696,7 +120725,7 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "234c37b38b44f277"
  },
@@ -145732,19 +145761,33 @@
   "version_signature": "5bf40bd26e9c7702"
  },
  "law:eflaw:015280": {
+  "attempt_run": "01a29e4a-b13",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 20,
+   "chars": 4026
+  },
+  "collected_signature": "f47e6fcb2051479d",
+  "content_hash": "b37268d2bb8caeeb29a1d506ef535cd69fb77683e461562049055443c146cb00",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292759&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "015280",
   "doc_target": "eflaw",
   "doc_type": "법률",
   "enforcement_date": "20270101",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-22T15:07:05.979099+00:00",
+  "last_collected_at": "2026-12-22T15:07:10.450930+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기획예산처",
   "mst": "292759",
   "name": "공익신고장려기금법",
+  "payload_law_id": "015280",
+  "prev_name": null,
   "promulgation_date": "20261222",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "f47e6fcb2051479d"
  },
