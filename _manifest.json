@@ -3118,8 +3118,8 @@
   "version_signature": "390c8c7c203c75aa"
  },
  "law:eflaw:000299": {
-  "attempt_run": "01a1b2e2-f69",
-  "attempts": 0,
+  "attempt_run": "01a29e9f-848",
+  "attempts": 1,
   "body_stats": {
    "articles": 66,
    "chars": 29919
@@ -3135,8 +3135,9 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:03:02.544499+00:00",
+  "last_checked_at": "2026-12-22T16:39:46.964155+00:00",
   "last_collected_at": "2026-11-06T22:06:29.954774+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기후에너지환경부,산업통상부",
   "mst": "284289",
@@ -3148,7 +3149,7 @@
   "prev_name": null,
   "promulgation_date": "20260317",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 4,
   "version_signature": "47c6b52d186b592d"
  },
@@ -4560,7 +4561,8 @@
   "version_signature": "16086c8a7c4641a7"
  },
  "law:eflaw:000579": {
-  "attempts": 0,
+  "attempt_run": "01a29e9f-83f",
+  "attempts": 1,
   "body_stats": {
    "articles": 44,
    "chars": 15738
@@ -4576,8 +4578,9 @@
   "enforcement_date": "20260917",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-17T15:00:17.009622+00:00",
+  "last_checked_at": "2026-12-22T16:39:45.670761+00:00",
   "last_collected_at": "2026-09-17T15:01:54.308641+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부",
   "mst": "286925",
@@ -4585,7 +4588,7 @@
   "payload_law_id": "000579",
   "prev_name": null,
   "promulgation_date": "20260616",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "310731d026564add"
  },
@@ -68776,6 +68779,8 @@
   "version_signature": "bebe9e9a914ae3cd"
  },
  "law:eflaw:009637": {
+  "attempt_run": "01a29e9f-842",
+  "attempts": 1,
   "collected_signature": "933b1703d991b8f5",
   "content_hash": "140a2f9037f619eadaf9d2f733983f7a51540c8e192d5745211ccb725e85d156",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285547&type=HTML&mobileYn=&efYd=20260421",
@@ -68786,15 +68791,16 @@
   "emitted_signature": "933b1703d991b8f5",
   "enforcement_date": "20260421",
   "is_active": true,
-  "last_checked_at": "2026-08-25T00:37:45.664428+00:00",
+  "last_checked_at": "2026-12-22T16:39:44.512176+00:00",
   "last_collected_at": "2026-08-25T00:47:23.095825+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부,해양수산부",
   "mst": "285547",
   "name": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법",
   "payload_law_id": "009637",
   "promulgation_date": "20260421",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "72e83bae0cc19340"
  },
@@ -85915,6 +85921,8 @@
   "version_signature": "8f66a98838013936"
  },
  "law:eflaw:010756": {
+  "attempt_run": "01a29e9f-83e",
+  "attempts": 1,
   "collected_signature": "dfc308c03327e04e",
   "content_hash": "59c5ad10aab1e794c4ed150214b6ab9a08ba46acd521df049aade128381c1e75",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=276329&type=HTML&mobileYn=&efYd=20251001",
@@ -85925,15 +85933,16 @@
   "emitted_signature": "dfc308c03327e04e",
   "enforcement_date": "20251001",
   "is_active": true,
-  "last_checked_at": "2026-08-25T02:47:22.860343+00:00",
+  "last_checked_at": "2026-12-22T16:39:44.074265+00:00",
   "last_collected_at": "2026-08-25T02:54:39.245218+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "행정안전부",
   "mst": "276329",
   "name": "저수지ㆍ댐의 안전관리 및 재해예방에 관한 법률",
   "payload_law_id": "010756",
   "promulgation_date": "20251001",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "babcb052014b2bf4"
  },
@@ -122228,6 +122237,8 @@
   "version_signature": "c53b5d4f6a636213"
  },
  "law:eflaw:013745": {
+  "attempt_run": "01a29e9f-846",
+  "attempts": 1,
   "collected_signature": "73b7f9221c60dc77",
   "content_hash": "ea6659b84f35dc0715f13aba8132a5d175d7cecd5650f37feff9e56d27a368ce",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287017&type=HTML&mobileYn=&efYd=20260618",
@@ -122238,15 +122249,16 @@
   "emitted_signature": "73b7f9221c60dc77",
   "enforcement_date": "20260618",
   "is_active": true,
-  "last_checked_at": "2026-08-25T01:04:58.949065+00:00",
+  "last_checked_at": "2026-12-22T16:39:44.979324+00:00",
   "last_collected_at": "2026-08-25T01:09:09.173536+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "국토교통부",
   "mst": "287017",
   "name": "자율주행자동차 상용화 촉진 및 지원에 관한 법률 시행령",
   "payload_law_id": "013745",
   "promulgation_date": "20260616",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "f718d7ecd350485e"
  },
@@ -141208,6 +141220,8 @@
   "version_signature": "3d9b7b9e946d4ae5"
  },
  "law:eflaw:014994": {
+  "attempt_run": "01a29e9f-844",
+  "attempts": 1,
   "collected_signature": "7d7d6891ce48eaeb",
   "content_hash": "0b64c5bdab7a0093780966ba8978891ca3d6514c0647cc64c41d73804f4a24c2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=280393&type=HTML&mobileYn=&efYd=20260101",
@@ -141218,15 +141232,16 @@
   "emitted_signature": "7d7d6891ce48eaeb",
   "enforcement_date": "20260101",
   "is_active": true,
-  "last_checked_at": "2026-08-24T13:24:15.600324+00:00",
+  "last_checked_at": "2026-12-22T16:39:46.216537+00:00",
   "last_collected_at": "2026-08-24T13:24:26.102097+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "교육부",
   "mst": "280393",
   "name": "영유아특별회계법",
   "payload_law_id": "014994",
   "promulgation_date": "20251223",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "67b663d89f4f8a33"
  },
