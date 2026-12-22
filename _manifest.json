@@ -13318,8 +13318,14 @@
   "version_signature": "4231fbbc7610d243"
  },
  "law:eflaw:001561": {
-  "collected_signature": "32a6e53067dea65d",
-  "content_hash": "53b16b3db6a184ad037dc13759152648b9d08f74e7143e29aad530be003ddefc",
+  "attempt_run": "01a29e7d-16e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 112,
+   "chars": 92007
+  },
+  "collected_signature": "89a6f8f99e31394c",
+  "content_hash": "c325f8d28f35276efef6a804d83b06c47e3a4e2bd4f5d87acabc658b413b2c84",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=276123&type=HTML&mobileYn=&efYd=20260102",
   "doc_domain": "law",
   "doc_id": "001561",
@@ -13327,28 +13333,31 @@
   "doc_type": "법률",
   "emitted_signature": "32a6e53067dea65d",
   "enforcement_date": "20260102",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T00:34:24.766523+00:00",
-  "last_collected_at": "2026-08-24T00:48:29.406576+00:00",
+  "last_checked_at": "2026-12-22T16:02:09.071124+00:00",
+  "last_collected_at": "2026-12-22T16:11:32.771794+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "재정경제부",
   "mst": "276123",
   "name": "상속세 및 증여세법",
   "payload_law_id": "001561",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "89a6f8f99e31394c"
  },
  "law:eflaw:001563": {
-  "attempt_run": "01a1b19a-0ef",
-  "attempts": 0,
+  "attempt_run": "01a29e7d-169",
+  "attempts": 1,
   "body_stats": {
    "articles": 213,
-   "chars": 163376
+   "chars": 163538
   },
-  "collected_signature": "05dc9fe41410c975",
-  "content_hash": "a7e202bac938ec405458f335303788681b55357394d6df366caa43672a4ddc0a",
+  "collected_signature": "19ebfbd2ed8c8e92",
+  "content_hash": "a465242a2ad621ff307b988135ca39a8adadc3936188c8fc1458b182adc7c17a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=280349&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "001563",
@@ -13358,8 +13367,9 @@
   "enforcement_date": "20260701",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T16:03:46.814986+00:00",
-  "last_collected_at": "2026-11-06T16:17:54.156732+00:00",
+  "last_checked_at": "2026-12-22T16:02:11.346378+00:00",
+  "last_collected_at": "2026-12-22T16:25:02.899640+00:00",
+  "last_error": "별표/첨부 파일 13건 다운로드 실패: 본문이미지/제18조의2_1.gif, 본문이미지/제24조_1.gif, 본문이미지/제24조_2.gif",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "재정경제부",
   "mst": "280349",
@@ -13368,8 +13378,8 @@
   "prev_name": null,
   "promulgation_date": "20251223",
   "sanity_hold": null,
-  "status": "done",
-  "version_count": 6,
+  "status": "failed",
+  "version_count": 1,
   "version_signature": "19ebfbd2ed8c8e92"
  },
  "law:eflaw:001565": {
@@ -13506,8 +13516,14 @@
   "version_signature": "8f24e48c4f4b2148"
  },
  "law:eflaw:001571": {
-  "collected_signature": "2d915fc766dcc1e4",
-  "content_hash": "db54707a713dec96176ad9ebe0cb18b80c932d2bf016f2c6d331dc34afbc4254",
+  "attempt_run": "01a29e7d-16b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 85,
+   "chars": 61265
+  },
+  "collected_signature": "e7ba19080947929a",
+  "content_hash": "f521f6a8677bf84e9f7b46deea7d02bebd9a5e92daf67e9ddbf580722bc023d6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=276117&type=HTML&mobileYn=&efYd=20260102",
   "doc_domain": "law",
   "doc_id": "001571",
@@ -13515,17 +13531,20 @@
   "doc_type": "법률",
   "emitted_signature": "2d915fc766dcc1e4",
   "enforcement_date": "20260102",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T19:10:32.193496+00:00",
-  "last_collected_at": "2026-08-23T19:20:05.792897+00:00",
+  "last_checked_at": "2026-12-22T16:02:09.796934+00:00",
+  "last_collected_at": "2026-12-22T16:08:30.174462+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "재정경제부",
   "mst": "276117",
   "name": "부가가치세법",
   "payload_law_id": "001571",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "e7ba19080947929a"
  },
  "law:eflaw:001583": {
@@ -17175,13 +17194,14 @@
   "version_signature": "dd4f97eb5ee536bb"
  },
  "law:eflaw:001839": {
+  "attempt_run": "01a29e7d-16c",
   "attempts": 0,
   "body_stats": {
    "articles": 114,
    "chars": 67090
   },
-  "collected_signature": "9bdc29e6a13b09d4",
-  "content_hash": "a2c084eeb020c1878146324ef90689a43975f907d064c1bd0877ff9211a9b6d6",
+  "collected_signature": "de776146be0d3abc",
+  "content_hash": "541d8ec0628b006b5f2a4a136027c39a463105c4ab45aeb340e5eb51f2fc579d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284367&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "001839",
@@ -17191,8 +17211,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T16:15:53.340588+00:00",
-  "last_collected_at": "2026-09-18T16:24:32.332446+00:00",
+  "last_checked_at": "2026-12-22T16:02:08.346263+00:00",
+  "last_collected_at": "2026-12-22T16:14:56.531512+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "국토교통부",
   "mst": "284367",
@@ -17200,8 +17220,9 @@
   "payload_law_id": "001839",
   "prev_name": null,
   "promulgation_date": "20260317",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "de776146be0d3abc"
  },
  "law:eflaw:001846": {
@@ -63835,8 +63856,14 @@
   "version_signature": "5ff520195bf24a48"
  },
  "law:eflaw:009271": {
-  "collected_signature": "2d1356c69bf3116a",
-  "content_hash": "3114a38a95b7c5f791d8d149b26166cf83d3eef4913b9d94ec952d6ec1cc4e1d",
+  "attempt_run": "01a29e7d-167",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 14,
+   "chars": 5358
+  },
+  "collected_signature": "6842d8397bfb1df7",
+  "content_hash": "5945fcea986174124b8178fd2ba88af308dc90491b5ad93b2ddae23a05a912e2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=276119&type=HTML&mobileYn=&efYd=20260102",
   "doc_domain": "law",
   "doc_id": "009271",
@@ -63844,17 +63871,20 @@
   "doc_type": "법률",
   "emitted_signature": "2d1356c69bf3116a",
   "enforcement_date": "20260102",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T19:10:31.024314+00:00",
-  "last_collected_at": "2026-08-23T19:17:38.570134+00:00",
+  "last_checked_at": "2026-12-22T16:02:12.161643+00:00",
+  "last_collected_at": "2026-12-22T16:03:06.634669+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기획예산처",
   "mst": "276119",
   "name": "부담금관리 기본법",
   "payload_law_id": "009271",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "6842d8397bfb1df7"
  },
  "law:eflaw:009276": {
@@ -100900,14 +100930,14 @@
   "version_signature": "6c2eb0ffa031922c"
  },
  "law:eflaw:011724": {
-  "attempt_run": "01a1b205-ee4",
+  "attempt_run": "01a29e7d-165",
   "attempts": 0,
   "body_stats": {
    "articles": 131,
    "chars": 59865
   },
-  "collected_signature": "aa5c57e946ebd18b",
-  "content_hash": "19c8d494e0f46fbd54a8efe4cab52900b9ce5e0ac6826933ae0e889f9df60c66",
+  "collected_signature": "1186206a129a3fca",
+  "content_hash": "1f4a39581a64b8cfd34dcb319d3223d1c51f55e1b8ed302390c09ddfc9bba936",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284373&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "011724",
@@ -100917,8 +100947,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T18:01:39.745046+00:00",
-  "last_collected_at": "2026-11-06T18:08:24.264515+00:00",
+  "last_checked_at": "2026-12-22T16:02:07.850359+00:00",
+  "last_collected_at": "2026-12-22T16:18:19.528800+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "국토교통부",
   "mst": "284373",
@@ -100928,7 +100958,7 @@
   "promulgation_date": "20260317",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "1186206a129a3fca"
  },
  "law:eflaw:011727": {
