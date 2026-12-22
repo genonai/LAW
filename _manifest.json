@@ -3938,13 +3938,14 @@
   "version_signature": "5540880515375cc3"
  },
  "law:eflaw:000433": {
+  "attempt_run": "01a29e68-1ab",
   "attempts": 0,
   "body_stats": {
    "articles": 121,
    "chars": 61156
   },
-  "collected_signature": "dd0bc729143ab2a3",
-  "content_hash": "8046577885db56d1045a85ff77b0468558bf984c1bc4c3b3100b9d398af74edd",
+  "collected_signature": "3d622d2309bd010d",
+  "content_hash": "11a6248ab3618cd4f0fe96f76eb13142018c411c816b9f7b2a140bc420db39a3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290693&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "000433",
@@ -3954,8 +3955,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T17:08:33.677283+00:00",
-  "last_collected_at": "2026-10-02T17:13:10.121035+00:00",
+  "last_checked_at": "2026-12-22T15:39:14.556243+00:00",
+  "last_collected_at": "2026-12-22T15:43:11.555513+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부,해양수산부",
@@ -3964,8 +3965,9 @@
   "payload_law_id": "000433",
   "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "3d622d2309bd010d"
  },
  "law:eflaw:000445": {
@@ -4015,8 +4017,14 @@
   "version_signature": "c69605a7681681f1"
  },
  "law:eflaw:000448": {
-  "collected_signature": "bd80b2b2c892b132",
-  "content_hash": "d18162b76ab4152b9a9bb3c9eb4a9f842d33332c9f559a5ebe9354931c987b6d",
+  "attempt_run": "01a29e68-1a8",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 15,
+   "chars": 4604
+  },
+  "collected_signature": "7a0ebc5f12f90e18",
+  "content_hash": "e713024d844eb08973d70a6adead39e136f08c3053a16406c3fcfab2ff9156e7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286541&type=HTML&mobileYn=&efYd=20260602",
   "doc_domain": "law",
   "doc_id": "000448",
@@ -4024,17 +4032,20 @@
   "doc_type": "법률",
   "emitted_signature": "bd80b2b2c892b132",
   "enforcement_date": "20260602",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T06:03:15.919226+00:00",
-  "last_collected_at": "2026-08-23T06:05:58.017863+00:00",
+  "last_checked_at": "2026-12-22T15:39:13.024108+00:00",
+  "last_collected_at": "2026-12-22T15:40:17.838470+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부",
   "mst": "286541",
   "name": "농어촌구조개선 특별회계법",
   "payload_law_id": "000448",
+  "prev_name": null,
   "promulgation_date": "20260602",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "7a0ebc5f12f90e18"
  },
  "law:eflaw:000454": {
@@ -4118,14 +4129,14 @@
   "version_signature": "e00fec41284fd573"
  },
  "law:eflaw:000478": {
-  "attempt_run": "01a17de5-7a5",
+  "attempt_run": "01a29e68-1a4",
   "attempts": 0,
   "body_stats": {
    "articles": 155,
    "chars": 74095
   },
-  "collected_signature": "5104362ccb7a4378",
-  "content_hash": "c09d3b57dd6c80aa067ca19e334686fb9b68096395eadbc8c40daadac59a66da",
+  "collected_signature": "9fe32313e765f0ef",
+  "content_hash": "b582e40a9fade7618222aa6be76dbabd324316b71845ae76ead071dcfe465733",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=283947&type=HTML&mobileYn=&efYd=20260911",
   "doc_domain": "law",
   "doc_id": "000478",
@@ -4135,8 +4146,8 @@
   "enforcement_date": "20260911",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-27T15:05:54.064370+00:00",
-  "last_collected_at": "2026-10-27T15:10:31.626182+00:00",
+  "last_checked_at": "2026-12-22T15:39:16.490175+00:00",
+  "last_collected_at": "2026-12-22T15:44:46.032909+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부,해양수산부",
   "mst": "283947",
@@ -4146,7 +4157,7 @@
   "promulgation_date": "20260310",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 5,
+  "version_count": 1,
   "version_signature": "9fe32313e765f0ef"
  },
  "law:eflaw:000479": {
@@ -102674,8 +102685,14 @@
   "version_signature": "9b6106dc25a5f87f"
  },
  "law:eflaw:011872": {
-  "collected_signature": "a7614a78c927c4c4",
-  "content_hash": "0e3ceb61fe9cfd68f5b948d9a5b66d8c7c87620064f44bbc0a706471b85a4c4d",
+  "attempt_run": "01a29e68-1af",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 46,
+   "chars": 22860
+  },
+  "collected_signature": "d79bb761e13b5c3b",
+  "content_hash": "c283524acebaeb0ca417b9fde490b3505d121d02a3b75169081410462b501d74",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=276429&type=HTML&mobileYn=&efYd=20260102",
   "doc_domain": "law",
   "doc_id": "011872",
@@ -102683,17 +102700,20 @@
   "doc_type": "법률",
   "emitted_signature": "a7614a78c927c4c4",
   "enforcement_date": "20260102",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T06:06:35.857383+00:00",
-  "last_collected_at": "2026-08-23T06:10:45.786181+00:00",
+  "last_checked_at": "2026-12-22T15:39:15.785265+00:00",
+  "last_collected_at": "2026-12-22T15:43:27.060144+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부,해양수산부",
   "mst": "276429",
   "name": "농어촌마을 주거환경 개선 및 리모델링 촉진을 위한 특별법",
   "payload_law_id": "011872",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "d79bb761e13b5c3b"
  },
  "law:eflaw:011873": {
@@ -109031,9 +109051,14 @@
   "version_signature": "0433c16cdf39816d"
  },
  "law:eflaw:012318": {
+  "attempt_run": "01a29e68-1a2",
   "attempts": 0,
-  "collected_signature": "ce68f75cfcb7e251",
-  "content_hash": "dd34a5e1342c7e94bc9d6688eea169298c8eeaaf6456035de83a3f8de2f1eb5a",
+  "body_stats": {
+   "articles": 25,
+   "chars": 8176
+  },
+  "collected_signature": "21b897b92857a66c",
+  "content_hash": "8272290df1c45c065abb4412f47a8f86945c155c0552705609f7926b13ccca38",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286725&type=HTML&mobileYn=&efYd=20260910",
   "doc_domain": "law",
   "doc_id": "012318",
@@ -109043,8 +109068,8 @@
   "enforcement_date": "20260910",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-10T15:00:26.020941+00:00",
-  "last_collected_at": "2026-09-10T15:01:48.607175+00:00",
+  "last_checked_at": "2026-12-22T15:39:12.587815+00:00",
+  "last_collected_at": "2026-12-22T15:40:06.573034+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "보건복지부",
   "mst": "286725",
@@ -109052,8 +109077,9 @@
   "payload_law_id": "012318",
   "prev_name": null,
   "promulgation_date": "20260609",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "21b897b92857a66c"
  },
  "law:eflaw:012319": {
@@ -143464,9 +143490,14 @@
   "version_signature": "28d6442dd1b3acfe"
  },
  "law:eflaw:015147": {
+  "attempt_run": "01a29e68-1a7",
   "attempts": 0,
-  "collected_signature": "a9b4cfe6386d8e00",
-  "content_hash": "baabee3590145f3de74f5ccafd86b731cc614fab2ba8bf195ee7efc72f0318c4",
+  "body_stats": {
+   "articles": 45,
+   "chars": 23133
+  },
+  "collected_signature": "42ec2192c32b4a13",
+  "content_hash": "1e31a56b57ac02b81ada434101e470a9168e9f37fa2fcb8ef4fedded0bb85561",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292863&type=HTML&mobileYn=&efYd=20270617",
   "doc_domain": "law",
   "doc_id": "015147",
@@ -143474,17 +143505,20 @@
   "doc_type": "법률",
   "emitted_signature": "a9b4cfe6386d8e00",
   "enforcement_date": "20270617",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-08T15:45:39.067450+00:00",
-  "last_collected_at": "2026-09-08T15:45:57.399794+00:00",
+  "last_checked_at": "2026-12-22T15:39:13.761138+00:00",
+  "last_collected_at": "2026-12-22T15:39:21.829230+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부,해양수산부",
   "mst": "292863",
   "name": "농어촌 빈집 정비 및 관리에 관한 특별법",
   "payload_law_id": "015147",
+  "prev_name": null,
   "promulgation_date": "20261222",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "42ec2192c32b4a13"
  },
  "law:eflaw:015148": {
