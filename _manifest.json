@@ -3085,8 +3085,8 @@
   "version_signature": "e0d31edfbaae184e"
  },
  "law:eflaw:000298": {
-  "attempt_run": "01a1b28c-9f8",
-  "attempts": 0,
+  "attempt_run": "01a29e9d-6b7",
+  "attempts": 1,
   "body_stats": {
    "articles": 15,
    "chars": 3305
@@ -3102,8 +3102,9 @@
   "enforcement_date": "20251001",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:28:44.871348+00:00",
+  "last_checked_at": "2026-12-22T16:37:28.469114+00:00",
   "last_collected_at": "2026-11-06T20:29:41.208012+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기후에너지환경부",
   "mst": "276553",
@@ -3112,7 +3113,7 @@
   "prev_name": null,
   "promulgation_date": "20251001",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "390c8c7c203c75aa"
  },
@@ -4100,8 +4101,8 @@
   "version_signature": "308aa56e9d1a751f"
  },
  "law:eflaw:000474": {
-  "attempt_run": "01a1b27d-0f4",
-  "attempts": 0,
+  "attempt_run": "01a29e9d-6ad",
+  "attempts": 1,
   "body_stats": {
    "articles": 59,
    "chars": 22365
@@ -4117,8 +4118,9 @@
   "enforcement_date": "20260827",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:11:43.955895+00:00",
+  "last_checked_at": "2026-12-22T16:37:26.671349+00:00",
   "last_collected_at": "2026-11-06T20:14:38.736335+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부",
   "mst": "285933",
@@ -4127,7 +4129,7 @@
   "prev_name": null,
   "promulgation_date": "20260512",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "e00fec41284fd573"
  },
@@ -64056,6 +64058,8 @@
   "version_signature": "11beaaf88f3d44aa"
  },
  "law:eflaw:009286": {
+  "attempt_run": "01a29e9d-6b3",
+  "attempts": 1,
   "collected_signature": "5c1ce8f92c96f903",
   "content_hash": "286ba83669b5a59e3db61cb8f5cea5cf406b8d2a1d4bc44e5937eb4656fcca71",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284137&type=HTML&mobileYn=&efYd=20260701",
@@ -64066,15 +64070,16 @@
   "emitted_signature": "5c1ce8f92c96f903",
   "enforcement_date": "20260701",
   "is_active": true,
-  "last_checked_at": "2026-08-24T13:17:47.966308+00:00",
+  "last_checked_at": "2026-12-22T16:37:29.270380+00:00",
   "last_collected_at": "2026-08-24T13:23:50.868667+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기후에너지환경부",
   "mst": "284137",
   "name": "영산강ㆍ섬진강수계 물관리 및 주민지원 등에 관한 법률",
   "payload_law_id": "009286",
   "promulgation_date": "20260305",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "24283f26dbb71fbb"
  },
@@ -72865,8 +72870,8 @@
   "version_signature": "89c7cf4ef4cc755b"
  },
  "law:eflaw:009943": {
-  "attempt_run": "01a1b28c-9fc",
-  "attempts": 0,
+  "attempt_run": "01a29e9d-6b5",
+  "attempts": 1,
   "body_stats": {
    "articles": 84,
    "chars": 38434
@@ -72882,8 +72887,9 @@
   "enforcement_date": "20260701",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:28:43.476214+00:00",
+  "last_checked_at": "2026-12-22T16:37:27.092545+00:00",
   "last_collected_at": "2026-11-06T20:33:04.053009+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "해양수산부",
   "mst": "284087",
@@ -72892,7 +72898,7 @@
   "prev_name": null,
   "promulgation_date": "20260305",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 3,
   "version_signature": "53c2c39be96eab7d"
  },
@@ -88544,6 +88550,8 @@
   "version_signature": "f7ac466e6ed5d926"
  },
  "law:eflaw:010937": {
+  "attempt_run": "01a29e9d-6af",
+  "attempts": 1,
   "collected_signature": "a19b3d2f70addb65",
   "content_hash": "8b2dcae84673450fa08831786abefd0fc6eb8d21528334f850d095afde1a4335",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285791&type=HTML&mobileYn=&efYd=20260512",
@@ -88554,15 +88562,16 @@
   "emitted_signature": "a19b3d2f70addb65",
   "enforcement_date": "20260512",
   "is_active": true,
-  "last_checked_at": "2026-08-24T11:37:55.349759+00:00",
+  "last_checked_at": "2026-12-22T16:37:27.800085+00:00",
   "last_collected_at": "2026-08-24T11:41:35.223541+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "식품의약품안전처",
   "mst": "285791",
   "name": "어린이 식생활안전관리 특별법 시행령",
   "payload_law_id": "010937",
   "promulgation_date": "20260506",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "4a3f15bd7a709f7a"
  },
@@ -99323,6 +99332,8 @@
   "version_signature": "6eb0f62f0f1c0643"
  },
  "law:eflaw:011621": {
+  "attempt_run": "01a29e9d-6b1",
+  "attempts": 1,
   "collected_signature": "9258bf1151ca49cf",
   "content_hash": "e2692ca49d99f0414054562049b79fb0db9b092bb1c522a1187074dd7da9bd28",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=246757&type=HTML&mobileYn=&efYd=20230628",
@@ -99333,15 +99344,16 @@
   "emitted_signature": "9258bf1151ca49cf",
   "enforcement_date": "20230628",
   "is_active": true,
-  "last_checked_at": "2026-08-24T12:05:23.528029+00:00",
+  "last_checked_at": "2026-12-22T16:37:29.887932+00:00",
   "last_collected_at": "2026-08-24T12:09:11.851506+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "해양수산부",
   "mst": "246757",
   "name": "어촌특화발전 지원 특별법",
   "payload_law_id": "011621",
   "promulgation_date": "20221227",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "eecde898cc792f93"
  },
