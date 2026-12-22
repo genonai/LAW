@@ -4161,14 +4161,14 @@
   "version_signature": "9fe32313e765f0ef"
  },
  "law:eflaw:000479": {
-  "attempt_run": "01a28487-96c",
+  "attempt_run": "01a29e6d-e1b",
   "attempts": 0,
   "body_stats": {
    "articles": 88,
    "chars": 50584
   },
-  "collected_signature": "6721184f52e0c1a9",
-  "content_hash": "337b14c99b3f3fed7d2324f0bae2d19ff51c4bd38fb5120e7074fc6c2ae13d14",
+  "collected_signature": "c2b6c8d9b8c351ae",
+  "content_hash": "3826d3d6939cc99396e7bafacf002b8b1caf9dbf23c4257eeb16ef6a8ae4c140",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286901&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "000479",
@@ -4178,8 +4178,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-17T15:03:28.450875+00:00",
-  "last_collected_at": "2026-12-17T15:08:54.638814+00:00",
+  "last_checked_at": "2026-12-22T15:45:32.815278+00:00",
+  "last_collected_at": "2026-12-22T15:50:04.552709+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부",
@@ -4190,7 +4190,7 @@
   "promulgation_date": "20260616",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "c2b6c8d9b8c351ae"
  },
  "law:eflaw:000497": {
@@ -13451,8 +13451,14 @@
   "version_signature": "81024cba4e6a2fd4"
  },
  "law:eflaw:001569": {
-  "collected_signature": "1f380b772df9884a",
-  "content_hash": "ac5cf1ef30dda97a5369ef0cca48a635d87b8c7adef95c86db5e40f1f006c5cf",
+  "attempt_run": "01a29e6d-e15",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 14,
+   "chars": 8250
+  },
+  "collected_signature": "4c12ba8c771e9dbf",
+  "content_hash": "e6abd77d4ec5292b96da4211ba1fea85195f160a3e4512f0da2a216ba5d6c0be",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285905&type=HTML&mobileYn=&efYd=20260512",
   "doc_domain": "law",
   "doc_id": "001569",
@@ -13460,17 +13466,20 @@
   "doc_type": "법률",
   "emitted_signature": "1f380b772df9884a",
   "enforcement_date": "20260512",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T06:23:50.097483+00:00",
-  "last_collected_at": "2026-08-23T06:31:34.158111+00:00",
+  "last_checked_at": "2026-12-22T15:45:31.261421+00:00",
+  "last_collected_at": "2026-12-22T15:47:44.633065+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "재정경제부",
   "mst": "285905",
   "name": "농어촌특별세법",
   "payload_law_id": "001569",
+  "prev_name": null,
   "promulgation_date": "20260512",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "4c12ba8c771e9dbf"
  },
  "law:eflaw:001570": {
@@ -50854,14 +50863,14 @@
   "version_signature": "cc2f692a0078baa6"
  },
  "law:eflaw:007038": {
-  "attempt_run": "01a2608a-899",
+  "attempt_run": "01a29e6d-e19",
   "attempts": 0,
   "body_stats": {
    "articles": 245,
    "chars": 97026
   },
-  "collected_signature": "c8a9ede9c15fa369",
-  "content_hash": "e86d2528baaf5f9b5cce39d299920d24db15bc21bc8d7f3069c4e7adb8b4266d",
+  "collected_signature": "bbbc4f82aa4ba874",
+  "content_hash": "a399942905bc1dff84652ec170a122c38f8da9207b194ec53f34d73914dd1118",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292735&type=HTML&mobileYn=&efYd=20261222",
   "doc_domain": "law",
   "doc_id": "007038",
@@ -50871,8 +50880,8 @@
   "enforcement_date": "20261222",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-10T15:20:23.835377+00:00",
-  "last_collected_at": "2026-12-10T15:33:19.501066+00:00",
+  "last_checked_at": "2026-12-22T15:45:31.684920+00:00",
+  "last_collected_at": "2026-12-22T15:54:39.073428+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기후에너지환경부",
@@ -50882,8 +50891,8 @@
   "prev_name": null,
   "promulgation_date": "20261210",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "bbbc4f82aa4ba874"
  },
  "law:eflaw:007043": {
@@ -89476,13 +89485,14 @@
   "version_signature": "86da1af4f9934a95"
  },
  "law:eflaw:011020": {
+  "attempt_run": "01a29e6d-e16",
   "attempts": 0,
   "body_stats": {
    "articles": 33,
    "chars": 15770
   },
-  "collected_signature": "bd829b2c4eb485ec",
-  "content_hash": "846a72255c49bfda63495032ca69195f01cd9a7937e240e159bb337fd5b9fc25",
+  "collected_signature": "2e12bcb16368454d",
+  "content_hash": "48ead5a1fe1e7d932d77b45c69ee043749e9d3f0d70013224a4c1584c365c81f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284353&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "011020",
@@ -89492,8 +89502,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T15:55:49.013989+00:00",
-  "last_collected_at": "2026-09-18T15:57:29.285537+00:00",
+  "last_checked_at": "2026-12-22T15:45:34.988181+00:00",
+  "last_collected_at": "2026-12-22T15:50:20.935916+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부",
   "mst": "284353",
@@ -89501,8 +89511,9 @@
   "payload_law_id": "011020",
   "prev_name": null,
   "promulgation_date": "20260317",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "2e12bcb16368454d"
  },
  "law:eflaw:011021": {
@@ -132171,14 +132182,14 @@
   "version_signature": "238d09e09005e65a"
  },
  "law:eflaw:014414": {
-  "attempt_run": "01a28491-f33",
+  "attempt_run": "01a29e6d-e1d",
   "attempts": 0,
   "body_stats": {
    "articles": 49,
    "chars": 28875
   },
-  "collected_signature": "93ec8e1f891b346b",
-  "content_hash": "8daec89317c632bdade53a80f497fe417202685990ffdbee16de138679fb8e5e",
+  "collected_signature": "cf152a08eb83208a",
+  "content_hash": "77bb6f1ccd29d0ed1e9e32150b8fd0557a4b24a2233775ee887e0b6050358234",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286909&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "014414",
@@ -132188,8 +132199,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-17T15:14:50.021588+00:00",
-  "last_collected_at": "2026-12-17T15:19:27.350979+00:00",
+  "last_checked_at": "2026-12-22T15:45:33.682981+00:00",
+  "last_collected_at": "2026-12-22T15:49:57.809863+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부",
   "mst": "286909",
@@ -132199,7 +132210,7 @@
   "promulgation_date": "20260616",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "cf152a08eb83208a"
  },
  "law:eflaw:014416": {
@@ -145868,19 +145879,33 @@
   "version_signature": "cc80f0ef0a812317"
  },
  "law:eflaw:015279": {
+  "attempt_run": "01a29e6d-e1f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 12,
+   "chars": 4802
+  },
+  "collected_signature": "5bf40bd26e9c7702",
+  "content_hash": "6f205b7dd25fb917e3131cac5164e34750efc6ecc06c9804638f012889853659",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292843&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "015279",
   "doc_target": "eflaw",
   "doc_type": "법률",
   "enforcement_date": "20270101",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-22T15:45:32.183626+00:00",
+  "last_collected_at": "2026-12-22T15:45:35.917764+00:00",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부",
   "mst": "292843",
   "name": "농업발전기금법",
+  "payload_law_id": "015279",
+  "prev_name": null,
   "promulgation_date": "20261222",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "5bf40bd26e9c7702"
  },
