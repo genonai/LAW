@@ -17417,8 +17417,8 @@
   "version_signature": "d36c127a2f85c675"
  },
  "law:eflaw:001854": {
-  "attempt_run": "01a27f62-69d",
-  "attempts": 0,
+  "attempt_run": "01a29ea1-a6b",
+  "attempts": 1,
   "body_stats": {
    "articles": 144,
    "chars": 55660
@@ -17434,8 +17434,9 @@
   "enforcement_date": "20261216",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-16T15:04:46.980113+00:00",
+  "last_checked_at": "2026-12-22T16:42:04.408671+00:00",
   "last_collected_at": "2026-12-16T15:10:38.442320+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기후에너지환경부",
   "mst": "289751",
@@ -17444,7 +17445,7 @@
   "prev_name": null,
   "promulgation_date": "20260915",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 4,
   "version_signature": "b594bd7d1a4ee4b4"
  },
@@ -19254,8 +19255,8 @@
   "version_signature": "bbd820a2a4a0911f"
  },
  "law:eflaw:002038": {
-  "attempt_run": "01a1b308-dc6",
-  "attempts": 0,
+  "attempt_run": "01a29ea1-a69",
+  "attempts": 1,
   "body_stats": {
    "articles": 34,
    "chars": 17671
@@ -19271,8 +19272,9 @@
   "enforcement_date": "20251001",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:44:25.495265+00:00",
+  "last_checked_at": "2026-12-22T16:42:04.976887+00:00",
   "last_collected_at": "2026-11-06T22:50:02.437922+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "행정안전부",
   "mst": "276333",
@@ -19281,7 +19283,7 @@
   "prev_name": null,
   "promulgation_date": "20251001",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 4,
   "version_signature": "07240aea41ac9316"
  },
@@ -76140,8 +76142,8 @@
   "version_signature": "e7db3a80134168b5"
  },
  "law:eflaw:010162": {
-  "attempt_run": "01a25673-397",
-  "attempts": 0,
+  "attempt_run": "01a29ea1-a67",
+  "attempts": 1,
   "body_stats": {
    "articles": 494,
    "chars": 211724
@@ -76157,8 +76159,9 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T16:18:44.685605+00:00",
+  "last_checked_at": "2026-12-22T16:42:04.009336+00:00",
   "last_collected_at": "2026-12-08T16:46:38.546785+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "국토교통부,행정안전부",
   "mst": "285385",
@@ -76167,7 +76170,7 @@
   "prev_name": null,
   "promulgation_date": "20260407",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 18,
   "version_signature": "58671404f3c7570c"
  },
@@ -79192,6 +79195,8 @@
   "version_signature": "393c333cd10dcf5e"
  },
  "law:eflaw:010355": {
+  "attempt_run": "01a29ea1-a70",
+  "attempts": 1,
   "collected_signature": "c7e4380757b76189",
   "content_hash": "d2329837029593cb4639c630ac06ab587c5c3a12becad1abc5e20b89d1f6ac26",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=276289&type=HTML&mobileYn=&efYd=20260102",
@@ -79202,15 +79207,16 @@
   "emitted_signature": "c7e4380757b76189",
   "enforcement_date": "20260102",
   "is_active": true,
-  "last_checked_at": "2026-08-25T05:39:32.738410+00:00",
+  "last_checked_at": "2026-12-22T16:42:06.827620+00:00",
   "last_collected_at": "2026-08-25T05:41:19.953322+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "법무부",
   "mst": "276289",
   "name": "정부법무공단법",
   "payload_law_id": "010355",
   "promulgation_date": "20251001",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "da6bf4703c293809"
  },
@@ -89304,6 +89310,8 @@
   "version_signature": "f9a8a4fd6bde2ae3"
  },
  "law:eflaw:011006": {
+  "attempt_run": "01a29ea1-a6e",
+  "attempts": 1,
   "collected_signature": "97374b9df0a8fdf7",
   "content_hash": "8003f09b3898ac501689c7cebeaf4302a7c958df695d8df7ea4ce7c649affb63",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=280045&type=HTML&mobileYn=&efYd=20260603",
@@ -89314,15 +89322,16 @@
   "emitted_signature": "97374b9df0a8fdf7",
   "enforcement_date": "20260603",
   "is_active": true,
-  "last_checked_at": "2026-08-25T05:24:07.714094+00:00",
+  "last_checked_at": "2026-12-22T16:42:06.464650+00:00",
   "last_collected_at": "2026-08-25T05:27:27.012199+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "280045",
   "name": "정보통신산업 진흥법",
   "payload_law_id": "011006",
   "promulgation_date": "20251202",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "870ceb8547319bf2"
  },
@@ -142155,8 +142164,8 @@
   "version_signature": "0083e21588b28031"
  },
  "law:eflaw:015064": {
-  "attempt_run": "01a23d1f-e2a",
-  "attempts": 0,
+  "attempt_run": "01a29ea1-a6d",
+  "attempts": 1,
   "body_stats": {
    "articles": 408,
    "chars": 163169
@@ -142172,8 +142181,9 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T18:17:10.814470+00:00",
+  "last_checked_at": "2026-12-22T16:42:05.784559+00:00",
   "last_collected_at": "2026-12-03T18:42:26.479285+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "행정안전부",
   "mst": "286371",
@@ -142182,7 +142192,7 @@
   "prev_name": null,
   "promulgation_date": "20260602",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 5,
   "version_signature": "88e6bbf12b6378dd"
  },
