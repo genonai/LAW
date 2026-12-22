@@ -17260,8 +17260,8 @@
   "version_signature": "6dc19c2855fb87ce"
  },
  "law:eflaw:001849": {
-  "attempt_run": "01a1b27d-0ef",
-  "attempts": 0,
+  "attempt_run": "01a29e9b-b88",
+  "attempts": 1,
   "body_stats": {
    "articles": 88,
    "chars": 48703
@@ -17277,8 +17277,9 @@
   "enforcement_date": "20251128",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:11:46.048894+00:00",
+  "last_checked_at": "2026-12-22T16:35:35.442787+00:00",
   "last_collected_at": "2026-11-06T20:16:25.515522+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "산업통상부",
   "mst": "276549",
@@ -17287,7 +17288,7 @@
   "prev_name": null,
   "promulgation_date": "20251001",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 3,
   "version_signature": "a32eb5818aed2444"
  },
@@ -31652,8 +31653,8 @@
   "version_signature": "ce9e0c4f1ebc7f7a"
  },
  "law:eflaw:004097": {
-  "attempt_run": "01a1b26d-029",
-  "attempts": 0,
+  "attempt_run": "01a29e9b-b91",
+  "attempts": 1,
   "body_stats": {
    "articles": 89,
    "chars": 37628
@@ -31669,8 +31670,9 @@
   "enforcement_date": "20260818",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T19:54:14.905412+00:00",
+  "last_checked_at": "2026-12-22T16:35:37.198897+00:00",
   "last_collected_at": "2026-11-06T20:02:43.374148+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "식품의약품안전처",
   "mst": "288767",
@@ -31679,7 +31681,7 @@
   "prev_name": null,
   "promulgation_date": "20260818",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 3,
   "version_signature": "c441930a0344aa9b"
  },
@@ -36923,6 +36925,8 @@
   "version_signature": "361cc39ff44e5aa0"
  },
  "law:eflaw:005137": {
+  "attempt_run": "01a29e9b-b8e",
+  "attempts": 1,
   "collected_signature": "12b82033b7207bea",
   "content_hash": "0c07ab50c6cd628060001df851797e984febc8f13353b4599409bfa57a453897",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292751&type=HTML&mobileYn=&efYd=20261222",
@@ -36933,15 +36937,16 @@
   "emitted_signature": "12b82033b7207bea",
   "enforcement_date": "20261222",
   "is_active": true,
-  "last_checked_at": "2026-08-24T09:48:03.611409+00:00",
+  "last_checked_at": "2026-12-22T16:35:35.884393+00:00",
   "last_collected_at": "2026-08-24T09:50:02.127019+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기후에너지환경부",
   "mst": "292751",
   "name": "실내공기질 관리법 시행령",
   "payload_law_id": "005137",
   "promulgation_date": "20261222",
-  "status": "pending",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "319dd0e41ca0ef2d"
  },
@@ -72021,6 +72026,8 @@
   "version_signature": "a13f8a51ba943410"
  },
  "law:eflaw:009891": {
+  "attempt_run": "01a29e9b-b93",
+  "attempts": 1,
   "collected_signature": "28f377e0021af416",
   "content_hash": "71466705ba94e72de5325cf393e3e7582d690ece7a58a56322e40343f7764d4e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292815&type=HTML&mobileYn=&efYd=20261222",
@@ -72031,15 +72038,16 @@
   "emitted_signature": "28f377e0021af416",
   "enforcement_date": "20261222",
   "is_active": true,
-  "last_checked_at": "2026-08-24T10:38:36.302215+00:00",
+  "last_checked_at": "2026-12-22T16:35:38.365650+00:00",
   "last_collected_at": "2026-08-24T10:42:48.465534+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기후에너지환경부",
   "mst": "292815",
   "name": "악취방지법 시행령",
   "payload_law_id": "009891",
   "promulgation_date": "20261222",
-  "status": "pending",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "51681c026a5a99ce"
  },
@@ -121278,8 +121286,8 @@
   "version_signature": "1b71b01c7094ba83"
  },
  "law:eflaw:013670": {
-  "attempt_run": "01a1b25a-63a",
-  "attempts": 0,
+  "attempt_run": "01a29e9b-b89",
+  "attempts": 1,
   "body_stats": {
    "articles": 84,
    "chars": 39969
@@ -121295,8 +121303,9 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T19:33:53.487518+00:00",
+  "last_checked_at": "2026-12-22T16:35:37.679054+00:00",
   "last_collected_at": "2026-11-06T19:38:16.299023+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "기후에너지환경부",
   "mst": "284335",
@@ -121305,7 +121314,7 @@
   "prev_name": null,
   "promulgation_date": "20260317",
   "sanity_hold": null,
-  "status": "done",
+  "status": "failed",
   "version_count": 4,
   "version_signature": "a20cc1358c001958"
  },
@@ -133262,6 +133271,8 @@
   "version_signature": "2d1e3e3154e4db8f"
  },
  "law:eflaw:014481": {
+  "attempt_run": "01a29e9b-b8c",
+  "attempts": 1,
   "collected_signature": "c67915c495b8ab58",
   "content_hash": "8faa26d2008c7a98cce17855e0298b921fdced9ebd3290830b996fc6059fbe26",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=272909&type=HTML&mobileYn=&efYd=20260123",
@@ -133272,15 +133283,16 @@
   "emitted_signature": "c67915c495b8ab58",
   "enforcement_date": "20260123",
   "is_active": true,
-  "last_checked_at": "2026-08-24T08:05:00.107017+00:00",
+  "last_checked_at": "2026-12-22T16:35:36.446606+00:00",
   "last_collected_at": "2026-08-24T08:07:20.849569+00:00",
+  "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-22T15:00:29.078405+00:00",
   "ministry": "농림축산식품부",
   "mst": "272909",
   "name": "스마트농업 육성 및 지원에 관한 법률",
   "payload_law_id": "014481",
   "promulgation_date": "20250722",
-  "status": "done",
+  "status": "failed",
   "version_count": 2,
   "version_signature": "7f22e6ed8453a6be"
  },
