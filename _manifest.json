@@ -43936,14 +43936,14 @@
   "version_signature": "29637479709d5154"
  },
  "law:eflaw:005988": {
-  "attempt_run": "01a1b3d5-a78",
+  "attempt_run": "01a2c325-eef",
   "attempts": 0,
   "body_stats": {
    "articles": 309,
    "chars": 61732
   },
-  "collected_signature": "14afc21aee616417",
-  "content_hash": "df0ea12491619cd8127e8ae1bdcb7e84be235ef02a93ed359b7a935dc0dbd324",
+  "collected_signature": "8685c57b6bc275d5",
+  "content_hash": "d5a99250cd64dee3479bdf95da33dcd38ab74925549567ee015928bdf7635f06",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290807&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "005988",
@@ -43953,8 +43953,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T02:28:06.845032+00:00",
-  "last_collected_at": "2026-11-07T02:33:03.877328+00:00",
+  "last_checked_at": "2026-12-29T18:52:55.731480+00:00",
+  "last_collected_at": "2026-12-29T18:57:55.279089+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "대법원",
   "mst": "290807",
@@ -43964,7 +43964,7 @@
   "promulgation_date": "20261002",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "8685c57b6bc275d5"
  },
  "law:eflaw:005989": {
@@ -61601,8 +61601,14 @@
   "version_signature": "c266c102bf1f770f"
  },
  "law:eflaw:008712": {
-  "collected_signature": "70f6fdd0494de906",
-  "content_hash": "7e27ea49f9283f4e7a99f52b44afa810c584c6379db925ffad2823d58b1f3c57",
+  "attempt_run": "01a2c325-ef2",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 7,
+   "chars": 3479
+  },
+  "collected_signature": "0e476b9b9a7047a9",
+  "content_hash": "745fce0d0ed2c9fecec67cc4a4c1fc916f238f149d311b5c8449d4d0b8d44cd5",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287035&type=HTML&mobileYn=&efYd=20260616",
   "doc_domain": "law",
   "doc_id": "008712",
@@ -61610,17 +61616,20 @@
   "doc_type": "총리령",
   "emitted_signature": "70f6fdd0494de906",
   "enforcement_date": "20260616",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T10:27:33.673532+00:00",
-  "last_collected_at": "2026-08-26T10:31:12.615002+00:00",
+  "last_checked_at": "2026-12-29T18:52:54.381501+00:00",
+  "last_collected_at": "2026-12-29T18:56:02.795047+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "국민권익위원회",
   "mst": "287035",
   "name": "행정심판법 시행규칙",
   "payload_law_id": "008712",
+  "prev_name": null,
   "promulgation_date": "20260616",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "0e476b9b9a7047a9"
  },
  "law:eflaw:008715": {
@@ -75632,13 +75641,14 @@
   "version_signature": "1f88e2719f91ff99"
  },
  "law:eflaw:010080": {
+  "attempt_run": "01a2c325-ef4",
   "attempts": 0,
   "body_stats": {
    "articles": 19,
-   "chars": 5496
+   "chars": 5535
   },
-  "collected_signature": "5a390e73d89374a3",
-  "content_hash": "81e0d1ef89bd9a8d6c39603b935332c34561ae94fbab18cd5dd4b201ecd5f33e",
+  "collected_signature": "c1bef7065ed93ac3",
+  "content_hash": "3d63de4ac5877eadb96c538df0d93ab7f4403232ac777ec2dd2a5589190a2341",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293427&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "010080",
@@ -75648,8 +75658,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-29T19:52:16.136002+00:00",
-  "last_collected_at": "2026-09-29T19:53:06.834870+00:00",
+  "last_checked_at": "2026-12-29T18:52:53.542912+00:00",
+  "last_collected_at": "2026-12-29T18:54:00.934060+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "행정안전부,행정중심복합도시건설청",
@@ -75658,7 +75668,8 @@
   "payload_law_id": "010080",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "c1bef7065ed93ac3"
  },
@@ -76598,13 +76609,14 @@
   "version_signature": "3f85adb9bd4ad4ff"
  },
  "law:eflaw:010157": {
+  "attempt_run": "01a2c325-ef6",
   "attempts": 0,
   "body_stats": {
    "articles": 15,
-   "chars": 8313
+   "chars": 8352
   },
-  "collected_signature": "3f6422316263cf7d",
-  "content_hash": "ccd1d0f2d66a09f85e57eb75cb77b37c8748b40f169b88a1794dd868a0822bee",
+  "collected_signature": "6dcf4f6b8c6d7f4a",
+  "content_hash": "137c35c3d097d411d3c2bd37cbc172febccd5ba43ac8a19e649fda5a9e39ab01",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293665&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "010157",
@@ -76614,8 +76626,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-29T19:52:15.710402+00:00",
-  "last_collected_at": "2026-09-29T19:52:57.281999+00:00",
+  "last_checked_at": "2026-12-29T18:52:56.896924+00:00",
+  "last_collected_at": "2026-12-29T18:54:04.976013+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "행정중심복합도시건설청",
@@ -76624,7 +76636,8 @@
   "payload_law_id": "010157",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "6dcf4f6b8c6d7f4a"
  },
@@ -98449,8 +98462,14 @@
   "version_signature": "f6d23305f2265f2a"
  },
  "law:eflaw:011528": {
-  "collected_signature": "5e9016edc3668df1",
-  "content_hash": "fdd216da4f24debedb849a05b09a6783ed052a3b8cf81c59eb3bfc51366c0398",
+  "attempt_run": "01a2c325-ef8",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 152,
+   "chars": 48798
+  },
+  "collected_signature": "c900ddd7dd140702",
+  "content_hash": "d63bb60ed8f5d33d6665a6009cee7ab2def6aea24c57a5f231a59addf53f2506",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=280423&type=HTML&mobileYn=&efYd=20260624",
   "doc_domain": "law",
   "doc_id": "011528",
@@ -98458,17 +98477,20 @@
   "doc_type": "법률",
   "emitted_signature": "5e9016edc3668df1",
   "enforcement_date": "20260624",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T11:07:04.802495+00:00",
-  "last_collected_at": "2026-08-26T11:13:06.621307+00:00",
+  "last_checked_at": "2026-12-29T18:52:55.150752+00:00",
+  "last_collected_at": "2026-12-29T18:56:45.353159+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "기획예산처",
   "mst": "280423",
   "name": "협동조합 기본법",
   "payload_law_id": "011528",
+  "prev_name": null,
   "promulgation_date": "20251223",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "c900ddd7dd140702"
  },
  "law:eflaw:011529": {
@@ -101717,8 +101739,14 @@
   "version_signature": "f1b90615703c7046"
  },
  "law:eflaw:011723": {
-  "collected_signature": "6c2eb0ffa031922c",
-  "content_hash": "fa80141c90d597a8bff9d178d4a3620884618c42d48b4c2abaef623c3eb2ea89",
+  "attempt_run": "01a2c325-eed",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 17,
+   "chars": 3763
+  },
+  "collected_signature": "4ff1111b1324ee9a",
+  "content_hash": "70c8185fc0f98f0672ce487aaaf6b94a02709552e4df8cb620934b0cd197fd70",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=130656&type=HTML&mobileYn=&efYd=20130301",
   "doc_domain": "law",
   "doc_id": "011723",
@@ -101726,17 +101754,20 @@
   "doc_type": "법률",
   "emitted_signature": "6c2eb0ffa031922c",
   "enforcement_date": "20130301",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T10:58:42.004846+00:00",
-  "last_collected_at": "2026-08-26T10:59:04.123491+00:00",
+  "last_checked_at": "2026-12-29T18:52:53.106062+00:00",
+  "last_collected_at": "2026-12-29T18:54:01.466396+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "법무부",
   "mst": "130656",
   "name": "헤이그 국제아동탈취협약 이행에 관한 법률",
   "payload_law_id": "011723",
+  "prev_name": null,
   "promulgation_date": "20121211",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "4ff1111b1324ee9a"
  },
  "law:eflaw:011724": {
