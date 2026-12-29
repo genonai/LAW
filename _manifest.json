@@ -9368,8 +9368,14 @@
   "version_signature": "1f863869bd5ed862"
  },
  "law:eflaw:001171": {
-  "collected_signature": "c97afefa4501593c",
-  "content_hash": "c0cc61911b21ef17dda435915a11f903a7718ee59d525caa3a2efb3ee038cd18",
+  "attempt_run": "01a2c271-260",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 42,
+   "chars": 15612
+  },
+  "collected_signature": "a26a0964b220ee0f",
+  "content_hash": "e4b9438ce27cb311b36595fd6667bb40896ac1352fc2a9d1295c07f0a057032d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=279709&type=HTML&mobileYn=&efYd=20260512",
   "doc_domain": "law",
   "doc_id": "001171",
@@ -9377,17 +9383,20 @@
   "doc_type": "법률",
   "emitted_signature": "c97afefa4501593c",
   "enforcement_date": "20260512",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T20:31:11.707970+00:00",
-  "last_collected_at": "2026-08-22T20:33:06.555862+00:00",
+  "last_checked_at": "2026-12-29T15:35:28.745255+00:00",
+  "last_collected_at": "2026-12-29T15:37:00.041321+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부",
   "mst": "279709",
   "name": "국내입양에 관한 특별법",
   "payload_law_id": "001171",
+  "prev_name": null,
   "promulgation_date": "20251111",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "a26a0964b220ee0f"
  },
  "law:eflaw:001173": {
@@ -18052,14 +18061,14 @@
   "version_signature": "b5167f3233fce5de"
  },
  "law:eflaw:001971": {
-  "attempt_run": "01a22cd3-c99",
+  "attempt_run": "01a2c271-255",
   "attempts": 0,
   "body_stats": {
    "articles": 152,
-   "chars": 68078
+   "chars": 68064
   },
-  "collected_signature": "2ac639a11467a871",
-  "content_hash": "4926d390396e645563f4cddecdbb3e18e938bd96a731c1581ae9784092dd5c47",
+  "collected_signature": "c26beb4045af12bc",
+  "content_hash": "4ba1fa9a2f5957255748b134e8626e8cd094a4a7b9864dbacf346c4679de0ef3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=280447&type=HTML&mobileYn=&efYd=20261224",
   "doc_domain": "law",
   "doc_id": "001971",
@@ -18069,8 +18078,8 @@
   "enforcement_date": "20261224",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-30T14:20:08.977101+00:00",
-  "last_collected_at": "2026-11-30T14:25:23.156493+00:00",
+  "last_checked_at": "2026-12-29T15:35:25.048881+00:00",
+  "last_collected_at": "2026-12-29T15:41:07.216696+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부",
   "mst": "280447",
@@ -18079,8 +18088,8 @@
   "prev_name": null,
   "promulgation_date": "20251223",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "c26beb4045af12bc"
  },
  "law:eflaw:001972": {
@@ -23483,14 +23492,14 @@
   "version_signature": "4fd2946fb4cd4330"
  },
  "law:eflaw:002813": {
-  "attempt_run": "01a23238-934",
+  "attempt_run": "01a2c271-25c",
   "attempts": 0,
   "body_stats": {
    "articles": 130,
    "chars": 61955
   },
-  "collected_signature": "d91e4c53a7cc94cd",
-  "content_hash": "ebeb2026ee583bf0d531098618a6ae2024ed2b5f5cb37ce87ae37968a734614f",
+  "collected_signature": "119dcf369a6d5fbb",
+  "content_hash": "65aba3440dc7d4f9b52b37073d558499dc8aad036a5f5e736c59b9c0f919e903",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293043&type=HTML&mobileYn=&efYd=20261224",
   "doc_domain": "law",
   "doc_id": "002813",
@@ -23500,8 +23509,8 @@
   "enforcement_date": "20261224",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-01T15:28:18.565489+00:00",
-  "last_collected_at": "2026-12-01T15:35:12.334611+00:00",
+  "last_checked_at": "2026-12-29T15:35:27.312319+00:00",
+  "last_collected_at": "2026-12-29T15:43:26.576044+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부",
   "mst": "293043",
@@ -23510,8 +23519,8 @@
   "prev_name": null,
   "promulgation_date": "20261223",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "119dcf369a6d5fbb"
  },
  "law:eflaw:002814": {
@@ -48758,14 +48767,14 @@
   "version_signature": "976555aab3a52e9d"
  },
  "law:eflaw:006697": {
-  "attempt_run": "01a1da93-027",
+  "attempt_run": "01a2c271-25e",
   "attempts": 0,
   "body_stats": {
    "articles": 38,
-   "chars": 38431
+   "chars": 38355
   },
-  "collected_signature": "5e9e4a880ad74f4b",
-  "content_hash": "168f347687a823640c4d51f1c3fb88fe12bfe675b8d5ba446828cd9bcebec78a",
+  "collected_signature": "08d58e3b3cc54b42",
+  "content_hash": "5575c4431180dd9bbdab24e8d87b8e3f440b80ff9001718015aecb4aa9367e31",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291953&type=HTML&mobileYn=&efYd=20261224",
   "doc_domain": "law",
   "doc_id": "006697",
@@ -48775,8 +48784,8 @@
   "enforcement_date": "20261224",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-14T15:00:31.447763+00:00",
-  "last_collected_at": "2026-11-14T15:06:58.850096+00:00",
+  "last_checked_at": "2026-12-29T15:35:25.562399+00:00",
+  "last_collected_at": "2026-12-29T15:40:33.998589+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부",
   "mst": "291953",
@@ -48785,7 +48794,7 @@
   "prev_name": null,
   "promulgation_date": "20261113",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "08d58e3b3cc54b42"
  },
@@ -84983,9 +84992,14 @@
   "version_signature": "cfc14a139c04af60"
  },
  "law:eflaw:010684": {
+  "attempt_run": "01a2c271-258",
   "attempts": 0,
-  "collected_signature": "308b0ba71add6267",
-  "content_hash": "08af04916e1bf1ab71fc3dbc78599928de0cf4a2e0b14ddd262f8e13255ded49",
+  "body_stats": {
+   "articles": 31,
+   "chars": 13979
+  },
+  "collected_signature": "bea06c73eeca1fe2",
+  "content_hash": "4f5413f176afb8218a1dae65fd17d8129e3addfcbb696f8c47393b8446116842",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293429&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "010684",
@@ -84993,17 +85007,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "308b0ba71add6267",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-03T02:59:20.075697+00:00",
-  "last_collected_at": "2026-09-03T03:00:38.451413+00:00",
+  "last_checked_at": "2026-12-29T15:35:26.660406+00:00",
+  "last_collected_at": "2026-12-29T15:36:20.279934+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "국민권익위원회,행정안전부",
   "mst": "293429",
   "name": "국민권익위원회와 그 소속기관 직제",
   "payload_law_id": "010684",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "bea06c73eeca1fe2"
  },
@@ -97424,8 +97441,14 @@
   "version_signature": "0992874f135566ee"
  },
  "law:eflaw:011505": {
-  "collected_signature": "6824a18adc15d921",
-  "content_hash": "ac4e23f37386d894b6aa6e2437393f9d45cd00a29fe64bce3ec4c409621ad33b",
+  "attempt_run": "01a2c271-262",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 19,
+   "chars": 6125
+  },
+  "collected_signature": "ce1696c2ff45cc25",
+  "content_hash": "f3de12af00f914d5563b4bffd93a1dfc3256379670c598315e3db272fbe3de8c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293331&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "011505",
@@ -97433,16 +97456,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "6824a18adc15d921",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T20:10:58.002657+00:00",
-  "last_collected_at": "2026-08-22T20:14:07.205989+00:00",
+  "last_checked_at": "2026-12-29T15:35:27.980250+00:00",
+  "last_collected_at": "2026-12-29T15:36:52.861961+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "293331",
   "name": "국가초고성능컴퓨터 활용 및 육성에 관한 법률 시행령",
   "payload_law_id": "011505",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "ce1696c2ff45cc25"
  },
