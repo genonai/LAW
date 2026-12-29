@@ -2495,14 +2495,14 @@
   "version_signature": "a7130a8f4bcb3b01"
  },
  "law:eflaw:000222": {
-  "attempt_run": "01a1b308-dc1",
+  "attempt_run": "01a2c307-876",
   "attempts": 0,
   "body_stats": {
    "articles": 103,
    "chars": 56985
   },
-  "collected_signature": "3dd75c3393e62072",
-  "content_hash": "5b32bdf7d80698c17498c2b25c919cf5a9b6cd2ce46f8adc9032e34d52d1fac0",
+  "collected_signature": "4453c51ef74e61a7",
+  "content_hash": "38eb75f852bc7433f4fa6290230225b5ffdc3004a67baadd4541edf92f994230",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285345&type=HTML&mobileYn=&efYd=20261008",
   "doc_domain": "law",
   "doc_id": "000222",
@@ -2512,8 +2512,8 @@
   "enforcement_date": "20261008",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:44:27.790070+00:00",
-  "last_collected_at": "2026-11-06T22:49:32.319015+00:00",
+  "last_checked_at": "2026-12-29T18:19:43.765770+00:00",
+  "last_collected_at": "2026-12-29T18:23:45.843538+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부",
   "mst": "285345",
@@ -2523,7 +2523,7 @@
   "promulgation_date": "20260407",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 5,
+  "version_count": 1,
   "version_signature": "4453c51ef74e61a7"
  },
  "law:eflaw:000223": {
@@ -35276,13 +35276,14 @@
   "version_signature": "648bc2ef78da5921"
  },
  "law:eflaw:004704": {
+  "attempt_run": "01a2c307-871",
   "attempts": 0,
   "body_stats": {
    "articles": 77,
-   "chars": 37541
+   "chars": 37633
   },
-  "collected_signature": "e2b9e0ec2a08aadc",
-  "content_hash": "96529c61adbf6d6fd052d173fcaad80e83928052a82bcd9d01db1179c2ff491d",
+  "collected_signature": "91851eb2177facea",
+  "content_hash": "66f3d22322d4d4933187cc7428811cd91c4d4a0a7332f9147fa88a83cf976914",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293351&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "004704",
@@ -35292,8 +35293,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-22T15:29:04.242182+00:00",
-  "last_collected_at": "2026-10-22T15:35:51.640806+00:00",
+  "last_checked_at": "2026-12-29T18:19:44.814486+00:00",
+  "last_collected_at": "2026-12-29T18:25:14.895312+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "293351",
@@ -35301,7 +35302,8 @@
   "payload_law_id": "004704",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "91851eb2177facea"
  },
@@ -35823,8 +35825,14 @@
   "version_signature": "c4d44de233b31e5e"
  },
  "law:eflaw:004817": {
-  "collected_signature": "e025b57fe139a722",
-  "content_hash": "eaea35f8175ebe38957377537a03c9d7e9065bcd7411c8a77b3b81e5665749a3",
+  "attempt_run": "01a2c307-87b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 15,
+   "chars": 4322
+  },
+  "collected_signature": "2dcfc2c50f4f5e89",
+  "content_hash": "8663c50f11003cef1ad9ec4cf39cb58a71fd42ab8cc227b66301ff445b4e40f0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293319&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "004817",
@@ -35832,16 +35840,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "e025b57fe139a722",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T05:48:56.213727+00:00",
-  "last_collected_at": "2026-08-25T05:54:41.082720+00:00",
+  "last_checked_at": "2026-12-29T18:19:42.214687+00:00",
+  "last_collected_at": "2026-12-29T18:20:53.472736+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "행정안전부",
   "mst": "293319",
   "name": "정부청사관리규정",
   "payload_law_id": "004817",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "2dcfc2c50f4f5e89"
  },
@@ -63940,13 +63951,14 @@
   "version_signature": "06097d61ecc1feda"
  },
  "law:eflaw:009255": {
+  "attempt_run": "01a2c307-86f",
   "attempts": 0,
   "body_stats": {
    "articles": 51,
-   "chars": 22033
+   "chars": 22045
   },
-  "collected_signature": "337bd9bd835f2ace",
-  "content_hash": "fc0786040e22dc2e3235f7accce98d274d331cf42f0df99bcc59e25ef8158efe",
+  "collected_signature": "608762dac24852ae",
+  "content_hash": "f53e5217e27503206b67180201c680dbb32de7a5f39874ea9f04c243f00a2aed",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293355&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "009255",
@@ -63956,8 +63968,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-23T02:40:23.513269+00:00",
-  "last_collected_at": "2026-09-23T02:45:35.960901+00:00",
+  "last_checked_at": "2026-12-29T18:19:40.412864+00:00",
+  "last_collected_at": "2026-12-29T18:24:54.350680+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "중소벤처기업부",
   "mst": "293355",
@@ -63965,7 +63977,8 @@
   "payload_law_id": "009255",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "608762dac24852ae"
  },
@@ -64101,8 +64114,14 @@
   "version_signature": "d25ea41d84a7da1c"
  },
  "law:eflaw:009263": {
-  "collected_signature": "ad1428367c67e8cd",
-  "content_hash": "d9f9b6eebab67eac8c1a2eba962b9fcdd156813c8ee71c8fb83c7bc8361717aa",
+  "attempt_run": "01a2c307-879",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 11,
+   "chars": 3302
+  },
+  "collected_signature": "98c4c8bc68b66ea3",
+  "content_hash": "ed41d63fc13ea4742b26a1628d43c07d366e85fcf57b817d5a2a25471737869b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293747&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "009263",
@@ -64110,16 +64129,19 @@
   "doc_type": "중소벤처기업부령",
   "emitted_signature": "ad1428367c67e8cd",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T11:57:41.490233+00:00",
-  "last_collected_at": "2026-08-25T11:58:37.384050+00:00",
+  "last_checked_at": "2026-12-29T18:19:41.387440+00:00",
+  "last_collected_at": "2026-12-29T18:20:14.031392+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "중소벤처기업부",
   "mst": "293747",
   "name": "중소기업 기술혁신 촉진법 시행규칙",
   "payload_law_id": "009263",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "98c4c8bc68b66ea3"
  },
@@ -90724,14 +90746,14 @@
   "version_signature": "310a71ed3cc74fd7"
  },
  "law:eflaw:011067": {
-  "attempt_run": "01a1f9a0-a56",
+  "attempt_run": "01a2c307-873",
   "attempts": 0,
   "body_stats": {
    "articles": 38,
-   "chars": 10481
+   "chars": 10505
   },
-  "collected_signature": "1a7f88ef2595bc69",
-  "content_hash": "76123437e27ecdd493063743feae718f3d529b9b24a0ad2f2938912398a65fea",
+  "collected_signature": "9709d9ea0da1761a",
+  "content_hash": "c9b956842eeaba98a8abfd9a554146085d04a58215d30dbeec0e3176e14b6600",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293353&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "011067",
@@ -90741,8 +90763,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-20T15:43:40.278889+00:00",
-  "last_collected_at": "2026-11-20T15:45:01.937313+00:00",
+  "last_checked_at": "2026-12-29T18:19:40.836498+00:00",
+  "last_collected_at": "2026-12-29T18:22:24.807926+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "293353",
@@ -90751,7 +90773,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "9709d9ea0da1761a"
  },
