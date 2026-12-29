@@ -21994,13 +21994,14 @@
   "version_signature": "c3804aa55b742571"
  },
  "law:eflaw:002521": {
+  "attempt_run": "01a2c265-fad",
   "attempts": 0,
   "body_stats": {
    "articles": 53,
-   "chars": 14796
+   "chars": 14742
   },
-  "collected_signature": "f93317f886edd651",
-  "content_hash": "090e9cb5a9892abf080c314c65afbd0b17407df189ec7c441012f43dd51dd246",
+  "collected_signature": "fe358546f91fde56",
+  "content_hash": "fd9e693b9707c5036739801b5d10ee02ff41ff143695cf12332a17916f0c0b51",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293523&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "002521",
@@ -22010,8 +22011,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T16:15:47.509419+00:00",
-  "last_collected_at": "2026-10-02T16:18:40.666262+00:00",
+  "last_checked_at": "2026-12-29T15:23:13.289972+00:00",
+  "last_collected_at": "2026-12-29T15:26:13.057540+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "재정경제부",
   "mst": "293523",
@@ -22019,7 +22020,8 @@
   "payload_law_id": "002521",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "fe358546f91fde56"
  },
@@ -47499,14 +47501,14 @@
   "version_signature": "9c8fc661c2cb50d7"
  },
  "law:eflaw:006386": {
-  "attempt_run": "01a1882d-476",
+  "attempt_run": "01a2c265-faf",
   "attempts": 0,
   "body_stats": {
    "articles": 104,
-   "chars": 59658
+   "chars": 60232
   },
-  "collected_signature": "089bc5c58f18eb97",
-  "content_hash": "6e81e44ecaaf755d13ed1f69733bf3515567684afdd4600e075d9674f8068f01",
+  "collected_signature": "14bc0b0ae39df13d",
+  "content_hash": "e1144bd6064adce13e77ce5cf5dc105c8289c99e8c29189fa0f656c61e2be48d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293751&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "006386",
@@ -47516,8 +47518,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-29T15:00:35.018497+00:00",
-  "last_collected_at": "2026-10-29T15:08:49.540366+00:00",
+  "last_checked_at": "2026-12-29T15:23:17.099520+00:00",
+  "last_collected_at": "2026-12-29T15:29:27.636201+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "문화체육관광부",
   "mst": "293751",
@@ -47526,8 +47528,8 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "14bc0b0ae39df13d"
  },
  "law:eflaw:006387": {
@@ -70992,8 +70994,14 @@
   "version_signature": "a011b5bfcfbdb882"
  },
  "law:eflaw:009810": {
-  "collected_signature": "1ac14883a8ebc7c2",
-  "content_hash": "2ba783b203ae3e11366bedc70f3930310eb00b4e79d9b1ffde6b8a22c9ab458e",
+  "attempt_run": "01a2c265-fb6",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 43,
+   "chars": 11562
+  },
+  "collected_signature": "10cc3932b8b356a1",
+  "content_hash": "54ac41782b70b7ea483644196bf16f2a002ca8d74a5ac962d5cb3512681901d4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293329&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "009810",
@@ -71001,16 +71009,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "1ac14883a8ebc7c2",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T16:05:39.852947+00:00",
-  "last_collected_at": "2026-08-22T16:09:03.960436+00:00",
+  "last_checked_at": "2026-12-29T15:23:15.978752+00:00",
+  "last_collected_at": "2026-12-29T15:25:55.842487+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "293329",
   "name": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률 시행령",
   "payload_law_id": "009810",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "10cc3932b8b356a1"
  },
@@ -94004,8 +94015,14 @@
   "version_signature": "cd488ed8f3b8baf5"
  },
  "law:eflaw:011318": {
-  "collected_signature": "f5c35a7c607e54ba",
-  "content_hash": "b553bdd0adfbfbe5ba7bb57252a3a8b5071a8a140a2e47aaccbd795fd9a238ab",
+  "attempt_run": "01a2c265-fb8",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 1,
+   "chars": 471
+  },
+  "collected_signature": "5bcb9f72577676b3",
+  "content_hash": "ffd865c1de2805e5b73b2318f7c077e345e30001708f9859c769bbf8fc43f713",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287543&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "011318",
@@ -94013,17 +94030,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "f5c35a7c607e54ba",
   "enforcement_date": "20260701",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T16:51:59.574970+00:00",
-  "last_collected_at": "2026-08-22T16:53:22.764869+00:00",
+  "last_checked_at": "2026-12-29T15:23:15.068606+00:00",
+  "last_collected_at": "2026-12-29T15:24:20.047326+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "재정경제부",
   "mst": "287543",
   "name": "관세법 제71조에 따른 할당관세의 적용에 관한 규정",
   "payload_law_id": "011318",
+  "prev_name": null,
   "promulgation_date": "20260630",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "5bcb9f72577676b3"
  },
  "law:eflaw:011319": {
@@ -101342,8 +101362,14 @@
   "version_signature": "4aadbd07ad2eb5da"
  },
  "law:eflaw:011762": {
-  "collected_signature": "20070c127f10bc4c",
-  "content_hash": "e7e7ecb14564806461211ac75694c898a3fe90615e69a09a08f6eb34a88ddd11",
+  "attempt_run": "01a2c265-fb4",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 1,
+   "chars": 92
+  },
+  "collected_signature": "e3588a090a328da1",
+  "content_hash": "829214a4a7c8655bf2150a662b2fdee5dc22a0c4b4766497d5c48dc2fcf09623",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=280771&type=HTML&mobileYn=&efYd=20260101",
   "doc_domain": "law",
   "doc_id": "011762",
@@ -101351,17 +101377,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "20070c127f10bc4c",
   "enforcement_date": "20260101",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T16:51:58.282107+00:00",
-  "last_collected_at": "2026-08-22T16:52:21.470649+00:00",
+  "last_checked_at": "2026-12-29T15:23:13.683078+00:00",
+  "last_collected_at": "2026-12-29T15:24:12.354370+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "재정경제부",
   "mst": "280771",
   "name": "관세법 제69조에 따른 조정관세의 적용에 관한 규정",
   "payload_law_id": "011762",
+  "prev_name": null,
   "promulgation_date": "20251230",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "e3588a090a328da1"
  },
  "law:eflaw:011763": {
@@ -112147,14 +112176,14 @@
   "version_signature": "b8dca5c66429e98d"
  },
  "law:eflaw:012522": {
-  "attempt_run": "01a28487-970",
+  "attempt_run": "01a2c265-fb2",
   "attempts": 0,
   "body_stats": {
    "articles": 93,
    "chars": 52113
   },
-  "collected_signature": "9438f201a67ad887",
-  "content_hash": "2ee30f33dc9b82248af93b6ee9e07f89e428cc7dfd0c48f7427b456575657c4f",
+  "collected_signature": "e7c0aa32747c7bdf",
+  "content_hash": "1e9a4d205739054d460ee14db3b047f9946c52c3e174ca09c8633c6c44d2908f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286979&type=HTML&mobileYn=&efYd=20261217",
   "doc_domain": "law",
   "doc_id": "012522",
@@ -112164,8 +112193,8 @@
   "enforcement_date": "20261217",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-17T15:03:30.492169+00:00",
-  "last_collected_at": "2026-12-17T15:10:30.944754+00:00",
+  "last_checked_at": "2026-12-29T15:23:14.301475+00:00",
+  "last_collected_at": "2026-12-29T15:28:05.766971+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:43.439963+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
@@ -112177,7 +112206,7 @@
   "promulgation_date": "20260616",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "e7c0aa32747c7bdf"
  },
  "law:eflaw:012523": {
