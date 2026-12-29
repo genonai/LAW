@@ -17572,8 +17572,14 @@
   "version_signature": "5bba11c817ae8c6f"
  },
  "law:eflaw:001858": {
-  "collected_signature": "91f2cd27e2c78e43",
-  "content_hash": "16e9fc95420376d38303db048b2c39fb6905e4337724673c674bb1cd9a975747",
+  "attempt_run": "01a2c2fc-2d0",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 59,
+   "chars": 9472
+  },
+  "collected_signature": "8648b940768e9ef8",
+  "content_hash": "3fb44e8a1c7d37c7bbdc1f376b980d055650624e78022a0aa98982e80b501942",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=280037&type=HTML&mobileYn=&efYd=20260303",
   "doc_domain": "law",
   "doc_id": "001858",
@@ -17581,17 +17587,20 @@
   "doc_type": "법률",
   "emitted_signature": "91f2cd27e2c78e43",
   "enforcement_date": "20260303",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T03:00:31.508236+00:00",
-  "last_collected_at": "2026-08-25T03:01:50.271787+00:00",
+  "last_checked_at": "2026-12-29T18:07:16.798554+00:00",
+  "last_collected_at": "2026-12-29T18:08:15.929579+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "기후에너지환경부",
   "mst": "280037",
   "name": "전기공사공제조합법",
   "payload_law_id": "001858",
+  "prev_name": null,
   "promulgation_date": "20251202",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "8648b940768e9ef8"
  },
  "law:eflaw:001859": {
@@ -26702,14 +26711,14 @@
   "version_signature": "aa12b7e0ddfe10dd"
  },
  "law:eflaw:003325": {
-  "attempt_run": "01a1ea1e-70a",
+  "attempt_run": "01a2c2fc-2cc",
   "attempts": 0,
   "body_stats": {
-   "articles": 61,
-   "chars": 21184
+   "articles": 75,
+   "chars": 27869
   },
-  "collected_signature": "4f2af4c338fe07c8",
-  "content_hash": "9d720ce7600159d473061767804bcb99842a4ef29efbef997fa87623524bc5e8",
+  "collected_signature": "2a99e9fff89a59e2",
+  "content_hash": "64c9e3ea793d64b0e2e13e2a3090d3305ce0ef6797dc45db02833c7d4fcad375",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291877&type=HTML&mobileYn=&efYd=20261117",
   "doc_domain": "law",
   "doc_id": "003325",
@@ -26719,8 +26728,8 @@
   "enforcement_date": "20261117",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-17T15:27:08.008521+00:00",
-  "last_collected_at": "2026-11-17T15:31:50.796708+00:00",
+  "last_checked_at": "2026-12-29T18:07:19.212368+00:00",
+  "last_collected_at": "2026-12-29T18:10:33.141782+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "기후에너지환경부,산업통상부",
   "mst": "291877",
@@ -26733,7 +26742,7 @@
   "promulgation_date": "20261117",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "2a99e9fff89a59e2"
  },
  "law:eflaw:003329": {
@@ -35297,8 +35306,14 @@
   "version_signature": "91851eb2177facea"
  },
  "law:eflaw:004705": {
-  "collected_signature": "434f20c968794b0c",
-  "content_hash": "59ae169dba2d4c3900475b5032d27af21d4e34ca4685ae94a7835cceb3b5b713",
+  "attempt_run": "01a2c2fc-2d2",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 56,
+   "chars": 1145
+  },
+  "collected_signature": "2b49f6e066d7dec8",
+  "content_hash": "b49fd8bbac0fcaa5d886a5e2dc0b669e0230f31cbb2024af3bdb00f3cb06746a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293345&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "004705",
@@ -35306,28 +35321,31 @@
   "doc_type": "대통령령",
   "emitted_signature": "434f20c968794b0c",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T03:30:32.286557+00:00",
-  "last_collected_at": "2026-08-25T03:32:09.275400+00:00",
+  "last_checked_at": "2026-12-29T18:07:17.328340+00:00",
+  "last_collected_at": "2026-12-29T18:07:51.152697+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "293345",
   "name": "전기통신기본법 시행령",
   "payload_law_id": "004705",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "2b49f6e066d7dec8"
  },
  "law:eflaw:004708": {
-  "attempt_run": "01a23d0b-7ed",
+  "attempt_run": "01a2c2fc-2cf",
   "attempts": 0,
   "body_stats": {
    "articles": 165,
-   "chars": 98334
+   "chars": 98423
   },
-  "collected_signature": "590c4a996a57a365",
-  "content_hash": "f2a48dbcf0ee96de457198b80f03389a2a60a15f71f538466df26fd68458d1b7",
+  "collected_signature": "dc0a6b36bd2653f8",
+  "content_hash": "21aeb7f10e5ff8cff50ccd1c677c50ad914c5d55741e8fd4df472f2b9c726ae4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293347&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "004708",
@@ -35337,8 +35355,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T17:54:53.565829+00:00",
-  "last_collected_at": "2026-12-03T18:13:11.310299+00:00",
+  "last_checked_at": "2026-12-29T18:07:20.278906+00:00",
+  "last_collected_at": "2026-12-29T18:18:54.802874+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부,방송미디어통신위원회",
   "mst": "293347",
@@ -35347,8 +35365,8 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "dc0a6b36bd2653f8"
  },
  "law:eflaw:004717": {
@@ -35598,13 +35616,14 @@
   "version_signature": "62d2cea0fdb435f0"
  },
  "law:eflaw:004771": {
+  "attempt_run": "01a2c2fc-2ca",
   "attempts": 0,
   "body_stats": {
    "articles": 183,
-   "chars": 99072
+   "chars": 99121
   },
-  "collected_signature": "d3b01a5a8f88ac6c",
-  "content_hash": "c83a376a0a85fb9db85e2c3c5c6ce0097924288f7230dcf7a3faab2d584e16dd",
+  "collected_signature": "bc8c7db32768ec74",
+  "content_hash": "8abe53b9aa233cd2c158467a23b620a15666aaffba7fa69eb38c6a675a17fafa",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293349&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "004771",
@@ -35614,8 +35633,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-22T15:29:04.421107+00:00",
-  "last_collected_at": "2026-10-22T15:38:49.432277+00:00",
+  "last_checked_at": "2026-12-29T18:07:16.418845+00:00",
+  "last_collected_at": "2026-12-29T18:19:06.716162+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부,방송미디어통신위원회",
   "mst": "293349",
@@ -35623,7 +35642,8 @@
   "payload_law_id": "004771",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "bc8c7db32768ec74"
  },
@@ -72587,8 +72607,14 @@
   "version_signature": "ecc79f13b2befed5"
  },
  "law:eflaw:009899": {
-  "collected_signature": "9c547237d3dd9970",
-  "content_hash": "d26b0b5593fbfc92be2b046db48b70b07de03e142fd63ac67f9273b544da9cb2",
+  "attempt_run": "01a2c2fc-2d4",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 25,
+   "chars": 11345
+  },
+  "collected_signature": "ac75720d089faf1e",
+  "content_hash": "e470d27b27fcb1379456f44856bfb62c28685de72985315f1233720116ebdb28",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293745&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "009899",
@@ -72596,16 +72622,19 @@
   "doc_type": "중소벤처기업부령",
   "emitted_signature": "9c547237d3dd9970",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T04:38:46.301143+00:00",
-  "last_collected_at": "2026-08-25T04:40:29.112021+00:00",
+  "last_checked_at": "2026-12-29T18:07:18.225685+00:00",
+  "last_collected_at": "2026-12-29T18:08:51.460198+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "중소벤처기업부",
   "mst": "293745",
   "name": "전통시장 및 상점가 육성을 위한 특별법 시행규칙",
   "payload_law_id": "009899",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "ac75720d089faf1e"
  },
