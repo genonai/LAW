@@ -12692,14 +12692,14 @@
   "version_signature": "dae445d406ad8034"
  },
  "law:eflaw:001487": {
-  "attempt_run": "01a1b25a-62e",
+  "attempt_run": "01a2c2d1-031",
   "attempts": 0,
   "body_stats": {
    "articles": 219,
    "chars": 78350
   },
-  "collected_signature": "93fdfd380efedb13",
-  "content_hash": "7e74c81d6ce428f0c882903497dc1fb8df7de89adff3c36b8d4426edac01432f",
+  "collected_signature": "b955e32f15ae4b06",
+  "content_hash": "60c1867b9573aeeb38f4b29e3590898cd75be789b033c1ba59b17c3a748de205",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291277&type=HTML&mobileYn=&efYd=20261027",
   "doc_domain": "law",
   "doc_id": "001487",
@@ -12709,8 +12709,8 @@
   "enforcement_date": "20261027",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T19:33:54.482888+00:00",
-  "last_collected_at": "2026-11-06T19:40:27.481096+00:00",
+  "last_checked_at": "2026-12-29T17:20:09.094353+00:00",
+  "last_collected_at": "2026-12-29T17:26:07.385691+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "291277",
@@ -12720,7 +12720,7 @@
   "promulgation_date": "20261027",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "b955e32f15ae4b06"
  },
  "law:eflaw:001498": {
@@ -54791,14 +54791,14 @@
   "version_signature": "2217c7ec19474f4b"
  },
  "law:eflaw:007519": {
-  "attempt_run": "01a1da9d-c38",
+  "attempt_run": "01a2c2d1-035",
   "attempts": 0,
   "body_stats": {
    "articles": 16,
-   "chars": 5371
+   "chars": 5416
   },
-  "collected_signature": "2f92c0ce03786fd9",
-  "content_hash": "82c192e0f672376e32e94908e7e8599ed2eb492e9b8e494dfd05269540e07d9e",
+  "collected_signature": "1f3f5159cd52609d",
+  "content_hash": "190121fad654a9766ea783687fa924430cbfbf87106894750c9e88797f5e32e0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293741&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "007519",
@@ -54808,8 +54808,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-14T15:12:15.374241+00:00",
-  "last_collected_at": "2026-11-14T15:17:06.395597+00:00",
+  "last_checked_at": "2026-12-29T17:20:12.757800+00:00",
+  "last_collected_at": "2026-12-29T17:23:36.885487+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "중소벤처기업부",
   "mst": "293741",
@@ -54818,7 +54818,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "1f3f5159cd52609d"
  },
@@ -55087,14 +55087,14 @@
   "version_signature": "b2c1c40daf263c6e"
  },
  "law:eflaw:007562": {
-  "attempt_run": "01a1cb20-1b5",
+  "attempt_run": "01a2c2d1-029",
   "attempts": 0,
   "body_stats": {
    "articles": 44,
-   "chars": 17192
+   "chars": 17208
   },
-  "collected_signature": "4bc17ee7eda5e9c5",
-  "content_hash": "e16c55229cd7424de2ce0b7bd359a67dadb39eb821588ceafcea4275c2bee6f3",
+  "collected_signature": "0b745cf88e17bfa5",
+  "content_hash": "0c13b153ee24c61201582fa021312feeb7c630cf0ffd92fd190030094b209200",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293661&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "007562",
@@ -55104,8 +55104,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-11T15:00:42.722296+00:00",
-  "last_collected_at": "2026-11-11T15:04:08.190602+00:00",
+  "last_checked_at": "2026-12-29T17:20:07.633762+00:00",
+  "last_collected_at": "2026-12-29T17:24:47.506944+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양경찰청",
   "mst": "293661",
@@ -55114,7 +55114,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "0b745cf88e17bfa5"
  },
@@ -69992,9 +69992,14 @@
   "version_signature": "cd4df55fd0e77170"
  },
  "law:eflaw:009696": {
+  "attempt_run": "01a2c2d1-02d",
   "attempts": 0,
-  "collected_signature": "1877921605dcef1c",
-  "content_hash": "b39b03fcd34b2515c5f4e9bdb87c690d9612ec384c2db259596ef151dd703b3c",
+  "body_stats": {
+   "articles": 41,
+   "chars": 13329
+  },
+  "collected_signature": "8a9623b4fd0770e1",
+  "content_hash": "6860d7dcdb5cb2d10dd4d5376561150519a3bc5336968808e38b702fcee3290f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293537&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "009696",
@@ -70002,17 +70007,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "1877921605dcef1c",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-03T04:07:36.001036+00:00",
-  "last_collected_at": "2026-09-03T04:09:20.405039+00:00",
+  "last_checked_at": "2026-12-29T17:20:08.502974+00:00",
+  "last_collected_at": "2026-12-29T17:23:21.354049+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "소방청",
   "mst": "293537",
   "name": "소방기본법 시행령",
   "payload_law_id": "009696",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "8a9623b4fd0770e1"
  },
@@ -100376,8 +100384,14 @@
   "version_signature": "93acf0d76e45fbd5"
  },
  "law:eflaw:011657": {
-  "collected_signature": "0f53b1bde3531ecd",
-  "content_hash": "b1a9407442a49c978ca42b772cf4165db818a00e73307037728a97f149cef5f4",
+  "attempt_run": "01a2c2d1-033",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 15,
+   "chars": 4868
+  },
+  "collected_signature": "0faf7256f260544b",
+  "content_hash": "01aed9a21d497b2d6889c275b8b691a587f077565e34468dba2efb48529eade8",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293743&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "011657",
@@ -100385,16 +100399,19 @@
   "doc_type": "중소벤처기업부령",
   "emitted_signature": "0f53b1bde3531ecd",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T05:49:38.389112+00:00",
-  "last_collected_at": "2026-08-24T05:54:16.279216+00:00",
+  "last_checked_at": "2026-12-29T17:20:11.579329+00:00",
+  "last_collected_at": "2026-12-29T17:23:05.164788+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "중소벤처기업부",
   "mst": "293743",
   "name": "소상공인 보호 및 지원에 관한 법률 시행규칙",
   "payload_law_id": "011657",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "0faf7256f260544b"
  },
@@ -131592,8 +131609,14 @@
   "version_signature": "e19bd92e0a1125cd"
  },
  "law:eflaw:014311": {
-  "collected_signature": "68867e46ee30bf1e",
-  "content_hash": "7fc7427d0e99703efe7cf9aad8dcb91a9de42292582957622fe0c1bcc16122a5",
+  "attempt_run": "01a2c2d1-02b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 16,
+   "chars": 5852
+  },
+  "collected_signature": "c44ff6aaaa138204",
+  "content_hash": "87ffded070a49742a48acd4f0e4ab898d11b4790c5d0255ac8528e620f7f5904",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=273069&type=HTML&mobileYn=&efYd=20250807",
   "doc_domain": "law",
   "doc_id": "014311",
@@ -131601,17 +131624,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "68867e46ee30bf1e",
   "enforcement_date": "20250807",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T06:42:53.304876+00:00",
-  "last_collected_at": "2026-08-24T06:45:09.372129+00:00",
+  "last_checked_at": "2026-12-29T17:20:10.184995+00:00",
+  "last_collected_at": "2026-12-29T17:22:45.104262+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "273069",
   "name": "수산부산물 재활용 촉진에 관한 법률 시행령",
   "payload_law_id": "014311",
+  "prev_name": null,
   "promulgation_date": "20250805",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "c44ff6aaaa138204"
  },
  "law:eflaw:014312": {
