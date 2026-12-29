@@ -16649,14 +16649,14 @@
   "version_signature": "12887f98d5159d13"
  },
  "law:eflaw:001783": {
-  "attempt_run": "01a22ce9-b5e",
+  "attempt_run": "01a2c2d7-00e",
   "attempts": 0,
   "body_stats": {
    "articles": 222,
-   "chars": 134915
+   "chars": 135323
   },
-  "collected_signature": "49a9308bd4558b12",
-  "content_hash": "a62aa049438ce91d4083186f2ea78a6958bc8060f6e9b032f69cf969f946874c",
+  "collected_signature": "9c7836aa518719c3",
+  "content_hash": "1c6a3c2293d5006e985b78df8876810786b25c18611b205b26c28babc252beb9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289921&type=HTML&mobileYn=&efYd=20261223",
   "doc_domain": "law",
   "doc_id": "001783",
@@ -16666,8 +16666,8 @@
   "enforcement_date": "20261223",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-30T14:44:04.314051+00:00",
-  "last_collected_at": "2026-11-30T14:56:23.572644+00:00",
+  "last_checked_at": "2026-12-29T17:26:44.255953+00:00",
+  "last_collected_at": "2026-12-29T17:34:20.426092+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부,식품의약품안전처",
   "mst": "289921",
@@ -16676,8 +16676,8 @@
   "prev_name": null,
   "promulgation_date": "20260922",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 5,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "9c7836aa518719c3"
  },
  "law:eflaw:001784": {
@@ -31430,8 +31430,14 @@
   "version_signature": "3b5a1e30800e441b"
  },
  "law:eflaw:004026": {
-  "collected_signature": "00796f41ef9d4b3f",
-  "content_hash": "4a154bfede6d58cc1c25bd13dbc1ba5bbfc6c3ee160d08b561621cdf84c739da",
+  "attempt_run": "01a2c2d7-008",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 39,
+   "chars": 15318
+  },
+  "collected_signature": "b648a763b4a5e47c",
+  "content_hash": "83523f750884ffc9aab69ed9a4b7188c4a268f05461e02171e70371c4e575166",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293539&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "004026",
@@ -31439,16 +31445,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "00796f41ef9d4b3f",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T07:30:42.924833+00:00",
-  "last_collected_at": "2026-08-24T07:39:18.652514+00:00",
+  "last_checked_at": "2026-12-29T17:26:40.311776+00:00",
+  "last_collected_at": "2026-12-29T17:31:50.132587+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양경찰청",
   "mst": "293539",
   "name": "수상레저안전법 시행령",
   "payload_law_id": "004026",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "b648a763b4a5e47c"
  },
@@ -102318,13 +102327,14 @@
   "version_signature": "637f6a546160858f"
  },
  "law:eflaw:011791": {
+  "attempt_run": "01a2c2d7-009",
   "attempts": 0,
   "body_stats": {
    "articles": 43,
-   "chars": 25288
+   "chars": 25379
   },
-  "collected_signature": "b116d804015b84ad",
-  "content_hash": "523412b1e35d079d91dd1a688d28a0a99c8b420bd49ad6590e586608b79abe93",
+  "collected_signature": "1aa6125499555916",
+  "content_hash": "6df159e2a6a2df384c73e2fe99dbdd2905146b987c561e58c1b25bbd8a746ffa",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293417&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "011791",
@@ -102334,8 +102344,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T18:55:04.203336+00:00",
-  "last_collected_at": "2026-10-02T18:57:25.508809+00:00",
+  "last_checked_at": "2026-12-29T17:26:41.468217+00:00",
+  "last_collected_at": "2026-12-29T17:27:53.781423+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "식품의약품안전처,행정안전부",
@@ -102344,7 +102354,8 @@
   "payload_law_id": "011791",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "1aa6125499555916"
  },
@@ -102583,9 +102594,14 @@
   "version_signature": "312a13c0859ab2f1"
  },
  "law:eflaw:011803": {
+  "attempt_run": "01a2c2d7-010",
   "attempts": 0,
-  "collected_signature": "638353e569800176",
-  "content_hash": "77b3504624f75181328ae394f29d869e178834d4dcc1e6fc7be51348ec434837",
+  "body_stats": {
+   "articles": 46,
+   "chars": 65754
+  },
+  "collected_signature": "9ae7381da45bac0e",
+  "content_hash": "bf2d65490919548ebec712a785282f461e2583071ef0ac8e98279fcaa7209e4d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293651&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "011803",
@@ -102593,17 +102609,20 @@
   "doc_type": "총리령",
   "emitted_signature": "638353e569800176",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-03T04:22:04.753151+00:00",
-  "last_collected_at": "2026-09-03T04:24:39.228661+00:00",
+  "last_checked_at": "2026-12-29T17:26:40.783851+00:00",
+  "last_collected_at": "2026-12-29T17:28:41.840726+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "식품의약품안전처",
   "mst": "293651",
   "name": "식품의약품안전처와 그 소속기관 직제 시행규칙",
   "payload_law_id": "011803",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "9ae7381da45bac0e"
  },
@@ -104876,13 +104895,14 @@
   "version_signature": "0a7b36b64a5aaf67"
  },
  "law:eflaw:011997": {
+  "attempt_run": "01a2c2d7-012",
   "attempts": 0,
   "body_stats": {
    "articles": 72,
    "chars": 34138
   },
-  "collected_signature": "353190ef3ea654a1",
-  "content_hash": "8b1d133b7d84854c3d6b8db7a345a9491587173a522499ffab3517397f4c02aa",
+  "collected_signature": "e41c60999ca146fb",
+  "content_hash": "5f3126da44edf9a47ed026b5ca29f24ff1705863ff0d75e62f1dae0c2ed76b94",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289809&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "011997",
@@ -104892,8 +104912,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T19:01:55.092386+00:00",
-  "last_collected_at": "2026-10-02T19:06:51.589702+00:00",
+  "last_checked_at": "2026-12-29T17:26:42.578146+00:00",
+  "last_collected_at": "2026-12-29T17:31:33.425526+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "법무부",
   "mst": "289809",
@@ -104901,8 +104921,9 @@
   "payload_law_id": "011997",
   "prev_name": null,
   "promulgation_date": "20260929",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "e41c60999ca146fb"
  },
  "law:eflaw:011998": {
@@ -119558,8 +119579,14 @@
   "version_signature": "26ffafd2f412ff48"
  },
  "law:eflaw:013453": {
-  "collected_signature": "773ada394f4fbbb6",
-  "content_hash": "1a66c65b24bf0e6bb03da4a911b1e625dcb854e21789fe4390a922783d1ead06",
+  "attempt_run": "01a2c2d7-00c",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 18,
+   "chars": 6457
+  },
+  "collected_signature": "2a9213768e71e285",
+  "content_hash": "b9fd1c24f2003886eba587c5535dd91e4101a627a3ac00f4d7bedb587f9031f5",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=273545&type=HTML&mobileYn=&efYd=20250919",
   "doc_domain": "law",
   "doc_id": "013453",
@@ -119567,17 +119594,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "773ada394f4fbbb6",
   "enforcement_date": "20250919",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T08:44:23.408846+00:00",
-  "last_collected_at": "2026-08-24T08:46:57.571682+00:00",
+  "last_checked_at": "2026-12-29T17:26:43.591297+00:00",
+  "last_collected_at": "2026-12-29T17:29:43.058291+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "식품의약품안전처",
   "mst": "273545",
   "name": "식품 등의 표시ㆍ광고에 관한 법률 시행령",
   "payload_law_id": "013453",
+  "prev_name": null,
   "promulgation_date": "20250902",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "2a9213768e71e285"
  },
  "law:eflaw:013454": {
