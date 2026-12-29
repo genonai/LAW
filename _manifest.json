@@ -32549,13 +32549,14 @@
   "version_signature": "141d5338b9bbc7f9"
  },
  "law:eflaw:004179": {
+  "attempt_run": "01a2c2de-a05",
   "attempts": 0,
   "body_stats": {
    "articles": 37,
    "chars": 15888
   },
-  "collected_signature": "0f28f02172c0ce9e",
-  "content_hash": "95ecdb48f1f3ee0527950450f0b4277c36e9dfb03bed37cb67382914b626f3ca",
+  "collected_signature": "c7163b1143356d93",
+  "content_hash": "632b58e8f12a69ed7cfbd0fee61774ec7106d95f8c57c98dad1a0af75cd73bf4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293499&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "004179",
@@ -32565,8 +32566,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T19:07:38.734533+00:00",
-  "last_collected_at": "2026-10-02T19:10:23.750203+00:00",
+  "last_checked_at": "2026-12-29T17:35:00.947931+00:00",
+  "last_collected_at": "2026-12-29T17:42:41.686124+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "성평등가족부",
   "mst": "293499",
@@ -32574,7 +32575,8 @@
   "payload_law_id": "004179",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "c7163b1143356d93"
  },
@@ -67611,8 +67613,14 @@
   "version_signature": "5abe0472f290bf79"
  },
  "law:eflaw:009540": {
-  "collected_signature": "a0ee3f44d7a6ac8b",
-  "content_hash": "3dc7e5fd7a7ce734e75a9ce1716640d7415f7d9314983a19f94b03b734044253",
+  "attempt_run": "01a2c2de-9fb",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 23,
+   "chars": 10328
+  },
+  "collected_signature": "8f52a35e97d0f265",
+  "content_hash": "b8a4a5e4b3c571b96af6436bdc2de785e0975b865bcc36166078120da0f83eb2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293341&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "009540",
@@ -67620,16 +67628,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "a0ee3f44d7a6ac8b",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T12:34:10.349245+00:00",
-  "last_collected_at": "2026-08-24T12:37:44.795884+00:00",
+  "last_checked_at": "2026-12-29T17:34:59.758724+00:00",
+  "last_collected_at": "2026-12-29T17:36:44.256362+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "293341",
   "name": "여성과학기술인 육성 및 지원에 관한 법률 시행령",
   "payload_law_id": "009540",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "8f52a35e97d0f265"
  },
@@ -75529,8 +75540,14 @@
   "version_signature": "9c7ff06d26376eb7"
  },
  "law:eflaw:010083": {
-  "collected_signature": "3aad7227809eedf5",
-  "content_hash": "628da1397e029d30a493a35587a9efc953315be4a3d05cc639d2c2f03b9a481a",
+  "attempt_run": "01a2c2de-9ff",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 60,
+   "chars": 22748
+  },
+  "collected_signature": "ae526752c3d48e17",
+  "content_hash": "34b64ead7c1ba0ddbfca5dfd67ecb916bb7f7cf2086c6b99f5cd0aea38484b4a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287305&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "010083",
@@ -75538,17 +75555,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "3aad7227809eedf5",
   "enforcement_date": "20260701",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T11:58:32.941589+00:00",
-  "last_collected_at": "2026-08-24T12:05:03.804782+00:00",
+  "last_checked_at": "2026-12-29T17:35:00.215329+00:00",
+  "last_collected_at": "2026-12-29T17:40:01.908612+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "287305",
   "name": "어촌ㆍ어항법 시행령",
   "payload_law_id": "010083",
+  "prev_name": null,
   "promulgation_date": "20260623",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "ae526752c3d48e17"
  },
  "law:eflaw:010085": {
@@ -105373,14 +105393,14 @@
   "version_signature": "9175afc5c31f4e59"
  },
  "law:eflaw:012027": {
-  "attempt_run": "01a18837-818",
+  "attempt_run": "01a2c2de-9fc",
   "attempts": 0,
   "body_stats": {
    "articles": 48,
    "chars": 19720
   },
-  "collected_signature": "a5c27d9b77bd7185",
-  "content_hash": "0930a5a75e402c3f64c433d6934cd6e6dc046f4ad46ce9bb4e27e19a95c355d5",
+  "collected_signature": "a3974aabcb1cdd40",
+  "content_hash": "f6368acc375081f559041c2a17d66c87d9ba4adc0dc552e521b782151aa55a75",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285711&type=HTML&mobileYn=&efYd=20261029",
   "doc_domain": "law",
   "doc_id": "012027",
@@ -105390,8 +105410,8 @@
   "enforcement_date": "20261029",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-29T15:11:41.970925+00:00",
-  "last_collected_at": "2026-10-29T15:14:21.191275+00:00",
+  "last_checked_at": "2026-12-29T17:35:04.197279+00:00",
+  "last_collected_at": "2026-12-29T17:37:29.944305+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "성평등가족부",
   "mst": "285711",
@@ -105401,7 +105421,7 @@
   "promulgation_date": "20260428",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "a3974aabcb1cdd40"
  },
  "law:eflaw:012032": {
@@ -124543,14 +124563,14 @@
   "version_signature": "52768e5219e869fc"
  },
  "law:eflaw:013846": {
-  "attempt_run": "01a1c623-b9b",
+  "attempt_run": "01a2c2de-a04",
   "attempts": 0,
   "body_stats": {
-   "articles": 57,
-   "chars": 24596
+   "articles": 60,
+   "chars": 26079
   },
-  "collected_signature": "546c7b5060896648",
-  "content_hash": "6000dd4841ab185beba8b27e39d766d779fd359610cd6bbf1e9a92235a7366af",
+  "collected_signature": "3c3451f574975fe0",
+  "content_hash": "741a20d326281f58a9cd086dd2bc620efdc0b89f2a08c2f040f80bb143cbd9e4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291773&type=HTML&mobileYn=&efYd=20261110",
   "doc_domain": "law",
   "doc_id": "013846",
@@ -124560,8 +124580,8 @@
   "enforcement_date": "20261110",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-10T15:46:33.778671+00:00",
-  "last_collected_at": "2026-11-10T15:54:12.746506+00:00",
+  "last_checked_at": "2026-12-29T17:35:01.743785+00:00",
+  "last_collected_at": "2026-12-29T17:40:23.537688+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "291773",
@@ -124571,7 +124591,7 @@
   "promulgation_date": "20261110",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "3c3451f574975fe0"
  },
  "law:eflaw:013847": {
@@ -138309,8 +138329,14 @@
   "version_signature": "6baed5dfe18e1c96"
  },
  "law:eflaw:014760": {
-  "collected_signature": "ec736fd9975475b8",
-  "content_hash": "f5e5a01a8cc0f8898d7a4e3dcbb90d8a5666d76f42a36e1f2f08dafdbd4e8894",
+  "attempt_run": "01a2c2de-a02",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 28,
+   "chars": 16666
+  },
+  "collected_signature": "c995ef94e8cd9b29",
+  "content_hash": "79380b6513fafe51d8a90371d304115cbffc8fd0c3ce27449d95acccc10d5668",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292773&type=HTML&mobileYn=&efYd=20261223",
   "doc_domain": "law",
   "doc_id": "014760",
@@ -138318,16 +138344,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "ec736fd9975475b8",
   "enforcement_date": "20261223",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T11:33:54.684720+00:00",
-  "last_collected_at": "2026-08-24T11:35:52.915777+00:00",
+  "last_checked_at": "2026-12-29T17:35:02.782811+00:00",
+  "last_collected_at": "2026-12-29T17:38:52.231708+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "292773",
   "name": "양자과학기술 및 양자산업 육성에 관한 법률 시행령",
   "payload_law_id": "014760",
+  "prev_name": null,
   "promulgation_date": "20261223",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "c995ef94e8cd9b29"
  },
