@@ -15256,8 +15256,14 @@
   "version_signature": "fe23fb096812af37"
  },
  "law:eflaw:001706": {
-  "collected_signature": "cf5c212f22fbac55",
-  "content_hash": "3d154560743bc919474a1093d221e4148cb44357886f5ed56237677c383b3a06",
+  "attempt_run": "01a2c29c-7de",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 1193,
+   "chars": 149152
+  },
+  "collected_signature": "a13bf9a8b0c0cb16",
+  "content_hash": "1af57c98cf9620bf734586c81273099610cf3259a0842793a791ea19cc61d474",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284415&type=HTML&mobileYn=&efYd=20260317",
   "doc_domain": "law",
   "doc_id": "001706",
@@ -15265,17 +15271,20 @@
   "doc_type": "법률",
   "emitted_signature": "cf5c212f22fbac55",
   "enforcement_date": "20260317",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T13:37:00.223072+00:00",
-  "last_collected_at": "2026-08-23T13:50:07.047228+00:00",
+  "last_checked_at": "2026-12-29T16:22:46.101820+00:00",
+  "last_collected_at": "2026-12-29T16:26:56.832776+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "법무부",
   "mst": "284415",
   "name": "민법",
   "payload_law_id": "001706",
+  "prev_name": null,
   "promulgation_date": "20260317",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "a13bf9a8b0c0cb16"
  },
  "law:eflaw:001707": {
@@ -40846,13 +40855,14 @@
   "version_signature": "753e11f43f04fd76"
  },
  "law:eflaw:005666": {
+  "attempt_run": "01a2c29c-7e2",
   "attempts": 0,
   "body_stats": {
    "articles": 77,
-   "chars": 27205
+   "chars": 27209
   },
-  "collected_signature": "eb585495719cf202",
-  "content_hash": "6d776ae96e83856293cbe13f8674dad341d0d3af34ddbddfe676a3728910df00",
+  "collected_signature": "40b5e9ce0d458590",
+  "content_hash": "9bb1c8a9b1727b1c603b8c82371b31aab7ec01489b94d1899c37db35f31dadd9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293531&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "005666",
@@ -40862,8 +40872,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-15T15:50:50.127931+00:00",
-  "last_collected_at": "2026-09-15T15:58:20.093494+00:00",
+  "last_checked_at": "2026-12-29T16:22:48.580015+00:00",
+  "last_collected_at": "2026-12-29T16:28:08.008318+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "국토교통부,해양수산부",
   "mst": "293531",
@@ -40871,7 +40881,8 @@
   "payload_law_id": "005666",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "40b5e9ce0d458590"
  },
@@ -52200,8 +52211,14 @@
   "version_signature": "0288c2c3ad22ae1f"
  },
  "law:eflaw:007184": {
-  "collected_signature": "249891248149f4c6",
-  "content_hash": "e83b3cc11a4fb3ad27b31d7c216ba554698f45520f5f6039ac9a9129ab26e595",
+  "attempt_run": "01a2c29c-7e4",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 16,
+   "chars": 3293
+  },
+  "collected_signature": "0be91df74fa00b3d",
+  "content_hash": "3c3da8d82139538bc2074e48c1e0d6fa18605ab06f3dbf542eac9c1da80956dc",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293755&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "007184",
@@ -52209,16 +52226,19 @@
   "doc_type": "문화체육관광부령",
   "emitted_signature": "249891248149f4c6",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T14:11:16.296648+00:00",
-  "last_collected_at": "2026-08-23T14:15:14.942478+00:00",
+  "last_checked_at": "2026-12-29T16:22:46.871386+00:00",
+  "last_collected_at": "2026-12-29T16:23:43.247820+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "문화체육관광부",
   "mst": "293755",
   "name": "박물관 및 미술관 진흥법 시행규칙",
   "payload_law_id": "007184",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "0be91df74fa00b3d"
  },
@@ -61538,14 +61558,14 @@
   "version_signature": "f2d94816c03b41c4"
  },
  "law:eflaw:008739": {
-  "attempt_run": "01a2608a-892",
+  "attempt_run": "01a2c29c-7db",
   "attempts": 0,
   "body_stats": {
    "articles": 42,
-   "chars": 13720
+   "chars": 13692
   },
-  "collected_signature": "7d400ee22ee92c6d",
-  "content_hash": "a46491e4dd1b78b82db2fc8ad19b97337ba5f817e9200d0e00d2e4d2fa6767ac",
+  "collected_signature": "b634996337ce441c",
+  "content_hash": "4aae9226bac7ae3fe889c808a09d311b8a5008c2fd390805795fafe1d354124c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293697&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "008739",
@@ -61555,8 +61575,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-10T15:20:21.855647+00:00",
-  "last_collected_at": "2026-12-10T15:22:59.871265+00:00",
+  "last_checked_at": "2026-12-29T16:22:47.536492+00:00",
+  "last_collected_at": "2026-12-29T16:27:35.260082+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "국토교통부,해양수산부",
   "mst": "293697",
@@ -61565,8 +61585,8 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b634996337ce441c"
  },
  "law:eflaw:008740": {
@@ -105328,14 +105348,14 @@
   "version_signature": "f3008d2493c9a942"
  },
  "law:eflaw:012046": {
-  "attempt_run": "01a1b190-d5c",
+  "attempt_run": "01a2c29c-7d9",
   "attempts": 0,
   "body_stats": {
    "articles": 50,
    "chars": 23193
   },
-  "collected_signature": "b342aa75fca7d454",
-  "content_hash": "0fae25c715b018d3401dab7de8e3fb2d368b8bdc6d96b92df1250611846b062d",
+  "collected_signature": "a480a43b66fa74ab",
+  "content_hash": "e2a9c76477d4ab39369138480bf4b6fca93a55a209740dd95c6a0150a4d41804",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290147&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "012046",
@@ -105345,8 +105365,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:53:44.967924+00:00",
-  "last_collected_at": "2026-11-06T15:57:28.642147+00:00",
+  "last_checked_at": "2026-12-29T16:22:45.661209+00:00",
+  "last_collected_at": "2026-12-29T16:27:31.696188+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부",
   "mst": "290147",
@@ -105356,7 +105376,7 @@
   "promulgation_date": "20260929",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 5,
+  "version_count": 1,
   "version_signature": "a480a43b66fa74ab"
  },
  "law:eflaw:012048": {
@@ -141927,8 +141947,14 @@
   "version_signature": "099b3f053dad7ebb"
  },
  "law:eflaw:015006": {
-  "collected_signature": "312b0bd7e86d76ae",
-  "content_hash": "429d134f29642f0aa3b232b451837f356f15c7b7fb6b62b7e6f32a31f6fd11e4",
+  "attempt_run": "01a2c29c-7e0",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 21,
+   "chars": 8747
+  },
+  "collected_signature": "b1e4d2c089cf8418",
+  "content_hash": "986c6849213878256a602143cf0d8b2d74198df3cf438f8a9f668a25835eb998",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=282003&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "015006",
@@ -141936,17 +141962,20 @@
   "doc_type": "법률",
   "emitted_signature": "312b0bd7e86d76ae",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T14:10:22.676883+00:00",
-  "last_collected_at": "2026-08-23T14:10:26.392191+00:00",
+  "last_checked_at": "2026-12-29T16:22:49.570666+00:00",
+  "last_collected_at": "2026-12-29T16:23:07.329779+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "식품의약품안전처",
   "mst": "282003",
   "name": "바이오의약품 위탁개발생산 기업 등의 규제지원에 관한 특별법",
   "payload_law_id": "015006",
+  "prev_name": null,
   "promulgation_date": "20251230",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "b1e4d2c089cf8418"
  },
  "law:eflaw:015019": {
