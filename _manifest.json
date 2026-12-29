@@ -28431,13 +28431,14 @@
   "version_signature": "5173e1579660555b"
  },
  "law:eflaw:003602": {
+  "attempt_run": "01a2c2a1-c89",
   "attempts": 0,
   "body_stats": {
    "articles": 73,
-   "chars": 24556
+   "chars": 24570
   },
-  "collected_signature": "a1a40e3e04129133",
-  "content_hash": "a64eda115198b3a0e1482dff529d5d888e3e99ea1442b18112b5c45e88e9abc4",
+  "collected_signature": "38da061e0b54cfde",
+  "content_hash": "75e4c01a04526604283409d73050affc3bd0e505b7b70e63ff23d7c80ac93b36",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293373&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "003602",
@@ -28447,8 +28448,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T17:49:55.440233+00:00",
-  "last_collected_at": "2026-10-02T17:52:09.492690+00:00",
+  "last_checked_at": "2026-12-29T16:28:35.891547+00:00",
+  "last_collected_at": "2026-12-29T16:30:58.425270+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "법무부,행정안전부",
@@ -28457,7 +28458,8 @@
   "payload_law_id": "003602",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "38da061e0b54cfde"
  },
@@ -52512,13 +52514,14 @@
   "version_signature": "5fea9579954100f2"
  },
  "law:eflaw:007223": {
+  "attempt_run": "01a2c2a1-c83",
   "attempts": 0,
   "body_stats": {
    "articles": 56,
-   "chars": 62425
+   "chars": 62933
   },
-  "collected_signature": "c2e59217d2ae427c",
-  "content_hash": "43adb50ff114801a1ad76c7b4f23f3b580ad0189f009defebd8eac604ec7a19a",
+  "collected_signature": "8eb7c5711a5df910",
+  "content_hash": "8344538baa7a792920748188b6a69f25a13f95523a4d6c5c4c723a03713f15c0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293653&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "007223",
@@ -52528,8 +52531,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T17:49:55.119164+00:00",
-  "last_collected_at": "2026-10-02T17:52:28.493041+00:00",
+  "last_checked_at": "2026-12-29T16:28:33.376747+00:00",
+  "last_collected_at": "2026-12-29T16:31:45.733287+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "법무부",
@@ -52538,8 +52541,9 @@
   "payload_law_id": "007223",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
-  "version_count": 3,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "8eb7c5711a5df910"
  },
  "law:eflaw:007225": {
@@ -76114,14 +76118,14 @@
   "version_signature": "e6037ccf5d2c5e47"
  },
  "law:eflaw:010149": {
-  "attempt_run": "01a1b190-d57",
+  "attempt_run": "01a2c2a1-c86",
   "attempts": 0,
   "body_stats": {
    "articles": 54,
-   "chars": 18949
+   "chars": 18973
   },
-  "collected_signature": "c2f30c83e42c1f31",
-  "content_hash": "6c8113e1723e5641b814617b447e63fa55c24bcb72dfb09adc47a3857ac7b298",
+  "collected_signature": "b2877094c0a75525",
+  "content_hash": "a26f25194648e9e63aec57499791ba53a3fec6b08b1f28f9b7f3ac20ac44f41b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293423&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "010149",
@@ -76131,8 +76135,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:53:41.806159+00:00",
-  "last_collected_at": "2026-11-06T15:55:27.002042+00:00",
+  "last_checked_at": "2026-12-29T16:28:32.824827+00:00",
+  "last_collected_at": "2026-12-29T16:30:54.911644+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "방위사업청,행정안전부",
   "mst": "293423",
@@ -76141,7 +76145,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "b2877094c0a75525"
  },
@@ -76169,14 +76173,14 @@
   "version_signature": "e7d30b4140194b50"
  },
  "law:eflaw:010151": {
-  "attempt_run": "01a1b195-5d1",
+  "attempt_run": "01a2c2a1-c8c",
   "attempts": 0,
   "body_stats": {
    "articles": 43,
-   "chars": 36316
+   "chars": 36328
   },
-  "collected_signature": "7d9dfb75cdb66752",
-  "content_hash": "d213a01bbc5e141147f5ceb1eddcd37fc093b7035f2510c2239f2fbf184acdfe",
+  "collected_signature": "f80403974de50b55",
+  "content_hash": "a10b6a1584ee15259a31f2759610e5d6dee63c00d3fa4dbe03c734f310cbb39c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293731&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "010151",
@@ -76186,8 +76190,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:58:38.946112+00:00",
-  "last_collected_at": "2026-11-06T16:01:16.072157+00:00",
+  "last_checked_at": "2026-12-29T16:28:35.289992+00:00",
+  "last_collected_at": "2026-12-29T16:31:38.307789+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "방위사업청",
   "mst": "293731",
@@ -76196,7 +76200,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "f80403974de50b55"
  },
@@ -94072,8 +94076,14 @@
   "version_signature": "cfe97d56ec8f751f"
  },
  "law:eflaw:011308": {
-  "collected_signature": "e36cb9bdc98366d7",
-  "content_hash": "5869b1155606f91f87b385e6d39a177785f1385b783c991cb42a93f3ac899476",
+  "attempt_run": "01a2c2a1-c88",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 35,
+   "chars": 6003
+  },
+  "collected_signature": "4e7c3e844ac19f6d",
+  "content_hash": "aac1df4fef2ab7c801c12476f4a3d357cac07b3ee67d0250e6fdf29c4f60259d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293549&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "011308",
@@ -94081,16 +94091,19 @@
   "doc_type": "대법원규칙",
   "emitted_signature": "e36cb9bdc98366d7",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T15:18:36.928199+00:00",
-  "last_collected_at": "2026-08-23T15:19:46.676270+00:00",
+  "last_checked_at": "2026-12-29T16:28:34.283793+00:00",
+  "last_collected_at": "2026-12-29T16:29:16.835803+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "대법원",
   "mst": "293549",
   "name": "법관인사규칙",
   "payload_law_id": "011308",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "4e7c3e844ac19f6d"
  },
@@ -94171,8 +94184,14 @@
   "version_signature": "a08f8a1f1473d987"
  },
  "law:eflaw:011313": {
-  "collected_signature": "7c9e68a1db79bb06",
-  "content_hash": "91518a95fd65a9debe3d72ee001cd5a28bac7a031ea95c1c3bf98871e9ae39e0",
+  "attempt_run": "01a2c2a1-c81",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 41,
+   "chars": 24567
+  },
+  "collected_signature": "9dcf81df8b948036",
+  "content_hash": "dbda9bfce0a6e1d9ea0ec050f020367131a0f5f2789f6eaf74204fa050c9ae1d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293333&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "011313",
@@ -94180,16 +94199,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "7c9e68a1db79bb06",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T14:49:33.234318+00:00",
-  "last_collected_at": "2026-08-23T14:54:09.993771+00:00",
+  "last_checked_at": "2026-12-29T16:28:32.411162+00:00",
+  "last_collected_at": "2026-12-29T16:32:13.160342+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부,방송미디어통신위원회",
   "mst": "293333",
   "name": "방송통신발전 기본법 시행령",
   "payload_law_id": "011313",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "9dcf81df8b948036"
  },
