@@ -33915,9 +33915,14 @@
   "version_signature": "4eff5b191e18c653"
  },
  "law:eflaw:004482": {
-  "attempts": 1,
-  "collected_signature": "0dea7f46af250ea7",
-  "content_hash": "db39d74db2830014139fe094acdac7e694a1a392e98caaba8a9b89b3da89254b",
+  "attempt_run": "01a2c2f7-cec",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 79,
+   "chars": 28945
+  },
+  "collected_signature": "817fe4d8fced3c29",
+  "content_hash": "2d8ebcd90ccabcf05d00f9372f58a7a4f8e9a622521fdf7dbbbc0d5a2c2e4387",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293041&type=HTML&mobileYn=&efYd=20261224",
   "doc_domain": "law",
   "doc_id": "004482",
@@ -33925,16 +33930,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "0dea7f46af250ea7",
   "enforcement_date": "20261224",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-27T08:07:35.998496+00:00",
-  "last_collected_at": "2026-08-27T08:06:58.059209+00:00",
+  "last_checked_at": "2026-12-29T18:02:31.312806+00:00",
+  "last_collected_at": "2026-12-29T18:06:49.500128+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부,질병관리청",
   "mst": "293041",
   "name": "의료법 시행령",
   "payload_law_id": "004482",
+  "prev_name": null,
   "promulgation_date": "20261223",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "817fe4d8fced3c29"
  },
@@ -70842,8 +70850,14 @@
   "version_signature": "3c6f624efe6a2cec"
  },
  "law:eflaw:009742": {
-  "collected_signature": "17689f45a2c1e87c",
-  "content_hash": "c655ef125ee5052d6cb0392f8f445014bce8569245b0ab9b9bc49680fe62690f",
+  "attempt_run": "01a2c2f7-cf0",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 15,
+   "chars": 2391
+  },
+  "collected_signature": "e5297b359f072ea4",
+  "content_hash": "1a84c3b46d1c9a20eaf4d6c90f213ec180a2d045d59e0a2d4a3f98d072adcf56",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=278765&type=HTML&mobileYn=&efYd=20251001",
   "doc_domain": "law",
   "doc_id": "009742",
@@ -70851,17 +70865,20 @@
   "doc_type": "산업통상부령",
   "emitted_signature": "17689f45a2c1e87c",
   "enforcement_date": "20251001",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T18:32:01.732284+00:00",
-  "last_collected_at": "2026-08-24T18:32:59.412539+00:00",
+  "last_checked_at": "2026-12-29T18:02:32.930521+00:00",
+  "last_collected_at": "2026-12-29T18:03:44.836081+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "산업통상부",
   "mst": "278765",
   "name": "이러닝(전자학습)산업 발전 및 이러닝 활용 촉진에 관한 법률 시행규칙",
   "payload_law_id": "009742",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "e5297b359f072ea4"
  },
  "law:eflaw:009746": {
@@ -70888,8 +70905,14 @@
   "version_signature": "ed22a07a1182e4c5"
  },
  "law:eflaw:009747": {
-  "collected_signature": "2d526b04aec0ae3e",
-  "content_hash": "cd9145516e32e8f9f2bf743418d08235022439e06fd2b8df5d0f56a59625dd18",
+  "attempt_run": "01a2c2f7-cee",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 24,
+   "chars": 5753
+  },
+  "collected_signature": "fe58c2f3424af2bb",
+  "content_hash": "46ac4fba137d2cb5c9b39d991d29a904e7d248d48e05943050a493c95e679ba2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=278411&type=HTML&mobileYn=&efYd=20251001",
   "doc_domain": "law",
   "doc_id": "009747",
@@ -70897,17 +70920,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "2d526b04aec0ae3e",
   "enforcement_date": "20251001",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T18:32:00.583683+00:00",
-  "last_collected_at": "2026-08-24T18:33:13.743489+00:00",
+  "last_checked_at": "2026-12-29T18:02:30.738504+00:00",
+  "last_collected_at": "2026-12-29T18:04:38.616279+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "산업통상부",
   "mst": "278411",
   "name": "이러닝(전자학습)산업 발전 및 이러닝 활용 촉진에 관한 법률 시행령",
   "payload_law_id": "009747",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "fe58c2f3424af2bb"
  },
  "law:eflaw:009748": {
@@ -86354,8 +86380,14 @@
   "version_signature": "9d2bd19f82b50cad"
  },
  "law:eflaw:010753": {
-  "collected_signature": "84ba97317a75da10",
-  "content_hash": "558077c6548c4282b25bed5e9521e9c7f3c59449f56233da4f123edae6181eab",
+  "attempt_run": "01a2c2f7-cea",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 41,
+   "chars": 15141
+  },
+  "collected_signature": "e56fcf74c3668fc9",
+  "content_hash": "733fa12f21a31122aac9dfc06548e5d91bbd9b782cf3ca5f75337c80b2722d2d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284839&type=HTML&mobileYn=&efYd=20260324",
   "doc_domain": "law",
   "doc_id": "010753",
@@ -86363,17 +86395,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "84ba97317a75da10",
   "enforcement_date": "20260324",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T01:29:25.243107+00:00",
-  "last_collected_at": "2026-08-25T01:33:29.190683+00:00",
+  "last_checked_at": "2026-12-29T18:02:30.188503+00:00",
+  "last_collected_at": "2026-12-29T18:05:21.417434+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "교육부",
   "mst": "284839",
   "name": "장애인 등에 대한 특수교육법 시행령",
   "payload_law_id": "010753",
+  "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "e56fcf74c3668fc9"
  },
  "law:eflaw:010754": {
@@ -107572,14 +107607,14 @@
   "version_signature": "d5db3fc98d5cb373"
  },
  "law:eflaw:012176": {
-  "attempt_run": "01a1b2b7-68d",
+  "attempt_run": "01a2c2f7-cf2",
   "attempts": 0,
   "body_stats": {
    "articles": 27,
    "chars": 18336
   },
-  "collected_signature": "1126172504cd4552",
-  "content_hash": "c63e164f04b0518f6b83e3d4d15a06dc7ea672d0132185f69e4f8497f23f1db6",
+  "collected_signature": "a08bd8aa8bef0ac5",
+  "content_hash": "7337f850c2f3e3b5586562bc224c18d2190b5e83454022c91ecb1d48aae54d53",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293557&type=HTML&mobileYn=&efYd=20261224",
   "doc_domain": "law",
   "doc_id": "012176",
@@ -107589,8 +107624,8 @@
   "enforcement_date": "20261224",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T21:15:29.888871+00:00",
-  "last_collected_at": "2026-11-06T21:16:55.808928+00:00",
+  "last_checked_at": "2026-12-29T18:02:34.067066+00:00",
+  "last_collected_at": "2026-12-29T18:05:09.865484+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "인사혁신처",
@@ -107600,8 +107635,8 @@
   "prev_name": null,
   "promulgation_date": "20261224",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 4,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "a08bd8aa8bef0ac5"
  },
  "law:eflaw:012177": {
@@ -120142,14 +120177,14 @@
   "version_signature": "05f67467fcd9e697"
  },
  "law:eflaw:013480": {
-  "attempt_run": "01a1b2d0-b35",
+  "attempt_run": "01a2c2f7-cf5",
   "attempts": 0,
   "body_stats": {
    "articles": 57,
-   "chars": 26168
+   "chars": 26559
   },
-  "collected_signature": "30658abf49f43256",
-  "content_hash": "33f7aebf8f9489f6ec9323b077260426bc584e6ce21ff5ebebd9e88c47d00b70",
+  "collected_signature": "50e43893beef5ae1",
+  "content_hash": "f864fa1c2a0f55b02f1d1fc6749750dadd805d3beb11b84e8e8549a3cff0fbf1",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289899&type=HTML&mobileYn=&efYd=20261223",
   "doc_domain": "law",
   "doc_id": "013480",
@@ -120159,8 +120194,8 @@
   "enforcement_date": "20261223",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T21:43:07.092654+00:00",
-  "last_collected_at": "2026-11-06T21:45:23.088607+00:00",
+  "last_checked_at": "2026-12-29T18:02:31.878331+00:00",
+  "last_collected_at": "2026-12-29T18:05:25.173863+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "국토교통부",
   "mst": "289899",
@@ -120169,7 +120204,7 @@
   "prev_name": null,
   "promulgation_date": "20260922",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "50e43893beef5ae1"
  },
