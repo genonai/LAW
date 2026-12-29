@@ -10478,8 +10478,14 @@
   "version_signature": "ad2faeb7f27429a0"
  },
  "law:eflaw:001264": {
-  "collected_signature": "f773e055f214ee94",
-  "content_hash": "e082b915d6ef962eb3006a8073733869d6f6908a95dd5f0b59dc01894e2f4d03",
+  "attempt_run": "01a2c2aa-12d",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 16,
+   "chars": 1686
+  },
+  "collected_signature": "e715100d1433ea53",
+  "content_hash": "3c3b86532a4f3d976992c2237cdc22729972242bde3933028b8f3c4f097dfebe",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=97990&type=HTML&mobileYn=&efYd=20091229",
   "doc_domain": "law",
   "doc_id": "001264",
@@ -10487,17 +10493,20 @@
   "doc_type": "법률",
   "emitted_signature": "f773e055f214ee94",
   "enforcement_date": "20091229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T20:01:09.290958+00:00",
-  "last_collected_at": "2026-08-23T20:01:16.936315+00:00",
+  "last_checked_at": "2026-12-29T16:37:37.054020+00:00",
+  "last_collected_at": "2026-12-29T16:38:13.236156+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "법무부",
   "mst": "97990",
   "name": "부재선고에 관한 특별조치법",
   "payload_law_id": "001264",
+  "prev_name": null,
   "promulgation_date": "20091229",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "e715100d1433ea53"
  },
  "law:eflaw:001267": {
@@ -15318,14 +15327,14 @@
   "version_signature": "df8dd87be6d0ca0e"
  },
  "law:eflaw:001708": {
-  "attempt_run": "01a1b1c2-f4e",
+  "attempt_run": "01a2c2aa-135",
   "attempts": 0,
   "body_stats": {
    "articles": 177,
    "chars": 42801
   },
-  "collected_signature": "f273d1a96d6f887f",
-  "content_hash": "7223c88e16ff1d42f53ebcdbadd3d96ebc7997fd05e9351ab7954808722df484",
+  "collected_signature": "a9b583b81a4b9869",
+  "content_hash": "7fc4d06be1c28c23ff5c8358c89816b23090c21106e09de38c6c10bf5c5f5f77",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290789&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "001708",
@@ -15335,8 +15344,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T16:48:28.413253+00:00",
-  "last_collected_at": "2026-11-06T16:51:34.862958+00:00",
+  "last_checked_at": "2026-12-29T16:37:39.076399+00:00",
+  "last_collected_at": "2026-12-29T16:41:13.746853+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "법무부",
   "mst": "290789",
@@ -15346,7 +15355,7 @@
   "promulgation_date": "20260804",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "a9b583b81a4b9869"
  },
  "law:eflaw:001709": {
@@ -28622,8 +28631,14 @@
   "version_signature": "c28f5636ad1383a0"
  },
  "law:eflaw:003618": {
-  "collected_signature": "48361c100cdd86f3",
-  "content_hash": "cb6588ead6357262c2b8944dac9fcfda30887cb30bb1f54eb7c24a6477800677",
+  "attempt_run": "01a2c2aa-12f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 39,
+   "chars": 12936
+  },
+  "collected_signature": "bb53f5940bccd279",
+  "content_hash": "45a24897090688794dc3fce86e022e938ab656fd0f1c45fb112fd90f59c81214",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293533&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "003618",
@@ -28631,16 +28646,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "48361c100cdd86f3",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T17:35:32.675110+00:00",
-  "last_collected_at": "2026-08-23T17:39:16.576459+00:00",
+  "last_checked_at": "2026-12-29T16:37:37.946902+00:00",
+  "last_collected_at": "2026-12-29T16:41:16.205240+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "지식재산처",
   "mst": "293533",
   "name": "변리사법 시행령",
   "payload_law_id": "003618",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "bb53f5940bccd279"
  },
@@ -28675,13 +28693,14 @@
   "version_signature": "04069677584cbccb"
  },
  "law:eflaw:003623": {
+  "attempt_run": "01a2c2aa-132",
   "attempts": 0,
   "body_stats": {
    "articles": 112,
-   "chars": 30595
+   "chars": 30627
   },
-  "collected_signature": "15833143d05b0379",
-  "content_hash": "9afbd7f86515da5a54bdcbdb82dbf409e07046d776b438159d40303f10ff3b83",
+  "collected_signature": "0e81044e64935bbc",
+  "content_hash": "7f9ee5df1cffe7f478d54c7ec74b0fdd03c5d4c9caacd10cd98b63fd80262aaa",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293337&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "003623",
@@ -28691,8 +28710,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-22T15:12:40.016288+00:00",
-  "last_collected_at": "2026-10-22T15:18:28.248786+00:00",
+  "last_checked_at": "2026-12-29T16:37:36.016957+00:00",
+  "last_collected_at": "2026-12-29T16:42:12.833111+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "293337",
@@ -28700,7 +28719,8 @@
   "payload_law_id": "003623",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "0e81044e64935bbc"
  },
@@ -85153,14 +85173,14 @@
   "version_signature": "97d120b56adeac0f"
  },
  "law:eflaw:010673": {
-  "attempt_run": "01a17dea-46f",
+  "attempt_run": "01a2c2aa-137",
   "attempts": 0,
   "body_stats": {
    "articles": 73,
-   "chars": 23434
+   "chars": 23699
   },
-  "collected_signature": "07ac744b8a977016",
-  "content_hash": "cd50ca7f6de3c4a20e6dbeebceb95bbcceb8fe1de2c701f116f2280ddd51a924",
+  "collected_signature": "ed761f1c992fa92a",
+  "content_hash": "3c2642a9137eae3cebddadb5fb1272c2cc5246f66c5f7f597ccb6090bdfdff2f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293405&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "010673",
@@ -85170,8 +85190,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-27T15:11:12.114491+00:00",
-  "last_collected_at": "2026-10-27T15:12:47.153815+00:00",
+  "last_checked_at": "2026-12-29T16:37:40.073244+00:00",
+  "last_collected_at": "2026-12-29T16:40:52.080625+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부,행정안전부",
@@ -85181,7 +85201,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "ed761f1c992fa92a"
  },
@@ -85308,14 +85328,14 @@
   "version_signature": "706d01759365bcda"
  },
  "law:eflaw:010691": {
-  "attempt_run": "01a17dea-465",
+  "attempt_run": "01a2c2aa-134",
   "attempts": 0,
   "body_stats": {
    "articles": 60,
-   "chars": 57360
+   "chars": 57757
   },
-  "collected_signature": "522dd8d36c4defc7",
-  "content_hash": "cb7afb5b7b59c845e62578fa67853d4b15c07918d80e9a34bc4e8ce8705605c5",
+  "collected_signature": "05b82578a8836f72",
+  "content_hash": "82cea79fe3ad77d2b267b675e5b34935f2f36ef8f339de0bcef62fe25bd5474b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293655&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "010691",
@@ -85325,8 +85345,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-27T15:11:10.880881+00:00",
-  "last_collected_at": "2026-10-27T15:12:55.452607+00:00",
+  "last_checked_at": "2026-12-29T16:37:36.578620+00:00",
+  "last_collected_at": "2026-12-29T16:41:10.440522+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부",
@@ -85336,8 +85356,8 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "05b82578a8836f72"
  },
  "law:eflaw:010695": {
