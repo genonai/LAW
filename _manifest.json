@@ -505,14 +505,14 @@
   "version_signature": "650b424346e463d3"
  },
  "law:eflaw:000047": {
-  "attempt_run": "01a1b3cd-be4",
+  "attempt_run": "01a2c320-5eb",
   "attempts": 0,
   "body_stats": {
    "articles": 129,
-   "chars": 27328
+   "chars": 27353
   },
-  "collected_signature": "ab6752a7eed77e68",
-  "content_hash": "281d0a0c46ffd779273277bb2fc0c0d50d87e5a1355c9bdd4aee423e688e2d23",
+  "collected_signature": "25fd63bcc05c0779",
+  "content_hash": "197762101c84ebae8a805b361c3db2ce3e6f075e3c843c05882accad8523e3d8",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289925&type=HTML&mobileYn=&efYd=20261223",
   "doc_domain": "law",
   "doc_id": "000047",
@@ -522,8 +522,8 @@
   "enforcement_date": "20261223",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T02:19:28.329860+00:00",
-  "last_collected_at": "2026-11-07T02:21:27.094237+00:00",
+  "last_checked_at": "2026-12-29T18:46:48.901781+00:00",
+  "last_collected_at": "2026-12-29T18:48:34.061401+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "289925",
@@ -532,7 +532,7 @@
   "prev_name": null,
   "promulgation_date": "20260922",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "25fd63bcc05c0779"
  },
@@ -40468,9 +40468,14 @@
   "version_signature": "575ba02a592a9006"
  },
  "law:eflaw:005600": {
+  "attempt_run": "01a2c320-5f2",
   "attempts": 0,
-  "collected_signature": "1efbb4d0808130aa",
-  "content_hash": "c0e6f68aea97fb652e90140c2727a498833da1403880918144b28180d7399b00",
+  "body_stats": {
+   "articles": 53,
+   "chars": 22503
+  },
+  "collected_signature": "ffac071ea0c0fe01",
+  "content_hash": "0d77be5ac89fef897ac4f4aff7469d777f560dff5e3f3a2f852791b0e78198ce",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293407&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "005600",
@@ -40478,18 +40483,21 @@
   "doc_type": "대통령령",
   "emitted_signature": "1efbb4d0808130aa",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-03T05:15:25.445067+00:00",
-  "last_collected_at": "2026-09-03T05:20:07.079028+00:00",
+  "last_checked_at": "2026-12-29T18:46:50.456438+00:00",
+  "last_collected_at": "2026-12-29T18:52:05.324477+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "293407",
   "name": "해운법 시행령",
   "payload_law_id": "005600",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "ffac071ea0c0fe01"
  },
  "law:eflaw:005603": {
@@ -40654,14 +40662,14 @@
   "version_signature": "5bd759dbbe019a6b"
  },
  "law:eflaw:005619": {
-  "attempt_run": "01a1b3d1-86a",
+  "attempt_run": "01a2c320-5e8",
   "attempts": 0,
   "body_stats": {
    "articles": 39,
-   "chars": 13703
+   "chars": 13710
   },
-  "collected_signature": "d5e63f3074c8695b",
-  "content_hash": "9c626a66004e26723e51e97a3e68708828158b445af5d3b1ef5eee977c2b486a",
+  "collected_signature": "1770966a7a4ceb24",
+  "content_hash": "f3f4c3a479f992ed85862040138abfbb0c2adc82f6f3ef14f8300423cb14cbab",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293545&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "005619",
@@ -40671,8 +40679,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T02:23:35.858677+00:00",
-  "last_collected_at": "2026-11-07T02:26:57.347645+00:00",
+  "last_checked_at": "2026-12-29T18:46:52.645656+00:00",
+  "last_collected_at": "2026-12-29T18:50:56.388528+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "행정안전부",
   "mst": "293545",
@@ -40681,8 +40689,8 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "1770966a7a4ceb24"
  },
  "law:eflaw:005621": {
@@ -61560,9 +61568,14 @@
   "version_signature": "9432301e8a8891b4"
  },
  "law:eflaw:008710": {
+  "attempt_run": "01a2c320-5f4",
   "attempts": 0,
-  "collected_signature": "697f69b99cf78a12",
-  "content_hash": "9cc8f517bea6bbb3cc79a4fd8b2443caaaf53fd6b9d04b6e221e7204c2a2ccc4",
+  "body_stats": {
+   "articles": 22,
+   "chars": 7832
+  },
+  "collected_signature": "c266c102bf1f770f",
+  "content_hash": "3744463ec2585cf290e74e8b865a51b93a3360c93c062507d57ff39b85e7e92f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293707&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "008710",
@@ -61570,17 +61583,20 @@
   "doc_type": "행정안전부령",
   "emitted_signature": "697f69b99cf78a12",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-03T05:15:26.618863+00:00",
-  "last_collected_at": "2026-09-03T05:18:04.202324+00:00",
+  "last_checked_at": "2026-12-29T18:46:49.679241+00:00",
+  "last_collected_at": "2026-12-29T18:49:45.368277+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "행정안전부",
   "mst": "293707",
   "name": "행정사법 시행규칙",
   "payload_law_id": "008710",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "c266c102bf1f770f"
  },
@@ -102503,14 +102519,14 @@
   "version_signature": "2392ea83b7cf5254"
  },
  "law:eflaw:011790": {
-  "attempt_run": "01a1b3cd-be8",
+  "attempt_run": "01a2c320-5ee",
   "attempts": 0,
   "body_stats": {
    "articles": 64,
    "chars": 24033
   },
-  "collected_signature": "64899f379df13ffe",
-  "content_hash": "dd9dd076a8b685a0d186ae91c8f442e055b723467b25804515d6ef6460b22f85",
+  "collected_signature": "637f6a546160858f",
+  "content_hash": "660550b4f280b0e999ffe73e13fe31cdb83c32e149599891de377e5ca8094708",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291649&type=HTML&mobileYn=&efYd=20261106",
   "doc_domain": "law",
   "doc_id": "011790",
@@ -102520,8 +102536,8 @@
   "enforcement_date": "20261106",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T02:19:31.233207+00:00",
-  "last_collected_at": "2026-11-07T02:22:17.079080+00:00",
+  "last_checked_at": "2026-12-29T18:46:51.532730+00:00",
+  "last_collected_at": "2026-12-29T18:49:54.760771+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부,행정안전부",
@@ -102532,7 +102548,7 @@
   "promulgation_date": "20261106",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "637f6a546160858f"
  },
  "law:eflaw:011791": {
@@ -136194,8 +136210,14 @@
   "version_signature": "c74f702af15e8983"
  },
  "law:eflaw:014619": {
-  "collected_signature": "b1df60428e6edef6",
-  "content_hash": "4168757de9d59e978781eacba22268344ad82d3b012962ac4a41938004f4d9a1",
+  "attempt_run": "01a2c320-5e6",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 71,
+   "chars": 22156
+  },
+  "collected_signature": "5bfbbe3a92b56291",
+  "content_hash": "6d54db5d5a532a88a037c37b4824cc51861ade3628bc919b71b531390aaaf9b3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293561&type=HTML&mobileYn=&efYd=20261224",
   "doc_domain": "law",
   "doc_id": "014619",
@@ -136203,16 +136225,19 @@
   "doc_type": "해양수산부령",
   "emitted_signature": "b1df60428e6edef6",
   "enforcement_date": "20261224",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T08:08:10.936276+00:00",
-  "last_collected_at": "2026-08-26T08:11:47.287955+00:00",
+  "last_checked_at": "2026-12-29T18:46:48.433241+00:00",
+  "last_collected_at": "2026-12-29T18:52:10.047201+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "293561",
   "name": "해상교통안전법 시행규칙",
   "payload_law_id": "014619",
+  "prev_name": null,
   "promulgation_date": "20261224",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "5bfbbe3a92b56291"
  },
