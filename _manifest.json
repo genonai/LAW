@@ -40137,14 +40137,14 @@
   "version_signature": "edf23a5b129dee3f"
  },
  "law:eflaw:005530": {
-  "attempt_run": "01a27a5a-126",
+  "attempt_run": "01a2c316-b68",
   "attempts": 0,
   "body_stats": {
    "articles": 38,
-   "chars": 8097
+   "chars": 8211
   },
-  "collected_signature": "2496ee5ff9e9f19e",
-  "content_hash": "aaf54bc46d9e57d8340396ea7a828c0629cca7d679245fe9aa6e793b3682ed21",
+  "collected_signature": "99cc29d3f1a9c4eb",
+  "content_hash": "bcb6a7975078a0c10060a1e5236d6c9dad0bab96bf67cef05836232d04d2304b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293543&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "005530",
@@ -40154,8 +40154,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-15T15:37:33.789810+00:00",
-  "last_collected_at": "2026-12-15T15:39:52.265794+00:00",
+  "last_checked_at": "2026-12-29T18:36:15.689731+00:00",
+  "last_collected_at": "2026-12-29T18:39:17.234545+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "293543",
@@ -40164,8 +40164,8 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "99cc29d3f1a9c4eb"
  },
  "law:eflaw:005535": {
@@ -60561,14 +60561,14 @@
   "version_signature": "f27bbfffcf1cc80f"
  },
  "law:eflaw:008567": {
-  "attempt_run": "01a260bf-f45",
+  "attempt_run": "01a2c316-b73",
   "attempts": 0,
   "body_stats": {
    "articles": 158,
    "chars": 101689
   },
-  "collected_signature": "862f503021fe8a26",
-  "content_hash": "6b6dd8331a15f00a9743bcd1c383121917c749d08c632e8ec344bda08cfd4f77",
+  "collected_signature": "b8c9c466a0a1673a",
+  "content_hash": "82e02bf7121dc444fbba1cc20ed1f4fa313318a803b6da24139ef381268a2442",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293705&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "008567",
@@ -60578,8 +60578,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-10T16:18:42.689086+00:00",
-  "last_collected_at": "2026-12-10T16:26:15.120766+00:00",
+  "last_checked_at": "2026-12-29T18:36:16.844047+00:00",
+  "last_collected_at": "2026-12-29T18:45:59.248472+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "기후에너지환경부",
@@ -60589,8 +60589,8 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b8c9c466a0a1673a"
  },
  "law:eflaw:008570": {
@@ -61266,13 +61266,14 @@
   "version_signature": "a4525dd23cbd819e"
  },
  "law:eflaw:008656": {
+  "attempt_run": "01a2c316-b75",
   "attempts": 0,
   "body_stats": {
    "articles": 44,
-   "chars": 13297
+   "chars": 13268
   },
-  "collected_signature": "e6b3126aad3ac385",
-  "content_hash": "1ca913e0ddd850a1adb732b5d81e1d830a2af5cdbec3183fe54e2025c9be0b7d",
+  "collected_signature": "a5063d54cd1755a0",
+  "content_hash": "3a06f5c343f60e304b44a46ed640776b5124a4726bf0aa32fbf2ec9065934d89",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293663&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "008656",
@@ -61282,8 +61283,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-14T15:00:18.861044+00:00",
-  "last_collected_at": "2026-10-14T15:03:06.137624+00:00",
+  "last_checked_at": "2026-12-29T18:36:17.755650+00:00",
+  "last_collected_at": "2026-12-29T18:39:26.886981+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "293663",
@@ -61291,7 +61292,8 @@
   "payload_law_id": "008656",
   "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "a5063d54cd1755a0"
  },
@@ -68170,8 +68172,14 @@
   "version_signature": "8b768e19c4da880f"
  },
  "law:eflaw:009573": {
-  "collected_signature": "432603059361cd84",
-  "content_hash": "a8ad609b267314af265586bb4c868168b153a17031c140668d3ace0a7b28878d",
+  "attempt_run": "01a2c316-b6b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 37,
+   "chars": 11647
+  },
+  "collected_signature": "d7addfb4ddaaf3d3",
+  "content_hash": "c51172eef5ab05e29f49b1504a9dfedf72c5ee19e2c07c435de2bc36722ff434",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293435&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "009573",
@@ -68179,17 +68187,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "432603059361cd84",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T07:40:20.062526+00:00",
-  "last_collected_at": "2026-08-26T07:44:46.013615+00:00",
+  "last_checked_at": "2026-12-29T18:36:18.385062+00:00",
+  "last_collected_at": "2026-12-29T18:40:01.748845+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "해양수산부",
   "mst": "293435",
   "name": "항만공사법 시행령",
   "payload_law_id": "009573",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "d7addfb4ddaaf3d3"
  },
  "law:eflaw:009574": {
@@ -96764,8 +96775,14 @@
   "version_signature": "7224db7ced9950b4"
  },
  "law:eflaw:011442": {
-  "collected_signature": "37b4d2b3f62c02fd",
-  "content_hash": "1d7305322469afb105b0a7372f29345ee9af6143a647d67ea416b1e9c85f0f47",
+  "attempt_run": "01a2c316-b71",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 30,
+   "chars": 11706
+  },
+  "collected_signature": "daf288ca359c2f8e",
+  "content_hash": "ba353f711bb11b878e7e3f444f62ebc678b93dfc6f647d60870969925c0c3085",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=257869&type=HTML&mobileYn=&efYd=20240703",
   "doc_domain": "law",
   "doc_id": "011442",
@@ -96773,17 +96790,20 @@
   "doc_type": "법률",
   "emitted_signature": "37b4d2b3f62c02fd",
   "enforcement_date": "20240703",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T19:58:37.264894+00:00",
-  "last_collected_at": "2026-08-25T20:03:10.135349+00:00",
+  "last_checked_at": "2026-12-29T18:36:19.704838+00:00",
+  "last_collected_at": "2026-12-29T18:38:06.716228+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부",
   "mst": "257869",
   "name": "치매관리법",
   "payload_law_id": "011442",
+  "prev_name": null,
   "promulgation_date": "20240102",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "daf288ca359c2f8e"
  },
  "law:eflaw:011443": {
@@ -127269,8 +127289,14 @@
   "version_signature": "8b96ed68512c51dd"
  },
  "law:eflaw:014043": {
-  "collected_signature": "9b84b6c88e6d524e",
-  "content_hash": "47dee8e85c88baad689a11de12159682f54b08ea93ecf775c48fee8222c8f720",
+  "attempt_run": "01a2c316-b6f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 15,
+   "chars": 4317
+  },
+  "collected_signature": "83bc8f792ffd114e",
+  "content_hash": "0d58be59e5f74a4d8af3a7639f152b1de1a490b20908b14fe409201995131100",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293541&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "014043",
@@ -127278,16 +127304,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "9b84b6c88e6d524e",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T20:05:49.384611+00:00",
-  "last_collected_at": "2026-08-25T20:07:45.139080+00:00",
+  "last_checked_at": "2026-12-29T18:36:16.084185+00:00",
+  "last_collected_at": "2026-12-29T18:38:16.767265+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "농촌진흥청",
   "mst": "293541",
   "name": "치유농업 연구개발 및 육성에 관한 법률 시행령",
   "payload_law_id": "014043",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "83bc8f792ffd114e"
  },
