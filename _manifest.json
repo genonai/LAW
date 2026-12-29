@@ -18333,14 +18333,14 @@
   "version_signature": "0ffa7c0b8be87ca3"
  },
  "law:eflaw:001980": {
-  "attempt_run": "01a29eb5-98a",
-  "attempts": 2,
+  "attempt_run": "01a2c37b-747",
+  "attempts": 0,
   "body_stats": {
    "articles": 62,
    "chars": 17694
   },
-  "collected_signature": "fe7bbf03a667d4a7",
-  "content_hash": "5750599006e41c58962e3c8dcdbc348ed68f0dbc7acbf33342bec2f42a919a3b",
+  "collected_signature": "623b8cd4bdddf359",
+  "content_hash": "75c7362fa2ed7b1a199b33bdec7f26ef4c102349207dc8dc3f0da543d9e1386e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287807&type=HTML&mobileYn=&efYd=20260707",
   "doc_domain": "law",
   "doc_id": "001980",
@@ -18350,8 +18350,8 @@
   "enforcement_date": "20260707",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T17:03:51.215329+00:00",
-  "last_collected_at": "2026-11-07T01:57:24.157857+00:00",
+  "last_checked_at": "2026-12-29T20:26:19.785407+00:00",
+  "last_collected_at": "2026-12-29T20:29:16.277231+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "농림축산식품부",
@@ -18361,8 +18361,8 @@
   "prev_name": null,
   "promulgation_date": "20260707",
   "sanity_hold": null,
-  "status": "failed",
-  "version_count": 4,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "623b8cd4bdddf359"
  },
  "law:eflaw:001981": {
@@ -38009,10 +38009,14 @@
   "version_signature": "6e3d64349ed9ec1c"
  },
  "law:eflaw:005249": {
-  "attempt_run": "01a29eb5-990",
-  "attempts": 2,
-  "collected_signature": "08b6d073a62a26ed",
-  "content_hash": "6400388798f6dafdca3685d25f9c6d94bbe440e85c76952e88b7885a06ce00e5",
+  "attempt_run": "01a2c37b-74d",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 58,
+   "chars": 28856
+  },
+  "collected_signature": "65d0ea984efb04f1",
+  "content_hash": "d549e8122f940271f59fc94f4972c30e36ddcc6c2a8b958fb0e3887562d80e0b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288563&type=HTML&mobileYn=&efYd=20260811",
   "doc_domain": "law",
   "doc_id": "005249",
@@ -38020,18 +38024,21 @@
   "doc_type": "대통령령",
   "emitted_signature": "08b6d073a62a26ed",
   "enforcement_date": "20260811",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T17:03:53.478415+00:00",
-  "last_collected_at": "2026-08-25T19:28:55.218335+00:00",
+  "last_checked_at": "2026-12-29T20:26:18.333370+00:00",
+  "last_collected_at": "2026-12-29T20:32:47.682449+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "식품의약품안전처",
   "mst": "288563",
   "name": "축산물 위생관리법 시행령",
   "payload_law_id": "005249",
+  "prev_name": null,
   "promulgation_date": "20260811",
-  "status": "failed",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "65d0ea984efb04f1"
  },
  "law:eflaw:005251": {
@@ -60502,10 +60509,14 @@
   "version_signature": "bd31ab1aecabdee1"
  },
  "law:eflaw:008560": {
-  "attempt_run": "01a29eb5-993",
-  "attempts": 2,
-  "collected_signature": "5d96e76da19fc1ce",
-  "content_hash": "e8f3d68239954fc1d6ff9455ca0520da7076c4a2d934b8d0d755ecefbaa71064",
+  "attempt_run": "01a2c37b-74f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 18,
+   "chars": 45817
+  },
+  "collected_signature": "78f0ccfdb403361d",
+  "content_hash": "c71702875aa2690b80565fdd192c379a0a9293aace7a8943956296b145346d5f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293007&type=HTML&mobileYn=&efYd=20261228",
   "doc_domain": "law",
   "doc_id": "008560",
@@ -60513,18 +60524,21 @@
   "doc_type": "총리령",
   "emitted_signature": "5d96e76da19fc1ce",
   "enforcement_date": "20261228",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T17:03:51.669923+00:00",
-  "last_collected_at": "2026-08-25T21:31:52.027806+00:00",
+  "last_checked_at": "2026-12-29T20:26:21.968386+00:00",
+  "last_collected_at": "2026-12-29T20:33:51.095400+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "지식재산처",
   "mst": "293007",
   "name": "특허료 등의 징수규칙",
   "payload_law_id": "008560",
+  "prev_name": null,
   "promulgation_date": "20261222",
-  "status": "failed",
-  "version_count": 3,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "78f0ccfdb403361d"
  },
  "law:eflaw:008561": {
@@ -92832,14 +92846,14 @@
   "version_signature": "d94ce5dcad6ffdf7"
  },
  "law:eflaw:011178": {
-  "attempt_run": "01a29eb5-98c",
-  "attempts": 2,
+  "attempt_run": "01a2c37b-745",
+  "attempts": 0,
   "body_stats": {
    "articles": 267,
-   "chars": 269597
+   "chars": 269614
   },
-  "collected_signature": "88f8f7ede220af14",
-  "content_hash": "8c5728424a51ca9b4e685428ad135c15d00cb80b699c4fdebe613e13a082e241",
+  "collected_signature": "60efa8c01f5253d4",
+  "content_hash": "db200aba607a187eee05a608e93e1b0b5b326034cc89acadaab3654fceca52c4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286607&type=HTML&mobileYn=&efYd=20260602",
   "doc_domain": "law",
   "doc_id": "011178",
@@ -92849,8 +92863,8 @@
   "enforcement_date": "20260602",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T17:03:52.884991+00:00",
-  "last_collected_at": "2026-11-07T00:47:13.352333+00:00",
+  "last_checked_at": "2026-12-29T20:26:17.914277+00:00",
+  "last_collected_at": "2026-12-29T20:40:23.234242+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "행정안전부",
@@ -92860,8 +92874,8 @@
   "prev_name": null,
   "promulgation_date": "20260602",
   "sanity_hold": null,
-  "status": "failed",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "60efa8c01f5253d4"
  },
  "law:eflaw:011179": {
@@ -127304,10 +127318,14 @@
   "version_signature": "c0a594de49dca37f"
  },
  "law:eflaw:014032": {
-  "attempt_run": "01a29eb5-995",
-  "attempts": 2,
-  "collected_signature": "65b333fdae3f5a80",
-  "content_hash": "685204199e2733ec8182b4d6a9d3a9b12ceaa00f672e7be47ae4824f886b5cc8",
+  "attempt_run": "01a2c37b-752",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 23,
+   "chars": 4926
+  },
+  "collected_signature": "123e930f937dcbf9",
+  "content_hash": "7707c59b2415982b6de6d1c62eef85f6c7cc6218e3e9c0bcbcf8c7de20600bd0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281913&type=HTML&mobileYn=&efYd=20260331",
   "doc_domain": "law",
   "doc_id": "014032",
@@ -127315,18 +127333,21 @@
   "doc_type": "법률",
   "emitted_signature": "65b333fdae3f5a80",
   "enforcement_date": "20260331",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T17:03:54.256823+00:00",
-  "last_collected_at": "2026-08-25T23:25:10.160707+00:00",
+  "last_checked_at": "2026-12-29T20:26:20.794882+00:00",
+  "last_collected_at": "2026-12-29T20:28:20.640669+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "산업통상부",
   "mst": "281913",
   "name": "한국광해광업공단법",
   "payload_law_id": "014032",
+  "prev_name": null,
   "promulgation_date": "20251230",
-  "status": "failed",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "123e930f937dcbf9"
  },
  "law:eflaw:014033": {
@@ -133884,14 +133905,14 @@
   "version_signature": "967f69c31c970a98"
  },
  "law:eflaw:014455": {
-  "attempt_run": "01a29eb5-98f",
-  "attempts": 2,
+  "attempt_run": "01a2c37b-74c",
+  "attempts": 0,
   "body_stats": {
    "articles": 101,
-   "chars": 44167
+   "chars": 44190
   },
-  "collected_signature": "8bca7495b4ced6a5",
-  "content_hash": "7655b51e797408ad913571368d9d37a674ff2ca7f5a8fa3e1f068990b3d91efd",
+  "collected_signature": "5866ca257ebd3f2e",
+  "content_hash": "89bc361038c62d18c0a8a7db0c2622c83c226e375aba267233c0ebccff4c3386",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286503&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "014455",
@@ -133901,8 +133922,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T17:03:52.342300+00:00",
-  "last_collected_at": "2026-12-03T19:35:41.848963+00:00",
+  "last_checked_at": "2026-12-29T20:26:18.962058+00:00",
+  "last_collected_at": "2026-12-29T20:32:18.812000+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "국토교통부,기획예산처,산업통상부,행정안전부",
@@ -133912,8 +133933,8 @@
   "prev_name": null,
   "promulgation_date": "20260602",
   "sanity_hold": null,
-  "status": "failed",
-  "version_count": 6,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "5866ca257ebd3f2e"
  },
  "law:eflaw:014456": {
