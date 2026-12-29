@@ -59053,8 +59053,14 @@
   "version_signature": "b79aa853b9f198ab"
  },
  "law:eflaw:008261": {
-  "collected_signature": "3e900045991b213f",
-  "content_hash": "eb1869f3ded5229a6a38698e3ab61b08b8731a12fa6101224c67b67124d0d537",
+  "attempt_run": "01a2c30c-f7b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 35,
+   "chars": 5898
+  },
+  "collected_signature": "7a0753802c4712f9",
+  "content_hash": "b5632f30c8ca165b95a5999e14ef30021c3585f1c37086c2ff2d3920c527f05c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293749&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "008261",
@@ -59062,16 +59068,19 @@
   "doc_type": "중소벤처기업부령",
   "emitted_signature": "3e900045991b213f",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T12:16:06.295611+00:00",
-  "last_collected_at": "2026-08-25T12:22:21.223823+00:00",
+  "last_checked_at": "2026-12-29T18:25:38.771675+00:00",
+  "last_collected_at": "2026-12-29T18:27:34.963926+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "중소벤처기업부",
   "mst": "293749",
   "name": "중소기업진흥에 관한 법률 시행규칙",
   "payload_law_id": "008261",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "7a0753802c4712f9"
  },
@@ -73088,14 +73097,14 @@
   "version_signature": "f50b27a86c1bec2b"
  },
  "law:eflaw:009930": {
-  "attempt_run": "01a1b384-531",
+  "attempt_run": "01a2c30c-f7c",
   "attempts": 0,
   "body_stats": {
    "articles": 699,
    "chars": 189606
   },
-  "collected_signature": "41eb564c62d56d87",
-  "content_hash": "c4f42e06b28a0d2c6da31ab91143855e06c860ac5e41eb1133761a7fbdd11568",
+  "collected_signature": "1b0006a750061575",
+  "content_hash": "0f29b504ca102483ceea8f4fe3bae5ed7d3a0c22a5958f586a8f5fd81bd4efd2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290631&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "009930",
@@ -73105,8 +73114,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T00:59:18.058748+00:00",
-  "last_collected_at": "2026-11-07T01:07:10.321750+00:00",
+  "last_checked_at": "2026-12-29T18:25:37.012460+00:00",
+  "last_collected_at": "2026-12-29T18:31:06.342752+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "법무부",
   "mst": "290631",
@@ -73116,7 +73125,7 @@
   "promulgation_date": "20260324",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "1b0006a750061575"
  },
  "law:eflaw:009931": {
@@ -91196,13 +91205,14 @@
   "version_signature": "e2e97844174717ff"
  },
  "law:eflaw:011101": {
+  "attempt_run": "01a2c30c-f7f",
   "attempts": 0,
   "body_stats": {
    "articles": 49,
    "chars": 30885
   },
-  "collected_signature": "efa82374a96ad8bc",
-  "content_hash": "95026656a0d99df3bad1b377bbf17c81308f320bedb2a7d717605e24456a89b6",
+  "collected_signature": "beea2557d26a58fc",
+  "content_hash": "addcdedace449754d079884e71733bb5ae498b90e8b6af5af0a36786396b7af4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290489&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "011101",
@@ -91212,8 +91222,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T21:14:04.944500+00:00",
-  "last_collected_at": "2026-10-02T21:20:29.610765+00:00",
+  "last_checked_at": "2026-12-29T18:25:39.807811+00:00",
+  "last_collected_at": "2026-12-29T18:27:10.131190+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "중소벤처기업부",
   "mst": "290489",
@@ -91221,8 +91231,9 @@
   "payload_law_id": "011101",
   "prev_name": null,
   "promulgation_date": "20260929",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "beea2557d26a58fc"
  },
  "law:eflaw:011102": {
@@ -141229,14 +141240,14 @@
   "version_signature": "01cc2395c6a0c10b"
  },
  "law:eflaw:014934": {
-  "attempt_run": "01a1b37e-5ba",
+  "attempt_run": "01a2c30c-f83",
   "attempts": 0,
   "body_stats": {
    "articles": 28,
-   "chars": 28347
+   "chars": 28486
   },
-  "collected_signature": "995921b34b0bd159",
-  "content_hash": "cbfe5fc82746a7b20e770b876191b7e81b74a5eac5a260abf3afc087b45df17c",
+  "collected_signature": "2be5a9f39b0ed1d5",
+  "content_hash": "945834317e029b03589e7f539d7e5ef8d2744e8a3c997d465da3b68731362016",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293595&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "014934",
@@ -141246,8 +141257,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T00:52:45.820663+00:00",
-  "last_collected_at": "2026-11-07T00:54:16.751891+00:00",
+  "last_checked_at": "2026-12-29T18:25:37.980166+00:00",
+  "last_collected_at": "2026-12-29T18:27:29.141073+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "지식재산처",
   "mst": "293595",
@@ -141256,7 +141267,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "2be5a9f39b0ed1d5"
  },
@@ -141391,14 +141402,14 @@
   "version_signature": "a2333b84491f864e"
  },
  "law:eflaw:014939": {
-  "attempt_run": "01a1b379-e7b",
+  "attempt_run": "01a2c30c-f81",
   "attempts": 0,
   "body_stats": {
    "articles": 40,
-   "chars": 10733
+   "chars": 10843
   },
-  "collected_signature": "7ca0c2047ae8706f",
-  "content_hash": "ad1aba72f6c307f6526bbed58eb9acfe7ab1518fd289fa4a57e55f638c8f650f",
+  "collected_signature": "45ac8e382af5c60e",
+  "content_hash": "4a0de821819c6c377b0538640c003372a11474fad4ecaf67d89274863c0dfc77",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293419&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "014939",
@@ -141408,8 +141419,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T00:47:53.572669+00:00",
-  "last_collected_at": "2026-11-07T00:48:34.829179+00:00",
+  "last_checked_at": "2026-12-29T18:25:37.481053+00:00",
+  "last_collected_at": "2026-12-29T18:27:01.455976+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "지식재산처,행정안전부",
   "mst": "293419",
@@ -141418,7 +141429,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "45ac8e382af5c60e"
  },
@@ -147008,19 +147019,33 @@
   "version_signature": "cef02af4acc68d1f"
  },
  "law:eflaw:015291": {
+  "attempt_run": "01a2c30c-f87",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 23,
+   "chars": 13314
+  },
+  "collected_signature": "f7969da1b248a88a",
+  "content_hash": "d23e9962f115adba240c8b164b8bf9671353bd92bcc015f6a018fa6d61d3d069",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293403&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "015291",
   "doc_target": "eflaw",
   "doc_type": "대통령령",
   "enforcement_date": "20270101",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-29T18:25:41.189616+00:00",
+  "last_collected_at": "2026-12-29T18:25:44.280377+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "293403",
   "name": "지역주도 과학기술혁신 촉진에 관한 법률 시행령",
+  "payload_law_id": "015291",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "f7969da1b248a88a"
  },
