@@ -15148,13 +15148,14 @@
   "version_signature": "035fe14bf468902d"
  },
  "law:eflaw:001699": {
+  "attempt_run": "01a2c2ae-bc3",
   "attempts": 0,
   "body_stats": {
    "articles": 288,
    "chars": 26107
   },
-  "collected_signature": "0759ce7439a9c0da",
-  "content_hash": "1c7c61e77c782957d285d929f3eb1f7dbbc5d2152e1216c1e5fd6476cbb23a6a",
+  "collected_signature": "0ea74cd21182c936",
+  "content_hash": "0b98cad11260abb93ec83c683968c2d9a5db149d0d3ebebb8ff0398698f2a4a4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290717&type=HTML&mobileYn=&efYd=20261002",
   "doc_domain": "law",
   "doc_id": "001699",
@@ -15164,8 +15165,8 @@
   "enforcement_date": "20261002",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T18:22:25.965300+00:00",
-  "last_collected_at": "2026-10-02T18:27:34.228972+00:00",
+  "last_checked_at": "2026-12-29T16:42:43.829021+00:00",
+  "last_collected_at": "2026-12-29T16:47:06.065049+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "대법원,법무부",
   "mst": "290717",
@@ -15173,8 +15174,9 @@
   "payload_law_id": "001699",
   "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "0ea74cd21182c936"
  },
  "law:eflaw:001700": {
@@ -29287,8 +29289,14 @@
   "version_signature": "0d697e5564a49c61"
  },
  "law:eflaw:003693": {
-  "collected_signature": "06879a6fdfbb42f6",
-  "content_hash": "1aa475b0ce42f316fd10c0132e6ee39a390f174445743d8e84f097b5688a5044",
+  "attempt_run": "01a2c2ae-bba",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 88,
+   "chars": 36336
+  },
+  "collected_signature": "bc334800ef4cdcb0",
+  "content_hash": "add07000929c47ff8307273c45a15e31da2ed85925582ba8ad174bf58a36d994",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293371&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "003693",
@@ -29296,16 +29304,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "06879a6fdfbb42f6",
   "enforcement_date": "20261229",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T20:13:54.832784+00:00",
-  "last_collected_at": "2026-08-23T20:20:34.958722+00:00",
+  "last_checked_at": "2026-12-29T16:42:41.616878+00:00",
+  "last_collected_at": "2026-12-29T16:47:45.939944+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "통일부",
   "mst": "293371",
   "name": "북한이탈주민의 보호 및 정착지원에 관한 법률 시행령",
   "payload_law_id": "003693",
+  "prev_name": null,
   "promulgation_date": "20261229",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "bc334800ef4cdcb0"
  },
@@ -53581,14 +53592,14 @@
   "version_signature": "5924d6db8373ab0a"
  },
  "law:eflaw:007339": {
-  "attempt_run": "01a289ab-6bd",
+  "attempt_run": "01a2c2ae-bc1",
   "attempts": 0,
   "body_stats": {
    "articles": 55,
-   "chars": 18916
+   "chars": 18932
   },
-  "collected_signature": "e172a7a47ba8dab9",
-  "content_hash": "abab5b8c272cbe8e4b4ac2dde3bef8243932319621cff972a0ae8d525eb7a587",
+  "collected_signature": "7b697b63e27bdcd5",
+  "content_hash": "c62380410578d78c935ffd595192c92ea0f7a66e21fe0ce44c3de70661f76737",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293701&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "007339",
@@ -53598,8 +53609,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-18T15:00:44.412187+00:00",
-  "last_collected_at": "2026-12-18T15:03:19.252206+00:00",
+  "last_checked_at": "2026-12-29T16:42:42.350870+00:00",
+  "last_collected_at": "2026-12-29T16:46:22.115902+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "보건복지부",
   "mst": "293701",
@@ -53608,8 +53619,8 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "7b697b63e27bdcd5"
  },
  "law:eflaw:007342": {
@@ -53666,8 +53677,14 @@
   "version_signature": "df10ab3bb4b8642b"
  },
  "law:eflaw:007353": {
-  "collected_signature": "bc49276e05b50b75",
-  "content_hash": "2fa643b172b72c24998116080e57051a2dc09f55257c32e6e0abd4b9cb8c32ce",
+  "attempt_run": "01a2c2ae-bc9",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 35,
+   "chars": 22212
+  },
+  "collected_signature": "af61559c8dd943ba",
+  "content_hash": "c6ef94e28f4825e1d70e485011d453a91fdec844efde25276c1c395963b56277",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293559&type=HTML&mobileYn=&efYd=20261224",
   "doc_domain": "law",
   "doc_id": "007353",
@@ -53675,16 +53692,19 @@
   "doc_type": "농림축산식품부령",
   "emitted_signature": "bc49276e05b50b75",
   "enforcement_date": "20261224",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T22:36:39.806003+00:00",
-  "last_collected_at": "2026-08-23T22:42:47.335876+00:00",
+  "last_checked_at": "2026-12-29T16:42:44.776031+00:00",
+  "last_collected_at": "2026-12-29T16:43:50.561484+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "산림청",
   "mst": "293559",
   "name": "산림청과 그 소속기관 직제 시행규칙",
   "payload_law_id": "007353",
+  "prev_name": null,
   "promulgation_date": "20261224",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "af61559c8dd943ba"
  },
@@ -97224,8 +97244,14 @@
   "version_signature": "0da044b90c1efe49"
  },
  "law:eflaw:011478": {
-  "collected_signature": "c3bb18315ad19024",
-  "content_hash": "017f3b6800f74f686b8d74ec6b1516d010f1b01802240c83311f828b57696bbc",
+  "attempt_run": "01a2c2ae-bb1",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 4,
+   "chars": 1598
+  },
+  "collected_signature": "917987ebea3f9c09",
+  "content_hash": "0986085b3246d7cdd758fe8e41f4bc78d6056f3e46171df84a9bde3bc6122263",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=278729&type=HTML&mobileYn=&efYd=20251001",
   "doc_domain": "law",
   "doc_id": "011478",
@@ -97233,17 +97259,20 @@
   "doc_type": "산업통상부령",
   "emitted_signature": "c3bb18315ad19024",
   "enforcement_date": "20251001",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T23:15:10.907533+00:00",
-  "last_collected_at": "2026-08-23T23:15:24.708435+00:00",
+  "last_checked_at": "2026-12-29T16:42:41.183939+00:00",
+  "last_collected_at": "2026-12-29T16:43:17.232238+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "산업통상부",
   "mst": "278729",
   "name": "산업융합 촉진법 시행규칙",
   "payload_law_id": "011478",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "917987ebea3f9c09"
  },
  "law:eflaw:011484": {
@@ -125740,8 +125769,14 @@
   "version_signature": "45bd647ce860b90e"
  },
  "law:eflaw:013942": {
-  "collected_signature": "b93e7f09f274c0fe",
-  "content_hash": "bec85fbfc6a69f706b94b9808ad238b4cb23c876fd0340e2d255480a1aadd170",
+  "attempt_run": "01a2c2ae-bb5",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 23,
+   "chars": 9093
+  },
+  "collected_signature": "dac2440f32ebcff5",
+  "content_hash": "17fddbcd149c8593c0058794c21e9ddff6d8f4920e1e3e92471ba83b2bb92da7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=261003&type=HTML&mobileYn=&efYd=20250101",
   "doc_domain": "law",
   "doc_id": "013942",
@@ -125749,17 +125784,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "b93e7f09f274c0fe",
   "enforcement_date": "20250101",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T21:26:10.842266+00:00",
-  "last_collected_at": "2026-08-23T21:26:54.364061+00:00",
+  "last_checked_at": "2026-12-29T16:42:42.980123+00:00",
+  "last_collected_at": "2026-12-29T16:45:07.886337+00:00",
   "last_seen_at": "2026-12-29T15:00:29.512580+00:00",
   "ministry": "국가정보원",
   "mst": "261003",
   "name": "사이버안보 업무규정",
   "payload_law_id": "013942",
+  "prev_name": null,
   "promulgation_date": "20240305",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "dac2440f32ebcff5"
  },
  "law:eflaw:013943": {
