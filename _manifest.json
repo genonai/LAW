@@ -59117,8 +59117,14 @@
   "version_signature": "efcd0760199d5169"
  },
  "law:eflaw:008242": {
-  "collected_signature": "82b452b0fcf524a3",
-  "content_hash": "6ae6db78ad37c24c6304bc75b202d722cc1a957b24856b9056b67566b360bb15",
+  "attempt_run": "01a2c786-002",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 63,
+   "chars": 31763
+  },
+  "collected_signature": "4e27d3b4a51cb88a",
+  "content_hash": "46d705b01ad5fa5fcd41fa40114916a577fab2bc6b2a0088d1c2ad93cca1b761",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293767&type=HTML&mobileYn=&efYd=20261230",
   "doc_domain": "law",
   "doc_id": "008242",
@@ -59126,16 +59132,19 @@
   "doc_type": "국토교통부령",
   "emitted_signature": "82b452b0fcf524a3",
   "enforcement_date": "20261230",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T10:55:06.775169+00:00",
-  "last_collected_at": "2026-08-25T11:25:47.773643+00:00",
+  "last_checked_at": "2026-12-30T15:16:22.042969+00:00",
+  "last_collected_at": "2026-12-30T15:22:44.262080+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "국토교통부",
   "mst": "293767",
   "name": "주택법 시행규칙",
   "payload_law_id": "008242",
+  "prev_name": null,
   "promulgation_date": "20261230",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "4e27d3b4a51cb88a"
  },
@@ -90112,14 +90121,14 @@
   "version_signature": "34ec688c388d6498"
  },
  "law:eflaw:010998": {
-  "attempt_run": "01a1b362-886",
+  "attempt_run": "01a2c785-ff8",
   "attempts": 0,
   "body_stats": {
    "articles": 52,
-   "chars": 29140
+   "chars": 29341
   },
-  "collected_signature": "0c80eec522cbaa0e",
-  "content_hash": "a20aedd8ca340747ca2c79c2c23e24d07389ce3b1ef67355b9806b9e0ead9e89",
+  "collected_signature": "6953876acf8afef8",
+  "content_hash": "42eea7b75f2015231ecd4e3d1da92c9429ba9dad0f96c91d48a2d6fb9d353e4a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290237&type=HTML&mobileYn=&efYd=20261230",
   "doc_domain": "law",
   "doc_id": "010998",
@@ -90129,8 +90138,8 @@
   "enforcement_date": "20261230",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T00:22:22.143030+00:00",
-  "last_collected_at": "2026-11-07T00:25:00.100348+00:00",
+  "last_checked_at": "2026-12-30T15:16:17.668510+00:00",
+  "last_collected_at": "2026-12-30T15:19:25.550654+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "중소벤처기업부",
   "mst": "290237",
@@ -90139,8 +90148,8 @@
   "prev_name": null,
   "promulgation_date": "20260929",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "6953876acf8afef8"
  },
  "law:eflaw:010999": {
@@ -102978,8 +102987,14 @@
   "version_signature": "0840a56bd76a84b4"
  },
  "law:eflaw:011799": {
-  "collected_signature": "6dd9d27e058f3c95",
-  "content_hash": "b61f79a085e95429bec6bc31f398cea1c153ca61f0d2b761f1be5790ffd49968",
+  "attempt_run": "01a2c785-ffc",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 29,
+   "chars": 15274
+  },
+  "collected_signature": "98ae50b48586a804",
+  "content_hash": "3afe2018f4a23c9a288c820033d6f80583db01c1fa89174bb6ec5e9c689d8f4d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=282283&type=HTML&mobileYn=&efYd=20251230",
   "doc_domain": "law",
   "doc_id": "011799",
@@ -102987,17 +103002,20 @@
   "doc_type": "총리령",
   "emitted_signature": "6dd9d27e058f3c95",
   "enforcement_date": "20251230",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T19:12:32.693692+00:00",
-  "last_collected_at": "2026-08-24T19:17:03.268897+00:00",
+  "last_checked_at": "2026-12-30T15:16:18.206454+00:00",
+  "last_collected_at": "2026-12-30T15:19:43.640449+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "식품의약품안전처",
   "mst": "282283",
   "name": "인체조직안전에 관한 규칙",
   "payload_law_id": "011799",
+  "prev_name": null,
   "promulgation_date": "20251230",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "98ae50b48586a804"
  },
  "law:eflaw:011800": {
@@ -104005,14 +104023,14 @@
   "version_signature": "8aca6f5c259a83dd"
  },
  "law:eflaw:011880": {
-  "attempt_run": "01a25669-b17",
+  "attempt_run": "01a2c786-000",
   "attempts": 0,
   "body_stats": {
-   "articles": 176,
-   "chars": 85260
+   "articles": 179,
+   "chars": 86471
   },
-  "collected_signature": "81a11d8e937f515d",
-  "content_hash": "d76b601b46d4d57d9f594edd4ac3b9ed42260968a6aaa4341b40ed16e9d806b0",
+  "collected_signature": "2efd3d551b8a0c68",
+  "content_hash": "65b8e6ff61bed50e5103086e9dd728fdc1f434f0ed62deb25dcd1cd372e1f003",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292603&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "011880",
@@ -104022,8 +104040,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T16:08:19.607570+00:00",
-  "last_collected_at": "2026-12-08T16:17:49.549561+00:00",
+  "last_checked_at": "2026-12-30T15:16:19.261444+00:00",
+  "last_collected_at": "2026-12-30T15:26:08.415304+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "원자력안전위원회",
   "mst": "292603",
@@ -104033,7 +104051,7 @@
   "promulgation_date": "20261208",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 5,
+  "version_count": 1,
   "version_signature": "2efd3d551b8a0c68"
  },
  "law:eflaw:011881": {
@@ -147549,36 +147567,64 @@
   "version_signature": "57716139c08ad73d"
  },
  "law:eflaw:015303": {
+  "attempt_run": "01a2c785-ffe",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 4,
+   "chars": 977
+  },
+  "collected_signature": "bd71e4dd99196714",
+  "content_hash": "937b6e93e6adc5b0485cc6e885697316a5b655abf757e5e4ec2a36e81b92eff1",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293673&type=HTML&mobileYn=&efYd=20261230",
   "doc_domain": "law",
   "doc_id": "015303",
   "doc_target": "eflaw",
   "doc_type": "재정경제부령",
   "enforcement_date": "20261230",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-30T15:16:20.139188+00:00",
+  "last_collected_at": "2026-12-30T15:16:47.635810+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "재정경제부",
   "mst": "293673",
   "name": "중국산 아연 및 아연합금 표면처리 냉간압연 제품에 대한 덤핑방지관세 부과에 관한 규칙",
+  "payload_law_id": "015303",
+  "prev_name": null,
   "promulgation_date": "20261230",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "bd71e4dd99196714"
  },
  "law:eflaw:015304": {
+  "attempt_run": "01a2c785-ffa",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 15,
+   "chars": 3026
+  },
+  "collected_signature": "36cd4cae0680b83e",
+  "content_hash": "b25f6488054a13abe8581d0a52c24d8cac29d93e8c0180ab81fbc3b37d4992b8",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293779&type=HTML&mobileYn=&efYd=20261230",
   "doc_domain": "law",
   "doc_id": "015304",
   "doc_target": "eflaw",
   "doc_type": "대통령령",
   "enforcement_date": "20261230",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-30T15:16:21.185237+00:00",
+  "last_collected_at": "2026-12-30T15:16:58.236783+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "재정경제부",
   "mst": "293779",
   "name": "양극화ㆍ불평등 극복을 위한 민생대전환위원회의 설치 및 운영에 관한 규정",
+  "payload_law_id": "015304",
+  "prev_name": null,
   "promulgation_date": "20261230",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "36cd4cae0680b83e"
  },
