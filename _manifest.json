@@ -30517,13 +30517,14 @@
   "version_signature": "a06aac0e72e8aa71"
  },
  "law:eflaw:003873": {
+  "attempt_run": "01a2c77c-e5a",
   "attempts": 0,
   "body_stats": {
    "articles": 70,
    "chars": 39434
   },
-  "collected_signature": "a0356a1e91ec837b",
-  "content_hash": "8d819a5ec4a6eef89c4156bff7cb000212a462ce19d6d40e6a5c22b846f60122",
+  "collected_signature": "cb94390664eb9c7d",
+  "content_hash": "fa41ed465de6d98f757035ffa100fb1e4c8d6bcf72f042648da160e3117f14d8",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290545&type=HTML&mobileYn=&efYd=20260929",
   "doc_domain": "law",
   "doc_id": "003873",
@@ -30533,8 +30534,8 @@
   "enforcement_date": "20260929",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-29T17:57:39.940586+00:00",
-  "last_collected_at": "2026-09-29T18:04:53.776017+00:00",
+  "last_checked_at": "2026-12-30T15:06:23.972557+00:00",
+  "last_collected_at": "2026-12-30T15:13:49.841703+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "산업통상부",
   "mst": "290545",
@@ -30542,8 +30543,9 @@
   "payload_law_id": "003873",
   "prev_name": null,
   "promulgation_date": "20260929",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "cb94390664eb9c7d"
  },
  "law:eflaw:003880": {
@@ -55327,8 +55329,14 @@
   "version_signature": "0b745cf88e17bfa5"
  },
  "law:eflaw:007570": {
-  "collected_signature": "2ba3598e382ecfe1",
-  "content_hash": "91a636ee4fe0fe5fb312075ad04b9a4b8c8a63718a6563e05351a1d8991d4f31",
+  "attempt_run": "01a2c77c-e5e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 61,
+   "chars": 24400
+  },
+  "collected_signature": "f9f5c184f7a2a8ce",
+  "content_hash": "f02d33978d626560a7d7ec62c0f87120b0798139297812fc73595696e1b2bb7f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293765&type=HTML&mobileYn=&efYd=20261230",
   "doc_domain": "law",
   "doc_id": "007570",
@@ -55336,16 +55344,19 @@
   "doc_type": "농림축산식품부령",
   "emitted_signature": "2ba3598e382ecfe1",
   "enforcement_date": "20261230",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T07:39:39.071208+00:00",
-  "last_collected_at": "2026-08-24T07:48:54.618989+00:00",
+  "last_checked_at": "2026-12-30T15:06:22.086717+00:00",
+  "last_collected_at": "2026-12-30T15:10:51.784359+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "농림축산식품부",
   "mst": "293765",
   "name": "수의사법 시행규칙",
   "payload_law_id": "007570",
+  "prev_name": null,
   "promulgation_date": "20261230",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "f9f5c184f7a2a8ce"
  },
@@ -55657,9 +55668,14 @@
   "version_signature": "d9daa785aec197d2"
  },
  "law:eflaw:007634": {
+  "attempt_run": "01a2c77c-e54",
   "attempts": 0,
-  "collected_signature": "665e62a915de893b",
-  "content_hash": "4cd9923a0e863a27d786e1a69b764194ee238c27d12e3dbcb45496daa439267d",
+  "body_stats": {
+   "articles": 144,
+   "chars": 59457
+  },
+  "collected_signature": "9d3535d54c8a40d6",
+  "content_hash": "b9313715b5a92fba8117c2a54d9b469a174bd664ced36992871c02ec0701c32d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289161&type=HTML&mobileYn=&efYd=20260901",
   "doc_domain": "law",
   "doc_id": "007634",
@@ -55667,18 +55683,21 @@
   "doc_type": "총리령",
   "emitted_signature": "665e62a915de893b",
   "enforcement_date": "20260901",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-03T04:11:11.247147+00:00",
-  "last_collected_at": "2026-09-03T04:21:34.069824+00:00",
+  "last_checked_at": "2026-12-30T15:06:21.151603+00:00",
+  "last_collected_at": "2026-12-30T15:15:24.304942+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "식품의약품안전처",
   "mst": "289161",
   "name": "식품위생법 시행규칙",
   "payload_law_id": "007634",
+  "prev_name": null,
   "promulgation_date": "20260901",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "9d3535d54c8a40d6"
  },
  "law:eflaw:007636": {
@@ -63462,14 +63481,14 @@
   "version_signature": "999f6906a9096db4"
  },
  "law:eflaw:009208": {
-  "attempt_run": "01a1b1de-9eb",
+  "attempt_run": "01a2c77c-e5c",
   "attempts": 0,
   "body_stats": {
    "articles": 48,
-   "chars": 23168
+   "chars": 23241
   },
-  "collected_signature": "c7cb168dcc3c894e",
-  "content_hash": "353caea642143b2ff7aae5abba7cb553318a3fcadd8c885ba3c6b910d3cc9eed",
+  "collected_signature": "16f47e0ddcb64108",
+  "content_hash": "9de02e7cf31a3995437d66076a41e97641718a21b2b5d4a9c0c32294658eaac7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289131&type=HTML&mobileYn=&efYd=20261228",
   "doc_domain": "law",
   "doc_id": "009208",
@@ -63479,8 +63498,8 @@
   "enforcement_date": "20261228",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T17:18:39.556188+00:00",
-  "last_collected_at": "2026-11-06T17:22:05.765806+00:00",
+  "last_checked_at": "2026-12-30T15:06:22.795418+00:00",
+  "last_collected_at": "2026-12-30T15:09:29.905450+00:00",
   "last_error": "Child Workflow execution failed",
   "last_git_error": "git commit 실패(rc=128) /workspace/law_ai/data/LAW :: 불공정무역행위 조사 및 산업피해구제에 관한 법률/시행령 — fatal: invalid date format: 9999-01-01T12:00:00",
   "last_git_error_at": "2026-09-03T04:02:18.806777+00:00",
@@ -63492,7 +63511,7 @@
   "prev_name": null,
   "promulgation_date": "20260901",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "16f47e0ddcb64108"
  },
@@ -126324,14 +126343,14 @@
   "version_signature": "45bd647ce860b90e"
  },
  "law:eflaw:013942": {
-  "attempt_run": "01a2c2ae-bb5",
+  "attempt_run": "01a2c77c-e56",
   "attempts": 0,
   "body_stats": {
    "articles": 23,
-   "chars": 9093
+   "chars": 9805
   },
-  "collected_signature": "dac2440f32ebcff5",
-  "content_hash": "17fddbcd149c8593c0058794c21e9ddff6d8f4920e1e3e92471ba83b2bb92da7",
+  "collected_signature": "922c5e29ea33a06f",
+  "content_hash": "db5c23b422c90ef16c1f70e04590e02b2a26550b467d04c4d69260f5df1354aa",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293323&type=HTML&mobileYn=&efYd=20261230",
   "doc_domain": "law",
   "doc_id": "013942",
@@ -126341,8 +126360,8 @@
   "enforcement_date": "20261230",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T16:42:42.980123+00:00",
-  "last_collected_at": "2026-12-29T16:45:07.886337+00:00",
+  "last_checked_at": "2026-12-30T15:06:24.815927+00:00",
+  "last_collected_at": "2026-12-30T15:08:51.425177+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "국가정보원",
   "mst": "293323",
@@ -126351,7 +126370,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "922c5e29ea33a06f"
  },
@@ -147499,19 +147518,33 @@
   "version_signature": "f9c2a01a0237ad36"
  },
  "law:eflaw:015302": {
+  "attempt_run": "01a2c77c-e59",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 20,
+   "chars": 8161
+  },
+  "collected_signature": "57716139c08ad73d",
+  "content_hash": "aa086e944326701de67b041ab764fa8bd9ddb8c201f7e488100894d5acf9b3e3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293757&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "015302",
   "doc_target": "eflaw",
   "doc_type": "총리령",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
+  "last_checked_at": "2026-12-30T15:06:21.551409+00:00",
+  "last_collected_at": "2026-12-30T15:06:26.040314+00:00",
   "last_seen_at": "2026-12-30T15:00:32.084701+00:00",
   "ministry": "식품의약품안전처",
   "mst": "293757",
   "name": "바이오의약품 위탁개발생산 기업 등의 규제지원에 관한 특별법 시행규칙",
+  "payload_law_id": "015302",
+  "prev_name": null,
   "promulgation_date": "20261230",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "57716139c08ad73d"
  },
