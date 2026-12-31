@@ -67222,13 +67222,14 @@
   "version_signature": "d38e2ca4ae565bd0"
  },
  "law:eflaw:009474": {
+  "attempt_run": "01a2cda5-9dc",
   "attempts": 0,
   "body_stats": {
-   "articles": 33,
-   "chars": 10080
+   "articles": 43,
+   "chars": 14106
   },
-  "collected_signature": "5a9586627b86378d",
-  "content_hash": "9bfb1bc352498f53764ca163e67daf07a7ae7753db4ce4811b850b34d1725798",
+  "collected_signature": "0d3f69f1191120f0",
+  "content_hash": "72b1ba55e98f388945052d9aced8782d287be43cbdb77d4e8829ed88ff49b5fe",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289037&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "009474",
@@ -67238,8 +67239,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T16:59:05.884860+00:00",
-  "last_collected_at": "2026-09-18T17:01:42.371471+00:00",
+  "last_checked_at": "2026-12-31T19:48:35.699094+00:00",
+  "last_collected_at": "2026-12-31T19:49:55.257434+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부,산업통상부",
   "mst": "289037",
@@ -67250,8 +67251,9 @@
   "payload_law_id": "009474",
   "prev_name": null,
   "promulgation_date": "20260827",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "0d3f69f1191120f0"
  },
  "law:eflaw:009475": {
@@ -70591,8 +70593,14 @@
   "version_signature": "b69955c921e23039"
  },
  "law:eflaw:009692": {
-  "collected_signature": "2ce39a1d15826224",
-  "content_hash": "c71d836fe8c222fda404971bc4d09503f6524a3747429a58004127666870a415",
+  "attempt_run": "01a2cda5-9da",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 26,
+   "chars": 9220
+  },
+  "collected_signature": "3eeeaf7ac60b8726",
+  "content_hash": "d8f7a9fdcdf28ce06b6cd517c7fb0c04b0b1a1e78c733adda51e32bf0ded698f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281099&type=HTML&mobileYn=&efYd=20260102",
   "doc_domain": "law",
   "doc_id": "009692",
@@ -70600,17 +70608,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "2ce39a1d15826224",
   "enforcement_date": "20260102",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T00:53:25.993947+00:00",
-  "last_collected_at": "2026-08-25T00:58:01.582912+00:00",
+  "last_checked_at": "2026-12-31T19:48:34.995955+00:00",
+  "last_collected_at": "2026-12-31T19:50:02.143857+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "농림축산식품부,해양수산부",
   "mst": "281099",
   "name": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법 시행령",
   "payload_law_id": "009692",
+  "prev_name": null,
   "promulgation_date": "20251230",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "3eeeaf7ac60b8726"
  },
  "law:eflaw:009693": {
@@ -70889,14 +70900,14 @@
   "version_signature": "9ef13c591e2b38d7"
  },
  "law:eflaw:009708": {
-  "attempt_run": "01a1d07f-341",
+  "attempt_run": "01a2cda5-9e1",
   "attempts": 0,
   "body_stats": {
    "articles": 200,
-   "chars": 114257
+   "chars": 114260
   },
-  "collected_signature": "7cceb60375978bf7",
-  "content_hash": "b7831c207ef89a5ca0e746dfcc820e38739ac8b2371c639d1fdcd5749f45afc8",
+  "collected_signature": "7cb891a005f99b22",
+  "content_hash": "5e581e5cb96f1e7fa6c3cbcd139bf20781b806dd52c53d4c147c014a7c3037b6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291821&type=HTML&mobileYn=&efYd=20261112",
   "doc_domain": "law",
   "doc_id": "009708",
@@ -70906,8 +70917,8 @@
   "enforcement_date": "20261112",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-12T16:02:42.168178+00:00",
-  "last_collected_at": "2026-11-12T16:17:29.317744+00:00",
+  "last_checked_at": "2026-12-31T19:48:33.991875+00:00",
+  "last_collected_at": "2026-12-31T19:51:55.472437+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "소방청,해양경찰청,행정안전부",
   "mst": "291821",
@@ -70917,7 +70928,7 @@
   "promulgation_date": "20261110",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "7cb891a005f99b22"
  },
  "law:eflaw:009712": {
@@ -90756,8 +90767,14 @@
   "version_signature": "fb831c642b55e344"
  },
  "law:eflaw:011013": {
-  "collected_signature": "bfb223062a68424a",
-  "content_hash": "4b022fb98c4ef6ac4fe34a2bfe72ad5a151de71f6186ad5ebff028ca0e2e7542",
+  "attempt_run": "01a2cda5-9df",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 32,
+   "chars": 11859
+  },
+  "collected_signature": "a0381cefd4db6b5a",
+  "content_hash": "fc871b27ea437052389b37f82b6ecfed8120100891d64e3326bf63407b4dfb68",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=269557&type=HTML&mobileYn=&efYd=20250304",
   "doc_domain": "law",
   "doc_id": "011013",
@@ -90765,17 +90782,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "bfb223062a68424a",
   "enforcement_date": "20250304",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T02:47:21.959222+00:00",
-  "last_collected_at": "2026-08-25T02:53:29.616999+00:00",
+  "last_checked_at": "2026-12-31T19:48:37.098829+00:00",
+  "last_collected_at": "2026-12-31T19:49:42.954028+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "행정안전부",
   "mst": "269557",
   "name": "저수지ㆍ댐의 안전관리 및 재해예방에 관한 법률 시행령",
   "payload_law_id": "011013",
+  "prev_name": null,
   "promulgation_date": "20250304",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "a0381cefd4db6b5a"
  },
  "law:eflaw:011014": {
@@ -112074,14 +112094,14 @@
   "version_signature": "b9de4fadf15c5cb3"
  },
  "law:eflaw:012413": {
-  "attempt_run": "01a1b2ed-234",
+  "attempt_run": "01a2cda5-9d5",
   "attempts": 0,
   "body_stats": {
    "articles": 29,
-   "chars": 10111
+   "chars": 11251
   },
-  "collected_signature": "b3c31e29a78307f8",
-  "content_hash": "6f5923c9536a7276d526a68ec40e8c1522ef431f80568242d48e5f831116383d",
+  "collected_signature": "224a5dfff550fb27",
+  "content_hash": "4c53c4eda8f377ecccef1ac05e61df584555fc1e2ab996d4f18f82ae3c9a5a8b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281943&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012413",
@@ -112091,8 +112111,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:14:09.293941+00:00",
-  "last_collected_at": "2026-11-06T22:15:40.188007+00:00",
+  "last_checked_at": "2026-12-31T19:48:33.017376+00:00",
+  "last_collected_at": "2026-12-31T19:49:27.337807+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부",
   "mst": "281943",
@@ -112101,7 +112121,7 @@
   "prev_name": null,
   "promulgation_date": "20251230",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "224a5dfff550fb27"
  },
@@ -119704,8 +119724,14 @@
   "version_signature": "62e736214913a26a"
  },
  "law:eflaw:013147": {
-  "collected_signature": "a95e0f5423044571",
-  "content_hash": "a277c26ab444ab4804b5bd92878926e21b2a8b306e5bfee63611343dea71e03b",
+  "attempt_run": "01a2cda5-9d7",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 22,
+   "chars": 7906
+  },
+  "collected_signature": "969b704208964adc",
+  "content_hash": "229ee22fc5be5ab27b0aff49e557a74a3d51d8452df84ad83f3d5696eeeee918",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=271009&type=HTML&mobileYn=&efYd=20250719",
   "doc_domain": "law",
   "doc_id": "013147",
@@ -119713,17 +119739,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "a95e0f5423044571",
   "enforcement_date": "20250719",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T02:22:28.322517+00:00",
-  "last_collected_at": "2026-08-25T02:25:16.533085+00:00",
+  "last_checked_at": "2026-12-31T19:48:33.437752+00:00",
+  "last_collected_at": "2026-12-31T19:49:31.154722+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부",
   "mst": "271009",
   "name": "재난적의료비 지원에 관한 법률 시행령",
   "payload_law_id": "013147",
+  "prev_name": null,
   "promulgation_date": "20250507",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "969b704208964adc"
  },
  "law:eflaw:013148": {
