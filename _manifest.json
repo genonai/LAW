@@ -65342,8 +65342,14 @@
   "version_signature": "c8ca1f1dc9a5265b"
  },
  "law:eflaw:009310": {
-  "collected_signature": "c3a92187653076d7",
-  "content_hash": "24d1a948fd7dd08a2fb694c9158e39b9e62348149ebdd0b540ae7b0fed583de8",
+  "attempt_run": "01a2cd80-10a",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 11,
+   "chars": 2697
+  },
+  "collected_signature": "91263851601f615e",
+  "content_hash": "de561f35298d9434c5e599dfcd597aa1131786a5069303b239b9cf9e2dc675c7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287165&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "009310",
@@ -65351,17 +65357,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "c3a92187653076d7",
   "enforcement_date": "20260701",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T13:17:49.212770+00:00",
-  "last_collected_at": "2026-08-24T13:20:36.561629+00:00",
+  "last_checked_at": "2026-12-31T19:07:34.186224+00:00",
+  "last_collected_at": "2026-12-31T19:08:15.934997+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부",
   "mst": "287165",
   "name": "영산강ㆍ섬진강수계관리위원회규정",
   "payload_law_id": "009310",
+  "prev_name": null,
   "promulgation_date": "20260623",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "91263851601f615e"
  },
  "law:eflaw:009311": {
@@ -77953,8 +77962,14 @@
   "version_signature": "70343d6add7b490a"
  },
  "law:eflaw:010190": {
-  "collected_signature": "79226dabbc8fdc79",
-  "content_hash": "37a326ab9839f5e04ecad3a366c485cb5a32efc3dffd2e081ab36601253ed9c1",
+  "attempt_run": "01a2cd80-108",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 24,
+   "chars": 8837
+  },
+  "collected_signature": "309d6fcb31c1dc3e",
+  "content_hash": "65ebf7dac5a0e92e11fab4662807b2cb5ef57336f101317be38b812904ccb0b6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294159&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "010190",
@@ -77962,16 +77977,19 @@
   "doc_type": "과학기술정보통신부령",
   "emitted_signature": "79226dabbc8fdc79",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T13:01:00.459134+00:00",
-  "last_collected_at": "2026-08-24T13:05:46.001454+00:00",
+  "last_checked_at": "2026-12-31T19:07:32.643227+00:00",
+  "last_collected_at": "2026-12-31T19:09:56.957727+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "294159",
   "name": "연구실 안전환경 조성에 관한 법률 시행규칙",
   "payload_law_id": "010190",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "309d6fcb31c1dc3e"
  },
@@ -94782,13 +94800,14 @@
   "version_signature": "f657cef4b1a69891"
  },
  "law:eflaw:011292": {
+  "attempt_run": "01a2cd80-104",
   "attempts": 0,
   "body_stats": {
    "articles": 50,
    "chars": 22219
   },
-  "collected_signature": "b5e95c721dcfd1a9",
-  "content_hash": "e601273f4be3b3edda2a847cbf0780c5e66395d31c34582a9f9fd4a0a2bd85e6",
+  "collected_signature": "0dc176e5d0a0049e",
+  "content_hash": "793d3643e10c2d9bb8ee1700e42f1ecb3d7b58767454e88854658e1419470ab6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289679&type=HTML&mobileYn=&efYd=20260915",
   "doc_domain": "law",
   "doc_id": "011292",
@@ -94798,8 +94817,8 @@
   "enforcement_date": "20260915",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-15T16:34:37.109313+00:00",
-  "last_collected_at": "2026-09-15T16:40:52.896155+00:00",
+  "last_checked_at": "2026-12-31T19:07:35.118297+00:00",
+  "last_collected_at": "2026-12-31T19:10:40.765494+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "289679",
@@ -94807,8 +94826,9 @@
   "payload_law_id": "011292",
   "prev_name": null,
   "promulgation_date": "20260915",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "0dc176e5d0a0049e"
  },
  "law:eflaw:011293": {
@@ -102237,8 +102257,14 @@
   "version_signature": "74cd7ef5db6f800f"
  },
  "law:eflaw:011711": {
-  "collected_signature": "28e8ccd13b00ef1c",
-  "content_hash": "da6032ff3b78a8f5321b53f736087efcca53365a30dddd6bbd670b3e1d37747d",
+  "attempt_run": "01a2cd80-10c",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 21,
+   "chars": 7364
+  },
+  "collected_signature": "edd3b3297658cf02",
+  "content_hash": "c75fc7b2ed21f625ad9bf48d236464ce2aed65182ff1db27ba75054bfa4e0a16",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=259313&type=HTML&mobileYn=&efYd=20240209",
   "doc_domain": "law",
   "doc_id": "011711",
@@ -102246,17 +102272,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "28e8ccd13b00ef1c",
   "enforcement_date": "20240209",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T13:50:19.888757+00:00",
-  "last_collected_at": "2026-08-24T13:53:03.882689+00:00",
+  "last_checked_at": "2026-12-31T19:07:36.178519+00:00",
+  "last_collected_at": "2026-12-31T19:09:50.417778+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "문화체육관광부",
   "mst": "259313",
   "name": "예술인 복지법 시행령",
   "payload_law_id": "011711",
+  "prev_name": null,
   "promulgation_date": "20240123",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "edd3b3297658cf02"
  },
  "law:eflaw:011712": {
@@ -103057,14 +103086,14 @@
   "version_signature": "d5675b340642c94f"
  },
  "law:eflaw:011780": {
-  "attempt_run": "01a22cf7-957",
+  "attempt_run": "01a2cd80-102",
   "attempts": 0,
   "body_stats": {
    "articles": 71,
    "chars": 25460
   },
-  "collected_signature": "908dc4d7c3a3aed0",
-  "content_hash": "e4533aee018f7cc7a5478495e04b9ed839a5c8304e9b063d89bf4aaf8bc07346",
+  "collected_signature": "b325c733758d648f",
+  "content_hash": "1a3b3f2a76f20ec1600ee9f13c4be4c5fae4ba71438a38771c92741aa5866571",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293681&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "011780",
@@ -103074,8 +103103,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-30T14:59:13.637957+00:00",
-  "last_collected_at": "2026-11-30T15:00:45.575299+00:00",
+  "last_checked_at": "2026-12-31T19:07:32.074321+00:00",
+  "last_collected_at": "2026-12-31T19:09:12.144002+00:00",
   "last_error": "Child Workflow execution failed",
   "last_git_error": "git commit 실패(rc=128) /workspace/law_ai/data/LAW :: 외교부와 그 소속기관 직제/법률 — fatal: invalid date format: 9999-01-01T12:00:00",
   "last_git_error_at": "2026-09-03T04:25:30.877378+00:00",
@@ -103087,8 +103116,8 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b325c733758d648f"
  },
  "law:eflaw:011784": {
@@ -130589,8 +130618,14 @@
   "version_signature": "23faa50f20277969"
  },
  "law:eflaw:014176": {
-  "collected_signature": "f1af09f83062ab1e",
-  "content_hash": "6bd2ef298c19393aaed34ceace90ae8195be9f7349a315bb78a2bbe1aef21b4a",
+  "attempt_run": "01a2cd80-106",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 4,
+   "chars": 2014
+  },
+  "collected_signature": "61aad4e784279fec",
+  "content_hash": "67440311bca75863d11d8baeb301330f16d3b39833bd25310ea603f322f5f001",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294157&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "014176",
@@ -130598,16 +130633,19 @@
   "doc_type": "과학기술정보통신부령",
   "emitted_signature": "f1af09f83062ab1e",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T13:00:59.857999+00:00",
-  "last_collected_at": "2026-08-24T13:01:17.368921+00:00",
+  "last_checked_at": "2026-12-31T19:07:33.275111+00:00",
+  "last_collected_at": "2026-12-31T19:09:07.024129+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "294157",
   "name": "연구산업진흥법 시행규칙",
   "payload_law_id": "014176",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "61aad4e784279fec"
  },
