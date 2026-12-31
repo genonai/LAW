@@ -28965,14 +28965,14 @@
   "version_signature": "9b77f5a35b151694"
  },
  "law:eflaw:003625": {
-  "attempt_run": "01a1b1c2-f53",
+  "attempt_run": "01a2cd2d-733",
   "attempts": 0,
   "body_stats": {
    "articles": 38,
    "chars": 9861
   },
-  "collected_signature": "6e18cfd6d04b91bc",
-  "content_hash": "feec8b7a366f768fbfa02ec9fd0cd9a284e781af4c7b8e53f7c3eb5e48227b0f",
+  "collected_signature": "f9e29df422dc08ed",
+  "content_hash": "024368b8d911261b9771eb996deb8e1004eb444ae7dc15c9d606a0b6bfad0883",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293789&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "003625",
@@ -28982,8 +28982,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T16:48:27.813753+00:00",
-  "last_collected_at": "2026-11-06T16:49:42.476897+00:00",
+  "last_checked_at": "2026-12-31T17:37:18.280402+00:00",
+  "last_collected_at": "2026-12-31T17:37:52.934230+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "병무청,행정안전부",
   "mst": "293789",
@@ -28992,7 +28992,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "f9e29df422dc08ed"
  },
@@ -29347,8 +29347,14 @@
   "version_signature": "3a1e640b3a3bc544"
  },
  "law:eflaw:003666": {
-  "collected_signature": "6383cae68f58efb8",
-  "content_hash": "c68892fd5353c93a27bfcaca95515c3013089a08a9db1946426d908f0fb9bb42",
+  "attempt_run": "01a2cd2d-731",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 131,
+   "chars": 180680
+  },
+  "collected_signature": "1dc7a8ca21408dc9",
+  "content_hash": "edcbdb373b1c87df42f8087760de5923e28236aca6fbc694e57d4a955620813f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=283641&type=HTML&mobileYn=&efYd=20260401",
   "doc_domain": "law",
   "doc_id": "003666",
@@ -29356,17 +29362,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "6383cae68f58efb8",
   "enforcement_date": "20260401",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T19:10:31.190668+00:00",
-  "last_collected_at": "2026-08-23T19:33:40.711630+00:00",
+  "last_checked_at": "2026-12-31T17:37:20.629802+00:00",
+  "last_collected_at": "2026-12-31T17:48:10.917523+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "재정경제부",
   "mst": "283641",
   "name": "부가가치세법 시행령",
   "payload_law_id": "003666",
+  "prev_name": null,
   "promulgation_date": "20260227",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "1dc7a8ca21408dc9"
  },
  "law:eflaw:003672": {
@@ -36818,8 +36827,14 @@
   "version_signature": "da40453082004fd7"
  },
  "law:eflaw:005036": {
-  "collected_signature": "7850a109751dd221",
-  "content_hash": "11f278cc301e75db65cf828284b8496ebabbdb97158728f2d5dadd4aec0c8557",
+  "attempt_run": "01a2cd2d-735",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 79,
+   "chars": 30149
+  },
+  "collected_signature": "235f03096edb44ce",
+  "content_hash": "c8ea79f8f5215a195e2b6d2d62afaf9a9b4c556f2bf2658743d56439e5b744aa",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281273&type=HTML&mobileYn=&efYd=20260102",
   "doc_domain": "law",
   "doc_id": "005036",
@@ -36827,17 +36842,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "7850a109751dd221",
   "enforcement_date": "20260102",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T19:34:21.996352+00:00",
-  "last_collected_at": "2026-08-23T19:40:14.386306+00:00",
+  "last_checked_at": "2026-12-31T17:37:18.878323+00:00",
+  "last_collected_at": "2026-12-31T17:42:45.527430+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "281273",
   "name": "부동산 가격공시에 관한 법률 시행령",
   "payload_law_id": "005036",
+  "prev_name": null,
   "promulgation_date": "20251230",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "235f03096edb44ce"
  },
  "law:eflaw:005042": {
@@ -53321,14 +53339,14 @@
   "version_signature": "d761d047cc5d8516"
  },
  "law:eflaw:007245": {
-  "attempt_run": "01a1b1c2-f55",
+  "attempt_run": "01a2cd2d-730",
   "attempts": 0,
   "body_stats": {
    "articles": 55,
-   "chars": 22587
+   "chars": 22634
   },
-  "collected_signature": "11db546060b63e55",
-  "content_hash": "2d72a47777d73a1dcfea911900f3a6881a8f48162e048a5b8974855580e8f0b1",
+  "collected_signature": "81539f30aabea7c1",
+  "content_hash": "de851f0da8013ac5a21c1beb91bdedc28bfbae5c3a1276fe909aad5a2bd28af3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294103&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "007245",
@@ -53338,8 +53356,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T16:48:30.603246+00:00",
-  "last_collected_at": "2026-11-06T16:51:03.431969+00:00",
+  "last_checked_at": "2026-12-31T17:37:17.832714+00:00",
+  "last_collected_at": "2026-12-31T17:38:59.772093+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "병무청",
   "mst": "294103",
@@ -53348,7 +53366,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "81539f30aabea7c1"
  },
@@ -84032,8 +84050,14 @@
   "version_signature": "7988e27e6e33a782"
  },
  "law:eflaw:010562": {
-  "collected_signature": "9dd1bc5e2009629e",
-  "content_hash": "1ae240d0bf5fed0d9c0d0121cbc37a631ff4462669703563a614c206146f4127",
+  "attempt_run": "01a2cd2d-72e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 29,
+   "chars": 12182
+  },
+  "collected_signature": "d9b0de802022c168",
+  "content_hash": "b4ee8fdcfa622a47ec2035b0ce60e310054cba8d225a97d36fb2dd2cf16ee46c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=256591&type=HTML&mobileYn=&efYd=20231212",
   "doc_domain": "law",
   "doc_id": "010562",
@@ -84041,17 +84065,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "9dd1bc5e2009629e",
   "enforcement_date": "20231212",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T19:44:23.711293+00:00",
-  "last_collected_at": "2026-08-23T19:48:13.763622+00:00",
+  "last_checked_at": "2026-12-31T17:37:19.539330+00:00",
+  "last_collected_at": "2026-12-31T17:41:23.042917+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "256591",
   "name": "부동산개발업의 관리 및 육성에 관한 법률 시행령",
   "payload_law_id": "010562",
+  "prev_name": null,
   "promulgation_date": "20231212",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "d9b0de802022c168"
  },
  "law:eflaw:010563": {
@@ -116049,13 +116076,14 @@
   "version_signature": "c4b9c7a6fb0c2ce3"
  },
  "law:eflaw:012790": {
+  "attempt_run": "01a2cd2d-739",
   "attempts": 0,
   "body_stats": {
    "articles": 29,
    "chars": 21421
   },
-  "collected_signature": "155c67f478038c65",
-  "content_hash": "9ee275c541f155257ee57e133ab1d73c05d0e98d4ae0d2143610552d086a9bd0",
+  "collected_signature": "de707c35340ea428",
+  "content_hash": "f50f6b48affee1f78dd422abd359b9c3fd315ec6396d14885d97b8b2fe197398",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290839&type=HTML&mobileYn=&efYd=20261001",
   "doc_domain": "law",
   "doc_id": "012790",
@@ -116065,8 +116093,8 @@
   "enforcement_date": "20261001",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-01T15:40:53.542674+00:00",
-  "last_collected_at": "2026-10-01T15:45:51.573860+00:00",
+  "last_checked_at": "2026-12-31T17:37:21.653155+00:00",
+  "last_collected_at": "2026-12-31T17:43:35.791828+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "290839",
@@ -116074,8 +116102,9 @@
   "payload_law_id": "012790",
   "prev_name": null,
   "promulgation_date": "20260930",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "de707c35340ea428"
  },
  "law:eflaw:012791": {
