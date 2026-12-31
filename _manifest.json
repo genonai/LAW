@@ -20013,13 +20013,14 @@
   "version_signature": "ccc51e768b825d56"
  },
  "law:eflaw:002115": {
+  "attempt_run": "01a2ccb4-d9a",
   "attempts": 0,
   "body_stats": {
    "articles": 137,
    "chars": 58473
   },
-  "collected_signature": "da856c678ca16743",
-  "content_hash": "aba02ab05a5841dd470320eea2005854f09da53c67faa6f595a276468e4c83c6",
+  "collected_signature": "36f3ce008615ef96",
+  "content_hash": "3bdc0ae26df41238e0c0201e7b647696ff4534bde5bc0106ba2cbd90c347e902",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287349&type=HTML&mobileYn=&efYd=20260623",
   "doc_domain": "law",
   "doc_id": "002115",
@@ -20029,8 +20030,8 @@
   "enforcement_date": "20260623",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-23T01:33:18.307967+00:00",
-  "last_collected_at": "2026-09-23T01:42:03.614676+00:00",
+  "last_checked_at": "2026-12-31T15:25:37.314404+00:00",
+  "last_collected_at": "2026-12-31T15:37:23.792927+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "287349",
@@ -20038,8 +20039,9 @@
   "payload_law_id": "002115",
   "prev_name": null,
   "promulgation_date": "20260623",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "36f3ce008615ef96"
  },
  "law:eflaw:002116": {
@@ -20089,14 +20091,14 @@
   "version_signature": "f0989d707f4b11b5"
  },
  "law:eflaw:002118": {
-  "attempt_run": "01a1d046-4cc",
+  "attempt_run": "01a2ccb4-da1",
   "attempts": 0,
   "body_stats": {
    "articles": 198,
-   "chars": 114582
+   "chars": 114608
   },
-  "collected_signature": "6bd381f4560ecdb2",
-  "content_hash": "3237e5d52ef317b056ff2fe7a17f547529f4a06c150d7edefa78bc32041e77af",
+  "collected_signature": "c6818f574eb7fc2a",
+  "content_hash": "dc260d86efb3080360e3ac60dab53f2c5cca52f672627ca65089c4f25c7314ba",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291715&type=HTML&mobileYn=&efYd=20261112",
   "doc_domain": "law",
   "doc_id": "002118",
@@ -20106,8 +20108,8 @@
   "enforcement_date": "20261112",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-12T15:00:32.584186+00:00",
-  "last_collected_at": "2026-11-12T15:11:14.843820+00:00",
+  "last_checked_at": "2026-12-31T15:25:36.243423+00:00",
+  "last_collected_at": "2026-12-31T15:39:08.973173+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "291715",
@@ -20117,12 +20119,18 @@
   "promulgation_date": "20261110",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "c6818f574eb7fc2a"
  },
  "law:eflaw:002119": {
-  "collected_signature": "cd3215190d31c3b2",
-  "content_hash": "cebc5f8086d5e134da4cd0de1d36ae73a21be9909f76cd97d72678379506110b",
+  "attempt_run": "01a2ccb4-d9e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 68,
+   "chars": 17272
+  },
+  "collected_signature": "93b8d0c716818575",
+  "content_hash": "5cdd84a2f7826ba0e1bf57e5dce416d84571c89c9938b71d8c34280a673db9ab",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=243997&type=HTML&mobileYn=&efYd=20220804",
   "doc_domain": "law",
   "doc_id": "002119",
@@ -20130,17 +20138,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "cd3215190d31c3b2",
   "enforcement_date": "20220804",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T08:45:03.407849+00:00",
-  "last_collected_at": "2026-08-22T09:00:34.166236+00:00",
+  "last_checked_at": "2026-12-31T15:25:34.743493+00:00",
+  "last_collected_at": "2026-12-31T15:30:49.005942+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "243997",
   "name": "건축사법 시행령",
   "payload_law_id": "002119",
+  "prev_name": null,
   "promulgation_date": "20220726",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "93b8d0c716818575"
  },
  "law:eflaw:002123": {
@@ -46648,8 +46659,14 @@
   "version_signature": "bcdfa0e9af21f572"
  },
  "law:eflaw:006215": {
-  "collected_signature": "07e9bce0c3bce30a",
-  "content_hash": "041b2ef3795630f18ee438cbb45459a1cb5622550b8bd4ae79bf91c8a3c1dfaf",
+  "attempt_run": "01a2ccb4-da3",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 14,
+   "chars": 5286
+  },
+  "collected_signature": "9b35e0410cefa54f",
+  "content_hash": "71e637bb95f29467d603c2ebc473c5f20035c2e84ef4f40111d28c156989417c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294179&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "006215",
@@ -46657,17 +46674,20 @@
   "doc_type": "보건복지부령",
   "emitted_signature": "07e9bce0c3bce30a",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T10:00:32.333554+00:00",
-  "last_collected_at": "2026-08-22T10:04:23.844674+00:00",
+  "last_checked_at": "2026-12-31T15:25:38.273066+00:00",
+  "last_collected_at": "2026-12-31T15:28:00.970169+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "질병관리청",
   "mst": "294179",
   "name": "결핵예방법 시행규칙",
   "payload_law_id": "006215",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "9b35e0410cefa54f"
  },
  "law:eflaw:006219": {
@@ -67686,14 +67706,14 @@
   "version_signature": "137d3a3049fdb7ae"
  },
  "law:eflaw:009522": {
-  "attempt_run": "01a2c25d-e99",
+  "attempt_run": "01a2ccb4-d9b",
   "attempts": 0,
   "body_stats": {
    "articles": 70,
    "chars": 34584
   },
-  "collected_signature": "f566bb8212f696d2",
-  "content_hash": "9c6b3f68ed05bb6b3923d7c7795bb721f8e63200bbc470ef8f3d15a061c32ff7",
+  "collected_signature": "923b98f1db4aa136",
+  "content_hash": "ed398c1920ce02166199439f270a29d526dbdc0b83a76a7710af12edb416a9de",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293085&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "009522",
@@ -67703,8 +67723,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T15:14:25.871877+00:00",
-  "last_collected_at": "2026-12-29T15:21:49.681740+00:00",
+  "last_checked_at": "2026-12-31T15:25:35.387681+00:00",
+  "last_collected_at": "2026-12-31T15:34:35.535456+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "산업통상부",
   "mst": "293085",
@@ -67714,7 +67734,7 @@
   "promulgation_date": "20261229",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "923b98f1db4aa136"
  },
  "law:eflaw:009524": {
@@ -143115,14 +143135,14 @@
   "version_signature": "88de6e7aa0209b69"
  },
  "law:eflaw:015037": {
-  "attempt_run": "01a23c6b-d2d",
+  "attempt_run": "01a2ccb4-da0",
   "attempts": 0,
   "body_stats": {
    "articles": 54,
    "chars": 25328
   },
-  "collected_signature": "a77f7eb7fc7e9eea",
-  "content_hash": "96fb67b3b946b332d8299ace5c36a66f5dfbe6c90a9d6ff3b63f1e8362c7c815",
+  "collected_signature": "164ad535a4ad28bb",
+  "content_hash": "78150e40f4d2c39ef533f0006ecdd19fb954a2ac1ace55dece4500c7146b443e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292087&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "015037",
@@ -143132,8 +143152,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T15:00:29.300519+00:00",
-  "last_collected_at": "2026-12-03T15:06:54.662377+00:00",
+  "last_checked_at": "2026-12-31T15:25:34.295020+00:00",
+  "last_collected_at": "2026-12-31T15:32:56.215783+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "농림축산식품부,산림청,행정안전부",
   "mst": "292087",
@@ -143143,7 +143163,7 @@
   "promulgation_date": "20261201",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "164ad535a4ad28bb"
  },
  "law:eflaw:015039": {
