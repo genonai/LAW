@@ -25222,14 +25222,14 @@
   "version_signature": "54be28ab177479e1"
  },
  "law:eflaw:003058": {
-  "attempt_run": "01a25635-5cb",
+  "attempt_run": "01a2ccf2-140",
   "attempts": 0,
   "body_stats": {
-   "articles": 80,
-   "chars": 23059
+   "articles": 81,
+   "chars": 24081
   },
-  "collected_signature": "f59d3324eaf5d63c",
-  "content_hash": "59fa9b3b22e85de3f42f79221fdb7450329c65c2e35ac817afe282590e67f14d",
+  "collected_signature": "33eb31a59f66f97c",
+  "content_hash": "1485202dfbed15a38bceb15d6a234e019ccb6e9d018320358944b6e1f530ea33",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292561&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "003058",
@@ -25239,8 +25239,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T15:11:07.743459+00:00",
-  "last_collected_at": "2026-12-08T15:16:45.242176+00:00",
+  "last_checked_at": "2026-12-31T16:32:30.683856+00:00",
+  "last_collected_at": "2026-12-31T16:37:46.554994+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "고용노동부",
   "mst": "292561",
@@ -25250,7 +25250,7 @@
   "promulgation_date": "20261207",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "33eb31a59f66f97c"
  },
  "law:eflaw:003069": {
@@ -50241,14 +50241,14 @@
   "version_signature": "ecc829dbf35007bf"
  },
  "law:eflaw:006859": {
-  "attempt_run": "01a25635-5d5",
+  "attempt_run": "01a2ccf2-145",
   "attempts": 0,
   "body_stats": {
-   "articles": 23,
-   "chars": 6031
+   "articles": 24,
+   "chars": 7037
   },
-  "collected_signature": "8dc2df1b19f7c018",
-  "content_hash": "b0a419d9c06425aa211236196c3fdf26497c5ed90b33289bdb07d58d362a6acd",
+  "collected_signature": "c49673efcdb8977a",
+  "content_hash": "761818485b1d9b193352bda8f03ad26187756306ef1e4df1e91313ab8a209709",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292661&type=HTML&mobileYn=&efYd=20261208",
   "doc_domain": "law",
   "doc_id": "006859",
@@ -50258,8 +50258,8 @@
   "enforcement_date": "20261208",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-08T15:11:11.633176+00:00",
-  "last_collected_at": "2026-12-08T15:13:52.794926+00:00",
+  "last_checked_at": "2026-12-31T16:32:27.283774+00:00",
+  "last_collected_at": "2026-12-31T16:33:50.767138+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "고용노동부",
   "mst": "292661",
@@ -50269,7 +50269,7 @@
   "promulgation_date": "20261208",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "c49673efcdb8977a"
  },
  "law:eflaw:006865": {
@@ -66195,8 +66195,14 @@
   "version_signature": "8e9e8d5fc4f0c573"
  },
  "law:eflaw:009373": {
-  "collected_signature": "01208e8b5b266c1a",
-  "content_hash": "c8c808fd693e02542e04b0e43ade004d8dc8274b8640c5cbc76329c889ad03b9",
+  "attempt_run": "01a2ccf2-13e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 11,
+   "chars": 2706
+  },
+  "collected_signature": "fdb0a9c93d3c0051",
+  "content_hash": "eb476be138967be6218e6f731f637842402fb9d863fd5d2651eb4b9d75145e4a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=267221&type=HTML&mobileYn=&efYd=20241227",
   "doc_domain": "law",
   "doc_id": "009373",
@@ -66204,17 +66210,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "01208e8b5b266c1a",
   "enforcement_date": "20241227",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T02:32:45.356005+00:00",
-  "last_collected_at": "2026-08-23T02:33:19.536531+00:00",
+  "last_checked_at": "2026-12-31T16:32:26.889588+00:00",
+  "last_collected_at": "2026-12-31T16:33:05.836485+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부",
   "mst": "267221",
   "name": "금강수계관리위원회규정",
   "payload_law_id": "009373",
+  "prev_name": null,
   "promulgation_date": "20241224",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "fdb0a9c93d3c0051"
  },
  "law:eflaw:009374": {
@@ -66693,14 +66702,14 @@
   "version_signature": "f874abd8343e1084"
  },
  "law:eflaw:009419": {
-  "attempt_run": "01a23c8f-af0",
+  "attempt_run": "01a2ccf2-149",
   "attempts": 0,
   "body_stats": {
    "articles": 189,
    "chars": 135929
   },
-  "collected_signature": "96c14c55c0ad8616",
-  "content_hash": "1fde1cdeda008f31cce4bccf1ca6e7c0fd088ecf73e893f3ec8fb06b428028a3",
+  "collected_signature": "4c275e46b7004256",
+  "content_hash": "30ba6c4a950710de5741abe4a2958df061d3ccf6da687c80b134be72d87615d0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292103&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "009419",
@@ -66710,8 +66719,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T15:39:41.854360+00:00",
-  "last_collected_at": "2026-12-03T15:52:38.864716+00:00",
+  "last_checked_at": "2026-12-31T16:32:29.509426+00:00",
+  "last_collected_at": "2026-12-31T16:44:07.890447+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "292103",
@@ -66721,7 +66730,7 @@
   "promulgation_date": "20261201",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "4c275e46b7004256"
  },
  "law:eflaw:009426": {
@@ -75168,8 +75177,14 @@
   "version_signature": "ed214f7c9ede8a6c"
  },
  "law:eflaw:010035": {
-  "collected_signature": "411ebc20d4f11f4c",
-  "content_hash": "0f98aa7fdfc57e9a9b02da1fb82993300d6960ded65e59c6a4046f291e6cfb87",
+  "attempt_run": "01a2ccf2-147",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 79,
+   "chars": 38171
+  },
+  "collected_signature": "1e8e0e0389942528",
+  "content_hash": "63fc445dc939721fc243f6665ae8065579e620dd5f1b39593ba1ce57cad1a9aa",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284693&type=HTML&mobileYn=&efYd=20260324",
   "doc_domain": "law",
   "doc_id": "010035",
@@ -75177,17 +75192,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "411ebc20d4f11f4c",
   "enforcement_date": "20260324",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T02:25:27.707985+00:00",
-  "last_collected_at": "2026-08-23T02:32:31.772884+00:00",
+  "last_checked_at": "2026-12-31T16:32:28.157361+00:00",
+  "last_collected_at": "2026-12-31T16:40:40.079453+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "고용노동부",
   "mst": "284693",
   "name": "근로자퇴직급여 보장법 시행령",
   "payload_law_id": "010035",
+  "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "1e8e0e0389942528"
  },
  "law:eflaw:010037": {
@@ -103295,14 +103313,14 @@
   "version_signature": "9ae7381da45bac0e"
  },
  "law:eflaw:011804": {
-  "attempt_run": "01a1f986-372",
+  "attempt_run": "01a2ccf2-143",
   "attempts": 0,
   "body_stats": {
    "articles": 73,
-   "chars": 104888
+   "chars": 105045
   },
-  "collected_signature": "8874344b49c852fc",
-  "content_hash": "3c57e2f4cef6219d128ce72944dd063872e9857efb9aa5d65f82fd53e4af0f9c",
+  "collected_signature": "388b1ab987481014",
+  "content_hash": "a76bb8ba1d895ae54234d04b3644f09e08075b7e3e5672204e79945274caa5d2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294237&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "011804",
@@ -103312,8 +103330,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-20T15:14:45.819553+00:00",
-  "last_collected_at": "2026-11-20T15:17:16.064860+00:00",
+  "last_checked_at": "2026-12-31T16:32:28.740260+00:00",
+  "last_collected_at": "2026-12-31T16:35:57.737759+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
@@ -103323,7 +103341,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "388b1ab987481014"
  },
