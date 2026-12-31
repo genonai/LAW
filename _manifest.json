@@ -16632,13 +16632,14 @@
   "version_signature": "30a8d230460ad383"
  },
  "law:eflaw:001777": {
+  "attempt_run": "01a2ccfd-5b3",
   "attempts": 0,
   "body_stats": {
    "articles": 107,
-   "chars": 37900
+   "chars": 37872
   },
-  "collected_signature": "ed8f1c5e8050acb6",
-  "content_hash": "3978282a81d25876585bc18be5b996cb992f715a4191942b30c06cf49e9f58bd",
+  "collected_signature": "960eb60767c0a947",
+  "content_hash": "e9503527be37f901e3692fbe6dd8d8036de0bcac823802781b7931533365a9cf",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281919&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "001777",
@@ -16648,8 +16649,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T17:08:33.715412+00:00",
-  "last_collected_at": "2026-10-02T17:13:45.974406+00:00",
+  "last_checked_at": "2026-12-31T16:44:47.113226+00:00",
+  "last_collected_at": "2026-12-31T16:49:05.845107+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부",
   "mst": "281919",
@@ -16657,7 +16658,8 @@
   "payload_law_id": "001777",
   "prev_name": null,
   "promulgation_date": "20251230",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "960eb60767c0a947"
  },
@@ -25657,8 +25659,14 @@
   "version_signature": "7d0f974109ada5de"
  },
  "law:eflaw:003126": {
-  "collected_signature": "1400da257bd844b4",
-  "content_hash": "f354d80e9c9ff428066cef3d2e29cd7dfad6f6f3ff757880abaa161f754e5456",
+  "attempt_run": "01a2ccfd-5b5",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 34,
+   "chars": 10743
+  },
+  "collected_signature": "671a54bd61ef6969",
+  "content_hash": "637a2f1d40f489eb3e43a5a26b79d8e350cfe450c8f6ead6383821c286c58198",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293799&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "003126",
@@ -25666,16 +25674,19 @@
   "doc_type": "대통령령",
   "emitted_signature": "1400da257bd844b4",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T03:46:38.405480+00:00",
-  "last_collected_at": "2026-08-23T03:50:22.160335+00:00",
+  "last_checked_at": "2026-12-31T16:44:46.436565+00:00",
+  "last_collected_at": "2026-12-31T16:47:39.237741+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "293799",
   "name": "기초연구진흥 및 기술개발지원에 관한 법률 시행령",
   "payload_law_id": "003126",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "671a54bd61ef6969"
  },
@@ -25827,8 +25838,14 @@
   "version_signature": "c24c4a7eb6e3c9e6"
  },
  "law:eflaw:003158": {
-  "collected_signature": "ec941d1f98923b91",
-  "content_hash": "3f9a015c763390509b0e8d4aee26343707dcf18c2ee4f1bce8d23c7385495930",
+  "attempt_run": "01a2ccfd-5b7",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 22,
+   "chars": 6583
+  },
+  "collected_signature": "92880844309b8bb0",
+  "content_hash": "8511f9723b43ccfc65b1c7622dd9e7db1a7b121a332b863928d051af43f11716",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287103&type=HTML&mobileYn=&efYd=20260701",
   "doc_domain": "law",
   "doc_id": "003158",
@@ -25836,17 +25853,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "ec941d1f98923b91",
   "enforcement_date": "20260701",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T04:31:25.184958+00:00",
-  "last_collected_at": "2026-08-23T04:33:30.276271+00:00",
+  "last_checked_at": "2026-12-31T16:44:48.357872+00:00",
+  "last_collected_at": "2026-12-31T16:47:13.657272+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양수산부",
   "mst": "287103",
   "name": "내수면어업법 시행령",
   "payload_law_id": "003158",
+  "prev_name": null,
   "promulgation_date": "20260623",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "92880844309b8bb0"
  },
  "law:eflaw:003159": {
@@ -131462,14 +131482,14 @@
   "version_signature": "0ac9b7d5ce9b2f37"
  },
  "law:eflaw:014255": {
-  "attempt_run": "01a1d054-56a",
+  "attempt_run": "01a2ccfd-5b1",
   "attempts": 0,
   "body_stats": {
    "articles": 84,
    "chars": 62130
   },
-  "collected_signature": "3d3f3a210837ee93",
-  "content_hash": "ddf97729d9996ef2af9d293b983aa1f43c51de1af79e45d9f11f753f6b624f3f",
+  "collected_signature": "07c95b410c3ee055",
+  "content_hash": "2546c22d598b07caa6f65ffca7e6eefd345af28f6890d8c9cc34e7f074d95acb",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289965&type=HTML&mobileYn=&efYd=20261112",
   "doc_domain": "law",
   "doc_id": "014255",
@@ -131479,8 +131499,8 @@
   "enforcement_date": "20261112",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-12T15:15:51.822583+00:00",
-  "last_collected_at": "2026-11-12T15:25:56.904346+00:00",
+  "last_checked_at": "2026-12-31T16:44:49.028129+00:00",
+  "last_collected_at": "2026-12-31T16:51:59.876302+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부",
   "mst": "289965",
@@ -131490,7 +131510,7 @@
   "promulgation_date": "20260922",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "07c95b410c3ee055"
  },
  "law:eflaw:014256": {
@@ -141930,14 +141950,14 @@
   "version_signature": "a6722d6bf8fdfdb0"
  },
  "law:eflaw:014937": {
-  "attempt_run": "01a1b16e-010",
+  "attempt_run": "01a2ccfd-5af",
   "attempts": 0,
   "body_stats": {
-   "articles": 74,
-   "chars": 30185
+   "articles": 80,
+   "chars": 32802
   },
-  "collected_signature": "7f6c0614ca0efade",
-  "content_hash": "a9132308def74bab32532f60b759c40a0eff356dc6327d1c9a236b92169cf635",
+  "collected_signature": "45d8d05ff4a68503",
+  "content_hash": "9755a7350203d9b4ba180feca036271644023b8a2f8f0e409489bc7372464693",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293783&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "014937",
@@ -141947,8 +141967,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:15:43.603876+00:00",
-  "last_collected_at": "2026-11-06T15:18:25.851907+00:00",
+  "last_checked_at": "2026-12-31T16:44:45.947893+00:00",
+  "last_collected_at": "2026-12-31T16:47:25.650836+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부,행정안전부",
   "mst": "293783",
@@ -141957,8 +141977,8 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "45d8d05ff4a68503"
  },
  "law:eflaw:014938": {
@@ -142192,14 +142212,14 @@
   "version_signature": "4e3894d91330142a"
  },
  "law:eflaw:014949": {
-  "attempt_run": "01a1b16e-011",
+  "attempt_run": "01a2ccfd-5ba",
   "attempts": 0,
   "body_stats": {
-   "articles": 58,
-   "chars": 79282
+   "articles": 62,
+   "chars": 83323
   },
-  "collected_signature": "c82d43bbf979732e",
-  "content_hash": "1f167b1d6fcce033ef8dfd2913db431df245a0e452c3c99e43a68f49dcc3b093",
+  "collected_signature": "0a0209a897c0c2ea",
+  "content_hash": "f67ce28b0032647a47ae05a06d5692aaf6da2a7bc622621ba0b6103ddb209974",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294239&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "014949",
@@ -142209,8 +142229,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:15:39.580890+00:00",
-  "last_collected_at": "2026-11-06T15:18:48.059921+00:00",
+  "last_checked_at": "2026-12-31T16:44:49.784582+00:00",
+  "last_collected_at": "2026-12-31T16:49:04.701452+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부",
   "mst": "294239",
@@ -142219,8 +142239,8 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "0a0209a897c0c2ea"
  },
  "law:eflaw:014951": {
