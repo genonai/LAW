@@ -57036,8 +57036,14 @@
   "version_signature": "b4541c296ce879f8"
  },
  "law:eflaw:007803": {
-  "collected_signature": "88de0ad429ecef1c",
-  "content_hash": "44bf2d5d881af5cc41a409d6a574d24f71348bec69712df613d6f58ad5909089",
+  "attempt_run": "01a2cd83-97e",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 50,
+   "chars": 10812
+  },
+  "collected_signature": "b308e2dd1d154c48",
+  "content_hash": "97e048d42389b34c61d489fbb3dd2af77f3ca2262c70112062c4325d62eb6448",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294161&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "007803",
@@ -57045,16 +57051,19 @@
   "doc_type": "과학기술정보통신부령",
   "emitted_signature": "88de0ad429ecef1c",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T14:52:15.535308+00:00",
-  "last_collected_at": "2026-08-24T14:57:12.287284+00:00",
+  "last_checked_at": "2026-12-31T19:11:23.747021+00:00",
+  "last_collected_at": "2026-12-31T19:14:02.150594+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "294161",
   "name": "우편대체법 시행규칙",
   "payload_law_id": "007803",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "b308e2dd1d154c48"
  },
@@ -69545,14 +69554,14 @@
   "version_signature": "dc05c5cd5a97bde2"
  },
  "law:eflaw:009626": {
-  "attempt_run": "01a1b2ae-5ae",
+  "attempt_run": "01a2cd83-97f",
   "attempts": 0,
   "body_stats": {
    "articles": 33,
-   "chars": 9166
+   "chars": 9540
   },
-  "collected_signature": "dff64db13f692eca",
-  "content_hash": "10e2fa39e6def17bef6a6d62fe158747e11e9c0ded5e8cbb33e99d60e036e7a8",
+  "collected_signature": "89e54d71612c71f1",
+  "content_hash": "9b15845d2a5d4ad4f7b030bc929c682b9b75bb5918a9405a6de6a4d4d23b116d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281895&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "009626",
@@ -69562,8 +69571,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T21:05:35.169341+00:00",
-  "last_collected_at": "2026-11-06T21:06:58.001093+00:00",
+  "last_checked_at": "2026-12-31T19:11:24.402627+00:00",
+  "last_collected_at": "2026-12-31T19:12:51.955316+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "산업통상부",
   "mst": "281895",
@@ -69572,7 +69581,7 @@
   "prev_name": null,
   "promulgation_date": "20251230",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "89e54d71612c71f1"
  },
@@ -103673,14 +103682,14 @@
   "version_signature": "d2b1cc6f458939ac"
  },
  "law:eflaw:011808": {
-  "attempt_run": "01a22cf7-960",
+  "attempt_run": "01a2cd83-979",
   "attempts": 0,
   "body_stats": {
    "articles": 45,
    "chars": 44511
   },
-  "collected_signature": "3b7968fd6a7642ff",
-  "content_hash": "8f2a3f44b88203730315ae93482cb4220e61ac86617df5b3901e52ae98d30d83",
+  "collected_signature": "735f04802a1bd639",
+  "content_hash": "33f8b4006a19e09f0dcba9b7be55ece8bd99f00ec86952d382b938e68c2d27c3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294225&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "011808",
@@ -103690,8 +103699,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-30T14:59:14.226824+00:00",
-  "last_collected_at": "2026-11-30T15:02:24.141809+00:00",
+  "last_checked_at": "2026-12-31T19:11:23.298643+00:00",
+  "last_collected_at": "2026-12-31T19:14:38.939978+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "외교부",
@@ -103701,7 +103710,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "735f04802a1bd639"
  },
@@ -116932,14 +116941,14 @@
   "version_signature": "cee07197bce43533"
  },
  "law:eflaw:012863": {
-  "attempt_run": "01a1b29e-a8d",
+  "attempt_run": "01a2cd83-97b",
   "attempts": 0,
   "body_stats": {
    "articles": 39,
-   "chars": 15951
+   "chars": 16347
   },
-  "collected_signature": "6b69ad8de3c80c13",
-  "content_hash": "edb8afe33a7ec8de03c06102e3399e6ffae096ccb34e66712655775b5677dbb1",
+  "collected_signature": "75454b4ed3246d88",
+  "content_hash": "8be92be7b5f8138a856e8f9df835d107fc6791b4d7d7cd2f4cd15e9d4eef5be6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=282011&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012863",
@@ -116949,8 +116958,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:48:27.089852+00:00",
-  "last_collected_at": "2026-11-06T20:50:03.337883+00:00",
+  "last_checked_at": "2026-12-31T19:11:26.208137+00:00",
+  "last_collected_at": "2026-12-31T19:13:57.836797+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "식품의약품안전처",
   "mst": "282011",
@@ -116959,7 +116968,7 @@
   "prev_name": null,
   "promulgation_date": "20251230",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "75454b4ed3246d88"
  },
@@ -119100,14 +119109,14 @@
   "version_signature": "bee95bb42d349ce4"
  },
  "law:eflaw:013104": {
-  "attempt_run": "01a2c2e6-0ca",
+  "attempt_run": "01a2cd83-983",
   "attempts": 0,
   "body_stats": {
    "articles": 16,
-   "chars": 4893
+   "chars": 5339
   },
-  "collected_signature": "47341d5ba4add82d",
-  "content_hash": "3054c752e702807e4d82a089e6fe65bb191c533df7a4dbf4b669751095d2f6a6",
+  "collected_signature": "06dabc5644efc094",
+  "content_hash": "55e59c96a03c9a2b332d15b42afbd1ebfe9e43985dc2c343cc6157218da79d1c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293441&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "013104",
@@ -119117,8 +119126,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T17:43:06.852083+00:00",
-  "last_collected_at": "2026-12-29T17:45:23.959687+00:00",
+  "last_checked_at": "2026-12-31T19:11:27.791656+00:00",
+  "last_collected_at": "2026-12-31T19:14:31.987949+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "식품의약품안전처",
   "mst": "293441",
@@ -119127,7 +119136,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "06dabc5644efc094"
  },
@@ -119155,8 +119164,14 @@
   "version_signature": "8b8fe7382396eeea"
  },
  "law:eflaw:013110": {
-  "collected_signature": "74cb1e76daa46c1c",
-  "content_hash": "7c8ce947fe664fe2ffd3ca85a929eb66ef8028c10b08abb45aeaa2a6d0233081",
+  "attempt_run": "01a2cd83-981",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 41,
+   "chars": 20932
+  },
+  "collected_signature": "f6bc43e0adadfbbb",
+  "content_hash": "f8432d98b2913a7d8db812a930a17f9b8d435da2f8d59327250b2cd241c586f3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294143&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "013110",
@@ -119164,16 +119179,19 @@
   "doc_type": "총리령",
   "emitted_signature": "74cb1e76daa46c1c",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T15:39:20.952231+00:00",
-  "last_collected_at": "2026-08-24T15:43:04.150586+00:00",
+  "last_checked_at": "2026-12-31T19:11:25.312838+00:00",
+  "last_collected_at": "2026-12-31T19:15:12.076279+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "식품의약품안전처",
   "mst": "294143",
   "name": "위생용품 관리법 시행규칙",
   "payload_law_id": "013110",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "f6bc43e0adadfbbb"
  },
