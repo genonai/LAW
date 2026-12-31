@@ -47551,14 +47551,14 @@
   "version_signature": "be5fa301a2442be0"
  },
  "law:eflaw:006355": {
-  "attempt_run": "01a1b165-3b5",
+  "attempt_run": "01a2ccdd-830",
   "attempts": 0,
   "body_stats": {
    "articles": 28,
-   "chars": 31139
+   "chars": 31862
   },
-  "collected_signature": "e740db28a55a9fd9",
-  "content_hash": "e395135bc6404d9ea227eeb8815ba9570ff1afe0d1e1110e2bc629b95f9f5e43",
+  "collected_signature": "5e1d8690ed6f3d4d",
+  "content_hash": "57160d8e9f157b694bf02412231e1e076b4d1db0ff33a854f6dd56006c197628",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294233&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "006355",
@@ -47568,8 +47568,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:06:04.309172+00:00",
-  "last_collected_at": "2026-11-06T15:08:28.259593+00:00",
+  "last_checked_at": "2026-12-31T16:09:59.787935+00:00",
+  "last_collected_at": "2026-12-31T16:12:21.345130+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "공정거래위원회",
   "mst": "294233",
@@ -47578,7 +47578,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "5e1d8690ed6f3d4d"
  },
@@ -47982,8 +47982,14 @@
   "version_signature": "7eebae09a1d6dc2c"
  },
  "law:eflaw:006392": {
-  "collected_signature": "e4ff1793d83a0b14",
-  "content_hash": "2aca2fd575d8b3bc0c628f6ddf0dd4e4b9e0780d7b70b2a379d39a6678affe91",
+  "attempt_run": "01a2ccdd-836",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 144,
+   "chars": 84934
+  },
+  "collected_signature": "a134549144fc9572",
+  "content_hash": "d8a9f820bf0af84be9192e558641b34ac9a1486c21df52f2e68ed8385d052337",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288525&type=HTML&mobileYn=&efYd=20260731",
   "doc_domain": "law",
   "doc_id": "006392",
@@ -47991,22 +47997,31 @@
   "doc_type": "재정경제부령",
   "emitted_signature": "e4ff1793d83a0b14",
   "enforcement_date": "20260731",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T16:51:59.682611+00:00",
-  "last_collected_at": "2026-08-22T17:11:38.742571+00:00",
+  "last_checked_at": "2026-12-31T16:10:02.668151+00:00",
+  "last_collected_at": "2026-12-31T16:17:18.861029+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "재정경제부",
   "mst": "288525",
   "name": "관세법 시행규칙",
   "payload_law_id": "006392",
+  "prev_name": null,
   "promulgation_date": "20260731",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "a134549144fc9572"
  },
  "law:eflaw:006419": {
-  "collected_signature": "c9ecec002786c650",
-  "content_hash": "4ea34cb76db9e8de3e7140ef974ec55d5eb6f3ff16b87ee124d362531b1c5df0",
+  "attempt_run": "01a2ccdd-82f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 5,
+   "chars": 1838
+  },
+  "collected_signature": "16f9a73e407a26da",
+  "content_hash": "ee1c2b52a7f1b2e61bd447aadf3518b49be19c4e732169fe56f9198f27aacd6f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=282603&type=HTML&mobileYn=&efYd=20260102",
   "doc_domain": "law",
   "doc_id": "006419",
@@ -48014,17 +48029,20 @@
   "doc_type": "재정경제부령",
   "emitted_signature": "c9ecec002786c650",
   "enforcement_date": "20260102",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T16:51:58.108957+00:00",
-  "last_collected_at": "2026-08-22T16:52:52.441236+00:00",
+  "last_checked_at": "2026-12-31T16:09:59.089824+00:00",
+  "last_collected_at": "2026-12-31T16:10:39.946975+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "재정경제부",
   "mst": "282603",
   "name": "관세법 제68조에 따른 특별긴급관세 부과에 관한 규칙",
   "payload_law_id": "006419",
+  "prev_name": null,
   "promulgation_date": "20260102",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "16f9a73e407a26da"
  },
  "law:eflaw:006489": {
@@ -94251,9 +94269,14 @@
   "version_signature": "11b4821c34e3a568"
  },
  "law:eflaw:011276": {
+  "attempt_run": "01a2ccdd-834",
   "attempts": 0,
-  "collected_signature": "1b661ad6c98e2255",
-  "content_hash": "94af10be60ed6ec6d98f2feaee24632961cf7612600627337243b8b44be8e88a",
+  "body_stats": {
+   "articles": 22,
+   "chars": 11435
+  },
+  "collected_signature": "de45915bf17e338f",
+  "content_hash": "84d506d7f9cada84cbb69efe26ef1b4234e0721d01fe400b04ef1ad71522efb4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281251&type=HTML&mobileYn=&efYd=20260102",
   "doc_domain": "law",
   "doc_id": "011276",
@@ -94261,9 +94284,10 @@
   "doc_type": "대통령령",
   "emitted_signature": "1b661ad6c98e2255",
   "enforcement_date": "20260102",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-27T06:23:59.570169+00:00",
-  "last_collected_at": "2026-08-27T06:25:40.593610+00:00",
+  "last_checked_at": "2026-12-31T16:10:00.460189+00:00",
+  "last_collected_at": "2026-12-31T16:12:48.548217+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:40.907727+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
@@ -94271,9 +94295,11 @@
   "mst": "281251",
   "name": "공항소음 방지 및 소음대책지역 지원에 관한 법률 시행령",
   "payload_law_id": "011276",
+  "prev_name": null,
   "promulgation_date": "20251230",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "de45915bf17e338f"
  },
  "law:eflaw:011277": {
@@ -117039,14 +117065,14 @@
   "version_signature": "0751808e6f11b848"
  },
  "law:eflaw:012908": {
-  "attempt_run": "01a1b169-a2d",
+  "attempt_run": "01a2ccdd-833",
   "attempts": 0,
   "body_stats": {
    "articles": 44,
    "chars": 31187
   },
-  "collected_signature": "4d8513891e4d94da",
-  "content_hash": "5ebf210063d99c2be241cdb92899c9c05d07c5b3195da8555b9cb2ff57870fee",
+  "collected_signature": "38d9c1d775be562e",
+  "content_hash": "4d3b6551c555add2088ddebe1719be234fbd6beb6387a3283aa4a70c2d8e78f3",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293807&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012908",
@@ -117056,8 +117082,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:10:52.909546+00:00",
-  "last_collected_at": "2026-11-06T15:12:36.637978+00:00",
+  "last_checked_at": "2026-12-31T16:10:01.696892+00:00",
+  "last_collected_at": "2026-12-31T16:11:47.833487+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부,행정안전부",
   "mst": "293807",
@@ -117066,7 +117092,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "38d9c1d775be562e"
  },
@@ -117211,14 +117237,14 @@
   "version_signature": "de12c7c8679e1085"
  },
  "law:eflaw:012923": {
-  "attempt_run": "01a1b169-a30",
+  "attempt_run": "01a2ccdd-837",
   "attempts": 0,
   "body_stats": {
    "articles": 36,
-   "chars": 87209
+   "chars": 87648
   },
-  "collected_signature": "a0ba7e9adead7957",
-  "content_hash": "218903615bb0656e8e81cdff49ba8045fc3fd1c5c8db5bcc092a071affb88681",
+  "collected_signature": "b1a8eff7a7613f7f",
+  "content_hash": "7ba8182710408385270000b5c6ea32e66c9ec61d15b2bb0cc1ae407038ac708d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294115&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012923",
@@ -117228,8 +117254,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:10:54.829462+00:00",
-  "last_collected_at": "2026-11-06T15:13:15.003533+00:00",
+  "last_checked_at": "2026-12-31T16:10:00.905536+00:00",
+  "last_collected_at": "2026-12-31T16:12:03.338739+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "294115",
@@ -117238,8 +117264,8 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b1a8eff7a7613f7f"
  },
  "law:eflaw:012925": {
