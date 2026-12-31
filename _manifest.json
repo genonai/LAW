@@ -35501,14 +35501,14 @@
   "version_signature": "d88dbfcb075f0430"
  },
  "law:eflaw:004750": {
-  "attempt_run": "01a1ea06-189",
+  "attempt_run": "01a2cca4-c14",
   "attempts": 0,
   "body_stats": {
    "articles": 74,
    "chars": 39311
   },
-  "collected_signature": "5715687c5c71aead",
-  "content_hash": "3e536b240f2304ad3d5105a77b05a29ed09e8b8bdb23b70b01d8a8a9455cc543",
+  "collected_signature": "1b35a4c26a958c46",
+  "content_hash": "a5be6b4af008191b62f3e204ebc23d47fd4488473e2052de6f75a8e01aaea673",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291875&type=HTML&mobileYn=&efYd=20261117",
   "doc_domain": "law",
   "doc_id": "004750",
@@ -35518,8 +35518,8 @@
   "enforcement_date": "20261117",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-17T15:00:33.499196+00:00",
-  "last_collected_at": "2026-11-17T15:10:03.618053+00:00",
+  "last_checked_at": "2026-12-31T15:08:01.988140+00:00",
+  "last_collected_at": "2026-12-31T15:13:28.368194+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부,질병관리청",
   "mst": "291875",
@@ -35529,7 +35529,7 @@
   "promulgation_date": "20261117",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "1b35a4c26a958c46"
  },
  "law:eflaw:004751": {
@@ -102139,8 +102139,14 @@
   "version_signature": "8c9cdeac84553678"
  },
  "law:eflaw:011742": {
-  "collected_signature": "9154d022c4dbcb69",
-  "content_hash": "079af29ef0832991daf43e4b4a9c01502d877bc41653d01f4df93b61333f601c",
+  "attempt_run": "01a2cca4-c15",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 32,
+   "chars": 14518
+  },
+  "collected_signature": "fb75c4440ac122ce",
+  "content_hash": "25723c847fd2aefcf4ef4d26961334c911668a7d65e7daaf44d7fdc248cb431e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=243641&type=HTML&mobileYn=&efYd=20220705",
   "doc_domain": "law",
   "doc_id": "011742",
@@ -102148,17 +102154,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "9154d022c4dbcb69",
   "enforcement_date": "20220705",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T06:36:58.340842+00:00",
-  "last_collected_at": "2026-08-22T06:39:54.317721+00:00",
+  "last_checked_at": "2026-12-31T15:08:00.309955+00:00",
+  "last_collected_at": "2026-12-31T15:11:19.653218+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "농림축산식품부",
   "mst": "243641",
   "name": "간척지의 농어업적 이용 및 관리에 관한 법률 시행령",
   "payload_law_id": "011742",
+  "prev_name": null,
   "promulgation_date": "20220704",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "fb75c4440ac122ce"
  },
  "law:eflaw:011745": {
@@ -108088,13 +108097,14 @@
   "version_signature": "46d0b1a22fad50e6"
  },
  "law:eflaw:012179": {
+  "attempt_run": "01a2cca4-c12",
   "attempts": 0,
   "body_stats": {
    "articles": 36,
-   "chars": 14401
+   "chars": 14428
   },
-  "collected_signature": "5d246bd876cb73eb",
-  "content_hash": "11f517e160f4659c303cf10ce3cd1887f76c79201f26f91b57d937a85368bfa7",
+  "collected_signature": "800e1b9bb8fe21dc",
+  "content_hash": "9552b39ed0945027ff01574de4fa9a880a04823f6d723967e0ba5ae7688762f2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293795&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012179",
@@ -108104,8 +108114,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-15T15:00:19.122326+00:00",
-  "last_collected_at": "2026-09-15T15:03:39.338761+00:00",
+  "last_checked_at": "2026-12-31T15:08:01.079283+00:00",
+  "last_collected_at": "2026-12-31T15:11:52.045625+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "293795",
@@ -108113,7 +108123,8 @@
   "payload_law_id": "012179",
   "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "800e1b9bb8fe21dc"
  },
@@ -137339,13 +137350,14 @@
   "version_signature": "e742d849c3a56394"
  },
  "law:eflaw:014660": {
+  "attempt_run": "01a2cca4-c0c",
   "attempts": 0,
   "body_stats": {
    "articles": 37,
    "chars": 15903
   },
-  "collected_signature": "394424234774043f",
-  "content_hash": "4899872f31e88e71c3a0886f0830f0ab2cdbf13fe523ce7dc0f22fa4e1f08433",
+  "collected_signature": "4cddad27288d8513",
+  "content_hash": "e37ec822cd0294843be8d2a7e5db9f56ed9740d5c7e7c55c6cd4476a364bb825",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291387&type=HTML&mobileYn=&efYd=20261022",
   "doc_domain": "law",
   "doc_id": "014660",
@@ -137355,8 +137367,8 @@
   "enforcement_date": "20261022",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-22T15:00:21.020440+00:00",
-  "last_collected_at": "2026-10-22T15:04:53.946444+00:00",
+  "last_checked_at": "2026-12-31T15:07:59.311972+00:00",
+  "last_collected_at": "2026-12-31T15:11:19.013219+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "행정안전부",
   "mst": "291387",
@@ -137364,8 +137376,9 @@
   "payload_law_id": "014660",
   "prev_name": null,
   "promulgation_date": "20261020",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "4cddad27288d8513"
  },
  "law:eflaw:014661": {
@@ -142716,8 +142729,14 @@
   "version_signature": "ace3073120565fca"
  },
  "law:eflaw:015004": {
+  "attempt_run": "01a2cca4-c0f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 25,
+   "chars": 5832
+  },
   "collected_signature": "b25337d00db7d59f",
-  "content_hash": "de8e3bee2d701b5639633f1c017fc0c325fa3601329192b306c1255f414cec2c",
+  "content_hash": "fa5d52df1a48aadfe4114410a38e04efc5395519da28917ae223e3204dda78d7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281871&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "015004",
@@ -142725,16 +142744,19 @@
   "doc_type": "법률",
   "emitted_signature": "b25337d00db7d59f",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T06:36:57.849588+00:00",
-  "last_collected_at": "2026-08-22T06:37:00.610748+00:00",
+  "last_checked_at": "2026-12-31T15:07:59.757531+00:00",
+  "last_collected_at": "2026-12-31T15:08:39.438187+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "행정안전부",
   "mst": "281871",
   "name": "간토 대지진 조선인 희생사건 진상규명 및 희생자 명예회복에 관한 특별법",
   "payload_law_id": "015004",
+  "prev_name": null,
   "promulgation_date": "20251230",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "b25337d00db7d59f"
  },
@@ -147503,14 +147525,14 @@
   "version_signature": "fd9032ca40567648"
  },
  "law:eflaw:015293": {
-  "attempt_run": "01a2c251-333",
+  "attempt_run": "01a2cca4-c0d",
   "attempts": 0,
   "body_stats": {
    "articles": 16,
    "chars": 3790
   },
   "collected_signature": "6fc8ec503a5337fd",
-  "content_hash": "e8517900a0a473b27c67705c0794d795da9cc736f92151d17568da30edd4c993",
+  "content_hash": "8a96cfc8b9fef96bc3fe19a3643fda33b82f36455be2c66fe11a346e9d339545",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293317&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "015293",
@@ -147520,8 +147542,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T15:00:35.284679+00:00",
-  "last_collected_at": "2026-12-29T15:00:38.561903+00:00",
+  "last_checked_at": "2026-12-31T15:08:03.568118+00:00",
+  "last_collected_at": "2026-12-31T15:09:39.348440+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "행정안전부",
   "mst": "293317",
@@ -147530,7 +147552,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "6fc8ec503a5337fd"
  },
