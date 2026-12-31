@@ -31716,8 +31716,14 @@
   "version_signature": "7acd3f21396541ee"
  },
  "law:eflaw:004037": {
-  "collected_signature": "34ebd9a773e8112d",
-  "content_hash": "68f127217a558b87b04b6291e1df3094079bdbe3b35641ffdae8b4cd5bbde326",
+  "attempt_run": "01a2cd1f-a2c",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 107,
+   "chars": 60161
+  },
+  "collected_signature": "504de4ee0913913f",
+  "content_hash": "14417b6fd7bb0f834bcd05c0238ae43713dfc900523ed65a6d401b3574fc28e5",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284747&type=HTML&mobileYn=&efYd=20260324",
   "doc_domain": "law",
   "doc_id": "004037",
@@ -31725,17 +31731,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "34ebd9a773e8112d",
   "enforcement_date": "20260324",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-23T13:25:09.289688+00:00",
-  "last_collected_at": "2026-08-23T13:32:40.177021+00:00",
+  "last_checked_at": "2026-12-31T17:22:15.680100+00:00",
+  "last_collected_at": "2026-12-31T17:32:47.810425+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부",
   "mst": "284747",
   "name": "물환경보전법 시행령",
   "payload_law_id": "004037",
+  "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "504de4ee0913913f"
  },
  "law:eflaw:004040": {
@@ -33674,14 +33683,14 @@
   "version_signature": "b8334e4b306e410f"
  },
  "law:eflaw:004387": {
-  "attempt_run": "01a23cb1-a89",
+  "attempt_run": "01a2cd1f-a26",
   "attempts": 0,
   "body_stats": {
    "articles": 71,
    "chars": 36498
   },
-  "collected_signature": "cc8a25778579d541",
-  "content_hash": "714cdda2dee4850452f9613e2c08cddb84ebba798df125e5f4c8e67654a5ab65",
+  "collected_signature": "2f40de74d10d58ee",
+  "content_hash": "db3f6a9eb17d6eeeb4321835236db4a7bae07194521c362a6b0c5bdaed531afc",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292301&type=HTML&mobileYn=&efYd=20261203",
   "doc_domain": "law",
   "doc_id": "004387",
@@ -33691,8 +33700,8 @@
   "enforcement_date": "20261203",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T16:16:47.869287+00:00",
-  "last_collected_at": "2026-12-03T16:24:30.160025+00:00",
+  "last_checked_at": "2026-12-31T17:22:14.200077+00:00",
+  "last_collected_at": "2026-12-31T17:30:35.265805+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "292301",
@@ -33702,7 +33711,7 @@
   "promulgation_date": "20261201",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "2f40de74d10d58ee"
  },
  "law:eflaw:004388": {
@@ -34471,14 +34480,14 @@
   "version_signature": "795b6d5b32140d03"
  },
  "law:eflaw:004552": {
-  "attempt_run": "01a1b187-3a8",
+  "attempt_run": "01a2cd1f-a2a",
   "attempts": 0,
   "body_stats": {
    "articles": 80,
    "chars": 52389
   },
-  "collected_signature": "7a21f1666e85a967",
-  "content_hash": "f5dd38752ebec0a8ed2feef10f712e4733e4a1711d871965dce357c2fb4995e4",
+  "collected_signature": "87c9b1b0fe74c479",
+  "content_hash": "4c6fab813bccb3b4aacf97eafe801f95f6548960f3b5bd73faa4809b268671f1",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291499&type=HTML&mobileYn=&efYd=20261027",
   "doc_domain": "law",
   "doc_id": "004552",
@@ -34488,8 +34497,8 @@
   "enforcement_date": "20261027",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T15:43:16.646342+00:00",
-  "last_collected_at": "2026-11-06T15:53:11.916972+00:00",
+  "last_checked_at": "2026-12-31T17:22:12.853859+00:00",
+  "last_collected_at": "2026-12-31T17:32:53.683777+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "291499",
@@ -34499,7 +34508,7 @@
   "promulgation_date": "20261027",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "87c9b1b0fe74c479"
  },
  "law:eflaw:004558": {
@@ -139172,13 +139181,14 @@
   "version_signature": "a8013e20d5f33ebf"
  },
  "law:eflaw:014757": {
+  "attempt_run": "01a2cd1f-a28",
   "attempts": 0,
   "body_stats": {
    "articles": 27,
    "chars": 11319
   },
-  "collected_signature": "8a155e8c65137042",
-  "content_hash": "fcf533bc8365d87bf20f04759f55e2aec62c33ef805a2588654ce97db2f3f1c3",
+  "collected_signature": "941d6c7886803075",
+  "content_hash": "445f98a863d9fe35b1723606862f190c457e7f50a52d3ce1ce2f32e8e255be5a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288875&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "014757",
@@ -139188,8 +139198,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T16:05:43.529630+00:00",
-  "last_collected_at": "2026-09-18T16:08:05.788926+00:00",
+  "last_checked_at": "2026-12-31T17:22:16.789146+00:00",
+  "last_collected_at": "2026-12-31T17:25:36.524775+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부",
   "mst": "288875",
@@ -139197,8 +139207,9 @@
   "payload_law_id": "014757",
   "prev_name": null,
   "promulgation_date": "20260818",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "941d6c7886803075"
  },
  "law:eflaw:014758": {
@@ -143112,14 +143123,14 @@
   "version_signature": "099b3f053dad7ebb"
  },
  "law:eflaw:015006": {
-  "attempt_run": "01a2c29c-7e0",
+  "attempt_run": "01a2cd1f-a2f",
   "attempts": 0,
   "body_stats": {
    "articles": 21,
    "chars": 8747
   },
   "collected_signature": "b1e4d2c089cf8418",
-  "content_hash": "986c6849213878256a602143cf0d8b2d74198df3cf438f8a9f668a25835eb998",
+  "content_hash": "c73638af9ff066dcf7ccfa7822a53295df1b2330ad4a2616dfafb13dbd6219e5",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=282003&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "015006",
@@ -143129,8 +143140,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T16:22:49.570666+00:00",
-  "last_collected_at": "2026-12-29T16:23:07.329779+00:00",
+  "last_checked_at": "2026-12-31T17:22:13.394864+00:00",
+  "last_collected_at": "2026-12-31T17:23:30.465408+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "식품의약품안전처",
   "mst": "282003",
@@ -143139,8 +143150,8 @@
   "prev_name": null,
   "promulgation_date": "20251230",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b1e4d2c089cf8418"
  },
  "law:eflaw:015019": {
@@ -147917,14 +147928,14 @@
   "version_signature": "f9c2a01a0237ad36"
  },
  "law:eflaw:015302": {
-  "attempt_run": "01a2c77c-e59",
+  "attempt_run": "01a2cd1f-a24",
   "attempts": 0,
   "body_stats": {
    "articles": 20,
    "chars": 8161
   },
   "collected_signature": "57716139c08ad73d",
-  "content_hash": "aa086e944326701de67b041ab764fa8bd9ddb8c201f7e488100894d5acf9b3e3",
+  "content_hash": "71c7923678e4647578660ea9187cdf2937d35eeb00193c595f7457c5df38816c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293757&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "015302",
@@ -147934,8 +147945,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-30T15:06:21.551409+00:00",
-  "last_collected_at": "2026-12-30T15:06:26.040314+00:00",
+  "last_checked_at": "2026-12-31T17:22:12.433473+00:00",
+  "last_collected_at": "2026-12-31T17:24:00.864321+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "식품의약품안전처",
   "mst": "293757",
@@ -147944,7 +147955,7 @@
   "prev_name": null,
   "promulgation_date": "20261230",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "57716139c08ad73d"
  },
