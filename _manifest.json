@@ -16979,14 +16979,14 @@
   "version_signature": "852983d835e428a1"
  },
  "law:eflaw:001805": {
-  "attempt_run": "01a1b26d-02d",
+  "attempt_run": "01a2cd67-386",
   "attempts": 0,
   "body_stats": {
    "articles": 152,
-   "chars": 77312
+   "chars": 78232
   },
-  "collected_signature": "1f31473a45fcf714",
-  "content_hash": "08417960267c4ff383277493a01a26d4bf9ef9276a627d83ceeac3b9f913c579",
+  "collected_signature": "d59554d72abdf87c",
+  "content_hash": "67157fb73fb8164b6a9f757c18e63728b042ffb1bb21eba486437dd042634441",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=282007&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "001805",
@@ -16996,8 +16996,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T19:54:12.468149+00:00",
-  "last_collected_at": "2026-11-06T20:02:24.512078+00:00",
+  "last_checked_at": "2026-12-31T18:40:26.880617+00:00",
+  "last_collected_at": "2026-12-31T18:47:36.991863+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "식품의약품안전처",
   "mst": "282007",
@@ -17006,8 +17006,8 @@
   "prev_name": null,
   "promulgation_date": "20251230",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 5,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "d59554d72abdf87c"
  },
  "law:eflaw:001807": {
@@ -55889,8 +55889,14 @@
   "version_signature": "9f75ffc7649c02a2"
  },
  "law:eflaw:007621": {
-  "collected_signature": "b5c301d183572151",
-  "content_hash": "63a3081439e74dbf293fd90c3cc14e7f5cc7ab6fd453cc34a011458c27bd9e8b",
+  "attempt_run": "01a2cd67-38b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 4,
+   "chars": 835
+  },
+  "collected_signature": "8e05296baa3604c6",
+  "content_hash": "a6aab3f9f5b7cfcd848a21f89443cdaa5aa9af9c7dbbf7743f2045666361fce1",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288749&type=HTML&mobileYn=&efYd=20260810",
   "doc_domain": "law",
   "doc_id": "007621",
@@ -55898,17 +55904,20 @@
   "doc_type": "재정경제부령",
   "emitted_signature": "b5c301d183572151",
   "enforcement_date": "20260810",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T08:25:11.612020+00:00",
-  "last_collected_at": "2026-08-24T08:31:33.461731+00:00",
+  "last_checked_at": "2026-12-31T18:40:25.235812+00:00",
+  "last_collected_at": "2026-12-31T18:41:01.153919+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "재정경제부",
   "mst": "288749",
   "name": "시장접근물량 증량에 관한 규칙",
   "payload_law_id": "007621",
+  "prev_name": null,
   "promulgation_date": "20260810",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "8e05296baa3604c6"
  },
  "law:eflaw:007624": {
@@ -55976,14 +55985,14 @@
   "version_signature": "d9daa785aec197d2"
  },
  "law:eflaw:007634": {
-  "attempt_run": "01a2c77c-e54",
+  "attempt_run": "01a2cd67-382",
   "attempts": 0,
   "body_stats": {
    "articles": 144,
-   "chars": 59457
+   "chars": 59627
   },
-  "collected_signature": "9d3535d54c8a40d6",
-  "content_hash": "b9313715b5a92fba8117c2a54d9b469a174bd664ced36992871c02ec0701c32d",
+  "collected_signature": "265a7800c6d8337f",
+  "content_hash": "b8dc5d37c411293eccab738df033dc3271cee1874933c6c423676d4a2e318836",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293759&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "007634",
@@ -55993,8 +56002,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-30T15:06:21.151603+00:00",
-  "last_collected_at": "2026-12-30T15:15:24.304942+00:00",
+  "last_checked_at": "2026-12-31T18:40:27.520533+00:00",
+  "last_collected_at": "2026-12-31T18:51:13.963377+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "식품의약품안전처",
@@ -56004,7 +56013,7 @@
   "prev_name": null,
   "promulgation_date": "20261230",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "265a7800c6d8337f"
  },
@@ -88655,14 +88664,14 @@
   "version_signature": "d6b60072b1348c0b"
  },
  "law:eflaw:010846": {
-  "attempt_run": "01a1c623-ba4",
+  "attempt_run": "01a2cd67-380",
   "attempts": 0,
   "body_stats": {
    "articles": 76,
    "chars": 36796
   },
-  "collected_signature": "3e225cbec862cf66",
-  "content_hash": "4471053fd5e7fe5df241ad5213297eba5b4fce676816a50d28dea824bb46af50",
+  "collected_signature": "523346b292dc6380",
+  "content_hash": "debf7c324471e1b21c47ec5a834496ee2361bdf0e6a2a21de874bf8991632121",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291769&type=HTML&mobileYn=&efYd=20261110",
   "doc_domain": "law",
   "doc_id": "010846",
@@ -88672,8 +88681,8 @@
   "enforcement_date": "20261110",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-10T15:46:34.893890+00:00",
-  "last_collected_at": "2026-11-10T15:54:48.779049+00:00",
+  "last_checked_at": "2026-12-31T18:40:24.319828+00:00",
+  "last_collected_at": "2026-12-31T18:49:38.708225+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부",
   "mst": "291769",
@@ -88683,7 +88692,7 @@
   "promulgation_date": "20261110",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "523346b292dc6380"
  },
  "law:eflaw:010847": {
@@ -109403,14 +109412,14 @@
   "version_signature": "660ceda2fa6b5826"
  },
  "law:eflaw:012247": {
-  "attempt_run": "01a1b260-ef8",
+  "attempt_run": "01a2cd67-37e",
   "attempts": 0,
   "body_stats": {
    "articles": 59,
-   "chars": 31086
+   "chars": 31098
   },
-  "collected_signature": "d394d90846fc4da2",
-  "content_hash": "0a661a117354689a6ed2b4b6680aceaeaf9e4f089d6bf14e8d28dfc3cd06bbe3",
+  "collected_signature": "0d70cd4390fb9f1b",
+  "content_hash": "2438fe07e54d977ebc24f8bd3ffa664312480e9f156e70616c10a4dd6b0d55cd",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=282009&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012247",
@@ -109420,8 +109429,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T19:41:00.235479+00:00",
-  "last_collected_at": "2026-11-06T19:46:25.212695+00:00",
+  "last_checked_at": "2026-12-31T18:40:23.847373+00:00",
+  "last_collected_at": "2026-12-31T18:47:03.325088+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "식품의약품안전처",
   "mst": "282009",
@@ -109430,8 +109439,8 @@
   "prev_name": null,
   "promulgation_date": "20251230",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "0d70cd4390fb9f1b"
  },
  "law:eflaw:012248": {
@@ -117336,13 +117345,14 @@
   "version_signature": "0c8c3ad871010924"
  },
  "law:eflaw:012900": {
+  "attempt_run": "01a2cd67-384",
   "attempts": 0,
   "body_stats": {
    "articles": 43,
    "chars": 15555
   },
-  "collected_signature": "3b6264404a0c9e15",
-  "content_hash": "81935bff7cb28006daa1e48a7ab6c0752197c2463874e335d2cab2e9fb89f671",
+  "collected_signature": "c5a127c6dee81e33",
+  "content_hash": "4378ad607879e28e20d78fddf08205e688b828756cd281ebe22dbb8c5302d599",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289971&type=HTML&mobileYn=&efYd=20261008",
   "doc_domain": "law",
   "doc_id": "012900",
@@ -117352,8 +117362,8 @@
   "enforcement_date": "20261008",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-08T01:10:19.147268+00:00",
-  "last_collected_at": "2026-10-08T01:16:26.470126+00:00",
+  "last_checked_at": "2026-12-31T18:40:25.779660+00:00",
+  "last_collected_at": "2026-12-31T18:45:16.005323+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부",
   "mst": "289971",
@@ -117361,8 +117371,9 @@
   "payload_law_id": "012900",
   "prev_name": null,
   "promulgation_date": "20260922",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "c5a127c6dee81e33"
  },
  "law:eflaw:012901": {
