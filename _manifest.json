@@ -35875,14 +35875,14 @@
   "version_signature": "62d2cea0fdb435f0"
  },
  "law:eflaw:004771": {
-  "attempt_run": "01a2c2fc-2ca",
+  "attempt_run": "01a2cdac-3ca",
   "attempts": 0,
   "body_stats": {
    "articles": 183,
-   "chars": 99121
+   "chars": 100624
   },
-  "collected_signature": "bc8c7db32768ec74",
-  "content_hash": "8abe53b9aa233cd2c158467a23b620a15666aaffba7fa69eb38c6a675a17fafa",
+  "collected_signature": "24e821826044e2b6",
+  "content_hash": "c2ed8cefc88752e71eead2fdb3bdfed3ade793d0a14074fa473727bbfb51f57c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293349&type=HTML&mobileYn=&efYd=20261229",
   "doc_domain": "law",
   "doc_id": "004771",
@@ -35892,8 +35892,8 @@
   "enforcement_date": "20261229",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T18:07:16.418845+00:00",
-  "last_collected_at": "2026-12-29T18:19:06.716162+00:00",
+  "last_checked_at": "2026-12-31T19:55:47.446599+00:00",
+  "last_collected_at": "2026-12-31T19:57:09.851430+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부,방송미디어통신위원회",
   "mst": "293349",
@@ -35903,7 +35903,7 @@
   "promulgation_date": "20261229",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "24e821826044e2b6"
  },
  "law:eflaw:004784": {
@@ -58893,8 +58893,14 @@
   "version_signature": "df91be52df7ea572"
  },
  "law:eflaw:008108": {
-  "collected_signature": "1cee3d33592c6d26",
-  "content_hash": "9012f92f1443a19930e0a08ffdfd877dfc492cd98e34082ec1e0126fba03753e",
+  "attempt_run": "01a2cdac-3cc",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 11,
+   "chars": 2374
+  },
+  "collected_signature": "38bfa3d7ce01bf63",
+  "content_hash": "bd8c7f581b3bba7206a9beda1456cd8769e6c40cd9126fb8031023db0953a2f8",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294169&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "008108",
@@ -58902,16 +58908,19 @@
   "doc_type": "과학기술정보통신부령",
   "emitted_signature": "1cee3d33592c6d26",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T05:24:09.215833+00:00",
-  "last_collected_at": "2026-08-25T05:29:13.692252+00:00",
+  "last_checked_at": "2026-12-31T19:55:50.196889+00:00",
+  "last_collected_at": "2026-12-31T19:57:29.888100+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부,방송미디어통신위원회",
   "mst": "294169",
   "name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 시행규칙",
   "payload_law_id": "008108",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "38bfa3d7ce01bf63"
  },
@@ -59017,8 +59026,14 @@
   "version_signature": "472b152adcbbe3b2"
  },
  "law:eflaw:008129": {
-  "collected_signature": "85992b8710eca384",
-  "content_hash": "5df7806e616e17eae9398edc5f3311fd208ead725266577e88d1a9ee928fe208",
+  "attempt_run": "01a2cdac-3c5",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 72,
+   "chars": 32104
+  },
+  "collected_signature": "d170b544220e5e1b",
+  "content_hash": "2f8c27c66fb3e2f3796ce506de9f3b4ca79add7f6c59cd8023f99f7756ed1389",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294111&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "008129",
@@ -59026,16 +59041,19 @@
   "doc_type": "보건복지부령",
   "emitted_signature": "85992b8710eca384",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T05:48:56.135262+00:00",
-  "last_collected_at": "2026-08-25T05:55:53.054055+00:00",
+  "last_checked_at": "2026-12-31T19:55:46.979179+00:00",
+  "last_collected_at": "2026-12-31T19:59:43.105121+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부",
   "mst": "294111",
   "name": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙",
   "payload_law_id": "008129",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "d170b544220e5e1b"
  },
@@ -106211,8 +106229,14 @@
   "version_signature": "0371a41ef7aba5c1"
  },
  "law:eflaw:012011": {
-  "collected_signature": "db3cca84ff32cf96",
-  "content_hash": "f4fcf6a1e285d63a367a684c36c56d4be581cafc058f6eee497b32b192a70c40",
+  "attempt_run": "01a2cdac-3cf",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 13,
+   "chars": 2651
+  },
+  "collected_signature": "160e52138c3c30d1",
+  "content_hash": "197654b89afedeb7f6800e21a50370fb5d4303dba802fc176f5e0b99756bf5c0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294171&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012011",
@@ -106220,16 +106244,19 @@
   "doc_type": "과학기술정보통신부령",
   "emitted_signature": "db3cca84ff32cf96",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T05:14:31.849474+00:00",
-  "last_collected_at": "2026-08-25T05:19:20.949099+00:00",
+  "last_checked_at": "2026-12-31T19:55:47.994749+00:00",
+  "last_collected_at": "2026-12-31T19:57:21.764440+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "294171",
   "name": "정보통신 진흥 및 융합 활성화 등에 관한 특별법 시행규칙",
   "payload_law_id": "012011",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "160e52138c3c30d1"
  },
@@ -112803,8 +112830,14 @@
   "version_signature": "2f7c827f315d7f9b"
  },
  "law:eflaw:012465": {
-  "collected_signature": "c7e19d6fa7e528b7",
-  "content_hash": "2f901e8e6e01a41b0611f41c36fca7acab1faf66679ad6a98c38b64e443899a0",
+  "attempt_run": "01a2cdac-3c7",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 17,
+   "chars": 6806
+  },
+  "collected_signature": "bba3f2d0f967ea18",
+  "content_hash": "65f37b24a655465a91f3aa4926015a812de21d0e49dde4e900916298dbbc9049",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294165&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012465",
@@ -112812,16 +112845,19 @@
   "doc_type": "과학기술정보통신부령",
   "emitted_signature": "c7e19d6fa7e528b7",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T05:09:28.618064+00:00",
-  "last_collected_at": "2026-08-25T05:11:56.199728+00:00",
+  "last_checked_at": "2026-12-31T19:55:51.722769+00:00",
+  "last_collected_at": "2026-12-31T19:58:00.234530+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "294165",
   "name": "정보보호산업의 진흥에 관한 법률 시행규칙",
   "payload_law_id": "012465",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "bba3f2d0f967ea18"
  },
@@ -115036,13 +115072,14 @@
   "version_signature": "13e8f13ead6039df"
  },
  "law:eflaw:012638": {
+  "attempt_run": "01a2cdac-3ce",
   "attempts": 0,
   "body_stats": {
    "articles": 14,
-   "chars": 4632
+   "chars": 4884
   },
-  "collected_signature": "964a8bdb5ebd1745",
-  "content_hash": "78a1eb5ba31e37dc245cbdc81eb0ebb25000725babf922c17e9f83bae43e6be6",
+  "collected_signature": "773dfddb9eccd847",
+  "content_hash": "378a78e9df3b5ddb4ca4f6bc659651eccbfc796aa80b4daee635e073be16c15f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294167&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012638",
@@ -115052,8 +115089,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-22T15:29:03.921664+00:00",
-  "last_collected_at": "2026-10-22T15:29:45.640995+00:00",
+  "last_checked_at": "2026-12-31T19:55:49.000842+00:00",
+  "last_collected_at": "2026-12-31T19:57:39.846368+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "294167",
@@ -115061,7 +115098,8 @@
   "payload_law_id": "012638",
   "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "773dfddb9eccd847"
  },
