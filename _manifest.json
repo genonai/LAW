@@ -40409,14 +40409,14 @@
   "version_signature": "b9935908dae4fae0"
  },
  "law:eflaw:005528": {
-  "attempt_run": "01a27a5a-129",
+  "attempt_run": "01a2cdc7-3ea",
   "attempts": 0,
   "body_stats": {
    "articles": 96,
-   "chars": 50342
+   "chars": 50352
   },
-  "collected_signature": "5591c6f122ba81b8",
-  "content_hash": "2cee798508f24488c9090322066b4159544f10c60d6b99740e475a85e0179525",
+  "collected_signature": "4b63247cc6fc4109",
+  "content_hash": "1eec88c83323b7335ab3b2e7501d4617319b2996a14d25d3c4faac5499c63d7d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292675&type=HTML&mobileYn=&efYd=20261215",
   "doc_domain": "law",
   "doc_id": "005528",
@@ -40426,8 +40426,8 @@
   "enforcement_date": "20261215",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-15T15:37:36.199432+00:00",
-  "last_collected_at": "2026-12-15T15:44:48.972870+00:00",
+  "last_checked_at": "2026-12-31T20:25:17.369374+00:00",
+  "last_collected_at": "2026-12-31T20:27:03.732036+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양수산부",
   "mst": "292675",
@@ -40437,7 +40437,7 @@
   "promulgation_date": "20261215",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "4b63247cc6fc4109"
  },
  "law:eflaw:005529": {
@@ -108782,8 +108782,14 @@
   "version_signature": "800e1b9bb8fe21dc"
  },
  "law:eflaw:012180": {
-  "collected_signature": "ca241c39a9599e9b",
-  "content_hash": "9a6dc8d425946026e7e52ad41dc292f9767528db7a3be5de7f34aa79e9ab735f",
+  "attempt_run": "01a2cdc7-3ef",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 28,
+   "chars": 9180
+  },
+  "collected_signature": "639e5512a831f1b4",
+  "content_hash": "11b27af72862976757898cc3e6b02f86eec6397276aec6b383a9e9a03eafb530",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=278029&type=HTML&mobileYn=&efYd=20251001",
   "doc_domain": "law",
   "doc_id": "012180",
@@ -108791,17 +108797,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "ca241c39a9599e9b",
   "enforcement_date": "20251001",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T08:12:13.120635+00:00",
-  "last_collected_at": "2026-08-26T08:14:26.859203+00:00",
+  "last_checked_at": "2026-12-31T20:25:20.890067+00:00",
+  "last_collected_at": "2026-12-31T20:26:36.850051+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양수산부",
   "mst": "278029",
   "name": "해수욕장의 이용 및 관리에 관한 법률 시행령",
   "payload_law_id": "012180",
+  "prev_name": null,
   "promulgation_date": "20251001",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "639e5512a831f1b4"
  },
  "law:eflaw:012181": {
@@ -115769,8 +115778,14 @@
   "version_signature": "30ee3cc01c712e21"
  },
  "law:eflaw:012681": {
-  "collected_signature": "4b3682cce13f8490",
-  "content_hash": "13736418348f9c3d14301776c8eb27c15dbafc948ef46e28a6fe4e8e52c2cfaa",
+  "attempt_run": "01a2cdc7-3e8",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 37,
+   "chars": 12345
+  },
+  "collected_signature": "f7fe16aee41c9d0c",
+  "content_hash": "b418922a36c0291a5b72a5089d49d7046c97a033f4efaa9957f8594e0de9023f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=262349&type=HTML&mobileYn=&efYd=20240517",
   "doc_domain": "law",
   "doc_id": "012681",
@@ -115778,17 +115793,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "4b3682cce13f8490",
   "enforcement_date": "20240517",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T08:34:52.219141+00:00",
-  "last_collected_at": "2026-08-26T08:40:14.392222+00:00",
+  "last_checked_at": "2026-12-31T20:25:18.078115+00:00",
+  "last_collected_at": "2026-12-31T20:26:34.137043+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양수산부",
   "mst": "262349",
   "name": "해양산업클러스터의 지정 및 육성 등에 관한 특별법 시행령",
   "payload_law_id": "012681",
+  "prev_name": null,
   "promulgation_date": "20240507",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "f7fe16aee41c9d0c"
  },
  "law:eflaw:012682": {
@@ -117784,9 +117802,14 @@
   "version_signature": "a524509d90b5c21f"
  },
  "law:eflaw:012916": {
+  "attempt_run": "01a2cdc7-3e4",
   "attempts": 0,
-  "collected_signature": "d894bd409779cc5f",
-  "content_hash": "1a53ac0b110124a51643e5e5c6995b3b5dfe1e9cadcafdb2bd649a121f4dbda7",
+  "body_stats": {
+   "articles": 40,
+   "chars": 9651
+  },
+  "collected_signature": "cfdffc73555d2ab5",
+  "content_hash": "870feb032c5d34ff6b8455ea74e9d9deaebbfe1261fc34544b0696a025dc3e5d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294007&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012916",
@@ -117794,17 +117817,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "d894bd409779cc5f",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-03T05:08:12.778356+00:00",
-  "last_collected_at": "2026-09-03T05:08:55.500127+00:00",
+  "last_checked_at": "2026-12-31T20:25:16.866588+00:00",
+  "last_collected_at": "2026-12-31T20:25:54.034218+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양경찰청,행정안전부",
   "mst": "294007",
   "name": "해양경찰청과 그 소속기관 직제",
   "payload_law_id": "012916",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "cfdffc73555d2ab5"
  },
@@ -117930,14 +117956,14 @@
   "version_signature": "9798aed8468a9531"
  },
  "law:eflaw:012948": {
-  "attempt_run": "01a1cb20-1b3",
+  "attempt_run": "01a2cdc7-3ed",
   "attempts": 0,
   "body_stats": {
    "articles": 46,
-   "chars": 20003
+   "chars": 19945
   },
-  "collected_signature": "fbc814a662200293",
-  "content_hash": "03a6e74408d0e69f2485c108c71ad70ee684ad97ac8790926d6be3a187ac9d69",
+  "collected_signature": "42e7e6c86f4ce192",
+  "content_hash": "d3972e52de2d24051aceef49f53331d0bb4b1d9736b4b847e17ba0eed5e1d0af",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294241&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012948",
@@ -117947,8 +117973,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-11T15:00:41.671810+00:00",
-  "last_collected_at": "2026-11-11T15:02:07.163428+00:00",
+  "last_checked_at": "2026-12-31T20:25:20.133941+00:00",
+  "last_collected_at": "2026-12-31T20:26:09.671038+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양경찰청",
@@ -117958,7 +117984,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "42e7e6c86f4ce192"
  },
@@ -125355,8 +125381,14 @@
   "version_signature": "9dad292674b3a19e"
  },
  "law:eflaw:013815": {
-  "collected_signature": "623ae55bb8c39070",
-  "content_hash": "1ed4f3c7aa9c28b1ca51872c55fc7edd99e58e353e25130213ac09233a135b32",
+  "attempt_run": "01a2cdc7-3e6",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 46,
+   "chars": 21210
+  },
+  "collected_signature": "5fb7d210efd4ded3",
+  "content_hash": "8c3a71e6ee63d36ad0a5c59e9ae2c037e17d5c18ec09fb0823aad4ff9a26989a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=284909&type=HTML&mobileYn=&efYd=20260324",
   "doc_domain": "law",
   "doc_id": "013815",
@@ -125364,17 +125396,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "623ae55bb8c39070",
   "enforcement_date": "20260324",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-26T07:40:20.119191+00:00",
-  "last_collected_at": "2026-08-26T07:44:19.081189+00:00",
+  "last_checked_at": "2026-12-31T20:25:18.975331+00:00",
+  "last_collected_at": "2026-12-31T20:26:43.051923+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양수산부",
   "mst": "284909",
   "name": "항만 재개발 및 주변지역 발전에 관한 법률 시행령",
   "payload_law_id": "013815",
+  "prev_name": null,
   "promulgation_date": "20260324",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "5fb7d210efd4ded3"
  },
  "law:eflaw:013817": {
