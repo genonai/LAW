@@ -23655,14 +23655,14 @@
   "version_signature": "4fd2946fb4cd4330"
  },
  "law:eflaw:002813": {
-  "attempt_run": "01a2c271-25c",
+  "attempt_run": "01a2cce9-6bb",
   "attempts": 0,
   "body_stats": {
-   "articles": 130,
-   "chars": 61955
+   "articles": 135,
+   "chars": 65484
   },
-  "collected_signature": "119dcf369a6d5fbb",
-  "content_hash": "65aba3440dc7d4f9b52b37073d558499dc8aad036a5f5e736c59b9c0f919e903",
+  "collected_signature": "5571dc69ce71ae7e",
+  "content_hash": "c1ead1372bece43cbcce979b46a4646c3c182d42688d48cd5aa3fe8977d4e5bf",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293043&type=HTML&mobileYn=&efYd=20261224",
   "doc_domain": "law",
   "doc_id": "002813",
@@ -23672,8 +23672,8 @@
   "enforcement_date": "20261224",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T15:35:27.312319+00:00",
-  "last_collected_at": "2026-12-29T15:43:26.576044+00:00",
+  "last_checked_at": "2026-12-31T16:23:02.070389+00:00",
+  "last_collected_at": "2026-12-31T16:31:45.616287+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부",
   "mst": "293043",
@@ -23683,7 +23683,7 @@
   "promulgation_date": "20261223",
   "sanity_hold": null,
   "status": "done",
-  "version_count": 4,
+  "version_count": 1,
   "version_signature": "5571dc69ce71ae7e"
  },
  "law:eflaw:002814": {
@@ -49164,13 +49164,14 @@
   "version_signature": "22e9689dd4f77579"
  },
  "law:eflaw:006696": {
+  "attempt_run": "01a2cce9-6b4",
   "attempts": 0,
   "body_stats": {
-   "articles": 77,
-   "chars": 42685
+   "articles": 82,
+   "chars": 44358
   },
-  "collected_signature": "976555aab3a52e9d",
-  "content_hash": "5054dcf2793e3170b6eb4f08b7c74bb5fecb471a71500439c045453c7307234d",
+  "collected_signature": "046213678c2bf328",
+  "content_hash": "0a2eeb1f27c65b1f29148263389ece2acd8aa96fef2b129c751c9e04281ba251",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=290599&type=HTML&mobileYn=&efYd=20260928",
   "doc_domain": "law",
   "doc_id": "006696",
@@ -49180,8 +49181,8 @@
   "enforcement_date": "20260928",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-28T15:00:27.191922+00:00",
-  "last_collected_at": "2026-09-28T15:04:01.530867+00:00",
+  "last_checked_at": "2026-12-31T16:23:01.328739+00:00",
+  "last_collected_at": "2026-12-31T16:30:31.319686+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부",
   "mst": "290599",
@@ -49189,8 +49190,9 @@
   "payload_law_id": "006696",
   "prev_name": null,
   "promulgation_date": "20260928",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 3,
+  "version_count": 1,
   "version_signature": "046213678c2bf328"
  },
  "law:eflaw:006697": {
@@ -49281,8 +49283,14 @@
   "version_signature": "27f72279d3267601"
  },
  "law:eflaw:006709": {
-  "collected_signature": "3aefc4b20fc3ba23",
-  "content_hash": "1a64526fe0aca8615277732895585dd133c61401413f5f922d0f4890e61830c2",
+  "attempt_run": "01a2cce9-6b2",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 72,
+   "chars": 24693
+  },
+  "collected_signature": "c30534f514a3f3f7",
+  "content_hash": "a0a779576c5a2b661357af281cdb35e8eb1f0bdf4875905b244bd033838d9b8e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=283561&type=HTML&mobileYn=&efYd=20260213",
   "doc_domain": "law",
   "doc_id": "006709",
@@ -49290,17 +49298,20 @@
   "doc_type": "보건복지부령",
   "emitted_signature": "3aefc4b20fc3ba23",
   "enforcement_date": "20260213",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T22:02:24.903525+00:00",
-  "last_collected_at": "2026-08-22T22:12:37.620978+00:00",
+  "last_checked_at": "2026-12-31T16:23:03.355216+00:00",
+  "last_collected_at": "2026-12-31T16:28:01.356980+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부",
   "mst": "283561",
   "name": "국민연금법 시행규칙",
   "payload_law_id": "006709",
+  "prev_name": null,
   "promulgation_date": "20260213",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "c30534f514a3f3f7"
  },
  "law:eflaw:006720": {
@@ -85825,8 +85836,14 @@
   "version_signature": "bea06c73eeca1fe2"
  },
  "law:eflaw:010687": {
-  "collected_signature": "ce13f7be69d1423e",
-  "content_hash": "d82108218f0310fd5b0698d1f603534cf61d919cf6ca606fa869a1fd9e4c5da3",
+  "attempt_run": "01a2cce9-6b6",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 7,
+   "chars": 1248
+  },
+  "collected_signature": "ce2645760c31d680",
+  "content_hash": "c167a0f57b2a628a9eb9f9c5187122f1b231de4d104a982a5297669604ec7f43",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294193&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "010687",
@@ -85834,16 +85851,19 @@
   "doc_type": "교육부령",
   "emitted_signature": "ce13f7be69d1423e",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T20:46:53.937068+00:00",
-  "last_collected_at": "2026-08-22T20:49:22.341885+00:00",
+  "last_checked_at": "2026-12-31T16:23:00.426508+00:00",
+  "last_collected_at": "2026-12-31T16:23:56.046196+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "교육부",
   "mst": "294193",
   "name": "국립의 각급 학교에 두는 공무원의 정원에 관한 규정 시행규칙",
   "payload_law_id": "010687",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "ce2645760c31d680"
  },
@@ -102057,9 +102077,14 @@
   "version_signature": "1f5a93d129e84423"
  },
  "law:eflaw:011717": {
+  "attempt_run": "01a2cce9-6b8",
   "attempts": 0,
-  "collected_signature": "3033a8a0629e1a1c",
-  "content_hash": "2e6cad158305fc8ac93c7b7b5558cdfd4b428d9fb4890c96b1966ab785913089",
+  "body_stats": {
+   "articles": 26,
+   "chars": 7428
+  },
+  "collected_signature": "bc06a97f7b567f78",
+  "content_hash": "a13a69592cda62e80b55ddeee39db2f537213eaa46540ebe0be7c7be0651bd06",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289129&type=HTML&mobileYn=&efYd=20260903",
   "doc_domain": "law",
   "doc_id": "011717",
@@ -102067,18 +102092,21 @@
   "doc_type": "대통령령",
   "emitted_signature": "3033a8a0629e1a1c",
   "enforcement_date": "20260903",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-03T03:05:51.322509+00:00",
-  "last_collected_at": "2026-09-03T03:08:17.134448+00:00",
+  "last_checked_at": "2026-12-31T16:22:59.818882+00:00",
+  "last_collected_at": "2026-12-31T16:24:39.380280+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "문화체육관광부",
   "mst": "289129",
   "name": "국제경기대회 지원법 시행령",
   "payload_law_id": "011717",
+  "prev_name": null,
   "promulgation_date": "20260901",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "bc06a97f7b567f78"
  },
  "law:eflaw:011718": {
@@ -102859,14 +102887,14 @@
   "version_signature": "c36b4564f8eb2a4c"
  },
  "law:eflaw:011788": {
-  "attempt_run": "01a1f986-370",
+  "attempt_run": "01a2cce9-6b0",
   "attempts": 0,
   "body_stats": {
    "articles": 67,
-   "chars": 32094
+   "chars": 32175
   },
-  "collected_signature": "774b601f019da1d4",
-  "content_hash": "2c9eeb3bc95ad69ce6dbdbc0206b22fd85c717657f29802d88010719c417bfcd",
+  "collected_signature": "a40c2cac90341440",
+  "content_hash": "0e0be98ccb216fdc617887b3e32832051ec02a3b3ec891c6219bc611f1445886",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294011&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "011788",
@@ -102876,8 +102904,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-20T15:14:46.843530+00:00",
-  "last_collected_at": "2026-11-20T15:16:57.638295+00:00",
+  "last_checked_at": "2026-12-31T16:22:59.351225+00:00",
+  "last_collected_at": "2026-12-31T16:25:04.985190+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "국토교통부,행정안전부",
@@ -102887,7 +102915,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "a40c2cac90341440"
  },
