@@ -17425,14 +17425,14 @@
   "version_signature": "6dc19c2855fb87ce"
  },
  "law:eflaw:001849": {
-  "attempt_run": "01a2c346-c4d",
+  "attempt_run": "01a2cd71-a6a",
   "attempts": 0,
   "body_stats": {
    "articles": 88,
-   "chars": 48703
+   "chars": 48731
   },
-  "collected_signature": "a32eb5818aed2444",
-  "content_hash": "49b57ce7be9c1686a765a0f8666759f505dfb010f220a7676528b467abf14121",
+  "collected_signature": "bc25279246c94405",
+  "content_hash": "8d09005a3e0732789f30e3ff9c93a60e00f64b393a6c566a1e00e8935ee7e414",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281893&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "001849",
@@ -17442,8 +17442,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T19:28:45.137609+00:00",
-  "last_collected_at": "2026-12-29T19:33:22.997062+00:00",
+  "last_checked_at": "2026-12-31T18:51:47.865025+00:00",
+  "last_collected_at": "2026-12-31T18:57:55.167614+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "산업통상부",
@@ -17453,8 +17453,8 @@
   "prev_name": null,
   "promulgation_date": "20251230",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "bc25279246c94405"
  },
  "law:eflaw:001850": {
@@ -32146,14 +32146,14 @@
   "version_signature": "ce9e0c4f1ebc7f7a"
  },
  "law:eflaw:004097": {
-  "attempt_run": "01a2c341-4be",
+  "attempt_run": "01a2cd71-a66",
   "attempts": 0,
   "body_stats": {
    "articles": 90,
-   "chars": 37876
+   "chars": 38024
   },
-  "collected_signature": "c441930a0344aa9b",
-  "content_hash": "81d026d83156fee7eba0dbcd9015a80c2ca107446f786f3f266bf4cd5833ae4a",
+  "collected_signature": "81997170d007e886",
+  "content_hash": "e437b70613aa4c0515d60b106cdb86b2f52c6f9e12563c8eaefff51207401356",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292821&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "004097",
@@ -32163,8 +32163,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T19:22:47.728577+00:00",
-  "last_collected_at": "2026-12-29T19:28:14.280134+00:00",
+  "last_checked_at": "2026-12-31T18:51:47.419392+00:00",
+  "last_collected_at": "2026-12-31T19:00:15.486398+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "식품의약품안전처",
@@ -32174,8 +32174,8 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "81997170d007e886"
  },
  "law:eflaw:004100": {
@@ -32311,13 +32311,14 @@
   "version_signature": "754454aecc2c143d"
  },
  "law:eflaw:004113": {
+  "attempt_run": "01a2cd71-a67",
   "attempts": 0,
   "body_stats": {
    "articles": 48,
    "chars": 14784
   },
-  "collected_signature": "e4d33b624a70c4b6",
-  "content_hash": "bdf1c4add5023971644967e6bd57758124dafbe8f4ecc4df537fe87be37ee039",
+  "collected_signature": "692a9b679da44ee6",
+  "content_hash": "8c0f1d496ce7f68e03dea5b95c0fce096d19aac87e21d4dc7c8b11d4e7303f6b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288895&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "004113",
@@ -32327,8 +32328,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T16:48:48.836880+00:00",
-  "last_collected_at": "2026-09-18T16:49:32.039358+00:00",
+  "last_checked_at": "2026-12-31T18:51:48.429934+00:00",
+  "last_collected_at": "2026-12-31T18:58:32.028481+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양수산부",
   "mst": "288895",
@@ -32336,8 +32337,9 @@
   "payload_law_id": "004113",
   "prev_name": null,
   "promulgation_date": "20260818",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "692a9b679da44ee6"
  },
  "law:eflaw:004119": {
@@ -73057,8 +73059,14 @@
   "version_signature": "4ff8d8aafbf7de27"
  },
  "law:eflaw:009889": {
-  "collected_signature": "33c499ea21af10af",
-  "content_hash": "25ee7cdf992655ad7bb4433ddeec5b647ffe864c7845012989d59eab6cda1573",
+  "attempt_run": "01a2cd71-a70",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 33,
+   "chars": 12724
+  },
+  "collected_signature": "08216e9678bd6ce0",
+  "content_hash": "c5329be28a915f4a2f69941611c611b647924ad41b61cc25e478f3c6cf764d5b",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294213&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "009889",
@@ -73066,17 +73074,20 @@
   "doc_type": "기후에너지환경부령",
   "emitted_signature": "33c499ea21af10af",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T10:38:37.560509+00:00",
-  "last_collected_at": "2026-08-24T10:43:08.431530+00:00",
+  "last_checked_at": "2026-12-31T18:51:49.317669+00:00",
+  "last_collected_at": "2026-12-31T18:57:03.017930+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부",
   "mst": "294213",
   "name": "악취방지법 시행규칙",
   "payload_law_id": "009889",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "08216e9678bd6ce0"
  },
  "law:eflaw:009890": {
@@ -121914,14 +121925,14 @@
   "version_signature": "e443c8070ece6788"
  },
  "law:eflaw:013574": {
-  "attempt_run": "01a1b287-d8f",
+  "attempt_run": "01a2cd71-a6d",
   "attempts": 0,
   "body_stats": {
    "articles": 89,
-   "chars": 36430
+   "chars": 36531
   },
-  "collected_signature": "99c6bca001217229",
-  "content_hash": "306676f6e8439cada5b0ceba6db49ad4933e17da2f1067268c3b40eaa8fa7c65",
+  "collected_signature": "e0151f921df2908b",
+  "content_hash": "a68b6aab4dece1828940a52b5043e339a96b5285afe99a9ad84c80c11148cd5e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=281971&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "013574",
@@ -121931,8 +121942,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T20:23:34.637604+00:00",
-  "last_collected_at": "2026-11-06T20:27:57.003854+00:00",
+  "last_checked_at": "2026-12-31T18:51:51.297067+00:00",
+  "last_collected_at": "2026-12-31T18:58:18.412185+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양수산부",
   "mst": "281971",
@@ -121941,8 +121952,8 @@
   "prev_name": null,
   "promulgation_date": "20251230",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "e0151f921df2908b"
  },
  "law:eflaw:013575": {
@@ -125720,8 +125731,14 @@
   "version_signature": "57295a69e9e4f25d"
  },
  "law:eflaw:013851": {
-  "collected_signature": "f05d5cbaf8fd14d3",
-  "content_hash": "c1a525a33e7a162f6eba889ebc0c870383c00750efb6ad8f64fb753d51f61f8c",
+  "attempt_run": "01a2cd71-a6c",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 65,
+   "chars": 29115
+  },
+  "collected_signature": "0503f9e69b041f46",
+  "content_hash": "2bf21cbf256ec430c52854a18f6f597e22a44ce4621745fcd7d41c86562c4826",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294215&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "013851",
@@ -125729,16 +125746,19 @@
   "doc_type": "해양수산부령",
   "emitted_signature": "f05d5cbaf8fd14d3",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-24T11:27:29.815424+00:00",
-  "last_collected_at": "2026-08-24T11:32:44.651184+00:00",
+  "last_checked_at": "2026-12-31T18:51:50.133595+00:00",
+  "last_collected_at": "2026-12-31T18:59:55.191862+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "해양수산부",
   "mst": "294215",
   "name": "양식산업발전법 시행규칙",
   "payload_law_id": "013851",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "0503f9e69b041f46"
  },
