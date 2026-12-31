@@ -35627,13 +35627,14 @@
   "version_signature": "dc0a6b36bd2653f8"
  },
  "law:eflaw:004717": {
+  "attempt_run": "01a2cda9-46a",
   "attempts": 0,
   "body_stats": {
    "articles": 46,
-   "chars": 14967
+   "chars": 14970
   },
-  "collected_signature": "fd930b7953e0ce74",
-  "content_hash": "c31737dc470911ff24e6f1a15f296c21fa432b3ca84c8525da6d1c9c10d94a29",
+  "collected_signature": "b72721acac0daa21",
+  "content_hash": "1e77d6d8d38eb7c347416611222e31f353a6cbcb9f0ce796d76bcbe2ccd73334",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=288909&type=HTML&mobileYn=&efYd=20260918",
   "doc_domain": "law",
   "doc_id": "004717",
@@ -35643,8 +35644,8 @@
   "enforcement_date": "20260918",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-18T17:07:05.762285+00:00",
-  "last_collected_at": "2026-09-18T17:07:52.229021+00:00",
+  "last_checked_at": "2026-12-31T19:52:33.042715+00:00",
+  "last_collected_at": "2026-12-31T19:53:42.729385+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "기후에너지환경부",
   "mst": "288909",
@@ -35652,8 +35653,9 @@
   "payload_law_id": "004717",
   "prev_name": null,
   "promulgation_date": "20260818",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "b72721acac0daa21"
  },
  "law:eflaw:004738": {
@@ -65603,8 +65605,14 @@
   "version_signature": "970a023184bc00f3"
  },
  "law:eflaw:009332": {
-  "collected_signature": "bf44bc9c50635efa",
-  "content_hash": "b95eedc17b8fd63d93db7667c22ed37a3a864e829760c16c4d582bad23d01edb",
+  "attempt_run": "01a2cda9-45f",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 28,
+   "chars": 7150
+  },
+  "collected_signature": "61922866465227a0",
+  "content_hash": "66943a9676889fcec10fdfee22bed32af545b04c9e89e4ad08e959fb1238b534",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294163&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "009332",
@@ -65612,16 +65620,19 @@
   "doc_type": "과학기술정보통신부령",
   "emitted_signature": "bf44bc9c50635efa",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T04:09:16.775588+00:00",
-  "last_collected_at": "2026-08-25T04:13:01.669844+00:00",
+  "last_checked_at": "2026-12-31T19:52:33.427823+00:00",
+  "last_collected_at": "2026-12-31T19:54:09.338227+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "과학기술정보통신부,법무부",
   "mst": "294163",
   "name": "전자문서 및 전자거래 기본법 시행규칙",
   "payload_law_id": "009332",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "61922866465227a0"
  },
@@ -115807,14 +115818,14 @@
   "version_signature": "11da201be9a602d5"
  },
  "law:eflaw:012702": {
-  "attempt_run": "01a1b2ed-23a",
+  "attempt_run": "01a2cda9-466",
   "attempts": 0,
   "body_stats": {
    "articles": 15,
-   "chars": 6706
+   "chars": 6717
   },
-  "collected_signature": "7e2dd7b5d6cbbbec",
-  "content_hash": "c6dbcab8a6790b19982f5b3acfe23cca33fadc402b9040c9ff2d033e8f8d0a53",
+  "collected_signature": "8f335625e5140467",
+  "content_hash": "107e4add2b0f914ac02b0e9efc98260628c4fea1b39b81ad387ac805df1354c4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=285051&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012702",
@@ -115824,8 +115835,8 @@
   "enforcement_date": "20261231",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-06T22:14:08.686781+00:00",
-  "last_collected_at": "2026-11-06T22:16:01.977593+00:00",
+  "last_checked_at": "2026-12-31T19:52:36.798294+00:00",
+  "last_collected_at": "2026-12-31T19:54:33.248610+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부",
   "mst": "285051",
@@ -115834,7 +115845,7 @@
   "prev_name": null,
   "promulgation_date": "20260330",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "8f335625e5140467"
  },
@@ -116002,8 +116013,14 @@
   "version_signature": "ba583064f01eec11"
  },
  "law:eflaw:012715": {
-  "collected_signature": "5720cbf4f10c709b",
-  "content_hash": "982024b037f001c7039b1d86d33d4d97e96c42bef417e3d8dc99c583e7036acf",
+  "attempt_run": "01a2cda9-459",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 20,
+   "chars": 8094
+  },
+  "collected_signature": "faf345f3a574cd90",
+  "content_hash": "d810025f487b71cd357ac5e5d97707e6d06302d24b203fa3271f65aa2a2bd214",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294219&type=HTML&mobileYn=&efYd=20261231",
   "doc_domain": "law",
   "doc_id": "012715",
@@ -116011,16 +116028,19 @@
   "doc_type": "보건복지부령",
   "emitted_signature": "5720cbf4f10c709b",
   "enforcement_date": "20261231",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T02:56:44.914300+00:00",
-  "last_collected_at": "2026-08-25T02:57:53.453650+00:00",
+  "last_checked_at": "2026-12-31T19:52:34.852593+00:00",
+  "last_collected_at": "2026-12-31T19:54:41.055990+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "보건복지부",
   "mst": "294219",
   "name": "전공의의 수련환경 개선 및 지위 향상을 위한 법률 시행규칙",
   "payload_law_id": "012715",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "faf345f3a574cd90"
  },
@@ -139847,13 +139867,14 @@
   "version_signature": "d32460c98b41593d"
  },
  "law:eflaw:014788": {
+  "attempt_run": "01a2cda9-468",
   "attempts": 0,
   "body_stats": {
    "articles": 34,
-   "chars": 16175
+   "chars": 16182
   },
-  "collected_signature": "2fb0d151764de754",
-  "content_hash": "ee322cd6012be9c0c98df7cf8060e74822d5147a1b7cd9786b798063faa99095",
+  "collected_signature": "deca9430f56f71ea",
+  "content_hash": "258e03bc8071efea2aa2e1d403663aad770a7bbfe7d35474f310dc4a8780499c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291389&type=HTML&mobileYn=&efYd=20261022",
   "doc_domain": "law",
   "doc_id": "014788",
@@ -139863,8 +139884,8 @@
   "enforcement_date": "20261022",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-22T15:19:12.628656+00:00",
-  "last_collected_at": "2026-10-22T15:25:39.876425+00:00",
+  "last_checked_at": "2026-12-31T19:52:34.289765+00:00",
+  "last_collected_at": "2026-12-31T19:53:40.175474+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "행정안전부",
   "mst": "291389",
@@ -139872,8 +139893,9 @@
   "payload_law_id": "014788",
   "prev_name": null,
   "promulgation_date": "20261020",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "deca9430f56f71ea"
  },
  "law:eflaw:014792": {
@@ -145868,8 +145890,14 @@
   "version_signature": "00e4b642a5a7b5a3"
  },
  "law:eflaw:015157": {
-  "collected_signature": "bc8b552da55bd755",
-  "content_hash": "a34f3c97111a260bd99d2453fadc853304378974be16d8b31b3d20106d150787",
+  "attempt_run": "01a2cda9-45b",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 82,
+   "chars": 36452
+  },
+  "collected_signature": "ac06c5ec739349f2",
+  "content_hash": "5875518919ef60314afec12f81319563fb60733ab4f22449b6a949f1c8ff66ca",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=287059&type=HTML&mobileYn=&efYd=20260811",
   "doc_domain": "law",
   "doc_id": "015157",
@@ -145877,17 +145905,20 @@
   "doc_type": "대통령령",
   "emitted_signature": "bc8b552da55bd755",
   "enforcement_date": "20260811",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T03:47:32.361518+00:00",
-  "last_collected_at": "2026-08-25T03:52:12.351365+00:00",
+  "last_checked_at": "2026-12-31T19:52:35.971914+00:00",
+  "last_collected_at": "2026-12-31T19:53:48.765743+00:00",
   "last_seen_at": "2026-12-31T15:00:29.407859+00:00",
   "ministry": "행정안전부",
   "mst": "287059",
   "name": "전남광주통합특별시 설치를 위한 특별법 시행령",
   "payload_law_id": "015157",
+  "prev_name": null,
   "promulgation_date": "20260623",
+  "sanity_hold": null,
   "status": "done",
-  "version_count": 2,
+  "version_count": 1,
   "version_signature": "ac06c5ec739349f2"
  },
  "law:eflaw:015162": {
