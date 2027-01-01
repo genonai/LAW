@@ -1025,13 +1025,14 @@
   "version_signature": "c0b09180dffbcbd9"
  },
  "law:eflaw:000106": {
+  "attempt_run": "01a2d227-4b1",
   "attempts": 0,
   "body_stats": {
    "articles": 47,
    "chars": 32001
   },
-  "collected_signature": "6004a78a06a94b22",
-  "content_hash": "aeecbca3b924dd0c72537e4733408dd33481eb1ca289f8bd7c3274f4f2dc8d46",
+  "collected_signature": "5d240ed15c7a19be",
+  "content_hash": "3a5452d6fa6b02d9c49f76090285f6fd014ee3e76cab4c47db7eeb178c479e94",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=270823&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "000106",
@@ -1041,8 +1042,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-23T01:46:29.880988+00:00",
-  "last_collected_at": "2026-09-23T01:47:21.937142+00:00",
+  "last_checked_at": "2027-01-01T16:48:41.389048+00:00",
+  "last_collected_at": "2027-01-01T16:53:12.206649+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "270823",
@@ -1050,8 +1051,9 @@
   "payload_law_id": "000106",
   "prev_name": null,
   "promulgation_date": "20250422",
-  "status": "pending",
-  "version_count": 3,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "5d240ed15c7a19be"
  },
  "law:eflaw:000110": {
@@ -26839,14 +26841,14 @@
   "version_signature": "0c0eea9a605f9d0f"
  },
  "law:eflaw:003305": {
-  "attempt_run": "01a23c9b-ef5",
+  "attempt_run": "01a2d227-4ac",
   "attempts": 0,
   "body_stats": {
    "articles": 52,
-   "chars": 32335
+   "chars": 31712
   },
-  "collected_signature": "9c6ee285df8654e0",
-  "content_hash": "169b467ce3ff82fa0db5a9b9d6d6df5c359c20b9fdf3c7bf36dbd4e7f402cc38",
+  "collected_signature": "8c83923d1a6774a9",
+  "content_hash": "2bdb54df6d0481e7edf87088a92904a9344054ffd7e70fa2e75ad9e76b8ad085",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292303&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "003305",
@@ -26856,8 +26858,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T15:53:02.797058+00:00",
-  "last_collected_at": "2026-12-03T16:04:35.901870+00:00",
+  "last_checked_at": "2027-01-01T16:48:43.090497+00:00",
+  "last_collected_at": "2027-01-01T16:49:40.754550+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "292303",
@@ -26866,7 +26868,7 @@
   "prev_name": null,
   "promulgation_date": "20261201",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "8c83923d1a6774a9"
  },
@@ -51608,14 +51610,14 @@
   "version_signature": "fb05bd84e6bca8db"
  },
  "law:eflaw:007021": {
-  "attempt_run": "01a2cd12-84d",
+  "attempt_run": "01a2d227-4aa",
   "attempts": 0,
   "body_stats": {
    "articles": 46,
    "chars": 28074
   },
-  "collected_signature": "718d2634899f733f",
-  "content_hash": "b591bfe2c02aa7bb6448c0e66725d356325a7ebfe5f870e7f5f5a07760a5231e",
+  "collected_signature": "a24ec99f701c5d3f",
+  "content_hash": "b08eff47a271fb5a93816155fd81f2ab587a1e8144ac9e99f64ba52e15b39a91",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294197&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "007021",
@@ -51625,8 +51627,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T17:07:56.989117+00:00",
-  "last_collected_at": "2026-12-31T17:09:19.276245+00:00",
+  "last_checked_at": "2027-01-01T16:48:42.328980+00:00",
+  "last_collected_at": "2027-01-01T16:50:04.180757+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "농촌진흥청",
@@ -51636,7 +51638,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "a24ec99f701c5d3f"
  },
@@ -51867,14 +51869,14 @@
   "version_signature": "2353ee7e5fbccb14"
  },
  "law:eflaw:007079": {
-  "attempt_run": "01a23c9b-ef0",
+  "attempt_run": "01a2d227-4ae",
   "attempts": 0,
   "body_stats": {
    "articles": 201,
    "chars": 90604
   },
-  "collected_signature": "dfdf2c69b8382830",
-  "content_hash": "fe5ac54af07a80f04d7aec25b37576e936782628a9d6d6d6e6465a05bdc260ea",
+  "collected_signature": "e6f6c6a5667aeb25",
+  "content_hash": "6e35e50a84d3ccfa53b72e165df319dd30c476f1f886fb74b551306b5698cb4f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292555&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "007079",
@@ -51884,8 +51886,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-03T15:53:02.243367+00:00",
-  "last_collected_at": "2026-12-03T16:06:50.884364+00:00",
+  "last_checked_at": "2027-01-01T16:48:44.337725+00:00",
+  "last_collected_at": "2027-01-01T16:57:07.669127+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "경찰청",
   "mst": "292555",
@@ -51894,8 +51896,8 @@
   "prev_name": null,
   "promulgation_date": "20261203",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "e6f6c6a5667aeb25"
  },
  "law:eflaw:007080": {
@@ -110606,14 +110608,14 @@
   "version_signature": "c0073130120eec51"
  },
  "law:eflaw:012301": {
-  "attempt_run": "01a2cd12-848",
+  "attempt_run": "01a2d227-4a8",
   "attempts": 0,
   "body_stats": {
    "articles": 30,
-   "chars": 8738
+   "chars": 8741
   },
-  "collected_signature": "32018f99ee1c25d6",
-  "content_hash": "0341f0e62f190a6e5b63a83a32bb1daf1935eb3f22e4aeae46b9cfcafaad89bd",
+  "collected_signature": "99ee95dac10c66b1",
+  "content_hash": "f5d976949cf23e1368adbe42bc248603ca7d53167d56b0b3a5b13c9db118c7d4",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293873&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "012301",
@@ -110623,8 +110625,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T17:07:52.906032+00:00",
-  "last_collected_at": "2026-12-31T17:10:08.602542+00:00",
+  "last_checked_at": "2027-01-01T16:48:40.372766+00:00",
+  "last_collected_at": "2027-01-01T16:50:43.453711+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "농림축산식품부",
   "mst": "293873",
@@ -110633,7 +110635,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "99ee95dac10c66b1"
  },
@@ -131378,14 +131380,14 @@
   "version_signature": "d71ace207b734d93"
  },
  "law:eflaw:014203": {
-  "attempt_run": "01a2cd12-84a",
+  "attempt_run": "01a2d227-4a6",
   "attempts": 0,
   "body_stats": {
    "articles": 65,
-   "chars": 32386
+   "chars": 32393
   },
-  "collected_signature": "dd1bdef7d16052f0",
-  "content_hash": "97024d593afe36b9e32f2e11daa3a524b698d7a26de3d1a36012ef39ad5f1ef5",
+  "collected_signature": "a62ae61180652c81",
+  "content_hash": "b54b673e22758566e48047a14162a0bc96766f39c3fa314cc6c40860b2c282de",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293877&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "014203",
@@ -131395,8 +131397,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T17:07:54.684208+00:00",
-  "last_collected_at": "2026-12-31T17:11:37.701042+00:00",
+  "last_checked_at": "2027-01-01T16:48:40.785128+00:00",
+  "last_collected_at": "2027-01-01T16:54:47.315773+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "293877",
@@ -131405,7 +131407,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "a62ae61180652c81"
  },
