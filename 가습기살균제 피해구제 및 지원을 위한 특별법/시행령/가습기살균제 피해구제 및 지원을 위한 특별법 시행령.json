@@ -9445,6 +9445,19 @@
       "source_version_uid": "012969:290591:20261008",
       "source_revision_type": "전부개정",
       "version_enforcement_date": "20261008"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37053",
+      "addendum_key": "2026123137053",
+      "content": "부칙(고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령) <제37053호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조 생략\n제3조(다른 법령의 개정) ① 가습기살균제 피해구제 및 지원을 위한 특별법 시행령 일부를 다음과 같이 개정한다.\n별표 4 제13호나목 중 \"월평균보수\"를 \"월 보수, 월평균보수\"로 한다.\n②부터 ⑪까지 생략",
+      "provision_id": "law:가습기살균제피해구제및지원을위한특별법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293685",
+      "source_version_uid": "012969:293685:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -9704,8 +9717,10 @@
   "provision_id": "law:가습기살균제피해구제및지원을위한특별법시행령#DOC",
   "addendum_provision_id": "law:가습기살균제피해구제및지원을위한특별법시행령#ADDENDUM",
   "amendment_provision_id": "law:가습기살균제피해구제및지원을위한특별법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "가습기살균제 피해구제 및 지원을 위한 특별법/시행령/가습기살균제 피해구제 및 지원을 위한 특별법 시행령.json"
 }
