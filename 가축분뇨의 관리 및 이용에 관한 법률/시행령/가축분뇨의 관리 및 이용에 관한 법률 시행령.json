@@ -2411,7 +2411,14 @@
         "changed": "N",
         "article_key": "0012031",
         "images": [],
-        "provision_id": "law:가축분뇨의관리및이용에관한법률시행령#JO0012_03"
+        "provision_id": "law:가축분뇨의관리및이용에관한법률시행령#JO0012_03",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제12조의3(방류수의 수질 등 검사기관) 법 제15조제5항 및 제18조의3제2항에서 \"대통령령으로 정하는 검사기관\"이란 각각 다음 각 호의 구분에 따른 기관을 말한다. <개정 2016.5.31, 2022.2.22, 2026.12.31>\n1. 방류수의 수질 검사기관\n가. 국립환경과학원\n나. 「보건환경연구원법」에 따른 보건환경연구원\n다. 유역환경청 또는 지방환경청\n라. 한국환경공단\n2. 퇴비ㆍ액비 검사기관\n가. 「농촌진흥법」 제3조에 따른 지방농촌진흥기관\n나. 「농촌진흥법」 제33조에 따른 한국농업기술진흥원\n다. 「한국농어촌공사법」에 따른 한국농어촌공사\n라. 한국환경공단\n3. 가축분뇨 고체연료 검사기관\n가. 국립환경과학원\n나. 한국환경공단\n다. 「산업기술혁신 촉진법」 제41조에 따른 한국산업기술시험원"
+          }
+        ]
       },
       {
         "article_no": "제12조의4",
@@ -5913,6 +5920,19 @@
       "source_version_uid": "010527:288401:20260728",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260728"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37050",
+      "addendum_key": "2026123137050",
+      "content": "부칙(농업발전기금법 시행령) <제37050호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(다른 법령의 개정) ① 생략\n② 가축분뇨의 관리 및 이용에 관한 법률 시행령 일부를 다음과 같이 개정한다.\n제12조의3제2호다목 중 \"「한국농어촌공사 및 농지관리기금법」\"을 \"「한국농어촌공사법」\"으로 한다.\n③부터 <88>까지 생략\n제3조 생략",
+      "provision_id": "law:가축분뇨의관리및이용에관한법률시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293819",
+      "source_version_uid": "010527:293819:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -6362,8 +6382,10 @@
   "provision_id": "law:가축분뇨의관리및이용에관한법률시행령#DOC",
   "addendum_provision_id": "law:가축분뇨의관리및이용에관한법률시행령#ADDENDUM",
   "amendment_provision_id": "law:가축분뇨의관리및이용에관한법률시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "가축분뇨의 관리 및 이용에 관한 법률/시행령/가축분뇨의 관리 및 이용에 관한 법률 시행령.json"
 }
