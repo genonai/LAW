@@ -23072,14 +23072,14 @@
   "version_signature": "418979eaf046d841"
  },
  "law:eflaw:002649": {
-  "attempt_run": "01a29e4a-b08",
+  "attempt_run": "01a2d1f4-33e",
   "attempts": 0,
   "body_stats": {
    "articles": 46,
-   "chars": 19774
+   "chars": 20187
   },
-  "collected_signature": "d57e8c4a97175e3d",
-  "content_hash": "694717a180d98673a14c6689e2e6b1060284be685e675688db369bf4f8864aa0",
+  "collected_signature": "ab4b09a841336bc3",
+  "content_hash": "9493b02db8e14188487b88b7246b159e4c23a6ed3d1b2540cf2102eb27ffc907",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292753&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "002649",
@@ -23089,8 +23089,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T15:07:04.987931+00:00",
-  "last_collected_at": "2026-12-22T15:11:06.363602+00:00",
+  "last_checked_at": "2027-01-01T15:52:54.798906+00:00",
+  "last_collected_at": "2027-01-01T15:57:19.706347+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "고용노동부",
   "mst": "292753",
@@ -23099,7 +23099,7 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "ab4b09a841336bc3"
  },
@@ -48882,14 +48882,14 @@
   "version_signature": "6f785b9051c895be"
  },
  "law:eflaw:006590": {
-  "attempt_run": "01a26078-5db",
+  "attempt_run": "01a2d1f4-337",
   "attempts": 0,
   "body_stats": {
    "articles": 97,
-   "chars": 40192
+   "chars": 40464
   },
-  "collected_signature": "b0f1a2fab05e919b",
-  "content_hash": "0248b208f50d4485440031ffd916977ab5e7ef33d0e6bf72fe46b6675a4764e0",
+  "collected_signature": "37fdd5aab2291cce",
+  "content_hash": "982fdea4018413d930534561dab1ed2fa34f816486f74a5c8646f18a65da7bfe",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292717&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "006590",
@@ -48899,8 +48899,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-10T15:00:31.587290+00:00",
-  "last_collected_at": "2026-12-10T15:08:12.252526+00:00",
+  "last_checked_at": "2027-01-01T15:52:55.699748+00:00",
+  "last_collected_at": "2027-01-01T15:58:51.957167+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "재정경제부,조달청",
   "mst": "292717",
@@ -48909,7 +48909,7 @@
   "prev_name": null,
   "promulgation_date": "20261210",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "37fdd5aab2291cce"
  },
@@ -77436,14 +77436,14 @@
   "version_signature": "b5133e76469bbeb8"
  },
  "law:eflaw:010161": {
-  "attempt_run": "01a1c605-ad1",
+  "attempt_run": "01a2d1f4-335",
   "attempts": 0,
   "body_stats": {
    "articles": 45,
    "chars": 17154
   },
-  "collected_signature": "e7db3a80134168b5",
-  "content_hash": "ea212589e756dd1c14e74534980cacec7061f715a9ee9066d8329ea039d64b02",
+  "collected_signature": "f8e31180fc32d87a",
+  "content_hash": "31381aa0b6fd49ceb6eaa0e3682502b84282fc79a8fde3425bcc7787bd0ab111",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=247155&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "010161",
@@ -77453,8 +77453,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-10T15:13:45.299142+00:00",
-  "last_collected_at": "2026-11-10T15:18:44.881790+00:00",
+  "last_checked_at": "2027-01-01T15:52:52.045908+00:00",
+  "last_collected_at": "2027-01-01T15:58:04.405015+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "247155",
@@ -77463,7 +77463,7 @@
   "prev_name": null,
   "promulgation_date": "20230103",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "f8e31180fc32d87a"
  },
@@ -94785,9 +94785,14 @@
   "version_signature": "21fc6952659d2223"
  },
  "law:eflaw:011273": {
+  "attempt_run": "01a2d1f4-33c",
   "attempts": 0,
-  "collected_signature": "11b4821c34e3a568",
-  "content_hash": "435d819620407333b182be2f9cf6378c02314f8830880a2070a99c11789bd7f3",
+  "body_stats": {
+   "articles": 62,
+   "chars": 20051
+  },
+  "collected_signature": "fecfe8e6a139108a",
+  "content_hash": "f945e9d412fa7619eaddfff5302f171c0b99bffbdc8b269a0e463b3f44f36ba6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289523&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "011273",
@@ -94795,17 +94800,20 @@
   "doc_type": "고용노동부령",
   "emitted_signature": "11b4821c34e3a568",
   "enforcement_date": "20270101",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-07T15:00:22.740432+00:00",
-  "last_collected_at": "2026-09-07T15:01:33.930073+00:00",
+  "last_checked_at": "2027-01-01T15:52:52.516983+00:00",
+  "last_collected_at": "2027-01-01T15:57:44.450692+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "고용노동부",
   "mst": "289523",
   "name": "국가기술자격법 시행규칙",
   "payload_law_id": "011273",
+  "prev_name": null,
   "promulgation_date": "20260907",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "fecfe8e6a139108a"
  },
  "law:eflaw:011276": {
@@ -103267,14 +103275,14 @@
   "version_signature": "58500e61c415b16d"
  },
  "law:eflaw:011779": {
-  "attempt_run": "01a2cce5-3bb",
+  "attempt_run": "01a2d1f4-339",
   "attempts": 0,
   "body_stats": {
    "articles": 50,
-   "chars": 19484
+   "chars": 19595
   },
-  "collected_signature": "d5675b340642c94f",
-  "content_hash": "fa33ab27d4b3ccea4f645c3f27de1a12ad3a76d801a0158143637bec37069532",
+  "collected_signature": "4a5a5bcd3a2633be",
+  "content_hash": "7f32e31624d28b83348685784495fac20d669e9f27488568093e06f41cae72b6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293809&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "011779",
@@ -103284,8 +103292,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T16:18:25.120207+00:00",
-  "last_collected_at": "2026-12-31T16:20:10.352645+00:00",
+  "last_checked_at": "2027-01-01T15:52:53.976849+00:00",
+  "last_collected_at": "2027-01-01T15:55:14.102528+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "교육부,행정안전부",
   "mst": "293809",
@@ -103294,7 +103302,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "4a5a5bcd3a2633be"
  },
@@ -103942,14 +103950,14 @@
   "version_signature": "6f13567f69c26a0e"
  },
  "law:eflaw:011811": {
-  "attempt_run": "01a2cce5-3c2",
+  "attempt_run": "01a2d1f4-33a",
   "attempts": 0,
   "body_stats": {
    "articles": 31,
-   "chars": 50632
+   "chars": 51846
   },
-  "collected_signature": "f873105172717857",
-  "content_hash": "30a99e83b57fc6add2792122d927cd779549f6572c4bda99c01a79fabb9a4cb2",
+  "collected_signature": "25ebd8cc25b447ac",
+  "content_hash": "24ed9a1816a59d08dc0adf53a5492c2b28ff3fe8127637db7da34959e8ed91b1",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294227&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "011811",
@@ -103959,8 +103967,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T16:18:28.331677+00:00",
-  "last_collected_at": "2026-12-31T16:20:13.863822+00:00",
+  "last_checked_at": "2027-01-01T15:52:53.214610+00:00",
+  "last_collected_at": "2027-01-01T15:54:07.798118+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "교육부",
   "mst": "294227",
@@ -103969,7 +103977,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "25ebd8cc25b447ac"
  },
