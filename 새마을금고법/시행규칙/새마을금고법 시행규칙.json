@@ -2227,6 +2227,19 @@
       "source_version_uid": "007398:272653:20250708",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20250708"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "00661",
+      "addendum_key": "2026123100661",
+      "content": "부칙 <제661호,2026.12.31>\n이 규칙은 2027년 1월 1일부터 시행한다.",
+      "provision_id": "law:새마을금고법시행규칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "294107",
+      "source_version_uid": "007398:294107:20270101",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -2623,8 +2636,10 @@
   "provision_id": "law:새마을금고법시행규칙#DOC",
   "addendum_provision_id": "law:새마을금고법시행규칙#ADDENDUM",
   "amendment_provision_id": "law:새마을금고법시행규칙#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "새마을금고법/시행규칙/새마을금고법 시행규칙.json"
 }
