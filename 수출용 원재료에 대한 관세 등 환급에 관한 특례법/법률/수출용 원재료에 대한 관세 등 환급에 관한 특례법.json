@@ -2763,10 +2763,10 @@
             "target_url": "https://www.law.go.kr/행정규칙/간이정액환급률표 개정고시",
             "resolve_method": "render",
             "source_provision_id": "law:수출용원재료에대한관세등환급에관한특례법#JO0013",
-            "reference_id": "admrul:간이정액환급률표개정고시#DOC",
+            "reference_id": "admrul:간이정액환급률표#DOC",
             "target_repo": "ADMRUL",
             "target_git_path_guess": "간이정액환급률표 개정고시/간이정액환급률표 개정고시.json",
-            "target_git_path": "간이정액환급률표 개정고시/간이정액환급률표 개정고시.json",
+            "target_git_path": "간이정액환급률표/간이정액환급률표.json",
             "target_source_repository": "ADMRUL",
             "target_doc_target": "admrul",
             "target_doc_kind": "행정규칙"
@@ -2852,7 +2852,11 @@
             "source_provision_id": "law:수출용원재료에대한관세등환급에관한특례법#JO0013",
             "reference_id": "admrul:간이정액환급률표#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "간이정액환급률표/간이정액환급률표.json"
+            "target_git_path_guess": "간이정액환급률표/간이정액환급률표.json",
+            "target_git_path": "간이정액환급률표/간이정액환급률표.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -6293,6 +6297,5 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "수출용 원재료에 대한 관세 등 환급에 관한 특례법/법률/수출용 원재료에 대한 관세 등 환급에 관한 특례법.json",
-  "_schlpub_id_suffix": "법률"
+  "git_path": "수출용 원재료에 대한 관세 등 환급에 관한 특례법/법률/수출용 원재료에 대한 관세 등 환급에 관한 특례법.json"
 }

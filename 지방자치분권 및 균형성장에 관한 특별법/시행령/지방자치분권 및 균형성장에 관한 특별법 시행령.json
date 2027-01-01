@@ -119,9 +119,28 @@
               "target_url": "https://www.law.go.kr/행정규칙/성장촉진지역 재지정 고시"
             },
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0002",
-            "reference_id": "admrul:성장촉진지역재지정고시#DOC",
+            "reference_id": "admrul:성장촉진지역재지정고시:admrul_2107040#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "성장촉진지역 재지정 고시/성장촉진지역 재지정 고시.json"
+            "target_git_path_guess": "성장촉진지역 재지정 고시/성장촉진지역 재지정 고시.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "성장촉진지역 재지정 고시/admrul_2001669/성장촉진지역 재지정 고시.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:성장촉진지역재지정고시:admrul_2001669#DOC",
+                "is_current": true,
+                "enforcement_date": "20190916"
+              },
+              {
+                "git_path": "성장촉진지역 재지정 고시/admrul_2107040/성장촉진지역 재지정 고시.json",
+                "source_repository": "ADMRUL",
+                "provision_id": "admrul:성장촉진지역재지정고시:admrul_2107040#DOC",
+                "is_current": true,
+                "enforcement_date": "20241112"
+              }
+            ],
+            "target_git_path": "성장촉진지역 재지정 고시/admrul_2107040/성장촉진지역 재지정 고시.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
@@ -157,7 +176,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0003",
             "reference_id": "admrul:인구감소지역및인구감소관심지역지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "인구감소지역 및 인구감소관심지역 지정 고시/인구감소지역 및 인구감소관심지역 지정 고시.json"
+            "target_git_path_guess": "인구감소지역 및 인구감소관심지역 지정 고시/인구감소지역 및 인구감소관심지역 지정 고시.json",
+            "target_git_path": "인구감소지역 및 인구감소관심지역 지정 고시/인구감소지역 및 인구감소관심지역 지정 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -178,7 +199,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0003",
             "reference_id": "admrul:인구감소지역지정변경고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "인구감소지역 지정 변경 고시/인구감소지역 지정 변경 고시.json"
+            "target_git_path_guess": "인구감소지역 지정 변경 고시/인구감소지역 지정 변경 고시.json",
+            "target_git_path": "인구감소지역 지정 변경 고시/인구감소지역 지정 변경 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -196,9 +219,13 @@
             "resolve_method": "delegation",
             "is_current_target": false,
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0003",
-            "reference_id": "admrul:인구감소관심지역지정고시#DOC",
+            "reference_id": "admrul:인구감소지역및인구감소관심지역지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "인구감소관심지역 지정 고시/인구감소관심지역 지정 고시.json"
+            "target_git_path_guess": "인구감소관심지역 지정 고시/인구감소관심지역 지정 고시.json",
+            "target_git_path": "인구감소지역 및 인구감소관심지역 지정 고시/인구감소지역 및 인구감소관심지역 지정 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "note": "[제목개정 2025.11.25]",
@@ -461,7 +488,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0018",
             "reference_id": "admrul:지역산업지원사업공통운영요령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지역산업지원사업 공통운영요령/지역산업지원사업 공통운영요령.json"
+            "target_git_path_guess": "지역산업지원사업 공통운영요령/지역산업지원사업 공통운영요령.json",
+            "target_git_path": "지역산업지원사업 공통운영요령/지역산업지원사업 공통운영요령.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
@@ -517,7 +546,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0020",
             "reference_id": "admrul:기회발전특구의지정운영등에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기회발전특구의 지정·운영 등에 관한 지침/기회발전특구의 지정·운영 등에 관한 지침.json"
+            "target_git_path_guess": "기회발전특구의 지정·운영 등에 관한 지침/기회발전특구의 지정·운영 등에 관한 지침.json",
+            "target_git_path": "기회발전특구의 지정·운영 등에 관한 지침/기회발전특구의 지정·운영 등에 관한 지침.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -563,7 +594,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0020",
             "reference_id": "admrul:기회발전특구의지정운영등에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기회발전특구의 지정·운영 등에 관한 지침/기회발전특구의 지정·운영 등에 관한 지침.json"
+            "target_git_path_guess": "기회발전특구의 지정·운영 등에 관한 지침/기회발전특구의 지정·운영 등에 관한 지침.json",
+            "target_git_path": "기회발전특구의 지정·운영 등에 관한 지침/기회발전특구의 지정·운영 등에 관한 지침.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -589,7 +622,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0020",
             "reference_id": "admrul:기회발전특구의지정운영등에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기회발전특구의 지정·운영 등에 관한 지침/기회발전특구의 지정·운영 등에 관한 지침.json"
+            "target_git_path_guess": "기회발전특구의 지정·운영 등에 관한 지침/기회발전특구의 지정·운영 등에 관한 지침.json",
+            "target_git_path": "기회발전특구의 지정·운영 등에 관한 지침/기회발전특구의 지정·운영 등에 관한 지침.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
@@ -653,7 +688,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0023",
             "reference_id": "admrul:지방자치단체의지방투자기업유치에대한국가의재정자금지원기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준/지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준.json"
+            "target_git_path_guess": "지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준/지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준.json",
+            "target_git_path": "지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준/지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -674,7 +711,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0023",
             "reference_id": "admrul:지방자치단체의지방투자기업유치에대한국가의재정자금지원기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준/지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준.json"
+            "target_git_path_guess": "지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준/지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준.json",
+            "target_git_path": "지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준/지방자치단체의 지방투자기업 유치에 대한 국가의 재정자금 지원기준.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
@@ -766,7 +805,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0028",
             "reference_id": "admrul:국가혁신융복합단지의지정및육성에관한기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국가혁신융복합단지의 지정 및 육성에 관한 기준/국가혁신융복합단지의 지정 및 육성에 관한 기준.json"
+            "target_git_path_guess": "국가혁신융복합단지의 지정 및 육성에 관한 기준/국가혁신융복합단지의 지정 및 육성에 관한 기준.json",
+            "target_git_path": "국가혁신융복합단지의 지정 및 육성에 관한 기준/국가혁신융복합단지의 지정 및 육성에 관한 기준.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
@@ -802,7 +843,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0029",
             "reference_id": "admrul:지역혁신융복합단지지정(변경)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지역혁신융복합단지 지정(변경)/지역혁신융복합단지 지정(변경).json"
+            "target_git_path_guess": "지역혁신융복합단지 지정(변경)/지역혁신융복합단지 지정(변경).json",
+            "target_git_path": "지역혁신융복합단지 지정(변경)/지역혁신융복합단지 지정(변경).json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
@@ -852,7 +895,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0031",
             "reference_id": "admrul:국가혁신융복합단지의지정및육성에관한기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국가혁신융복합단지의 지정 및 육성에 관한 기준/국가혁신융복합단지의 지정 및 육성에 관한 기준.json"
+            "target_git_path_guess": "국가혁신융복합단지의 지정 및 육성에 관한 기준/국가혁신융복합단지의 지정 및 육성에 관한 기준.json",
+            "target_git_path": "국가혁신융복합단지의 지정 및 육성에 관한 기준/국가혁신융복합단지의 지정 및 육성에 관한 기준.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
@@ -888,7 +933,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0032",
             "reference_id": "admrul:상생형지역일자리의선정기준및절차등에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "상생형지역일자리의 선정 기준 및 절차 등에 관한 고시/상생형지역일자리의 선정 기준 및 절차 등에 관한 고시.json"
+            "target_git_path_guess": "상생형지역일자리의 선정 기준 및 절차 등에 관한 고시/상생형지역일자리의 선정 기준 및 절차 등에 관한 고시.json",
+            "target_git_path": "상생형지역일자리의 선정 기준 및 절차 등에 관한 고시/상생형지역일자리의 선정 기준 및 절차 등에 관한 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -909,7 +956,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0032",
             "reference_id": "admrul:상생형지역일자리의선정기준및절차등에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "상생형지역일자리의 선정 기준 및 절차 등에 관한 고시/상생형지역일자리의 선정 기준 및 절차 등에 관한 고시.json"
+            "target_git_path_guess": "상생형지역일자리의 선정 기준 및 절차 등에 관한 고시/상생형지역일자리의 선정 기준 및 절차 등에 관한 고시.json",
+            "target_git_path": "상생형지역일자리의 선정 기준 및 절차 등에 관한 고시/상생형지역일자리의 선정 기준 및 절차 등에 관한 고시.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
@@ -1043,7 +1092,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0040",
             "reference_id": "admrul:상생형지역일자리의선정기준및절차등에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "상생형지역일자리의 선정 기준 및 절차 등에 관한 고시/상생형지역일자리의 선정 기준 및 절차 등에 관한 고시.json"
+            "target_git_path_guess": "상생형지역일자리의 선정 기준 및 절차 등에 관한 고시/상생형지역일자리의 선정 기준 및 절차 등에 관한 고시.json",
+            "target_git_path": "상생형지역일자리의 선정 기준 및 절차 등에 관한 고시/상생형지역일자리의 선정 기준 및 절차 등에 관한 고시.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
@@ -1093,7 +1144,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0042",
             "reference_id": "admrul:지역발전투자협약운영지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지역발전투자협약 운영지침/지역발전투자협약 운영지침.json"
+            "target_git_path_guess": "지역발전투자협약 운영지침/지역발전투자협약 운영지침.json",
+            "target_git_path": "지역발전투자협약 운영지침/지역발전투자협약 운영지침.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[전문개정 2026.12.1]",
@@ -1203,7 +1256,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0044_02",
             "reference_id": "admrul:지방자치분권및지역균형발전에관한특별법시행령제44조의2제1항의출자대상범위에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시/지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시.json"
+            "target_git_path_guess": "지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시/지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시.json",
+            "target_git_path": "지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시/지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1224,7 +1279,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0044_02",
             "reference_id": "admrul:지방자치분권및지역균형발전에관한특별법시행령제44조의2제1항의출자대상범위에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시/지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시.json"
+            "target_git_path_guess": "지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시/지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시.json",
+            "target_git_path": "지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시/지방자치분권 및 지역균형발전에 관한 특별법 시행령 제44조의2제1항의 출자 대상 범위에 관한 고시.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2024.1.16]",
@@ -1261,7 +1318,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0044_03",
             "reference_id": "admrul:지방우대지수운영및관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지방우대지수 운영 및 관리 규정/지방우대지수 운영 및 관리 규정.json"
+            "target_git_path_guess": "지방우대지수 운영 및 관리 규정/지방우대지수 운영 및 관리 규정.json",
+            "target_git_path": "지방우대지수 운영 및 관리 규정/지방우대지수 운영 및 관리 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2026.10.27]",
@@ -1799,7 +1858,9 @@
             "source_provision_id": "law:지방자치분권및균형성장에관한특별법시행령#JO0080",
             "reference_id": "admrul:지역균형발전특별회계융자금지원조건#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지역균형발전특별회계 융자금 지원조건/지역균형발전특별회계 융자금 지원조건.json"
+            "target_git_path_guess": "지역균형발전특별회계 융자금 지원조건/지역균형발전특별회계 융자금 지원조건.json",
+            "target_git_path": "지역균형발전특별회계 융자금 지원조건/지역균형발전특별회계 융자금 지원조건.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "타법개정",
