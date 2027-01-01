@@ -8975,7 +8975,14 @@
         "changed": "N",
         "article_key": "0050001",
         "images": [],
-        "provision_id": "law:전기사업법#JO0050"
+        "provision_id": "law:전기사업법#JO0050",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제50조(기금의 조성)\n① 기금은 다음 각 호의 재원으로 조성한다. <개정 2010.4.12, 2026.3.17, 2026.9.15>\n1. 제51조에 따른 부담금 및 가산금\n2. 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제12조의6제1항에 따른 과징금\n2의2. 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제12조의17제1항에 따른 보급대체이행금\n2의3. 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제12조의18제1항에 따른 과징금\n3. 기금을 운용하여 생긴 수익금\n4. 대통령령으로 정하는 수입금\n② 기후에너지환경부장관은 제1항에 따라 조성된 재원 외에 기금의 부담으로 다른 기금 등으로부터 자금을 차입할 수 있다. <개정 2013.3.23, 2014.1.1, 2025.10.1, 2026.12.22>\n③ 기후에너지환경부장관은 제2항에 따라 자금을 차입하는 경우에는 미리 기획예산처장관과 협의하여야 한다. <개정 2013.3.23, 2025.10.1>"
+          }
+        ]
       },
       {
         "article_no": "제51조",
@@ -14733,6 +14740,19 @@
       "source_version_uid": "001854:289751:20261216",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20261216"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "22160",
+      "addendum_key": "2026122222160",
+      "content": "부칙(기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법) <제22160호,2026.12.22>\n제1조(시행일) 이 법은 2027년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제8조까지 생략\n제9조(다른 법률의 개정) ①부터 ⑤까지 생략\n⑥ 전기사업법 일부를 다음과 같이 개정한다.\n제50조제2항 중 \"에너지 및 자원사업 특별회계 또는 다른 기금 등으로부터 자금을 차입할 수 있다\"를 \"다른 기금 등으로부터 자금을 차입할 수 있다\"로 한다.\n⑦부터 ⑩까지 생략",
+      "provision_id": "law:전기사업법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292955",
+      "source_version_uid": "001854:292955:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -14771,8 +14791,10 @@
   "provision_id": "law:전기사업법#DOC",
   "addendum_provision_id": "law:전기사업법#ADDENDUM",
   "amendment_provision_id": "law:전기사업법#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "전기사업법/법률/전기사업법.json"
 }
