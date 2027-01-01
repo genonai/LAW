@@ -4893,8 +4893,14 @@
   "version_signature": "31401f7790c81a3d"
  },
  "law:eflaw:000646": {
-  "collected_signature": "06696715502bc3ca",
-  "content_hash": "e0daeeccb1580e847e6e34b722247f217f9a75599a1a6a84724ff1645835d0ec",
+  "attempt_run": "01a2d206-704",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 5,
+   "chars": 556
+  },
+  "collected_signature": "04fcdbefdcea93d3",
+  "content_hash": "d0a06e442e168d81788277366e2a4bfbe4b8951fb87c2ea05863fb4e9d6f6b1d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294267&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "000646",
@@ -4902,16 +4908,19 @@
   "doc_type": "법률",
   "emitted_signature": "06696715502bc3ca",
   "enforcement_date": "20270101",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-22T22:43:31.890920+00:00",
-  "last_collected_at": "2026-08-22T22:43:55.537649+00:00",
+  "last_checked_at": "2027-01-01T16:12:50.199608+00:00",
+  "last_collected_at": "2027-01-01T16:13:56.238734+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "재정경제부",
   "mst": "294267",
   "name": "국세와 지방세의 조정 등에 관한 법률",
   "payload_law_id": "000646",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "04fcdbefdcea93d3"
  },
@@ -13759,14 +13768,14 @@
   "version_signature": "4c606ecf64e89619"
  },
  "law:eflaw:001585": {
-  "attempt_run": "01a29e57-5d0",
+  "attempt_run": "01a2d206-702",
   "attempts": 0,
   "body_stats": {
    "articles": 121,
-   "chars": 49267
+   "chars": 49832
   },
-  "collected_signature": "4f3a9884a1396244",
-  "content_hash": "d8278550f60317557755d79f55ac3cc56231e856a31ad454232f3e05f8db5e5f",
+  "collected_signature": "69c42205a917030a",
+  "content_hash": "dae9434f7292bba68e91b39dedf43b1e5ddf09a7d117b7a0cc25e4c5dd04a502",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292763&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "001585",
@@ -13776,8 +13785,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T15:21:00.228940+00:00",
-  "last_collected_at": "2026-12-22T15:25:17.348097+00:00",
+  "last_checked_at": "2027-01-01T16:12:51.520815+00:00",
+  "last_collected_at": "2027-01-01T16:13:33.342909+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "재정경제부",
   "mst": "292763",
@@ -13786,19 +13795,19 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "69c42205a917030a"
  },
  "law:eflaw:001586": {
-  "attempt_run": "01a29e57-5d2",
+  "attempt_run": "01a2d206-6fb",
   "attempts": 0,
   "body_stats": {
    "articles": 143,
-   "chars": 100259
+   "chars": 100858
   },
-  "collected_signature": "969fc0b4e4ba25b0",
-  "content_hash": "c5e67f0bfbdb8e92e9fbc7903efda31290130e63da933c43249c55f6cd633b0f",
+  "collected_signature": "800630506dd6a69a",
+  "content_hash": "a5c2d632e7e55b8b3185a63a1938b24dc45a14e993b7568fefd97a69cbe8d9ea",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292967&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "001586",
@@ -13808,8 +13817,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T15:21:01.905496+00:00",
-  "last_collected_at": "2026-12-22T15:27:33.621764+00:00",
+  "last_checked_at": "2027-01-01T16:12:47.185904+00:00",
+  "last_collected_at": "2027-01-01T16:14:19.255102+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "재정경제부",
   "mst": "292967",
@@ -13818,8 +13827,8 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 9,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "800630506dd6a69a"
  },
  "law:eflaw:001587": {
@@ -16704,13 +16713,14 @@
   "version_signature": "4128f46f1a045e1a"
  },
  "law:eflaw:001781": {
+  "attempt_run": "01a2d206-6fd",
   "attempts": 0,
   "body_stats": {
    "articles": 164,
-   "chars": 69009
+   "chars": 69916
   },
-  "collected_signature": "12887f98d5159d13",
-  "content_hash": "43c59de17a920be24e90f84f5bb7bd09e485767bdcc52ba16882a240de0ad690",
+  "collected_signature": "cbdd33c3f68522cc",
+  "content_hash": "08bd6aa1eee42e3f881284fe033c5d0662475fa5acea724446c3a1b340d4d8f6",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=291347&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "001781",
@@ -16720,8 +16730,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-20T15:12:54.060532+00:00",
-  "last_collected_at": "2026-10-20T15:17:50.431961+00:00",
+  "last_checked_at": "2027-01-01T16:12:48.958414+00:00",
+  "last_collected_at": "2027-01-01T16:17:07.979913+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "보건복지부",
   "mst": "291347",
@@ -16729,8 +16739,9 @@
   "payload_law_id": "001781",
   "prev_name": null,
   "promulgation_date": "20261020",
-  "status": "pending",
-  "version_count": 5,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "cbdd33c3f68522cc"
  },
  "law:eflaw:001783": {
@@ -23783,14 +23794,14 @@
   "version_signature": "22468285a529de82"
  },
  "law:eflaw:002833": {
-  "attempt_run": "01a2c279-005",
+  "attempt_run": "01a2d206-706",
   "attempts": 0,
   "body_stats": {
    "articles": 161,
-   "chars": 64440
+   "chars": 64446
   },
-  "collected_signature": "98a472f728ea3f77",
-  "content_hash": "00fe0a84b3bc9af64b553bdd8837340df562dfd2296b6d9764567d474e25774f",
+  "collected_signature": "0ac89ce2b84654a0",
+  "content_hash": "222a492b43ed457fc55132ab7722a84e2d24aa912edf5218fad9f02d6ab910df",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293449&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "002833",
@@ -23800,8 +23811,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T15:44:01.778199+00:00",
-  "last_collected_at": "2026-12-29T15:52:04.637576+00:00",
+  "last_checked_at": "2027-01-01T16:12:48.189547+00:00",
+  "last_collected_at": "2027-01-01T16:19:02.222985+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "보건복지부",
   "mst": "293449",
@@ -23810,7 +23821,7 @@
   "prev_name": null,
   "promulgation_date": "20261229",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "0ac89ce2b84654a0"
  },
@@ -49540,14 +49551,14 @@
   "version_signature": "27f72279d3267601"
  },
  "law:eflaw:006709": {
-  "attempt_run": "01a2cce9-6b2",
+  "attempt_run": "01a2d206-700",
   "attempts": 0,
   "body_stats": {
    "articles": 72,
-   "chars": 24693
+   "chars": 25921
   },
-  "collected_signature": "c30534f514a3f3f7",
-  "content_hash": "a0a779576c5a2b661357af281cdb35e8eb1f0bdf4875905b244bd033838d9b8e",
+  "collected_signature": "5d70707b3b743e98",
+  "content_hash": "9aedccc882ed570d6fb0b415682077f00ad13c69dc65c4ff0e69cc7bbad5e007",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294117&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "006709",
@@ -49557,8 +49568,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T16:23:03.355216+00:00",
-  "last_collected_at": "2026-12-31T16:28:01.356980+00:00",
+  "last_checked_at": "2027-01-01T16:12:47.631239+00:00",
+  "last_collected_at": "2027-01-01T16:14:15.570942+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "보건복지부",
   "mst": "294117",
@@ -49567,7 +49578,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "5d70707b3b743e98"
  },
