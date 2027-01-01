@@ -13430,14 +13430,14 @@
   "version_signature": "49ff86d10259b9b0"
  },
  "law:eflaw:001556": {
-  "attempt_run": "01a29e4a-b0a",
+  "attempt_run": "01a2d1ea-306",
   "attempts": 0,
   "body_stats": {
    "articles": 427,
-   "chars": 209948
+   "chars": 212154
   },
-  "collected_signature": "4231fbbc7610d243",
-  "content_hash": "ead3fb2fa49e77dd76b30228dca9af70acfe32dd7a663655afd0912a5222ed7e",
+  "collected_signature": "b776733b4ae17077",
+  "content_hash": "bd7c619563eda2e2f6feb2f6241b9a828d2c2ab433e16969f5093c3fdfdf25bf",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294263&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "001556",
@@ -13447,8 +13447,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T15:07:06.989929+00:00",
-  "last_collected_at": "2026-12-22T15:20:06.987399+00:00",
+  "last_checked_at": "2027-01-01T15:41:55.972701+00:00",
+  "last_collected_at": "2027-01-01T15:49:53.668917+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "재정경제부",
   "mst": "294263",
@@ -13457,8 +13457,8 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 5,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "b776733b4ae17077"
  },
  "law:eflaw:001561": {
@@ -67188,14 +67188,14 @@
   "version_signature": "56864847262e846b"
  },
  "law:eflaw:009451": {
-  "attempt_run": "01a2ccce-d54",
+  "attempt_run": "01a2d1ea-308",
   "attempts": 0,
   "body_stats": {
    "articles": 64,
-   "chars": 30113
+   "chars": 30119
   },
-  "collected_signature": "f91e61d4996b8b20",
-  "content_hash": "927da3569971cde0aa1a000ed51dbd78663fdee8ff725df9dfb739049f5d9468",
+  "collected_signature": "b2bc984bea0a57dc",
+  "content_hash": "1c647b5d379ac2f58d4541f2c5f7a4c762f068f548927cf27469eb4c407545f0",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293839&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "009451",
@@ -67205,8 +67205,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T15:53:57.801321+00:00",
-  "last_collected_at": "2026-12-31T15:58:33.896144+00:00",
+  "last_checked_at": "2027-01-01T15:41:58.706188+00:00",
+  "last_collected_at": "2027-01-01T15:42:43.231376+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "293839",
@@ -67215,7 +67215,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "b2bc984bea0a57dc"
  },
@@ -94809,14 +94809,14 @@
   "version_signature": "fecfe8e6a139108a"
  },
  "law:eflaw:011276": {
-  "attempt_run": "01a2ccdd-834",
+  "attempt_run": "01a2d1ea-30b",
   "attempts": 0,
   "body_stats": {
    "articles": 22,
-   "chars": 11435
+   "chars": 11442
   },
-  "collected_signature": "de45915bf17e338f",
-  "content_hash": "84d506d7f9cada84cbb69efe26ef1b4234e0721d01fe400b04ef1ad71522efb4",
+  "collected_signature": "2a4aff7d174506bb",
+  "content_hash": "3f21f279e788c5e448e1b02cb49d209eef4dee9b5321436fdf9252ba19a400b9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293841&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "011276",
@@ -94826,8 +94826,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T16:10:00.460189+00:00",
-  "last_collected_at": "2026-12-31T16:12:48.548217+00:00",
+  "last_checked_at": "2027-01-01T15:41:56.389101+00:00",
+  "last_collected_at": "2027-01-01T15:44:03.378347+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:40.907727+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
@@ -94838,7 +94838,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "2a4aff7d174506bb"
  },
@@ -117914,14 +117914,14 @@
   "version_signature": "de12c7c8679e1085"
  },
  "law:eflaw:012923": {
-  "attempt_run": "01a2ccdd-837",
+  "attempt_run": "01a2d1ea-30f",
   "attempts": 0,
   "body_stats": {
    "articles": 36,
    "chars": 87648
   },
-  "collected_signature": "b1a8eff7a7613f7f",
-  "content_hash": "7ba8182710408385270000b5c6ea32e66c9ec61d15b2bb0cc1ae407038ac708d",
+  "collected_signature": "2856d2eadaa0aef6",
+  "content_hash": "64d2b0deb710b4587aff57cce50a6fffa442f9d2a6dbed3f0c28e6d9c5df0224",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294115&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "012923",
@@ -117931,8 +117931,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T16:10:00.905536+00:00",
-  "last_collected_at": "2026-12-31T16:12:03.338739+00:00",
+  "last_checked_at": "2027-01-01T15:41:57.579668+00:00",
+  "last_collected_at": "2027-01-01T15:43:49.682109+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "과학기술정보통신부",
   "mst": "294115",
@@ -117941,7 +117941,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "2856d2eadaa0aef6"
  },
@@ -148307,14 +148307,14 @@
   "version_signature": "5bf40bd26e9c7702"
  },
  "law:eflaw:015280": {
-  "attempt_run": "01a29e4a-b13",
+  "attempt_run": "01a2d1ea-30d",
   "attempts": 0,
   "body_stats": {
    "articles": 20,
    "chars": 4026
   },
   "collected_signature": "f47e6fcb2051479d",
-  "content_hash": "b37268d2bb8caeeb29a1d506ef535cd69fb77683e461562049055443c146cb00",
+  "content_hash": "a6e0c92bbc64f7c036f695913bb372b2b37f5449bcc88bb8d70c5f83f1c72675",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292759&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "015280",
@@ -148324,8 +148324,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-22T15:07:05.979099+00:00",
-  "last_collected_at": "2026-12-22T15:07:10.450930+00:00",
+  "last_checked_at": "2027-01-01T15:42:00.452665+00:00",
+  "last_collected_at": "2027-01-01T15:42:44.483734+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "기획예산처",
   "mst": "292759",
@@ -148334,7 +148334,7 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "f47e6fcb2051479d"
  },
@@ -148595,14 +148595,14 @@
   "version_signature": "36cd4cae0680b83e"
  },
  "law:eflaw:015305": {
-  "attempt_run": "01a2c777-bbe",
+  "attempt_run": "01a2d1ea-311",
   "attempts": 0,
   "body_stats": {
    "articles": 12,
    "chars": 4986
   },
   "collected_signature": "42cae86b6912673d",
-  "content_hash": "35f0b280710c6468b52a71e19cf930d329adbb55f6f41ad8499da3190615553a",
+  "content_hash": "c0152085187439d3f839a450bc89d3dbc0fed6ab31d286db9105e20340939a36",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293775&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "015305",
@@ -148612,8 +148612,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-30T15:00:45.814560+00:00",
-  "last_collected_at": "2026-12-30T15:00:50.502578+00:00",
+  "last_checked_at": "2027-01-01T15:41:56.945404+00:00",
+  "last_collected_at": "2027-01-01T15:42:32.736443+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "기획예산처",
   "mst": "293775",
@@ -148622,7 +148622,7 @@
   "prev_name": null,
   "promulgation_date": "20261230",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "42cae86b6912673d"
  },
