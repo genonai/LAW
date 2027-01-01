@@ -294,7 +294,14 @@
         "changed": "N",
         "article_key": "0002001",
         "images": [],
-        "provision_id": "law:산림재난방지법시행령#JO0002"
+        "provision_id": "law:산림재난방지법시행령#JO0002",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제2조(정의)\n① 「산림재난방지법」(이하 \"법\"이라 한다) 제2조제6호에서 \"대통령령으로 정하는 지역\"이란 법 제4조 각 호의 구분에 따른 지역을 말한다.\n② 법 제2조제11호에서 \"중앙행정기관과 그 소속기관 등 대통령령으로 정하는 기관\"이란 다음 각 호의 기관을 말한다. <개정 2026.12.31>\n1. 「정부조직법」에 따른 행정각부, 기획예산처 및 국무조정실\n2. 대검찰청, 경찰청, 소방청, 국가유산청, 농촌진흥청, 기상청 및 해양경찰청\n3. 육군본부, 해군본부 및 공군본부\n4. 다음 각 목의 기관\n가. 법 제58조에 따른 한국산림재난안전기술공단\n나. 「국립공원공단법」에 따른 국립공원공단\n다. 「한국농어촌공사법」에 따른 한국농어촌공사\n라. 「한국수자원공사법」에 따른 한국수자원공사\n마. 「한국전력공사법」에 따른 한국전력공사\n바. 「한국도로공사법」에 따른 한국도로공사\n사. 「한국철도공사법」에 따른 한국철도공사\n5. 「산림조합법」 제2조제2호에 따른 지역조합 및 같은 조 제4호에 따른 중앙회\n6. 그 밖에 산림청장이 산림재난방지를 위하여 특별히 필요하다고 인정하여 고시하는 기관ㆍ단체"
+          }
+        ]
       },
       {
         "article_no": "제3조",
@@ -7505,6 +7512,19 @@
       "source_version_uid": "015039:291873:20261113",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20261113"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37050",
+      "addendum_key": "2026123137050",
+      "content": "부칙(농업발전기금법 시행령) <제37050호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(다른 법령의 개정) ①부터 <44>까지 생략\n<45> 산림재난방지법 시행령 일부를 다음과 같이 개정한다.\n제2조제2항제4호다목 중 \"「한국농어촌공사 및 농지관리기금법」\"을 \"「한국농어촌공사법」\"으로 한다.\n<46>부터 <88>까지 생략\n제3조 생략",
+      "provision_id": "law:산림재난방지법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293905",
+      "source_version_uid": "015039:293905:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -7771,8 +7791,10 @@
   "provision_id": "law:산림재난방지법시행령#DOC",
   "addendum_provision_id": "law:산림재난방지법시행령#ADDENDUM",
   "amendment_provision_id": "law:산림재난방지법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "산림재난방지법/시행령/산림재난방지법 시행령.json"
 }
