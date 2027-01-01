@@ -348,7 +348,14 @@
         "article_key": "0006001",
         "moved": "000000",
         "images": [],
-        "provision_id": "law:고등평생교육지원특별회계법#JO0006"
+        "provision_id": "law:고등평생교육지원특별회계법#JO0006",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제6조(일반회계로부터의 전입)\n① 정부는 「교육세법」에 따른 교육세 중 해당 회계연도의 예산으로 정하는 금액을 일반회계로부터 특별회계에 전입한다.\n② 제1항에 따른 전입금은 다음 각 호의 금액을 합산한 것으로 한다. <개정 2026.12.22>\n1. 「교육세법」 제3조제1호에 따른 금융ㆍ보험업자에 대하여 부과ㆍ징수되는 교육세 세입 예산액\n2. 「교육세법」 제3조제2호부터 제4호까지에 따른 납세의무자에 대하여 부과ㆍ징수되는 교육세 세입 예산액의 100분의 40에 해당하는 금액\n③ 정부는 제5조의 사업을 위하여 제1항의 전입금 외에 예산에서 정하는 금액을 일반회계로부터 특별회계에 전입한다."
+          }
+        ]
       },
       {
         "article_no": "제7조",
@@ -525,6 +532,19 @@
       "source_version_uid": "014385:280425:20260101",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260101"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "22154",
+      "addendum_key": "2026122222154",
+      "content": "부칙 <제22154호,2026.12.22>\n이 법은 2027년 1월 1일부터 시행한다.",
+      "provision_id": "law:고등평생교육지원특별회계법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292837",
+      "source_version_uid": "014385:292837:20270101",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -559,8 +579,10 @@
   "provision_id": "law:고등평생교육지원특별회계법#DOC",
   "addendum_provision_id": "law:고등평생교육지원특별회계법#ADDENDUM",
   "amendment_provision_id": "law:고등평생교육지원특별회계법#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "고등ㆍ평생교육지원특별회계법/법률/고등ㆍ평생교육지원특별회계법.json"
 }
