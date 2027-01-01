@@ -375,7 +375,14 @@
         "changed": "N",
         "article_key": "0005001",
         "images": [],
-        "provision_id": "law:방조제관리법시행령#JO0005"
+        "provision_id": "law:방조제관리법시행령#JO0005",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제5조(관리대행자) 법 제6조제2항에 따라 국가 또는 지방자치단체의 관리방조제 관리업무를 대행할 수 있는 단체(이하 \"관리대행자\"라 한다)는 다음 각 호의 구분에 따른다. <개정 2026.12.31>\n1. 관리방조제로 보호되는 농경지가 「한국농어촌공사법」 제3조에 따른 한국농어촌공사(이하 \"한국농어촌공사\"라 한다)의 관리지역 안에 있는 경우: 한국농어촌공사\n2. 관리방조제로 보호되는 농경지가 한국농어촌공사의 관리지역 밖에 있는 경우: 그 농경지를 관할하는 시ㆍ군ㆍ자치구\n3. 관리방조제로 보호되는 농경지가 한국농어촌공사의 관리지역 안과 밖에 걸쳐 있는 경우: 더 넓은 농경지를 그 관리지역 또는 그 관할지역으로 하는 한국농어촌공사 또는 시ㆍ군ㆍ자치구"
+          }
+        ]
       },
       {
         "article_no": "제6조",
@@ -939,6 +946,19 @@
       "source_version_uid": "003588:255187:20231010",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20231010"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37050",
+      "addendum_key": "2026123137050",
+      "content": "부칙(농업발전기금법 시행령) <제37050호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(다른 법령의 개정) ①부터 <38>까지 생략\n<39> 방조제 관리법 시행령 일부를 다음과 같이 개정한다.\n제5조제1호 중 \"「한국농어촌공사 및 농지관리기금법」\"을 \"「한국농어촌공사법」\"으로 한다.\n<40>부터 <88>까지 생략\n제3조 생략",
+      "provision_id": "law:방조제관리법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293893",
+      "source_version_uid": "003588:293893:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -974,8 +994,10 @@
   "provision_id": "law:방조제관리법시행령#DOC",
   "addendum_provision_id": "law:방조제관리법시행령#ADDENDUM",
   "amendment_provision_id": "law:방조제관리법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "방조제 관리법/시행령/방조제 관리법 시행령.json"
 }
