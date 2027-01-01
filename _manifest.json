@@ -739,14 +739,14 @@
   "version_signature": "8c06a5b08830945a"
  },
  "law:eflaw:000074": {
-  "attempt_run": "01a1b3ba-96c",
+  "attempt_run": "01a2d39c-360",
   "attempts": 0,
   "body_stats": {
    "articles": 56,
-   "chars": 13223
+   "chars": 13234
   },
-  "collected_signature": "cf0d1d8a1b53777c",
-  "content_hash": "22dd459b1d5fc8c04d85e9d4c54b4fd7b84a360b15cbfc4dfbb5d88029698efe",
+  "collected_signature": "c51bcbeba8e805d1",
+  "content_hash": "462628e7b67fcef91523e48c9066a4dff32dc6f581ad7764e2dc6fd891a3eb03",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286977&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "000074",
@@ -756,8 +756,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T01:58:35.464990+00:00",
-  "last_collected_at": "2026-11-07T02:00:23.436499+00:00",
+  "last_checked_at": "2027-01-01T23:36:02.811228+00:00",
+  "last_collected_at": "2027-01-01T23:37:18.949838+00:00",
   "last_git_error": "disk-full git 손상 복구: 미커밋 → 재수집",
   "last_git_error_at": "2026-08-26T07:01:25.913045+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
@@ -768,7 +768,7 @@
   "prev_name": null,
   "promulgation_date": "20260616",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "c51bcbeba8e805d1"
  },
@@ -1521,14 +1521,14 @@
   "version_signature": "8a2925c5395a2bb8"
  },
  "law:eflaw:000150": {
-  "attempt_run": "01a2c388-fbd",
+  "attempt_run": "01a2d39c-357",
   "attempts": 0,
   "body_stats": {
    "articles": 30,
-   "chars": 4901
+   "chars": 4846
   },
-  "collected_signature": "487a12bc5bb8f037",
-  "content_hash": "22dffb0511541926da42bef144681fefe142a644d4b56b1dd9ad8b2495644a6c",
+  "collected_signature": "015065cc11f7cbb7",
+  "content_hash": "b25d1aee9fda78b9b2fc7326f5082c2fce9fce57803a4ac2afc1a69a949f506d",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292979&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "000150",
@@ -1538,8 +1538,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T20:41:05.596944+00:00",
-  "last_collected_at": "2026-12-29T20:42:10.732140+00:00",
+  "last_checked_at": "2027-01-01T23:35:59.977979+00:00",
+  "last_collected_at": "2027-01-01T23:36:47.542671+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "고용노동부",
@@ -1549,7 +1549,7 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "015065cc11f7cbb7"
  },
@@ -3182,14 +3182,14 @@
   "version_signature": "4c97becd4a816fd8"
  },
  "law:eflaw:000303": {
-  "attempt_run": "01a2c388-fba",
+  "attempt_run": "01a2d39c-35c",
   "attempts": 0,
   "body_stats": {
    "articles": 21,
-   "chars": 3658
+   "chars": 3661
   },
-  "collected_signature": "27614d806a5e9a0d",
-  "content_hash": "2d660b097a9e892b255d45002583ae4999d8df24681020485c2e462a6c8bb237",
+  "collected_signature": "413eeb2e971b09f7",
+  "content_hash": "34bafe6cf4d1db1a9015daeaa4bfb778b1f3fc0073bd3b071f2151a789044a6c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292939&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "000303",
@@ -3199,8 +3199,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T20:41:04.777687+00:00",
-  "last_collected_at": "2026-12-29T20:41:58.835807+00:00",
+  "last_checked_at": "2027-01-01T23:36:00.578475+00:00",
+  "last_collected_at": "2027-01-01T23:36:43.688191+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "산업통상부",
@@ -3210,7 +3210,7 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "413eeb2e971b09f7"
  },
@@ -5792,14 +5792,14 @@
   "version_signature": "79e2d591fb640831"
  },
  "law:eflaw:000777": {
-  "attempt_run": "01a2c388-fb8",
+  "attempt_run": "01a2d39c-35f",
   "attempts": 0,
   "body_stats": {
    "articles": 6,
-   "chars": 1129
+   "chars": 1125
   },
-  "collected_signature": "e901172d3c30bbf9",
-  "content_hash": "167367266fb06f8377409ac9407a1e774a105f75dda88b9f3f3382de1f13a272",
+  "collected_signature": "89d5b7264768585a",
+  "content_hash": "52f0c34522814729a0e20a5f1b4322a2cd3a44708d792c965be34487af4b0160",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292981&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "000777",
@@ -5809,8 +5809,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T20:41:06.408363+00:00",
-  "last_collected_at": "2026-12-29T20:41:51.469616+00:00",
+  "last_checked_at": "2027-01-01T23:36:03.482881+00:00",
+  "last_collected_at": "2027-01-01T23:36:59.036589+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "행정안전부",
@@ -5820,7 +5820,7 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "89d5b7264768585a"
  },
@@ -7018,14 +7018,14 @@
   "version_signature": "5db1161b605867d4"
  },
  "law:eflaw:000896": {
-  "attempt_run": "01a2c388-fbb",
+  "attempt_run": "01a2d39c-359",
   "attempts": 0,
   "body_stats": {
    "articles": 21,
-   "chars": 2881
+   "chars": 2878
   },
-  "collected_signature": "74aec18dc56a62cd",
-  "content_hash": "dc4ac6d83118264f101ac3cc29e921b594fffdd793ceb3d9c6ed06830165de84",
+  "collected_signature": "d0fb022f34af6c21",
+  "content_hash": "78fcb030f50caa121de7dcc868d08bfd4a2cde5da47784fd576dcefd0463850f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292983&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "000896",
@@ -7035,8 +7035,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T20:41:08.190612+00:00",
-  "last_collected_at": "2026-12-29T20:41:55.342537+00:00",
+  "last_checked_at": "2027-01-01T23:36:01.343269+00:00",
+  "last_collected_at": "2027-01-01T23:37:05.358070+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "교육부",
@@ -7046,7 +7046,7 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "d0fb022f34af6c21"
  },
@@ -125547,14 +125547,14 @@
   "version_signature": "9dad292674b3a19e"
  },
  "law:eflaw:013815": {
-  "attempt_run": "01a2cdc7-3e6",
+  "attempt_run": "01a2d39c-35d",
   "attempts": 0,
   "body_stats": {
    "articles": 46,
    "chars": 21210
   },
-  "collected_signature": "5fb7d210efd4ded3",
-  "content_hash": "8c3a71e6ee63d36ad0a5c59e9ae2c037e17d5c18ec09fb0823aad4ff9a26989a",
+  "collected_signature": "91ea69fce4d6b34c",
+  "content_hash": "d4966044dd397a2066977df65eba2b60bc65cb79738976cb993df9ba41d60eae",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293977&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "013815",
@@ -125564,8 +125564,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T20:25:18.975331+00:00",
-  "last_collected_at": "2026-12-31T20:26:43.051923+00:00",
+  "last_checked_at": "2027-01-01T23:36:01.951703+00:00",
+  "last_collected_at": "2027-01-01T23:38:10.736068+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "해양수산부",
   "mst": "293977",
@@ -125574,7 +125574,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "91ea69fce4d6b34c"
  },
