@@ -5780,6 +5780,19 @@
       "source_version_uid": "012262:291367:20261029",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20261029"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37053",
+      "addendum_key": "2026123137053",
+      "content": "부칙(고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령) <제37053호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조 생략\n제3조(다른 법령의 개정) ①부터 ⑤까지 생략\n⑥ 양육비 이행확보 및 지원에 관한 법률 시행령 일부를 다음과 같이 개정한다.\n별표 2의2 제4호가목 중 \"월평균보수\"를 \"월보수, 월평균보수\"로 한다.\n⑦부터 ⑪까지 생략",
+      "provision_id": "law:양육비이행확보및지원에관한법률시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "294015",
+      "source_version_uid": "012262:294015:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -5989,8 +6002,10 @@
   "provision_id": "law:양육비이행확보및지원에관한법률시행령#DOC",
   "addendum_provision_id": "law:양육비이행확보및지원에관한법률시행령#ADDENDUM",
   "amendment_provision_id": "law:양육비이행확보및지원에관한법률시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "양육비 이행확보 및 지원에 관한 법률/시행령/양육비 이행확보 및 지원에 관한 법률 시행령.json"
 }
