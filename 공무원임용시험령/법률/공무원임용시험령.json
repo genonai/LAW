@@ -12707,8 +12707,10 @@
   "provision_id": "law:공무원임용시험령#DOC",
   "addendum_provision_id": "law:공무원임용시험령#ADDENDUM",
   "amendment_provision_id": "law:공무원임용시험령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "공무원임용시험령/법률/공무원임용시험령.json"
 }
