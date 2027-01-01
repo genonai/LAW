@@ -2648,7 +2648,14 @@
         "changed": "N",
         "article_key": "0020001",
         "images": [],
-        "provision_id": "law:인삼산업법#JO0020"
+        "provision_id": "law:인삼산업법#JO0020",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제20조(인삼류 시장접근물량 수입추천)\n① 삭제 <1999.1.21>\n② 「세계무역기구 설립을 위한 마라케쉬협정」에 따른 대한민국 양허표(讓許表)상의 시장접근물량에 해당하는 인삼류를 양허세율(讓許稅率)로 수입하려는 자는 농림축산식품부장관의 추천을 받아야 한다. <개정 2011.7.25, 2013.3.23>\n③ 제2항에 따라 인삼류를 수입하는 자는 수입가격과 판매가격의 차액의 범위에서 농림축산식품부령으로 정하는 금액을 「농업발전기금법」에 따른 농업발전기금에 납부하여야 한다. <개정 2011.7.25, 2013.3.23, 2026.12.22>"
+          }
+        ]
       },
       {
         "article_no": "제20조의2",
@@ -4339,6 +4346,19 @@
       "source_version_uid": "000579:286925:20260917",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260917"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "22158",
+      "addendum_key": "2026122222158",
+      "content": "부칙(농업발전기금법) <제22158호,2026.12.22>\n제1조(시행일) 이 법은 2027년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제4조까지 생략\n제5조(다른 법률의 개정) ①부터 <27>까지 생략\n<28> 인삼산업법 일부를 다음과 같이 개정한다.\n제20조제3항 중 \"「농수산물유통 및 가격안정에 관한 법률」 제54조에 따른 농산물가격안정기금\"을 \"「농업발전기금법」에 따른 농업발전기금\"으로 한다.\n<29>부터 <35>까지 생략\n제6조 생략",
+      "provision_id": "law:인삼산업법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292899",
+      "source_version_uid": "000579:292899:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -4375,8 +4395,10 @@
   "provision_id": "law:인삼산업법#DOC",
   "addendum_provision_id": "law:인삼산업법#ADDENDUM",
   "amendment_provision_id": "law:인삼산업법#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "인삼산업법/법률/인삼산업법.json"
 }
