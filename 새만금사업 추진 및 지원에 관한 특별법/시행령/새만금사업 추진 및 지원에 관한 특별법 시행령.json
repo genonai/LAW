@@ -10580,7 +10580,14 @@
         "changed": "N",
         "article_key": "0036001",
         "images": [],
-        "provision_id": "law:새만금사업추진및지원에관한특별법시행령#JO0036"
+        "provision_id": "law:새만금사업추진및지원에관한특별법시행령#JO0036",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제36조(농업기반시설의 보호ㆍ관리)\n① 법 제55조제2항에서 \"대통령령으로 정하는 공공기관\"이란 「한국농어촌공사법」에 따른 한국농어촌공사(이하 \"한국농어촌공사\"라 한다)를 말한다. <개정 2026.12.31>\n② 법 제55조제3항제3호에서 \"대통령령으로 정하는 행위\"란 다음 각 호의 사항을 말한다.\n1. 새만금호의 용수(用水) 또는 수면을 무단으로 사용하는 행위의 금지\n2. 법 제55조제1항에 따른 농업기반시설등(이하 \"농업기반시설등\"이라 한다)의 기능을 저해할 우려가 있는 시설물 설치의 제한 또는 금지\n3. 농업기반시설등의 보호ㆍ관리에 필요한 표지 및 안전시설의 설치"
+          }
+        ]
       },
       {
         "article_no": "제37조",
@@ -15419,6 +15426,19 @@
       "source_version_uid": "011908:289975:20260922",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260922"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37050",
+      "addendum_key": "2026123137050",
+      "content": "부칙(농업발전기금법 시행령) <제37050호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(다른 법령의 개정) ①부터 <46>까지 생략\n<47> 새만금사업 추진 및 지원에 관한 특별법 시행령 일부를 다음과 같이 개정한다.\n제36조제1항 중 \"「한국농어촌공사 및 농지관리기금법」\"을 \"「한국농어촌공사법」\"으로 한다.\n<48>부터 <88>까지 생략\n제3조 생략",
+      "provision_id": "law:새만금사업추진및지원에관한특별법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293909",
+      "source_version_uid": "011908:293909:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -15602,8 +15622,10 @@
   "provision_id": "law:새만금사업추진및지원에관한특별법시행령#DOC",
   "addendum_provision_id": "law:새만금사업추진및지원에관한특별법시행령#ADDENDUM",
   "amendment_provision_id": "law:새만금사업추진및지원에관한특별법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "새만금사업 추진 및 지원에 관한 특별법/시행령/새만금사업 추진 및 지원에 관한 특별법 시행령.json"
 }
