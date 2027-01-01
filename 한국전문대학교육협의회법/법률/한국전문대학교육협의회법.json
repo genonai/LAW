@@ -272,7 +272,14 @@
         "article_key": "0010001",
         "moved": "000000",
         "images": [],
-        "provision_id": "law:한국전문대학교육협의회법#JO0010"
+        "provision_id": "law:한국전문대학교육협의회법#JO0010",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제10조(공유재산의 대부)\n① 지방자치단체는 협의회의 육성을 위하여 필요하면 공유재산을 「공유재산 및 물품 관리법」에도 불구하고 협의회에 무상으로 대부하거나 사용하게 할 수 있다. <개정 2026.12.22>\n② 제1항에 따른 공유재산의 무상 대부 또는 사용의 내용, 조건 및 절차에 필요한 사항은 대통령령으로 정한다. <개정 2026.12.22>"
+          }
+        ]
       },
       {
         "article_no": "제11조",
@@ -607,6 +614,19 @@
       "source_version_uid": "000896:208436:20191024",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20191024"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "22145",
+      "addendum_key": "2026122222145",
+      "content": "부칙(국유재산특례제한법) <제22145호,2026.12.22>\n제1조(시행일) 이 법은 2027년 1월 1일부터 시행한다. <단서 생략>\n제2조(다른 법률의 개정) ①부터 ⑥까지 생략\n⑦ 한국전문대학교육협의회법 일부를 다음과 같이 개정한다.\n제10조의 제목 \"(국유재산ㆍ공유재산의 대부)\"를 \"(공유재산의 대부)\"로 하고, 같은 조 제1항 중 \"국가 또는 지방자치단체\"를 \"지방자치단체\"로, \"국유재산 또는 공유재산을 「국유재산법」 또는\"을 \"공유재산을\"로 하며, 같은 조 제2항 중 \"국유재산ㆍ공유재산\"을 \"공유재산\"으로 한다.",
+      "provision_id": "law:한국전문대학교육협의회법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292983",
+      "source_version_uid": "000896:292983:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -641,8 +661,10 @@
   "provision_id": "law:한국전문대학교육협의회법#DOC",
   "addendum_provision_id": "law:한국전문대학교육협의회법#ADDENDUM",
   "amendment_provision_id": "law:한국전문대학교육협의회법#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "한국전문대학교육협의회법/법률/한국전문대학교육협의회법.json"
 }
