@@ -2170,7 +2170,14 @@
         "changed": "N",
         "article_key": "0016001",
         "images": [],
-        "provision_id": "law:농촌융복합산업육성및지원에관한법률시행령#JO0016"
+        "provision_id": "law:농촌융복합산업육성및지원에관한법률시행령#JO0016",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제16조(판로지원사업 위탁 기관) 법 제23조제2항에서 \"「농업협동조합법」에 따른 농업협동조합중앙회 또는 지역조합 등 대통령령으로 정하는 기관이나 단체\"란 다음 각 호의 기관이나 단체를 말한다. <개정 2019.4.2, 2024.10.8, 2026.12.31>\n1. 「농업협동조합법」에 따른 지역조합 또는 농업협동조합중앙회 경제지주회사 및 자회사\n2. 「한국농어촌공사법」에 따른 한국농어촌공사\n3. 「한국농수산식품유통공사법」에 따른 한국농수산식품유통공사\n4. 「중소기업진흥에 관한 법률」에 따른 중소벤처기업진흥공단\n5. 「중소기업진흥에 관한 법률」에 따라 설립된 한국중소벤처기업유통원\n6. 「산림조합법」에 따른 산림조합중앙회 또는 지역조합\n7. 그 밖에 농림축산식품부장관이 필요하다고 인정하는 기관이나 단체"
+          }
+        ]
       },
       {
         "article_no": "제17조",
@@ -3298,6 +3305,19 @@
       "source_version_uid": "012301:266173:20241105",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20241105"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37050",
+      "addendum_key": "2026123137050",
+      "content": "부칙(농업발전기금법 시행령) <제37050호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(다른 법령의 개정) ①부터 <28>까지 생략\n<29> 농촌융복합산업 육성 및 지원에 관한 법률 시행령 일부를 다음과 같이 개정한다.\n제16조제2호 중 \"「한국농어촌공사 및 농지관리기금법」\"을 \"「한국농어촌공사법」\"으로 한다.\n<30>부터 <88>까지 생략\n제3조 생략",
+      "provision_id": "law:농촌융복합산업육성및지원에관한법률시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293873",
+      "source_version_uid": "012301:293873:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -3490,8 +3510,10 @@
   "provision_id": "law:농촌융복합산업육성및지원에관한법률시행령#DOC",
   "addendum_provision_id": "law:농촌융복합산업육성및지원에관한법률시행령#ADDENDUM",
   "amendment_provision_id": "law:농촌융복합산업육성및지원에관한법률시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "농촌융복합산업 육성 및 지원에 관한 법률/시행령/농촌융복합산업 육성 및 지원에 관한 법률 시행령.json"
 }
