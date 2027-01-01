@@ -3014,6 +3014,19 @@
       "source_version_uid": "006045:269381:20250221",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20250221"
+    },
+    {
+      "promulgation_date": "20261127",
+      "promulgation_no": "00675",
+      "addendum_key": "2026112700675",
+      "content": "부칙(선거관리위원회 사무기구에 관한 규칙) <제675호,2026.11.27>\n제1조(시행일) 이 규칙은 2027년 1월 1일부터 시행한다.\n제2조(다른 규칙의 개정) 선거관리위원회 공무원 평정 규칙 일부를 다음과 같이 개정한다.\n별표 1 중 \"위원장실, 상임위원실, 의사담당관실, 사무총장실, 총무과, 인사과\"를 \"위원장실, 상임위원실, 의사담당관실, 사무총장실, 인사과\"로, \"사무차장실, 총무과\"를 \"사무차장실\"로, \"과(총무과, 인사과 제외), 팀\"을 \"과(인사과 제외)\"로, \"과(의사담당관실 포함), 팀\"을 \"과(의사담당관실 포함)\"로, \"과장급 부서장, 팀장\"을 각각 \"과장급 부서장\"으로 한다.",
+      "provision_id": "law:선거관리위원회공무원평정규칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292321",
+      "source_version_uid": "006045:292321:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -3697,8 +3710,10 @@
   "provision_id": "law:선거관리위원회공무원평정규칙#DOC",
   "addendum_provision_id": "law:선거관리위원회공무원평정규칙#ADDENDUM",
   "amendment_provision_id": "law:선거관리위원회공무원평정규칙#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "선거관리위원회 공무원 평정 규칙/법률/선거관리위원회 공무원 평정 규칙.json"
 }
