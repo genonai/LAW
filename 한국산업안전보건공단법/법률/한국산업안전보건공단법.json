@@ -925,7 +925,14 @@
         "changed": "N",
         "article_key": "0014001",
         "images": [],
-        "provision_id": "law:한국산업안전보건공단법#JO0014"
+        "provision_id": "law:한국산업안전보건공단법#JO0014",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "삭제",
+            "content": ""
+          }
+        ]
       },
       {
         "article_no": "제15조",
@@ -1893,6 +1900,19 @@
       "source_version_uid": "000150:279743:20260212",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260212"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "22145",
+      "addendum_key": "2026122222145",
+      "content": "부칙(국유재산특례제한법) <제22145호,2026.12.22>\n제1조(시행일) 이 법은 2027년 1월 1일부터 시행한다. <단서 생략>\n제2조(다른 법률의 개정) ①부터 ④까지 생략\n⑤ 한국산업안전보건공단법 일부를 다음과 같이 개정한다.\n제14조를 삭제한다.\n⑥ 및 ⑦ 생략",
+      "provision_id": "law:한국산업안전보건공단법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292979",
+      "source_version_uid": "000150:292979:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -1929,8 +1949,10 @@
   "provision_id": "law:한국산업안전보건공단법#DOC",
   "addendum_provision_id": "law:한국산업안전보건공단법#ADDENDUM",
   "amendment_provision_id": "law:한국산업안전보건공단법#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "한국산업안전보건공단법/법률/한국산업안전보건공단법.json"
 }
