@@ -3685,7 +3685,14 @@
         "changed": "N",
         "article_key": "0026081",
         "images": [],
-        "provision_id": "law:건설산업기본법시행령#JO0026_08"
+        "provision_id": "law:건설산업기본법시행령#JO0026_08",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제26조의8(건설산업정보종합관리체계의 구축ㆍ운영)\n①국토교통부장관은 법 제24조제3항의 규정에 의한 건설산업정보종합관리체계의 효율적인 구축과 활용촉진을 위하여 다음 각 호의 업무를 수행할 수 있다. <개정 2008.2.29, 2013.3.23, 2026.12.31>\n1. 건설산업정보종합관리체계의 구축ㆍ운영에 관한 각종 연구개발 및 기술지원\n2. 건설산업정보종합관리체계의 구축을 위한 공동사업의 시행\n3. 건설산업정보종합관리체계의 표준화\n4. 건설산업정보종합관리체계를 이용한 정보의 공동활용 촉진\n4의2. 법 제34조제9항에 따른 전자대금지급시스템의 구축ㆍ운영 및 해당 시스템 정보와 건설산업정보종합관리체계 간의 연계ㆍ활용\n5. 그 밖에 건설산업정보종합관리체계의 구축ㆍ운영을 위하여 필요한 사항\n②국토교통부장관은 건설산업정보종합관리체계의 효율적인 구축과 운영을 위하여 건설과 관련된 사업체ㆍ기관 또는 단체와의 협의체를 구성ㆍ운영할 수 있다. <개정 2008.2.29, 2013.3.23>"
+          }
+        ]
       },
       {
         "article_no": "제27조",
@@ -20400,6 +20407,19 @@
       "source_version_uid": "002115:287349:20260623",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260623"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37057",
+      "addendum_key": "2026123137057",
+      "content": "부칙 <제37057호,2026.12.31>\n제1조(시행일) 이 영은 2027년 7월 1일부터 시행한다. 다만, 제26조의8제1항제4호의2의 개정규정은 2027년 1월 1일부터 시행한다.\n제2조(경미한 건설공사의 범위에 관한 경과조치) 이 영 시행 전에 건설공사에 대한 입찰공고를 한 경우(입찰공고를 하지 않는 경우에는 도급계약을 체결한 경우를 말한다)에는 제8조제1항제2호의 개정규정에도 불구하고 종전의 규정에 따른다.",
+      "provision_id": "law:건설산업기본법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "294003",
+      "source_version_uid": "002115:294003:20270101",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -21041,8 +21061,10 @@
   "provision_id": "law:건설산업기본법시행령#DOC",
   "addendum_provision_id": "law:건설산업기본법시행령#ADDENDUM",
   "amendment_provision_id": "law:건설산업기본법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "건설산업기본법/시행령/건설산업기본법 시행령.json"
 }
