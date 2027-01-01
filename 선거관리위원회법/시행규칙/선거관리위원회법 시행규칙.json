@@ -1654,7 +1654,14 @@
         "changed": "N",
         "article_key": "0011001",
         "images": [],
-        "provision_id": "law:선거관리위원회법시행규칙#JO0011"
+        "provision_id": "law:선거관리위원회법시행규칙#JO0011",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "삭제",
+            "content": ""
+          }
+        ]
       },
       {
         "article_no": "제12조",
@@ -3005,6 +3012,19 @@
       "source_version_uid": "006046:286877:20260701",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260701"
+    },
+    {
+      "promulgation_date": "20261127",
+      "promulgation_no": "00673",
+      "addendum_key": "2026112700673",
+      "content": "부칙 <제673호,2026.11.27>\n이 규칙은 2027년 1월 1일부터 시행한다.",
+      "provision_id": "law:선거관리위원회법시행규칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292047",
+      "source_version_uid": "006046:292047:20270101",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -4243,8 +4263,10 @@
   "provision_id": "law:선거관리위원회법시행규칙#DOC",
   "addendum_provision_id": "law:선거관리위원회법시행규칙#ADDENDUM",
   "amendment_provision_id": "law:선거관리위원회법시행규칙#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "선거관리위원회법/시행규칙/선거관리위원회법 시행규칙.json"
 }
