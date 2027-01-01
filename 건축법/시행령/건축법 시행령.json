@@ -24713,7 +24713,14 @@
         "changed": "N",
         "article_key": "0106001",
         "images": [],
-        "provision_id": "law:건축법시행령#JO0106"
+        "provision_id": "law:건축법시행령#JO0106",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제106조(특별건축구역의 건축물)\n① 법 제70조제2호에서 \"대통령령으로 정하는 공공기관\"이란 다음 각 호의 공공기관을 말한다. <개정 2009.6.26, 2009.9.21, 2020.9.10, 2026.12.31>\n1. 「한국토지주택공사법」에 따른 한국토지주택공사\n2. 「한국수자원공사법」에 따른 한국수자원공사\n3. 「한국도로공사법」에 따른 한국도로공사\n4. 삭제<2009.9.21>\n5. 「한국철도공사법」에 따른 한국철도공사\n6. 「국가철도공단법」에 따른 국가철도공단\n7. 「한국관광공사법」에 따른 한국관광공사\n8. 「한국농어촌공사법」에 따른 한국농어촌공사\n② 법 제70조제3호에서 \"대통령령으로 정하는 용도ㆍ규모의 건축물\"이란 별표 3과 같다."
+          }
+        ]
       },
       {
         "article_no": "제107조",
@@ -35944,6 +35951,19 @@
       "source_version_uid": "002118:291715:20261112",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20261112"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37050",
+      "addendum_key": "2026123137050",
+      "content": "부칙(농업발전기금법 시행령) <제37050호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(다른 법령의 개정) ①부터 ⑥까지 생략\n⑦ 건축법 시행령 일부를 다음과 같이 개정한다.\n제106조제1항제8호 중 \"「한국농어촌공사 및 농지관리기금법」\"을 \"「한국농어촌공사법」\"으로 한다.\n⑧부터 <88>까지 생략\n제3조 생략",
+      "provision_id": "law:건축법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293829",
+      "source_version_uid": "002118:293829:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -54921,8 +54941,10 @@
   "provision_id": "law:건축법시행령#DOC",
   "addendum_provision_id": "law:건축법시행령#ADDENDUM",
   "amendment_provision_id": "law:건축법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "건축법/시행령/건축법 시행령.json"
 }
