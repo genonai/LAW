@@ -13063,7 +13063,14 @@
         "changed": "N",
         "article_key": "0146001",
         "images": [],
-        "provision_id": "law:형사소송규칙#JO0146"
+        "provision_id": "law:형사소송규칙#JO0146",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제146조(변론종결기일 판결의 선고)\n① 변론을 종결한 기일에 바로 판결을 선고하는 합의부는 다음 각 호의 어느 하나에 해당하는 경우에는 판결을 선고하기 전에 휴정하여 합의를 하여야 한다.\n1. 변론을 종결하는 기일 전까지 심리되지 아니한 범죄의 성립과 양형의 조건 등에 관한 사실관계에 대하여 새로운 자료의 제출 또는 진술이 있는 때\n2. 변론을 종결하는 기일 전까지 심리되지 아니한 법령의 해석ㆍ적용에 관한 중요한 사항에 대하여 새로운 자료의 제출 또는 진술이 있는 때\n② 변론을 종결한 기일에 판결을 선고하는 경우에는 선고 후 5일 내에 판결서를 작성하여야 한다."
+          }
+        ]
       },
       {
         "article_no": "제147조",
@@ -15331,6 +15338,19 @@
       "source_version_uid": "005988:290807:20261002",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20261002"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "03307",
+      "addendum_key": "2026122903307",
+      "content": "부칙 <제3307호,2026.12.29>\n제1조(시행일) 이 규칙은 2027년 1월 1일부터 시행한다.\n제2조(적용례) 이 규칙은 이 규칙 시행 당시 법원에 계속 중인 사건에도 적용한다.",
+      "provision_id": "law:형사소송규칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293547",
+      "source_version_uid": "005988:293547:20270101",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -15366,8 +15386,10 @@
   "provision_id": "law:형사소송규칙#DOC",
   "addendum_provision_id": "law:형사소송규칙#ADDENDUM",
   "amendment_provision_id": "law:형사소송규칙#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "형사소송규칙/법률/형사소송규칙.json"
 }
