@@ -17034,9 +17034,14 @@
   "version_signature": "38c8cbdc264d7468"
  },
  "law:eflaw:001808": {
+  "attempt_run": "01a2d1ce-a25",
   "attempts": 0,
-  "collected_signature": "87c7b736f8c81b19",
-  "content_hash": "8e3fe1140ba70be82abd43c31ae3a6b28b617149772124bf6fa41908767be688",
+  "body_stats": {
+   "articles": 148,
+   "chars": 69860
+  },
+  "collected_signature": "3c9ce433ff71d250",
+  "content_hash": "cd60bf1d856581df090d76e72a2c86ccc548fdc1e829da191c8879825126afa2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=289287&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "001808",
@@ -17044,17 +17049,20 @@
   "doc_type": "법률",
   "emitted_signature": "87c7b736f8c81b19",
   "enforcement_date": "20270101",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-09-08T15:00:18.865456+00:00",
-  "last_collected_at": "2026-09-08T15:09:12.947825+00:00",
+  "last_checked_at": "2027-01-01T15:11:52.063907+00:00",
+  "last_collected_at": "2027-01-01T15:12:57.059391+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "289287",
   "name": "건설산업기본법",
   "payload_law_id": "001808",
+  "prev_name": null,
   "promulgation_date": "20260908",
-  "status": "pending",
-  "version_count": 2,
+  "sanity_hold": null,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "3c9ce433ff71d250"
  },
  "law:eflaw:001809": {
@@ -19990,14 +19998,14 @@
   "version_signature": "d2a79e174b5bdd5e"
  },
  "law:eflaw:002111": {
-  "attempt_run": "01a2ccaa-41d",
+  "attempt_run": "01a2d1ce-a27",
   "attempts": 0,
   "body_stats": {
    "articles": 151,
-   "chars": 100997
+   "chars": 101000
   },
-  "collected_signature": "ccc51e768b825d56",
-  "content_hash": "3a164f8342baf237f6b0b6887abe181116cacfcbdf0aa978a5ac0560f70cdbd1",
+  "collected_signature": "39dc4390145a980d",
+  "content_hash": "27d5383d3e308cf80fd9b0e5daba1abbc4ed4fda86c0584dee5db5d801b10a8c",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293827&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "002111",
@@ -20007,8 +20015,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T15:14:00.383390+00:00",
-  "last_collected_at": "2026-12-31T15:24:54.323957+00:00",
+  "last_checked_at": "2027-01-01T15:11:50.665617+00:00",
+  "last_collected_at": "2027-01-01T15:15:11.511567+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "293827",
@@ -20017,19 +20025,19 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "39dc4390145a980d"
  },
  "law:eflaw:002115": {
-  "attempt_run": "01a2ccb4-d9a",
+  "attempt_run": "01a2d1ce-a29",
   "attempts": 0,
   "body_stats": {
    "articles": 137,
-   "chars": 58473
+   "chars": 58556
   },
-  "collected_signature": "36f3ce008615ef96",
-  "content_hash": "3bdc0ae26df41238e0c0201e7b647696ff4534bde5bc0106ba2cbd90c347e902",
+  "collected_signature": "300af96bfe69ba2b",
+  "content_hash": "84634b18346145561b5cd4e34bc568af7c47b9b041d5b77d87dd7aa0cb03931f",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294003&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "002115",
@@ -20039,8 +20047,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T15:25:37.314404+00:00",
-  "last_collected_at": "2026-12-31T15:37:23.792927+00:00",
+  "last_checked_at": "2027-01-01T15:11:51.436844+00:00",
+  "last_collected_at": "2027-01-01T15:13:10.734370+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "294003",
@@ -20049,8 +20057,8 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "300af96bfe69ba2b"
  },
  "law:eflaw:002116": {
@@ -20100,14 +20108,14 @@
   "version_signature": "f0989d707f4b11b5"
  },
  "law:eflaw:002118": {
-  "attempt_run": "01a2ccb4-da1",
+  "attempt_run": "01a2d1ce-a2b",
   "attempts": 0,
   "body_stats": {
    "articles": 198,
-   "chars": 114608
+   "chars": 114611
   },
-  "collected_signature": "c6818f574eb7fc2a",
-  "content_hash": "dc260d86efb3080360e3ac60dab53f2c5cca52f672627ca65089c4f25c7314ba",
+  "collected_signature": "aef79460623267ef",
+  "content_hash": "e023373ccf9d6ccbb709b74335dff67b969ddc6e98b5199df0ed88e5f8d6dc9a",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293829&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "002118",
@@ -20117,8 +20125,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T15:25:36.243423+00:00",
-  "last_collected_at": "2026-12-31T15:39:08.973173+00:00",
+  "last_checked_at": "2027-01-01T15:11:53.898218+00:00",
+  "last_collected_at": "2027-01-01T15:18:34.429072+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "293829",
@@ -20127,19 +20135,19 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 2,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "aef79460623267ef"
  },
  "law:eflaw:002119": {
-  "attempt_run": "01a2ccb4-d9e",
+  "attempt_run": "01a2d1ce-a21",
   "attempts": 0,
   "body_stats": {
    "articles": 68,
-   "chars": 17272
+   "chars": 17275
   },
-  "collected_signature": "93b8d0c716818575",
-  "content_hash": "5cdd84a2f7826ba0e1bf57e5dce416d84571c89c9938b71d8c34280a673db9ab",
+  "collected_signature": "891d3cf5a5001d14",
+  "content_hash": "ee952a8a36e7e4f2972d3c98dd044004694c3e5666e013abcb5787589ecc3eb7",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293831&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "002119",
@@ -20149,8 +20157,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T15:25:34.743493+00:00",
-  "last_collected_at": "2026-12-31T15:30:49.005942+00:00",
+  "last_checked_at": "2027-01-01T15:11:50.064746+00:00",
+  "last_collected_at": "2027-01-01T15:12:09.628484+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "293831",
@@ -20159,7 +20167,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "891d3cf5a5001d14"
  },
@@ -46356,14 +46364,14 @@
   "version_signature": "a57fe365eb44debf"
  },
  "law:eflaw:006184": {
-  "attempt_run": "01a2c777-bbd",
+  "attempt_run": "01a2d1ce-a23",
   "attempts": 0,
   "body_stats": {
    "articles": 73,
-   "chars": 41653
+   "chars": 40381
   },
-  "collected_signature": "2123ce8f3faeab9f",
-  "content_hash": "6b412ef4d2b4bdc83ad454991ba42bb9a4857d048e1cd872bd8d037859f26874",
+  "collected_signature": "233c8a9c50fcf961",
+  "content_hash": "8de01516131fc632d4a12bb675256c1cd93cf71c912351b0353ef0a6ca0ef843",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293769&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "006184",
@@ -46373,8 +46381,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-30T15:00:43.964060+00:00",
-  "last_collected_at": "2026-12-30T15:05:19.190284+00:00",
+  "last_checked_at": "2027-01-01T15:11:53.121404+00:00",
+  "last_collected_at": "2027-01-01T15:12:35.332704+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "국토교통부",
   "mst": "293769",
@@ -46383,7 +46391,7 @@
   "prev_name": null,
   "promulgation_date": "20261230",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "233c8a9c50fcf961"
  },
