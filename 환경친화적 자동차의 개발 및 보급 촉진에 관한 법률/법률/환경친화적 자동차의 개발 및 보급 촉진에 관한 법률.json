@@ -2125,7 +2125,14 @@
         "changed": "N",
         "article_key": "0013001",
         "images": [],
-        "provision_id": "law:환경친화적자동차의개발및보급촉진에관한법률#JO0013"
+        "provision_id": "law:환경친화적자동차의개발및보급촉진에관한법률#JO0013",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제13조(자금지원을 위한 재원) 제6조부터 제8조까지, 제8조의2, 제10조, 제11조제2항 및 제11조의2제6항에 따른 지원에 필요한 자금은 다음 각 호의 재원에서 지원할 수 있다. <개정 2011.7.21, 2014.1.1, 2016.1.27, 2018.12.31, 2021.7.27, 2026.12.22>\n1. 「기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법」에 따른 기후대응기금\n2. 「중소기업진흥에 관한 법률」 제63조에 따른 중소벤처기업창업 및 진흥기금\n3. 「환경정책기본법」에 따른 환경개선특별회계"
+          }
+        ]
       },
       {
         "article_no": "제14조",
@@ -2718,6 +2725,19 @@
       "source_version_uid": "009758:283991:20260310",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260310"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "22160",
+      "addendum_key": "2026122222160",
+      "content": "부칙(기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법) <제22160호,2026.12.22>\n제1조(시행일) 이 법은 2027년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제8조까지 생략\n제9조(다른 법률의 개정) ①부터 ⑨까지 생략\n⑩ 환경친화적 자동차의 개발 및 보급 촉진에 관한 법률 일부를 다음과 같이 개정한다.\n제13조제1호를 다음과 같이 한다.\n1. 「기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법」에 따른 기후대응기금",
+      "provision_id": "law:환경친화적자동차의개발및보급촉진에관한법률#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292963",
+      "source_version_uid": "009758:292963:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -3566,8 +3586,10 @@
   "provision_id": "law:환경친화적자동차의개발및보급촉진에관한법률#DOC",
   "addendum_provision_id": "law:환경친화적자동차의개발및보급촉진에관한법률#ADDENDUM",
   "amendment_provision_id": "law:환경친화적자동차의개발및보급촉진에관한법률#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "환경친화적 자동차의 개발 및 보급 촉진에 관한 법률/법률/환경친화적 자동차의 개발 및 보급 촉진에 관한 법률.json"
 }
