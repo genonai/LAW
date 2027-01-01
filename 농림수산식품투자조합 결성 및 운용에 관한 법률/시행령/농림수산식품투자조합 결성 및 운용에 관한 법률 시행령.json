@@ -4072,6 +4072,19 @@
       "source_version_uid": "011204:291545:20261103",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20261103"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37050",
+      "addendum_key": "2026123137050",
+      "content": "부칙(농업발전기금법 시행령) <제37050호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(다른 법령의 개정) ①부터 <19>까지 생략\n<20> 농림수산식품투자조합 결성 및 운용에 관한 법률 시행령 일부를 다음과 같이 개정한다.\n별표 1 제19호를 다음과 같이 하고, 같은 표 제44호 및 제56호를 각각 삭제한다.\n19. 「농업발전기금법」에 따른 농업발전기금\n<21>부터 <88>까지 생략\n제3조 생략",
+      "provision_id": "law:농림수산식품투자조합결성및운용에관한법률시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293855",
+      "source_version_uid": "011204:293855:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -4201,8 +4214,10 @@
   "provision_id": "law:농림수산식품투자조합결성및운용에관한법률시행령#DOC",
   "addendum_provision_id": "law:농림수산식품투자조합결성및운용에관한법률시행령#ADDENDUM",
   "amendment_provision_id": "law:농림수산식품투자조합결성및운용에관한법률시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "농림수산식품투자조합 결성 및 운용에 관한 법률/시행령/농림수산식품투자조합 결성 및 운용에 관한 법률 시행령.json"
 }
