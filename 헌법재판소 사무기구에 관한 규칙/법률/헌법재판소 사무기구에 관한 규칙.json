@@ -103,7 +103,27 @@
         "chapter_path": "",
         "content": "제4조(정원의 운영 및 통합관리)\n① 임용권자는 제3조의 정원을 초과하여 공무원을 임용할 수 없다. 다만, 상위직급에 결원이 생겼을 때에는 그 결원의 범위에서 같은 직렬의 바로 아래 하위직급(상위직과 하위직의 복수직급인 경우에는 그 중 하위직급의 바로 아래 하위직급을 말한다)의 공무원을 임용할 수 있다.\n② 임용권자는 직무의 종류ㆍ곤란성 및 책임도를 고려하여 업무수행에 문제가 없다고 판단되는 경우에는 인사 관계 규정에서 정하는 바에 따라 일반직공무원의 6급ㆍ7급ㆍ8급 및 9급에 해당되는 공무원 정원을 각각 통합하여 운영할 수 있다.",
         "enforcement_date": "20270101",
-        "relations": [],
+        "relations": [
+          {
+            "relation_type": "internal_ref",
+            "delegation_type": null,
+            "target_category": "법령",
+            "source_article_no": "제4조",
+            "source_clause": "제4조",
+            "link_text": "제3조",
+            "line_text": "① 임용권자는 제3조의 정원을 초과하여 공무원을 임용할 수 없다. 다만, 상위직급에 결원이 생겼을 때에는 그 결원의 범위에서 같은 직렬의 바로 아래 하위직급(상위직과 하위직의 복수직급인 경우에는 그 중 하위직급의 바로 아래 하위직급을 말한다)의 공무원을 임용할 수 있다.",
+            "target_law_name": "헌법재판소 사무기구에 관한 규칙",
+            "target_article_no": "제3조",
+            "target_article_title": "공무원의 정원",
+            "target_mst": "294255",
+            "target_url": "https://www.law.go.kr/법령/헌법재판소 사무기구에 관한 규칙/제3조",
+            "resolve_method": "pop",
+            "source_provision_id": "law:헌법재판소사무기구에관한규칙#JO0004",
+            "reference_id": "law:헌법재판소사무기구에관한규칙#JO0003",
+            "target_repo": "LAW",
+            "target_git_path_guess": "헌법재판소 사무기구에 관한 규칙/법률/헌법재판소 사무기구에 관한 규칙.json"
+          }
+        ],
         "revision_type": "일부개정",
         "changed": "N",
         "article_key": "0004001",
@@ -513,11 +533,15 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 0,
-    "by_category": {},
-    "by_relation_type": {},
+    "relations_total": 1,
+    "by_category": {
+      "법령": 1
+    },
+    "by_relation_type": {
+      "internal_ref": 1
+    },
     "articles_total": 17,
-    "articles_with_relations": 0,
+    "articles_with_relations": 1,
     "unmatched_relations": 0,
     "phantom_self_refs": 0,
     "phantom_self_ref_samples": [],
@@ -525,8 +549,11 @@
     "ordinance_docs_total": 0,
     "addenda_count": 13,
     "appendices_count": 1,
-    "pop_miss": 0,
-    "pop_miss_by_reason": {},
+    "pop_miss": 10,
+    "pop_miss_by_reason": {
+      "appendix_number_missing": 1,
+      "target_name_missing": 9
+    },
     "pop_skipped_addendum": 0
   },
   "source": {
