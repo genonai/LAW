@@ -3503,7 +3503,14 @@
         "changed": "N",
         "article_key": "0024001",
         "images": [],
-        "provision_id": "law:내수면어업법#JO0024"
+        "provision_id": "law:내수면어업법#JO0024",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제24조(권한의 위임 및 위탁)\n① 이 법과 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에서 정하는 해양수산부장관의 권한은 그 일부를 대통령령으로 정하는 바에 따라 시ㆍ도지사에게 위임할 수 있다. <개정 2013.3.23>\n② 이 법과 제22조에 따라 준용되는 「수산업법」 및 「수산자원관리법」에서 정하는 시ㆍ도지사의 권한은 그 일부를 대통령령으로 정하는 바에 따라 시장ㆍ군수ㆍ구청장에게 위임할 수 있다.\n③ 이 법과 제22조에 따라 준용되는 「수산자원관리법」에서 정하는 행정관청의 업무는 그 일부를 대통령령으로 정하는 바에 따라 다음 각 호의 어느 하나에 해당하는 자에게 위탁할 수 있다. <신설 2016.5.29, 2019.1.8, 2026.12.22>\n1. 「수산자원관리법」 제55조의2에 따른 한국수산자원공단\n2. 「한국농어촌공사법」 제3조에 따른 한국농어촌공사"
+          }
+        ]
       },
       {
         "article_no": "제25조",
@@ -4660,6 +4667,19 @@
       "source_version_uid": "000385:259909:20250807",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20250807"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "22158",
+      "addendum_key": "2026122222158",
+      "content": "부칙(농업발전기금법) <제22158호,2026.12.22>\n제1조(시행일) 이 법은 2027년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제4조까지 생략\n제5조(다른 법률의 개정) ①부터 ⑥까지 생략\n⑦ 내수면어업법 일부를 다음과 같이 개정한다.\n제24조제3항제2호 중 \"「한국농어촌공사 및 농지관리기금법」\"을 \"「한국농어촌공사법」\"으로 한다.\n⑧부터 <35>까지 생략\n제6조 생략",
+      "provision_id": "law:내수면어업법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292857",
+      "source_version_uid": "000385:292857:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [],
@@ -5799,8 +5819,10 @@
   "provision_id": "law:내수면어업법#DOC",
   "addendum_provision_id": "law:내수면어업법#ADDENDUM",
   "amendment_provision_id": "law:내수면어업법#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "내수면어업법/법률/내수면어업법.json"
 }
