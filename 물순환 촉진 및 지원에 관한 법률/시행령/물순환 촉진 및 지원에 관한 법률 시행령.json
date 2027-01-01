@@ -2396,7 +2396,14 @@
         "changed": "N",
         "article_key": "0019001",
         "images": [],
-        "provision_id": "law:물순환촉진및지원에관한법률시행령#JO0019"
+        "provision_id": "law:물순환촉진및지원에관한법률시행령#JO0019",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제19조(물순환 촉진사업의 시행자) 법 제15조제1항제2호에서 \"대통령령으로 정하는 기관\"이란 다음 각 호의 기관을 말한다. <개정 2026.12.31>\n1. 「한국수자원공사법」에 따른 한국수자원공사(이하 \"한국수자원공사\"라 한다)\n2. 「한국환경공단법」에 따른 한국환경공단(이하 \"한국환경공단\"이라 한다)\n3. 「한국농어촌공사법」에 따른 한국농어촌공사(이하 \"한국농어촌공사\"라 한다)"
+          }
+        ]
       },
       {
         "article_no": "제20조",
@@ -3777,6 +3784,19 @@
       "source_version_uid": "014757:288875:20260918",
       "source_revision_type": "타법개정",
       "version_enforcement_date": "20260918"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37050",
+      "addendum_key": "2026123137050",
+      "content": "부칙(농업발전기금법 시행령) <제37050호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(다른 법령의 개정) ①부터 <36>까지 생략\n<37> 물순환 촉진 및 지원에 관한 법률 시행령 일부를 다음과 같이 개정한다.\n제19조제3호 중 \"「한국농어촌공사 및 농지관리기금법」\"을 \"「한국농어촌공사법」\"으로 한다.\n<38>부터 <88>까지 생략\n제3조 생략",
+      "provision_id": "law:물순환촉진및지원에관한법률시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293889",
+      "source_version_uid": "014757:293889:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -3889,8 +3909,10 @@
   "provision_id": "law:물순환촉진및지원에관한법률시행령#DOC",
   "addendum_provision_id": "law:물순환촉진및지원에관한법률시행령#ADDENDUM",
   "amendment_provision_id": "law:물순환촉진및지원에관한법률시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "물순환 촉진 및 지원에 관한 법률/시행령/물순환 촉진 및 지원에 관한 법률 시행령.json"
 }
