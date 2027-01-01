@@ -2686,6 +2686,19 @@
       "source_version_uid": "011711:259313:20240209",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20240209"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37053",
+      "addendum_key": "2026123137053",
+      "content": "부칙(고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령) <제37053호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조 생략\n제3조(다른 법령의 개정) ①부터 ⑥까지 생략\n⑦ 예술인 복지법 시행령 일부를 다음과 같이 개정한다.\n별표 1의2 제6호 중 \"「고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률」에 따른 월평균보수\"를 \"「고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률」에 따른 월 보수, 월평균보수\"로 한다.\n⑧부터 ⑪까지 생략",
+      "provision_id": "law:예술인복지법시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "294017",
+      "source_version_uid": "011711:294017:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -2882,8 +2895,10 @@
   "provision_id": "law:예술인복지법시행령#DOC",
   "addendum_provision_id": "law:예술인복지법시행령#ADDENDUM",
   "amendment_provision_id": "law:예술인복지법시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "예술인 복지법/시행령/예술인 복지법 시행령.json"
 }
