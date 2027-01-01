@@ -568,7 +568,14 @@
         "article_key": "0008001",
         "moved": "000000",
         "images": [],
-        "provision_id": "law:주세법#JO0008"
+        "provision_id": "law:주세법#JO0008",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "제8조(세율)\n① 주류에 대한 세율은 다음과 같다. <개정 2021.12.21, 2022.12.31, 2023.12.31>\n1. 주정: 1킬로리터당 5만 7천원(알코올분 95도를 초과하는 경우에는 그 초과하는 1도마다 600원을 더하여 계산한다)\n2. 발효주류: 다음 각 목에 따른 세율\n가. 탁주: 1킬로리터당 4만4400원\n나. 약주ㆍ과실주ㆍ청주: 100분의 30\n다. 맥주: 1킬로리터당 88만5700원\n3. 증류주류: 100분의 72\n4. 기타 주류\n가. 별표 제4호가목 및 다목부터 마목까지의 주류: 100분의 72. 다만, 별표 제4호다목의 주류 중 불휘발분이 30도 이상인 것은 100분의 10으로 한다.\n나. 별표 제4호나목의 주류: 100분의 30\n② 탁주 또는 맥주의 세율은 다른 주류와의 과세형평성, 조세부담 수준, 주류의 가격안정 등을 고려하여 제1항제2호가목 또는 다목에 따른 세율의 100분의 30의 범위에서 대통령령으로 조정할 수 있다. <신설 2023.12.31>\n③ 전통주로서 대통령령으로 정하는 주류 중 대통령령으로 정하는 반출 수량 이하의 것에 대한 세율은 제1항 또는 제2항에 따른 세율의 100분의 50의 범위에서 대통령령으로 정하는 바에 따라 경감할 수 있다. <개정 2022.12.31, 2023.12.31, 2024.12.31>"
+          }
+        ]
       },
       {
         "article_no": "제9조",
@@ -2958,6 +2965,19 @@
       "source_version_uid": "001566:267559:20250101",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20250101"
+    },
+    {
+      "promulgation_date": "20261222",
+      "promulgation_no": "22152",
+      "addendum_key": "2026122222152",
+      "content": "부칙(조세특례제한법) <제22152호,2026.12.22>\n제1조(시행일) 이 법은 2027년 1월 1일부터 시행한다. <단서 생략>\n제2조부터 제70조까지 생략\n제71조(다른 법률의 개정) 주세법 일부를 다음과 같이 개정한다.\n제8조제1항제2호다목 단서를 삭제한다.",
+      "provision_id": "law:주세법#ADDENDUM",
+      "is_future": true,
+      "source_mst": "292833",
+      "source_version_uid": "001566:292833:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -3050,8 +3070,10 @@
   "provision_id": "law:주세법#DOC",
   "addendum_provision_id": "law:주세법#ADDENDUM",
   "amendment_provision_id": "law:주세법#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "주세법/법률/주세법.json"
 }
