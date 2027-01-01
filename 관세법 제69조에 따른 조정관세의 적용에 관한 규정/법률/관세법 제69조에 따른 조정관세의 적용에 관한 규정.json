@@ -62,7 +62,14 @@
         "enforcement_date": "",
         "relations": [],
         "images": [],
-        "provision_id": "law:관세법제69조에따른조정관세의적용에관한규정#DOC"
+        "provision_id": "law:관세법제69조에따른조정관세의적용에관한규정#DOC",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "개정",
+            "content": "「관세법」 제69조에 따라 관세율을 인상하는 물품과 그 세율은 별표 1 및 별표 2와 같다. <개정 2022.6.22, 2022.12.30, 2023.4.28, 2023.12.26, 2026.12.29>"
+          }
+        ]
       }
     ]
   },
@@ -186,6 +193,19 @@
       "source_version_uid": "011762:280771:20260101",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260101"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "36975",
+      "addendum_key": "2026122936975",
+      "content": "부칙 <제36975호,2026.12.29>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(관세율을 인상하여 적용하는 물품에 관한 적용시한) ① 별표 1의 개정규정은 2027년 1월 1일부터 2027년 12월 31일까지 수입신고하는 물품에 대해 적용한다.② 별표 2의 개정규정은 2027년 2월 1일부터 2027년 10월 31일까지 수입신고하는 물품에 대해 적용한다.\n제3조(관세율을 인상하여 적용하는 물품에 관한 경과조치) 이 영 시행 전에 수입신고한 물품에 대한 조정관세의 적용에 관하여는 별표 1 및 별표 2의 개정규정에도 불구하고 종전의 별표에 따른다.",
+      "provision_id": "law:관세법제69조에따른조정관세의적용에관한규정#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293361",
+      "source_version_uid": "011762:293361:20270101",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -311,8 +331,10 @@
   "provision_id": "law:관세법제69조에따른조정관세의적용에관한규정#DOC",
   "addendum_provision_id": "law:관세법제69조에따른조정관세의적용에관한규정#ADDENDUM",
   "amendment_provision_id": "law:관세법제69조에따른조정관세의적용에관한규정#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "관세법 제69조에 따른 조정관세의 적용에 관한 규정/법률/관세법 제69조에 따른 조정관세의 적용에 관한 규정.json"
 }
