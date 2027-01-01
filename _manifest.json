@@ -14747,14 +14747,14 @@
   "version_signature": "52b8a3b45337e956"
  },
  "law:eflaw:001649": {
-  "attempt_run": "01a1b365-7af",
+  "attempt_run": "01a2d354-9e3",
   "attempts": 0,
   "body_stats": {
-   "articles": 254,
-   "chars": 164999
+   "articles": 261,
+   "chars": 170020
   },
-  "collected_signature": "01abc29edfc62bfa",
-  "content_hash": "a9c769794a5d2f8b2d7f8ce3cefa8ac15a40acd847c6c116bd2727fd7805fe93",
+  "collected_signature": "248d838f89a28aca",
+  "content_hash": "a03a5353cd79c35c84df9e9a107959f801c0d2d2f6aace71c2994fc040b4ac19",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294261&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "001649",
@@ -14764,8 +14764,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T00:25:38.579879+00:00",
-  "last_collected_at": "2026-11-07T00:41:31.874323+00:00",
+  "last_checked_at": "2027-01-01T22:17:52.175116+00:00",
+  "last_collected_at": "2027-01-01T22:38:59.404022+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "행정안전부",
   "mst": "294261",
@@ -14774,8 +14774,8 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 5,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "248d838f89a28aca"
  },
  "law:eflaw:001652": {
@@ -37327,14 +37327,14 @@
   "version_signature": "83d85e89d0d66a38"
  },
  "law:eflaw:005077": {
-  "attempt_run": "01a2cdb4-52f",
+  "attempt_run": "01a2d354-9de",
   "attempts": 0,
   "body_stats": {
-   "articles": 241,
-   "chars": 188905
+   "articles": 247,
+   "chars": 192839
   },
-  "collected_signature": "53b0c68cbed43c6a",
-  "content_hash": "7b2955015f146ae1ba927d1b8d8433c4d1d3564093e2a6a7390cd1253076c77e",
+  "collected_signature": "03630c63b83c9bd9",
+  "content_hash": "1c90db35cff6d18591c5aa8ab728ab4fc07fa316462bc97143453536cd3786c2",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294127&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "005077",
@@ -37344,8 +37344,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T20:04:39.060553+00:00",
-  "last_collected_at": "2026-12-31T20:07:31.563157+00:00",
+  "last_checked_at": "2027-01-01T22:17:51.179541+00:00",
+  "last_collected_at": "2027-01-01T22:48:40.056973+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "행정안전부",
   "mst": "294127",
@@ -37354,7 +37354,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "03630c63b83c9bd9"
  },
@@ -60055,8 +60055,14 @@
   "version_signature": "a55dfeb2c3d8787d"
  },
  "law:eflaw:008334": {
-  "collected_signature": "54a04fa773321d81",
-  "content_hash": "d61957b30fad416a6818c88a19a815738e9afa0eeb997baf62a089dfda3e92bc",
+  "attempt_run": "01a2d354-9e8",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 118,
+   "chars": 38804
+  },
+  "collected_signature": "2dde898b450463f7",
+  "content_hash": "734d6b7c77655be764d44fbcd1fbf99d1f50459b8374da661c860607de8596bb",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294295&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "008334",
@@ -60064,16 +60070,19 @@
   "doc_type": "행정안전부령",
   "emitted_signature": "54a04fa773321d81",
   "enforcement_date": "20270101",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T13:47:38.216322+00:00",
-  "last_collected_at": "2026-08-25T14:05:57.286530+00:00",
+  "last_checked_at": "2027-01-01T22:17:49.341610+00:00",
+  "last_collected_at": "2027-01-01T22:31:19.092360+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "행정안전부",
   "mst": "294295",
   "name": "지방세법 시행규칙",
   "payload_law_id": "008334",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "2dde898b450463f7"
  },
@@ -93646,14 +93655,14 @@
   "version_signature": "7b5b13416774881d"
  },
  "law:eflaw:011178": {
-  "attempt_run": "01a2c37b-745",
+  "attempt_run": "01a2d354-9e6",
   "attempts": 0,
   "body_stats": {
-   "articles": 267,
-   "chars": 269614
+   "articles": 271,
+   "chars": 279346
   },
-  "collected_signature": "60efa8c01f5253d4",
-  "content_hash": "db200aba607a187eee05a608e93e1b0b5b326034cc89acadaab3654fceca52c4",
+  "collected_signature": "1be125033e0b5e10",
+  "content_hash": "0f7fccc32175714fc3c638d171357c66b50e31dfdf7819f560a103fc78c439ed",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294285&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "011178",
@@ -93663,8 +93672,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T20:26:17.914277+00:00",
-  "last_collected_at": "2026-12-29T20:40:23.234242+00:00",
+  "last_checked_at": "2027-01-01T22:17:50.111717+00:00",
+  "last_collected_at": "2027-01-01T22:47:33.098045+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "행정안전부",
@@ -93674,8 +93683,8 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 5,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "1be125033e0b5e10"
  },
  "law:eflaw:011179": {
@@ -94903,13 +94912,14 @@
   "version_signature": "2a4aff7d174506bb"
  },
  "law:eflaw:011277": {
+  "attempt_run": "01a2d354-9dc",
   "attempts": 0,
   "body_stats": {
-   "articles": 114,
-   "chars": 54591
+   "articles": 116,
+   "chars": 56267
   },
-  "collected_signature": "0925bddb10820014",
-  "content_hash": "58076b5d8db8b9974e50551969347b1532a7680bcb76cbbce60c4fe4b0efe81b",
+  "collected_signature": "4c7c9e849ad78d20",
+  "content_hash": "af102ebc70359f9e0cac953fb16c2e383bffdebce9e4606f872202af1d55afae",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294287&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "011277",
@@ -94919,8 +94929,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-10-02T21:26:01.051178+00:00",
-  "last_collected_at": "2026-10-02T21:34:53.523175+00:00",
+  "last_checked_at": "2027-01-01T22:17:48.022775+00:00",
+  "last_collected_at": "2027-01-01T22:31:55.711356+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "행정안전부",
   "mst": "294287",
@@ -94928,7 +94938,8 @@
   "payload_law_id": "011277",
   "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "4c7c9e849ad78d20"
  },
@@ -95400,8 +95411,14 @@
   "version_signature": "51cadfc304550d9d"
  },
  "law:eflaw:011311": {
-  "collected_signature": "94362fb0d5a9141d",
-  "content_hash": "dcaa0cdc70c6a3fdb0f2251462984eb1b72f53fc282142b7ffc82bc6e1879205",
+  "attempt_run": "01a2d354-9e1",
+  "attempts": 0,
+  "body_stats": {
+   "articles": 15,
+   "chars": 9344
+  },
+  "collected_signature": "58c5530d4d1c61e3",
+  "content_hash": "d4c137fbda079c460dbba31fe5fab2cfc221f56dfbe8ae89df771c3e40755ecc",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=294129&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "011311",
@@ -95409,16 +95426,19 @@
   "doc_type": "행정안전부령",
   "emitted_signature": "94362fb0d5a9141d",
   "enforcement_date": "20270101",
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-08-25T14:56:03.794569+00:00",
-  "last_collected_at": "2026-08-25T14:57:52.420937+00:00",
+  "last_checked_at": "2027-01-01T22:17:48.475312+00:00",
+  "last_collected_at": "2027-01-01T22:19:08.655434+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "행정안전부",
   "mst": "294129",
   "name": "지방세특례제한법 시행규칙",
   "payload_law_id": "011311",
+  "prev_name": null,
   "promulgation_date": "20261231",
-  "status": "pending",
+  "sanity_hold": null,
+  "status": "done",
   "version_count": 1,
   "version_signature": "58c5530d4d1c61e3"
  },
