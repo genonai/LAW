@@ -3428,7 +3428,14 @@
         "changed": "N",
         "article_key": "0021001",
         "images": [],
-        "provision_id": "law:농수산물유통및가격안정에관한법률시행령#JO0021"
+        "provision_id": "law:농수산물유통및가격안정에관한법률시행령#JO0021",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "삭제",
+            "content": ""
+          }
+        ]
       },
       {
         "article_no": "제22조",
@@ -3502,7 +3509,14 @@
         "changed": "N",
         "article_key": "0022001",
         "images": [],
-        "provision_id": "law:농수산물유통및가격안정에관한법률시행령#JO0022"
+        "provision_id": "law:농수산물유통및가격안정에관한법률시행령#JO0022",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "삭제",
+            "content": ""
+          }
+        ]
       },
       {
         "article_no": "제23조",
@@ -3575,7 +3589,14 @@
         "changed": "N",
         "article_key": "0023001",
         "images": [],
-        "provision_id": "law:농수산물유통및가격안정에관한법률시행령#JO0023"
+        "provision_id": "law:농수산물유통및가격안정에관한법률시행령#JO0023",
+        "scheduled": [
+          {
+            "enforcement_date": "20270101",
+            "change": "삭제",
+            "content": ""
+          }
+        ]
       },
       {
         "article_no": "제24조",
@@ -5811,6 +5832,19 @@
       "source_version_uid": "003204:288991:20260828",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260828"
+    },
+    {
+      "promulgation_date": "20261231",
+      "promulgation_no": "37050",
+      "addendum_key": "2026123137050",
+      "content": "부칙(농업발전기금법 시행령) <제37050호,2026.12.31>\n제1조(시행일) 이 영은 2027년 1월 1일부터 시행한다.\n제2조(다른 법령의 개정) ①부터 <21>까지 생략\n<22> 농수산물 유통 및 가격안정에 관한 법률 시행령 일부를 다음과 같이 개정한다.\n제21조부터 제23조까지를 각각 삭제한다.\n<23>부터 <88>까지 생략\n제3조 생략",
+      "provision_id": "law:농수산물유통및가격안정에관한법률시행령#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293859",
+      "source_version_uid": "003204:293859:20270101",
+      "source_revision_type": "타법개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -5937,8 +5971,10 @@
   "provision_id": "law:농수산물유통및가격안정에관한법률시행령#DOC",
   "addendum_provision_id": "law:농수산물유통및가격안정에관한법률시행령#ADDENDUM",
   "amendment_provision_id": "law:농수산물유통및가격안정에관한법률시행령#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "농수산물 유통 및 가격안정에 관한 법률/시행령/농수산물 유통 및 가격안정에 관한 법률 시행령.json"
 }
