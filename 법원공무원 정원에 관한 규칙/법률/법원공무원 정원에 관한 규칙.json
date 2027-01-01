@@ -2106,6 +2106,19 @@
       "source_version_uid": "005809:287397:20260625",
       "source_revision_type": "일부개정",
       "version_enforcement_date": "20260625"
+    },
+    {
+      "promulgation_date": "20261229",
+      "promulgation_no": "03306",
+      "addendum_key": "2026122903306",
+      "content": "부칙 <제3306호,2026.12.29>\n이 규칙은 2027년 1월 1일부터 시행한다.",
+      "provision_id": "law:법원공무원정원에관한규칙#ADDENDUM",
+      "is_future": true,
+      "source_mst": "293555",
+      "source_version_uid": "005809:293555:20270101",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20270101",
+      "enforcement_date": "20270101"
     }
   ],
   "appendices": [
@@ -2203,8 +2216,10 @@
   "provision_id": "law:법원공무원정원에관한규칙#DOC",
   "addendum_provision_id": "law:법원공무원정원에관한규칙#ADDENDUM",
   "amendment_provision_id": "law:법원공무원정원에관한규칙#AMENDMENT",
-  "future_enforcement_dates": [],
-  "has_future": false,
-  "version_count": 1,
+  "future_enforcement_dates": [
+    "20270101"
+  ],
+  "has_future": true,
+  "version_count": 2,
   "git_path": "법원공무원 정원에 관한 규칙/법률/법원공무원 정원에 관한 규칙.json"
 }
