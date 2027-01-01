@@ -115,9 +115,26 @@
             "source_provision_id": "law:하천법시행령#JO0002",
             "reference_id": "admrul:하천관리에필요한하천시설(변경)고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "하천관리에 필요한 하천시설(변경) 고시/하천관리에 필요한 하천시설(변경) 고시.json",
-            "target_git_path": "하천관리에 필요한 하천시설(변경) 고시/하천관리에 필요한 하천시설(변경) 고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "하천관리에 필요한 하천시설(변경) 고시/하천관리에 필요한 하천시설(변경) 고시.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제2조",
+            "source_clause": "제2조",
+            "link_text": "기후에너지환경부장관이 고시하는",
+            "line_text": "제2조(하천시설) 「하천법」(이하 \"법\"이라 한다) 제2조제3호라목에서 \"대통령령으로 정하는 시설\"이란 하천관리에 필요한 보(洑)ㆍ수로터널ㆍ하천실험장, 그 밖에 법에 따라 설치된 시설로서 기후에너지환경부장관이 고시하는 시설을 말한다. <개정 2013.3.23, 2017.7.17, 2021.12.28, 2025.10.1>",
+            "target_law_name": "하천관리에 필요한 하천시설(변경) 고시",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/하천관리에 필요한 하천시설(변경) 고시",
+            "resolve_method": "render",
+            "source_provision_id": "law:하천법시행령#JO0002",
+            "reference_id": "admrul:하천관리에필요한하천시설(변경)고시#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "하천관리에 필요한 하천시설(변경) 고시/하천관리에 필요한 하천시설(변경) 고시.json"
           }
         ],
         "revision_type": "타법개정",
@@ -494,6 +511,25 @@
             "delegation_type": "위임행정규칙",
             "target_category": "행정규칙",
             "source_article_no": "제24조의2",
+            "source_clause": "제24조의2",
+            "link_text": "기후에너지환경부장관이 정하여 고시한다",
+            "line_text": "④ 제1항부터 제3항까지의 규정에 따른 하천기본계획의 수립 기준ㆍ절차ㆍ방법 및 주민의견 청취 등에 관한 세부적인 사항은 기후에너지환경부장관이 정하여 고시한다. <개정 2021.12.28, 2025.10.1>",
+            "target_law_name": "하천기본계획 수립 지침",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/하천기본계획 수립 지침",
+            "resolve_method": "render",
+            "source_provision_id": "law:하천법시행령#JO0024_02",
+            "reference_id": "admrul:하천기본계획수립지침#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "하천기본계획 수립 지침/하천기본계획 수립 지침.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제24조의2",
             "source_clause": "제24조의2제4항",
             "link_text": "기후에너지환경부장관이 정하여 고시한다",
             "line_text": "주민의견 청취 등에 관한 세부적인 사항은 기후에너지환경부장관이 정하여 고시한다",
@@ -513,9 +549,7 @@
             "source_provision_id": "law:하천법시행령#JO0024_02",
             "reference_id": "admrul:하천기본계획수립지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "하천기본계획 수립 지침/하천기본계획 수립 지침.json",
-            "target_git_path": "하천기본계획 수립 지침/하천기본계획 수립 지침.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "하천기본계획 수립 지침/하천기본계획 수립 지침.json"
           }
         ],
         "note": "[본조신설 2016.7.19]",
@@ -621,9 +655,7 @@
             "source_provision_id": "law:하천법시행령#JO0029",
             "reference_id": "law:하천법시행규칙#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -671,9 +703,7 @@
             "source_provision_id": "law:하천법시행령#JO0031",
             "reference_id": "law:하천법시행규칙#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -735,9 +765,7 @@
             "source_provision_id": "law:하천법시행령#JO0034",
             "reference_id": "law:하천법시행규칙#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -799,9 +827,7 @@
             "source_provision_id": "law:하천법시행령#JO0037",
             "reference_id": "law:하천법시행규칙#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -849,9 +875,7 @@
             "source_provision_id": "law:하천법시행령#JO0039",
             "reference_id": "law:하천법시행규칙#JO0019_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "note": "[제목개정 2017.9.19]",
@@ -971,9 +995,7 @@
             "source_provision_id": "law:하천법시행령#JO0045",
             "reference_id": "law:하천법시행규칙#JO0020",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "note": "[제목개정 2016.6.28]",
@@ -1038,6 +1060,25 @@
             "delegation_type": "위임행정규칙",
             "target_category": "행정규칙",
             "source_article_no": "제49조",
+            "source_clause": "제49조",
+            "link_text": "기후에너지환경부장관이 정한다",
+            "line_text": "④ 법 제44조제1항에 따른 보전지구ㆍ복원지구 및 친수지구의 지정기준 등에 관한 세부적인 사항은 관계 중앙행정기관의 장과 협의하여 기후에너지환경부장관이 정한다. <개정 2013.3.23, 2021.12.28, 2025.10.1>",
+            "target_law_name": "하천기본계획 수립 지침",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/하천기본계획 수립 지침",
+            "resolve_method": "render",
+            "source_provision_id": "law:하천법시행령#JO0049",
+            "reference_id": "admrul:하천기본계획수립지침#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "하천기본계획 수립 지침/하천기본계획 수립 지침.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제49조",
             "source_clause": "제49조제4항",
             "link_text": "기후에너지환경부장관이 정한다",
             "line_text": "친수지구의 지정기준 등에 관한 세부적인 사항은 관계 중앙행정기관의 장과 협의하여 기후에너지환경부장관이 정한다",
@@ -1052,9 +1093,7 @@
             "source_provision_id": "law:하천법시행령#JO0049",
             "reference_id": "admrul:하천기본계획수립지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "하천기본계획 수립 지침/하천기본계획 수립 지침.json",
-            "target_git_path": "하천기본계획 수립 지침/하천기본계획 수립 지침.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "하천기본계획 수립 지침/하천기본계획 수립 지침.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1173,9 +1212,7 @@
             "source_provision_id": "law:하천법시행령#JO0055",
             "reference_id": "law:하천수의사용및관리등에관한규칙#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json",
-            "target_git_path": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1194,9 +1231,7 @@
             "source_provision_id": "law:하천법시행령#JO0055",
             "reference_id": "law:하천수의사용및관리등에관한규칙#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json",
-            "target_git_path": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1230,9 +1265,7 @@
             "source_provision_id": "law:하천법시행령#JO0055_02",
             "reference_id": "law:하천수의사용및관리등에관한규칙#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json",
-            "target_git_path": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json"
           }
         ],
         "note": "[본조신설 2016.6.28]",
@@ -1250,6 +1283,25 @@
         "content": "제56조(하천수의 보전)\n①법 제50조제3항제4호에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 경우를 말한다. <개정 2009.11.16>\n1. 취수목적 또는 취수능력에 비하여 하천수사용허가의 신청량이 지나치게 많은 경우\n2. 해당 하천에 대하여 허가되어 있는 하천수사용 유량의 합에 허가하려는 하천수사용 유량을 합산할 경우 하천수 사용허가의 기준이 되는 유량을 초과하거나 법 제51조제1항에 따른 하천유지유량(이하 \"하천유지유량\"이라 한다)이 부족한 경우\n3. 취수신청지점의 하류에서 하천수를 사용하는 기득하천사용자의 권리를 침해하게 되어 기득하천사용자의 동의를 받지 못한 경우\n4. 용수의 재활용 등으로 하천수의 현저한 감소가 예상되는 경우\n② 제1항제2호에 따른 하천수 사용허가의 기준이 되는 유량은 기후에너지환경부장관이 정하여 고시한다. <신설 2009.11.16, 2013.3.23, 2018.6.8, 2025.10.1>",
         "enforcement_date": "20270101",
         "relations": [
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제56조",
+            "source_clause": "제56조",
+            "link_text": "기후에너지환경부장관이 정하여 고시한다",
+            "line_text": "② 제1항제2호에 따른 하천수 사용허가의 기준이 되는 유량은 기후에너지환경부장관이 정하여 고시한다. <신설 2009.11.16, 2013.3.23, 2018.6.8, 2025.10.1>",
+            "target_law_name": "하천수 사용허가 세부기준",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/하천수 사용허가 세부기준",
+            "resolve_method": "render",
+            "source_provision_id": "law:하천법시행령#JO0056",
+            "reference_id": "admrul:하천수사용허가세부기준#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "하천수 사용허가 세부기준/하천수 사용허가 세부기준.json"
+          },
           {
             "relation_type": "delegation",
             "delegation_type": "위임행정규칙",
@@ -1274,9 +1326,7 @@
             "source_provision_id": "law:하천법시행령#JO0056",
             "reference_id": "admrul:하천수사용허가세부기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "하천수 사용허가 세부기준/하천수 사용허가 세부기준.json",
-            "target_git_path": "하천수 사용허가 세부기준/하천수 사용허가 세부기준.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "하천수 사용허가 세부기준/하천수 사용허가 세부기준.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1479,9 +1529,7 @@
             "source_provision_id": "law:하천법시행령#JO0069",
             "reference_id": "law:하천수의사용및관리등에관한규칙#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json",
-            "target_git_path": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천수의 사용 및 관리 등에 관한 규칙/법률/하천수의 사용 및 관리 등에 관한 규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1613,9 +1661,7 @@
             "source_provision_id": "law:하천법시행령#JO0077",
             "reference_id": "law:하천법시행규칙#JO0033",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1678,9 +1724,7 @@
             "source_provision_id": "law:하천법시행령#JO0079",
             "reference_id": "law:하천법시행규칙#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1699,9 +1743,7 @@
             "source_provision_id": "law:하천법시행령#JO0079",
             "reference_id": "law:하천법시행규칙#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1735,9 +1777,7 @@
             "source_provision_id": "law:하천법시행령#JO0080",
             "reference_id": "law:하천법시행규칙#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1785,9 +1825,7 @@
             "source_provision_id": "law:하천법시행령#JO0082",
             "reference_id": "law:하천법시행규칙#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -1806,9 +1844,7 @@
             "source_provision_id": "law:하천법시행령#JO0082",
             "reference_id": "law:하천법시행규칙#JO0036",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "note": "[제목개정 2024.8.13]",
@@ -1857,9 +1893,7 @@
             "source_provision_id": "law:하천법시행령#JO0084",
             "reference_id": "law:하천법시행규칙#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_git_path": "하천법/시행규칙/하천법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하천법/시행규칙/하천법 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -2235,9 +2269,26 @@
             "source_provision_id": "law:하천법시행령#JO0106",
             "reference_id": "admrul:다기능보및아라천굴포천운영유지관리수탁기관및수탁업무지정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정/다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정.json",
-            "target_git_path": "다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정/다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정/다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제106조",
+            "source_clause": "제106조",
+            "link_text": "고시하여야 한다",
+            "line_text": "제106조(위탁기관) 법 제92조제3항에 따라 기후에너지환경부장관은 같은 항 각 호에 따른 업무를 다음 각 호의 기관에 위탁할 수 있다. 이 경우 기후에너지환경부장관은 수탁기관 및 수탁업무를 고시하여야 한다. <개정 2013.3.23, 2021.12.28, 2025.10.1>",
+            "target_law_name": "다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정",
+            "resolve_method": "render",
+            "source_provision_id": "law:하천법시행령#JO0106",
+            "reference_id": "admrul:다기능보및아라천굴포천운영유지관리수탁기관및수탁업무지정#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정/다기능보 및 아라천·굴포천 운영·유지관리 수탁기관 및 수탁업무 지정.json"
           }
         ],
         "revision_type": "타법개정",
@@ -3329,13 +3380,13 @@
     }
   ],
   "relation_stats": {
-    "relations_total": 22,
+    "relations_total": 27,
     "by_category": {
-      "행정규칙": 5,
+      "행정규칙": 10,
       "법령": 17
     },
     "by_relation_type": {
-      "delegation": 22
+      "delegation": 27
     },
     "articles_total": 121,
     "articles_with_relations": 19,
