@@ -7051,14 +7051,14 @@
   "version_signature": "d0fb022f34af6c21"
  },
  "law:eflaw:000897": {
-  "attempt_run": "01a2c388-fb4",
+  "attempt_run": "01a2d398-fd6",
   "attempts": 0,
   "body_stats": {
    "articles": 22,
-   "chars": 2864
+   "chars": 2861
   },
-  "collected_signature": "6fa5fcc6a51a3735",
-  "content_hash": "73176fa47049c5aecba5c02b21c5506e0226ff91c105121cdde9e91570cddcc1",
+  "collected_signature": "56f07461cb6e7939",
+  "content_hash": "d15b0ea857c8d84f532f27632bbe91300cec656a4613ded1f7e9a6eae2d59438",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292977&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "000897",
@@ -7068,8 +7068,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T20:41:04.361222+00:00",
-  "last_collected_at": "2026-12-29T20:41:33.739213+00:00",
+  "last_checked_at": "2027-01-01T23:32:28.966736+00:00",
+  "last_collected_at": "2027-01-01T23:33:26.963939+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "교육부",
@@ -7079,7 +7079,7 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "56f07461cb6e7939"
  },
@@ -18419,14 +18419,14 @@
   "version_signature": "0ffa7c0b8be87ca3"
  },
  "law:eflaw:001980": {
-  "attempt_run": "01a2c37b-747",
+  "attempt_run": "01a2d398-fdc",
   "attempts": 0,
   "body_stats": {
    "articles": 62,
-   "chars": 17694
+   "chars": 15308
   },
-  "collected_signature": "623b8cd4bdddf359",
-  "content_hash": "75c7362fa2ed7b1a199b33bdec7f26ef4c102349207dc8dc3f0da543d9e1386e",
+  "collected_signature": "ed0682a5d2f4aebb",
+  "content_hash": "217ce2a653cea514528ed2973b84dad3c6a23478dadd39e074763c711da3eddd",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292913&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "001980",
@@ -18436,8 +18436,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T20:26:19.785407+00:00",
-  "last_collected_at": "2026-12-29T20:29:16.277231+00:00",
+  "last_checked_at": "2027-01-01T23:32:32.736390+00:00",
+  "last_collected_at": "2027-01-01T23:33:28.079303+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "농림축산식품부",
@@ -18447,15 +18447,17 @@
    "한국농어촌공사 및 농지관리기금법"
   ],
   "payload_law_id": "001980",
-  "prev_name": "한국농어촌공사 및 농지관리기금법",
+  "prev_name": null,
   "promulgation_date": "20261222",
   "rename_pending": {
    "at": "2027-01-01T15:00:33.247820Z",
-   "old": "한국농어촌공사 및 농지관리기금법"
+   "new_dir": "한국농어촌공사법/법률",
+   "old": "한국농어촌공사 및 농지관리기금법",
+   "old_dir": "한국농어촌공사 및 농지관리기금법/법률"
   },
   "sanity_hold": null,
-  "status": "pending",
-  "version_count": 3,
+  "status": "done",
+  "version_count": 1,
   "version_signature": "ed0682a5d2f4aebb"
  },
  "law:eflaw:001981": {
@@ -26435,14 +26437,14 @@
   "version_signature": "501c1a1d483f6e82"
  },
  "law:eflaw:003239": {
-  "attempt_run": "01a2cdc3-b7c",
+  "attempt_run": "01a2d398-fdb",
   "attempts": 0,
   "body_stats": {
    "articles": 64,
    "chars": 18086
   },
-  "collected_signature": "21856b7f4037ec25",
-  "content_hash": "7640d82ab6ce8745c94601b5b71934f7992078117d0de4a5fc0cbe52dd067565",
+  "collected_signature": "05938f838373d12c",
+  "content_hash": "2d1c456da2741bcf55e0a080752f0e1abb04d8cae438c5212306e77a898a1b29",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293973&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "003239",
@@ -26452,8 +26454,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T20:21:25.860783+00:00",
-  "last_collected_at": "2026-12-31T20:23:00.529573+00:00",
+  "last_checked_at": "2027-01-01T23:32:29.671685+00:00",
+  "last_collected_at": "2027-01-01T23:33:23.433926+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "농림축산식품부",
   "mst": "293973",
@@ -26462,14 +26464,16 @@
    "한국농어촌공사 및 농지관리기금법 시행령"
   ],
   "payload_law_id": "003239",
-  "prev_name": "한국농어촌공사 및 농지관리기금법 시행령",
+  "prev_name": null,
   "promulgation_date": "20261231",
   "rename_pending": {
    "at": "2027-01-01T15:00:33.718750Z",
-   "old": "한국농어촌공사 및 농지관리기금법 시행령"
+   "new_dir": "한국농어촌공사법/시행령",
+   "old": "한국농어촌공사 및 농지관리기금법 시행령",
+   "old_dir": "한국농어촌공사 및 농지관리기금법/시행령"
   },
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "05938f838373d12c"
  },
@@ -39251,14 +39255,14 @@
   "version_signature": "944d5d1705b491c3"
  },
  "law:eflaw:005370": {
-  "attempt_run": "01a2cdc3-b8b",
+  "attempt_run": "01a2d398-fd7",
   "attempts": 0,
   "body_stats": {
    "articles": 121,
    "chars": 42667
   },
-  "collected_signature": "f7f0232b6173714e",
-  "content_hash": "1d8721d91885bf714ebba8d3583ec48b70376c2682bd479f607cb2389b86aa89",
+  "collected_signature": "776a596fd5517d53",
+  "content_hash": "ac4eee38b4b7ef93d9117ddbad482b340db79b7fd4d6f414007c1d96dc754713",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=293971&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "005370",
@@ -39268,8 +39272,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-31T20:21:30.057910+00:00",
-  "last_collected_at": "2026-12-31T20:23:03.963863+00:00",
+  "last_checked_at": "2027-01-01T23:32:30.328435+00:00",
+  "last_collected_at": "2027-01-01T23:33:26.960999+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "기후에너지환경부",
   "mst": "293971",
@@ -39278,7 +39282,7 @@
   "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "776a596fd5517d53"
  },
@@ -69616,14 +69620,14 @@
   "version_signature": "a44ee756bd46620d"
  },
  "law:eflaw:009620": {
-  "attempt_run": "01a1b3b7-40d",
+  "attempt_run": "01a2d398-fde",
   "attempts": 0,
   "body_stats": {
    "articles": 44,
    "chars": 25578
   },
-  "collected_signature": "2d4e8adbf3eff607",
-  "content_hash": "ef423c53986f36b37bc8b728bbbb9bf2e56204e48532d031c1ec03bdfcf9ddf7",
+  "collected_signature": "4225a3dcb14d7095",
+  "content_hash": "4673bcbdae380f941d2ea9e060628610ec044ea87493b1b450d6c96894e99ed9",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=286361&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "009620",
@@ -69633,8 +69637,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-07T01:54:55.884863+00:00",
-  "last_collected_at": "2026-11-07T01:57:04.536859+00:00",
+  "last_checked_at": "2027-01-01T23:32:31.193365+00:00",
+  "last_collected_at": "2027-01-01T23:33:51.246578+00:00",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "교육부",
   "mst": "286361",
@@ -69643,7 +69647,7 @@
   "prev_name": null,
   "promulgation_date": "20260602",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "4225a3dcb14d7095"
  },
@@ -128442,14 +128446,14 @@
   "version_signature": "c0a594de49dca37f"
  },
  "law:eflaw:014032": {
-  "attempt_run": "01a2c37b-752",
+  "attempt_run": "01a2d398-fd9",
   "attempts": 0,
   "body_stats": {
    "articles": 23,
-   "chars": 4926
+   "chars": 4951
   },
-  "collected_signature": "123e930f937dcbf9",
-  "content_hash": "7707c59b2415982b6de6d1c62eef85f6c7cc6218e3e9c0bcbcf8c7de20600bd0",
+  "collected_signature": "2aeeefdc21f103b7",
+  "content_hash": "645966ac2afc245b140d542b8fb16a4d0419e0356afb534a01c645b3f3e1e98e",
   "detail_link": "/DRF/lawService.do?OC=test&target=eflaw&MST=292937&type=HTML&mobileYn=&efYd=20270101",
   "doc_domain": "law",
   "doc_id": "014032",
@@ -128459,8 +128463,8 @@
   "enforcement_date": "20270101",
   "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-12-29T20:26:20.794882+00:00",
-  "last_collected_at": "2026-12-29T20:28:20.640669+00:00",
+  "last_checked_at": "2027-01-01T23:32:31.903874+00:00",
+  "last_collected_at": "2027-01-01T23:33:48.037600+00:00",
   "last_error": "Child Workflow execution failed",
   "last_seen_at": "2027-01-01T15:00:31.225232+00:00",
   "ministry": "산업통상부",
@@ -128470,7 +128474,7 @@
   "prev_name": null,
   "promulgation_date": "20261222",
   "sanity_hold": null,
-  "status": "pending",
+  "status": "done",
   "version_count": 1,
   "version_signature": "2aeeefdc21f103b7"
  },
