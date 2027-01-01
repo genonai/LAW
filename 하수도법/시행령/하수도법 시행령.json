@@ -246,6 +246,25 @@
         "relations": [
           {
             "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제10조",
+            "source_clause": "제10조",
+            "link_text": "인정하여 고시하는",
+            "line_text": "11. 그 밖에 기후에너지환경부장관이 하수도용으로 사용하기에 품질과 성능이 적합하다고 인정하여 고시하는 자재",
+            "target_law_name": "하수도용으로 사용 가능한 자재에 관한 고시",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/하수도용으로 사용 가능한 자재에 관한 고시",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0010",
+            "reference_id": "admrul:하수도용으로사용가능한자재에관한고시#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "하수도용으로 사용 가능한 자재에 관한 고시/하수도용으로 사용 가능한 자재에 관한 고시.json"
+          },
+          {
+            "relation_type": "delegation",
             "delegation_type": "시행규칙",
             "target_category": "법령",
             "source_article_no": "제10조",
@@ -261,9 +280,7 @@
             "source_provision_id": "law:하수도법시행령#JO0010",
             "reference_id": "law:하수도법시행규칙#JO0005_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "하수도법/시행규칙/하수도법 시행규칙.json",
-            "target_git_path": "하수도법/시행규칙/하수도법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하수도법/시행규칙/하수도법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -289,9 +306,7 @@
             "source_provision_id": "law:하수도법시행령#JO0010",
             "reference_id": "admrul:하수도용으로사용가능한자재에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "하수도용으로 사용 가능한 자재에 관한 고시/하수도용으로 사용 가능한 자재에 관한 고시.json",
-            "target_git_path": "하수도용으로 사용 가능한 자재에 관한 고시/하수도용으로 사용 가능한 자재에 관한 고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "하수도용으로 사용 가능한 자재에 관한 고시/하수도용으로 사용 가능한 자재에 관한 고시.json"
           }
         ],
         "revision_type": "타법개정",
@@ -381,9 +396,7 @@
             "source_provision_id": "law:하수도법시행령#JO0015",
             "reference_id": "law:하수도법시행규칙#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "하수도법/시행규칙/하수도법 시행규칙.json",
-            "target_git_path": "하수도법/시행규칙/하수도법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하수도법/시행규칙/하수도법 시행규칙.json"
           },
           {
             "relation_type": "delegation",
@@ -402,9 +415,7 @@
             "source_provision_id": "law:하수도법시행령#JO0015",
             "reference_id": "law:하수도법시행규칙#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "하수도법/시행규칙/하수도법 시행규칙.json",
-            "target_git_path": "하수도법/시행규칙/하수도법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하수도법/시행규칙/하수도법 시행규칙.json"
           }
         ],
         "note": "[제목개정 2014.7.16]",
@@ -442,6 +453,25 @@
             "delegation_type": "위임행정규칙",
             "target_category": "행정규칙",
             "source_article_no": "제15조의3",
+            "source_clause": "제15조의3",
+            "link_text": "고시할 수 있다",
+            "line_text": "④ 기후에너지환경부장관은 공공하수도 관리업무의 관리대행업자 선정기준 및 선정절차 등에 관하여 필요한 사항을 정하여 고시할 수 있다. <개정 2012.12.20, 2025.10.1>",
+            "target_law_name": "공공하수도 관리대행업자 선정 및 대행성과 평가",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/공공하수도 관리대행업자 선정 및 대행성과 평가",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0015_03",
+            "reference_id": "admrul:공공하수도관리대행업자선정및대행성과평가#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "공공하수도 관리대행업자 선정 및 대행성과 평가/공공하수도 관리대행업자 선정 및 대행성과 평가.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제15조의3",
             "source_clause": "제15조의3제4항",
             "link_text": "고시할 수 있다",
             "line_text": "선정절차 등에 관하여 필요한 사항을 정하여 고시할 수 있다.",
@@ -461,9 +491,7 @@
             "source_provision_id": "law:하수도법시행령#JO0015_03",
             "reference_id": "admrul:공공하수도관리대행업자선정및대행성과평가#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공공하수도 관리대행업자 선정 및 대행성과 평가/공공하수도 관리대행업자 선정 및 대행성과 평가.json",
-            "target_git_path": "공공하수도 관리대행업자 선정 및 대행성과 평가/공공하수도 관리대행업자 선정 및 대행성과 평가.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "공공하수도 관리대행업자 선정 및 대행성과 평가/공공하수도 관리대행업자 선정 및 대행성과 평가.json"
           }
         ],
         "note": "[본조신설 2011.9.30][제목개정 2012.12.20][제42조의3에서 이동 <2012.12.20>]",
@@ -481,6 +509,25 @@
         "content": "제15조의4(성과평가)\n① 법 제19조의5제4항에서 \"대통령령으로 정하는 기간\"이란 다음 각 호의 구분에 따른 기간을 말한다.\n1. 제15조의3제1항제1호에 따른 단순관리 대행계약의 경우: 1년\n2. 제15조의3제1항제2호에 따른 복합관리 대행계약의 경우: 5년\n② 법 제19조의5제4항에 따른 성과평가는 서류평가 및 현장평가의 방법으로 실시한다.\n③ 제1항 및 제2항에서 규정한 사항 외에 성과평가의 방법ㆍ절차 등에 관하여 필요한 사항은 기후에너지환경부장관이 정하여 고시한다. <개정 2025.10.1>",
         "enforcement_date": "20270101",
         "relations": [
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제15조의4",
+            "source_clause": "제15조의4",
+            "link_text": "기후에너지환경부장관이 정하여 고시한다",
+            "line_text": "③ 제1항 및 제2항에서 규정한 사항 외에 성과평가의 방법ㆍ절차 등에 관하여 필요한 사항은 기후에너지환경부장관이 정하여 고시한다. <개정 2025.10.1>",
+            "target_law_name": "공공하수도 관리대행업자 선정 및 대행성과 평가",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/공공하수도 관리대행업자 선정 및 대행성과 평가",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0015_04",
+            "reference_id": "admrul:공공하수도관리대행업자선정및대행성과평가#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "공공하수도 관리대행업자 선정 및 대행성과 평가/공공하수도 관리대행업자 선정 및 대행성과 평가.json"
+          },
           {
             "relation_type": "delegation",
             "delegation_type": "위임행정규칙",
@@ -505,9 +552,7 @@
             "source_provision_id": "law:하수도법시행령#JO0015_04",
             "reference_id": "admrul:공공하수도관리대행업자선정및대행성과평가#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "공공하수도 관리대행업자 선정 및 대행성과 평가/공공하수도 관리대행업자 선정 및 대행성과 평가.json",
-            "target_git_path": "공공하수도 관리대행업자 선정 및 대행성과 평가/공공하수도 관리대행업자 선정 및 대행성과 평가.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "공공하수도 관리대행업자 선정 및 대행성과 평가/공공하수도 관리대행업자 선정 및 대행성과 평가.json"
           }
         ],
         "note": "[전문개정 2022.1.4]",
@@ -615,6 +660,196 @@
             "delegation_type": "위임행정규칙",
             "target_category": "행정규칙",
             "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "(낙동강유역환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/(낙동강유역환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:(낙동강유역환경청)수질오염물질의배출허용기준중별도배출허용기준#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "(낙동강유역환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준/(낙동강유역환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "(대구지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 통합고시",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/(대구지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 통합고시",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:(대구지방환경청)수질오염물질의배출허용기준중별도배출허용기준통합고시#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "(대구지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 통합고시/(대구지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 통합고시.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:(영산강유역환경청)수질오염물질배출허용기준중별도배출허용기준지정통합고시#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시/(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:(원주지방환경청)수질오염물질의배출허용기준중별도배출허용기준#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준/(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:(전북지방환경청)수질오염물질의배출허용기준중별도배출허용기준개정통합고시#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시/(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "(한강유역환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/(한강유역환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:(한강유역환경청)수질오염물질의배출허용기준중별도배출허용기준#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "(한강유역환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준/(한강유역환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시/수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지)",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지)",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(공주월미1,2농공단지)#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지).json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지)",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지)",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(공주정안제1제2농공단지)#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지).json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
+            "source_clause": "제22조",
+            "link_text": "정하여 고시한",
+            "line_text": "1. 생물화학적 산소요구량이 「물환경보전법」 제32조제8항에 따라 기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수(하루에 내보내는 폐수의 최대량이 50세제곱미터 미만인 경우는 제외한다)",
+            "target_law_name": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지)",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지)",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0022",
+            "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(공주탄천일반산업단지)#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지).json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제22조",
             "source_clause": "제22조제4항제1호",
             "link_text": "정하여 고시한",
             "line_text": "기후에너지환경부장관이 별도로 정하여 고시한 배출허용기준 이하이고 부유물질이 리터당 80밀리그램 이상인 수질의 하수",
@@ -629,9 +864,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(명학일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(명학일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(명학일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(명학일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(명학일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(명학일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(명학일반산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -652,9 +885,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(서산테크노밸리산단)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(서산테크노밸리산단)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(서산테크노밸리산단).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(서산테크노밸리산단)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(서산테크노밸리산단).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(서산테크노밸리산단)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(서산테크노밸리산단).json"
           },
           {
             "relation_type": "delegation",
@@ -675,9 +906,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(세종첨단일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(세종 첨단일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(세종 첨단일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(세종 첨단일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(세종 첨단일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(세종 첨단일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(세종 첨단일반산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -698,9 +927,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(영광대마산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영광 대마산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영광 대마산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영광 대마산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영광 대마산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영광 대마산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영광 대마산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -721,9 +948,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(영암특화)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영암 특화)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영암 특화).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영암 특화)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영암 특화).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영암 특화)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(영암 특화).json"
           },
           {
             "relation_type": "delegation",
@@ -744,9 +969,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(예당일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예당일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예당일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예당일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예당일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예당일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예당일반산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -767,9 +990,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(예산관작농공단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산관작농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산관작농공단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산관작농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산관작농공단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산관작농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산관작농공단지).json"
           },
           {
             "relation_type": "delegation",
@@ -790,9 +1011,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(예산일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(예산일반산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -813,9 +1032,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(장흥농공단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 농공단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 농공단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 농공단지).json"
           },
           {
             "relation_type": "delegation",
@@ -836,9 +1053,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(장흥바이오식품산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 바이오식품산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 바이오식품산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 바이오식품산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 바이오식품산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 바이오식품산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(장흥 바이오식품산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -859,9 +1074,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(증평일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(증평일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(증평일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(증평일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(증평일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(증평일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(증평일반산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -882,9 +1095,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(진천문백산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(진천문백산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(진천문백산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(진천문백산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(진천문백산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(진천문백산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(진천문백산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -905,9 +1116,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(테크노폴리스일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(테크노폴리스일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(테크노폴리스일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(테크노폴리스일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(테크노폴리스일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(테크노폴리스일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(테크노폴리스일반산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -928,9 +1137,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(홍성일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(홍성 일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(홍성 일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(홍성 일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(홍성 일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(홍성 일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(홍성 일반산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -956,9 +1163,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준통합지정고시(경산및청주진주익산여수달성산업단지공공폐수처리시설폐수처리구역)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 통합 지정 고시(경산 및 청주 진주 익산 여수 달성산업단지 공공폐수처리시설 폐수처리구역)/수질오염물질 배출허용기준 중 별도배출허용기준 통합 지정 고시(경산 및 청주 진주 익산 여수 달성산업단지 공공폐수처리시설 폐수처리구역).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 통합 지정 고시(경산 및 청주 진주 익산 여수 달성산업단지 공공폐수처리시설 폐수처리구역)/수질오염물질 배출허용기준 중 별도배출허용기준 통합 지정 고시(경산 및 청주 진주 익산 여수 달성산업단지 공공폐수처리시설 폐수처리구역).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 통합 지정 고시(경산 및 청주 진주 익산 여수 달성산업단지 공공폐수처리시설 폐수처리구역)/수질오염물질 배출허용기준 중 별도배출허용기준 통합 지정 고시(경산 및 청주 진주 익산 여수 달성산업단지 공공폐수처리시설 폐수처리구역).json"
           },
           {
             "relation_type": "delegation",
@@ -979,9 +1184,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준(나주시혁신산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준(나주시 혁신산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준(나주시 혁신산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준(나주시 혁신산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준(나주시 혁신산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준(나주시 혁신산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준(나주시 혁신산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1062,9 +1265,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(대전광역시환경에너지종합타운)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(대전광역시 환경에너지종합타운)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(대전광역시 환경에너지종합타운).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(대전광역시 환경에너지종합타운)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(대전광역시 환경에너지종합타운).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(대전광역시 환경에너지종합타운)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(대전광역시 환경에너지종합타운).json"
           },
           {
             "relation_type": "delegation",
@@ -1085,9 +1286,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(당진합덕일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 합덕일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 합덕일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 합덕일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 합덕일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 합덕일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 합덕일반산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1133,9 +1332,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:(영산강유역환경청)수질오염물질배출허용기준중별도배출허용기준지정통합고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시/(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시.json",
-            "target_git_path": "(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시/(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시/(영산강유역환경청) 수질오염물질 배출허용기준 중 별도배출허용기준 지정 통합고시.json"
           },
           {
             "relation_type": "delegation",
@@ -1161,9 +1358,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:(원주지방환경청)수질오염물질의배출허용기준중별도배출허용기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준/(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준.json",
-            "target_git_path": "(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준/(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준/(원주지방환경청) 수질오염물질의 배출허용기준 중 별도 배출허용기준.json"
           },
           {
             "relation_type": "delegation",
@@ -1184,9 +1379,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:(전북지방환경청)수질오염물질의배출허용기준중별도배출허용기준개정통합고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시/(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시.json",
-            "target_git_path": "(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시/(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시/(전북지방환경청) 수질오염물질의 배출허용기준 중 별도배출허용기준 개정 통합고시.json"
           },
           {
             "relation_type": "delegation",
@@ -1207,9 +1400,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시/수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시.json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시/수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시/수질오염물질 배출허용기준 중 별도 배출허용기준 지정·고시.json"
           },
           {
             "relation_type": "delegation",
@@ -1230,9 +1421,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정(마산진북산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정(마산진북산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정(마산진북산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정(마산진북산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정(마산진북산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정(마산진북산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정(마산진북산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1273,9 +1462,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정(사천산단,사남농공)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정(사천산단,사남농공)/수질오염물질 배출허용기준 중 별도배출허용기준 지정(사천산단,사남농공).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정(사천산단,사남농공)/수질오염물질 배출허용기준 중 별도배출허용기준 지정(사천산단,사남농공).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정(사천산단,사남농공)/수질오염물질 배출허용기준 중 별도배출허용기준 지정(사천산단,사남농공).json"
           },
           {
             "relation_type": "delegation",
@@ -1296,9 +1483,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(공주월미1,2농공단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 월미1,2농공단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1319,9 +1504,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(공주정안제1제2농공단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 정안제1·제2농공단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1342,9 +1525,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(공주탄천일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주 탄천일반산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1365,9 +1546,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(공주보물농공단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주보물농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주보물농공단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주보물농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주보물농공단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주보물농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(공주보물농공단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1388,9 +1567,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(광혜원산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1411,9 +1588,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(광혜원제2농공단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원제2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원제2농공단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원제2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원제2농공단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원제2농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(광혜원제2농공단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1434,9 +1609,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(구례용방)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례 용방)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례 용방).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례 용방)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례 용방).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례 용방)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례 용방).json"
           },
           {
             "relation_type": "delegation",
@@ -1457,9 +1630,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(구례자연드림파크2단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례자연드림파크2단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례자연드림파크2단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례자연드림파크2단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례자연드림파크2단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례자연드림파크2단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(구례자연드림파크2단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1480,9 +1651,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(논산강경농공단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 강경농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 강경농공단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 강경농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 강경농공단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 강경농공단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 강경농공단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1503,9 +1672,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(당진석문국가산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 석문국가산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 석문국가산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 석문국가산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 석문국가산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 석문국가산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(당진 석문국가산업단지).json"
           },
           {
             "relation_type": "delegation",
@@ -1526,9 +1693,7 @@
             "source_provision_id": "law:하수도법시행령#JO0022",
             "reference_id": "admrul:수질오염물질배출허용기준중별도배출허용기준지정고시(논산동산일반산업단지)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 동산일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 동산일반산업단지).json",
-            "target_git_path": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 동산일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 동산일반산업단지).json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 동산일반산업단지)/수질오염물질 배출허용기준 중 별도배출허용기준 지정·고시(논산 동산일반산업단지).json"
           }
         ],
         "revision_type": "타법개정",
@@ -1564,6 +1729,25 @@
             "delegation_type": "위임행정규칙",
             "target_category": "행정규칙",
             "source_article_no": "제24조",
+            "source_clause": "제24조",
+            "link_text": "기후에너지환경부장관이 정하여 고시한다",
+            "line_text": "⑤ 제2항부터 제4항까지의 규정에 따른 개인하수처리시설의 설치기준에 관한 오수발생량 산정기준은 기후에너지환경부장관이 정하여 고시한다. <개정 2025.10.1>",
+            "target_law_name": "건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "target_url": "https://www.law.go.kr/행정규칙/건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법",
+            "resolve_method": "render",
+            "source_provision_id": "law:하수도법시행령#JO0024",
+            "reference_id": "admrul:건축물의용도별오수발생량및정화조처리대상인원산정방법#DOC",
+            "target_repo": "ADMRUL",
+            "target_git_path_guess": "건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법/건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법.json"
+          },
+          {
+            "relation_type": "delegation",
+            "delegation_type": "위임행정규칙",
+            "target_category": "행정규칙",
+            "source_article_no": "제24조",
             "source_clause": "제24조제5항",
             "link_text": "기후에너지환경부장관이 정하여 고시한다",
             "line_text": "개인하수처리시설의 설치기준에 관한 오수발생량 산정기준은 기후에너지환경부장관이 정하여 고시한다",
@@ -1583,9 +1767,7 @@
             "source_provision_id": "law:하수도법시행령#JO0024",
             "reference_id": "admrul:건축물의용도별오수발생량및정화조처리대상인원산정방법#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법/건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법.json",
-            "target_git_path": "건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법/건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법.json",
-            "target_source_repository": "ADMRUL"
+            "target_git_path_guess": "건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법/건축물의 용도별 오수발생량 및 정화조 처리대상인원 산정방법.json"
           }
         ],
         "revision_type": "타법개정",
@@ -1719,9 +1901,7 @@
             "source_provision_id": "law:하수도법시행령#JO0030",
             "reference_id": "law:하수도법시행규칙#JO0049",
             "target_repo": "LAW",
-            "target_git_path_guess": "하수도법/시행규칙/하수도법 시행규칙.json",
-            "target_git_path": "하수도법/시행규칙/하수도법 시행규칙.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "하수도법/시행규칙/하수도법 시행규칙.json"
           }
         ],
         "revision_type": "타법개정",
@@ -3293,13 +3473,13 @@
   ],
   "ordinance_delegations": [],
   "relation_stats": {
-    "relations_total": 48,
+    "relations_total": 62,
     "by_category": {
       "법령": 4,
-      "행정규칙": 44
+      "행정규칙": 58
     },
     "by_relation_type": {
-      "delegation": 48
+      "delegation": 62
     },
     "articles_total": 54,
     "articles_with_relations": 7,
