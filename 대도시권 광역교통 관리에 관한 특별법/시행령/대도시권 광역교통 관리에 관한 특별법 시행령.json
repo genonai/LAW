@@ -151,7 +151,9 @@
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0004_02",
             "reference_id": "law:여객자동차운수사업법시행규칙#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "여객자동차 운수사업법/시행규칙/여객자동차 운수사업법 시행규칙.json"
+            "target_git_path_guess": "여객자동차 운수사업법/시행규칙/여객자동차 운수사업법 시행규칙.json",
+            "target_git_path": "여객자동차 운수사업법/시행규칙/여객자동차 운수사업법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2012.8.22]",
@@ -290,7 +292,11 @@
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0009",
             "reference_id": "admrul:광역교통개선대책수립및사후관리지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "광역교통 개선대책 수립 및 사후관리 지침/광역교통 개선대책 수립 및 사후관리 지침.json"
+            "target_git_path_guess": "광역교통 개선대책 수립 및 사후관리 지침/광역교통 개선대책 수립 및 사후관리 지침.json",
+            "target_git_path": "광역교통 개선대책 수립 및 사후관리 지침/광역교통 개선대책 수립 및 사후관리 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -509,7 +515,9 @@
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0009_12",
             "reference_id": "admrul:광역교통특별대책수립및시행지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "광역교통 특별대책 수립 및 시행 지침/광역교통 특별대책 수립 및 시행 지침.json"
+            "target_git_path_guess": "광역교통 특별대책 수립 및 시행 지침/광역교통 특별대책 수립 및 시행 지침.json",
+            "target_git_path": "광역교통 특별대책 수립 및 시행 지침/광역교통 특별대책 수립 및 시행 지침.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2020.9.10][제9조의11에서 이동, 종전 제9조의12는 제9조의13으로 이동 <2026.12.1>]",
@@ -547,7 +555,9 @@
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0009_13",
             "reference_id": "admrul:광역교통축지정기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "광역교통축 지정 기준/광역교통축 지정 기준.json"
+            "target_git_path_guess": "광역교통축 지정 기준/광역교통축 지정 기준.json",
+            "target_git_path": "광역교통축 지정 기준/광역교통축 지정 기준.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -568,7 +578,9 @@
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0009_13",
             "reference_id": "admrul:광역교통축지정기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "광역교통축 지정 기준/광역교통축 지정 기준.json"
+            "target_git_path_guess": "광역교통축 지정 기준/광역교통축 지정 기준.json",
+            "target_git_path": "광역교통축 지정 기준/광역교통축 지정 기준.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2020.9.10][제9조의12에서 이동, 종전 제9조의13은 제9조의14로 이동 <2026.12.1>]",
@@ -619,9 +631,13 @@
             "resolve_method": "delegation",
             "is_current_target": false,
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0009_15",
-            "reference_id": "admrul:환승편의성검토지침#DOC",
+            "reference_id": "admrul:철도역등환승편의성검토지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "환승편의성 검토 지침/환승편의성 검토 지침.json"
+            "target_git_path_guess": "환승편의성 검토 지침/환승편의성 검토 지침.json",
+            "target_git_path": "철도역 등 환승편의성 검토 지침/철도역 등 환승편의성 검토 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -639,9 +655,13 @@
             "resolve_method": "delegation",
             "is_current_target": false,
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0009_15",
-            "reference_id": "admrul:환승편의성검토지침#DOC",
+            "reference_id": "admrul:철도역등환승편의성검토지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "환승편의성 검토 지침/환승편의성 검토 지침.json"
+            "target_git_path_guess": "환승편의성 검토 지침/환승편의성 검토 지침.json",
+            "target_git_path": "철도역 등 환승편의성 검토 지침/철도역 등 환승편의성 검토 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -659,9 +679,13 @@
             "resolve_method": "delegation",
             "is_current_target": false,
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0009_15",
-            "reference_id": "admrul:환승편의성검토지침#DOC",
+            "reference_id": "admrul:철도역등환승편의성검토지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "환승편의성 검토 지침/환승편의성 검토 지침.json"
+            "target_git_path_guess": "환승편의성 검토 지침/환승편의성 검토 지침.json",
+            "target_git_path": "철도역 등 환승편의성 검토 지침/철도역 등 환승편의성 검토 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "note": "[본조신설 2022.12.6][제9조의14에서 이동, 종전 제9조의15는 제9조의16으로 이동 <2026.12.1>]",
@@ -810,7 +834,9 @@
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0011_05",
             "reference_id": "admrul:대도시권광역교통위원회운영등에관한규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "대도시권광역교통위원회 운영 등에 관한 규칙/대도시권광역교통위원회 운영 등에 관한 규칙.json"
+            "target_git_path_guess": "대도시권광역교통위원회 운영 등에 관한 규칙/대도시권광역교통위원회 운영 등에 관한 규칙.json",
+            "target_git_path": "대도시권광역교통위원회 운영 등에 관한 규칙/대도시권광역교통위원회 운영 등에 관한 규칙.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -849,7 +875,11 @@
             "source_provision_id": "law:대도시권광역교통관리에관한특별법시행령#JO0011_05",
             "reference_id": "admrul:대도시권광역교통위원회운영등에관한규칙#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "대도시권광역교통위원회 운영 등에 관한 규칙/대도시권광역교통위원회 운영 등에 관한 규칙.json"
+            "target_git_path_guess": "대도시권광역교통위원회 운영 등에 관한 규칙/대도시권광역교통위원회 운영 등에 관한 규칙.json",
+            "target_git_path": "대도시권광역교통위원회 운영 등에 관한 규칙/대도시권광역교통위원회 운영 등에 관한 규칙.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "note": "[본조신설 2019.3.19]",

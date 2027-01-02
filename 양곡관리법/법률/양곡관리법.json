@@ -91,7 +91,9 @@
             "source_provision_id": "law:양곡관리법#JO0002",
             "reference_id": "law:양곡관리법시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -110,7 +112,9 @@
             "source_provision_id": "law:양곡관리법#JO0002",
             "reference_id": "law:양곡관리법시행령#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -145,7 +149,11 @@
             "source_provision_id": "law:양곡관리법#JO0003",
             "reference_id": "admrul:2026년도공공비축시행계획(안)및2027양곡연도정부관리양곡수급계획(안)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안)/2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안).json"
+            "target_git_path_guess": "2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안)/2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안).json",
+            "target_git_path": "2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안)/2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안).json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -164,7 +172,9 @@
             "source_provision_id": "law:양곡관리법#JO0003",
             "reference_id": "law:양곡관리법시행령#JO0002_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -183,7 +193,9 @@
             "source_provision_id": "law:양곡관리법#JO0003",
             "reference_id": "law:양곡관리법시행령#JO0002_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -201,9 +213,13 @@
             "resolve_method": "delegation",
             "is_current_target": false,
             "source_provision_id": "law:양곡관리법#JO0003",
-            "reference_id": "admrul:2025년도공공비축시행계획(안)및2026양곡연도정부관리양곡수급계획(안)#DOC",
+            "reference_id": "admrul:2026년도공공비축시행계획(안)및2027양곡연도정부관리양곡수급계획(안)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "2025년도 공공비축 시행계획(안) 및 2026 양곡연도 정부관리양곡 수급계획(안)/2025년도 공공비축 시행계획(안) 및 2026 양곡연도 정부관리양곡 수급계획(안).json"
+            "target_git_path_guess": "2025년도 공공비축 시행계획(안) 및 2026 양곡연도 정부관리양곡 수급계획(안)/2025년도 공공비축 시행계획(안) 및 2026 양곡연도 정부관리양곡 수급계획(안).json",
+            "target_git_path": "2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안)/2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안).json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "note": "[본조신설 2025.8.26][종전 제3조는 제6조로 이동 <2025.8.26>]",
@@ -238,7 +254,9 @@
             "source_provision_id": "law:양곡관리법#JO0004",
             "reference_id": "law:양곡관리법시행령#JO0002_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -257,7 +275,9 @@
             "source_provision_id": "law:양곡관리법#JO0004",
             "reference_id": "law:양곡관리법시행령#JO0002_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.8.26][종전 제4조는 제7조로 이동 <2025.8.26>]",
@@ -307,7 +327,9 @@
             "source_provision_id": "law:양곡관리법#JO0005_02",
             "reference_id": "law:양곡관리법시행령#JO0002_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -326,7 +348,9 @@
             "source_provision_id": "law:양곡관리법#JO0005_02",
             "reference_id": "law:양곡관리법시행규칙#JO0001_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.8.26]",
@@ -361,7 +385,11 @@
             "source_provision_id": "law:양곡관리법#JO0006",
             "reference_id": "admrul:2026년도공공비축시행계획(안)및2027양곡연도정부관리양곡수급계획(안)#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안)/2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안).json"
+            "target_git_path_guess": "2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안)/2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안).json",
+            "target_git_path": "2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안)/2026년도 공공비축 시행계획(안) 및 2027 양곡연도 정부관리양곡 수급계획(안).json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -380,7 +408,9 @@
             "source_provision_id": "law:양곡관리법#JO0006",
             "reference_id": "law:양곡관리법시행령#JO0002_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -435,7 +465,9 @@
             "source_provision_id": "law:양곡관리법#JO0007",
             "reference_id": "law:양곡관리법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -454,7 +486,9 @@
             "source_provision_id": "law:양곡관리법#JO0007",
             "reference_id": "law:양곡관리법시행령#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1][제4조에서 이동 <2025.8.26>]",
@@ -489,7 +523,9 @@
             "source_provision_id": "law:양곡관리법#JO0008",
             "reference_id": "law:양곡관리법시행규칙#JO0001_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1][제5조에서 이동 <2025.8.26>]",
@@ -524,7 +560,11 @@
             "source_provision_id": "law:양곡관리법#JO0009",
             "reference_id": "admrul:2026년도정부관리양곡판매가격#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "2026년도 정부관리양곡 판매가격/2026년도 정부관리양곡 판매가격.json"
+            "target_git_path_guess": "2026년도 정부관리양곡 판매가격/2026년도 정부관리양곡 판매가격.json",
+            "target_git_path": "2026년도 정부관리양곡 판매가격/2026년도 정부관리양곡 판매가격.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -543,7 +583,9 @@
             "source_provision_id": "law:양곡관리법#JO0009",
             "reference_id": "law:양곡관리법시행령#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -562,7 +604,9 @@
             "source_provision_id": "law:양곡관리법#JO0009",
             "reference_id": "law:양곡관리법시행령#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -588,7 +632,9 @@
             "source_provision_id": "law:양곡관리법#JO0009",
             "reference_id": "admrul:2026년도정부관리양곡판매가격#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "2026년도 정부관리양곡 판매가격/2026년도 정부관리양곡 판매가격.json"
+            "target_git_path_guess": "2026년도 정부관리양곡 판매가격/2026년도 정부관리양곡 판매가격.json",
+            "target_git_path": "2026년도 정부관리양곡 판매가격/2026년도 정부관리양곡 판매가격.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -607,7 +653,9 @@
             "source_provision_id": "law:양곡관리법#JO0009",
             "reference_id": "law:양곡관리법시행규칙#JO0001_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -642,7 +690,9 @@
             "source_provision_id": "law:양곡관리법#JO0009_02",
             "reference_id": "law:양곡관리법시행규칙#JO0001_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -661,7 +711,9 @@
             "source_provision_id": "law:양곡관리법#JO0009_02",
             "reference_id": "law:양곡관리법시행규칙#JO0001_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -696,7 +748,9 @@
             "source_provision_id": "law:양곡관리법#JO0009_03",
             "reference_id": "law:양곡관리법시행규칙#JO0001_06",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -715,7 +769,9 @@
             "source_provision_id": "law:양곡관리법#JO0009_03",
             "reference_id": "law:양곡관리법시행규칙#JO0001_07",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.8.26]",
@@ -750,7 +806,9 @@
             "source_provision_id": "law:양곡관리법#JO0009_04",
             "reference_id": "law:양곡관리법시행규칙#JO0001_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.8.26]",
@@ -785,7 +843,9 @@
             "source_provision_id": "law:양곡관리법#JO0009_05",
             "reference_id": "law:양곡관리법시행령#JO0012_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -804,7 +864,9 @@
             "source_provision_id": "law:양곡관리법#JO0009_05",
             "reference_id": "law:양곡관리법시행령#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2026.5.12]",
@@ -839,7 +901,9 @@
             "source_provision_id": "law:양곡관리법#JO0010",
             "reference_id": "law:양곡관리법시행령#JO0013_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1][제목개정 2013.3.22]",
@@ -889,7 +953,11 @@
             "source_provision_id": "law:양곡관리법#JO0012",
             "reference_id": "admrul:농축산물시장접근물량양허관세추천및수입관리요령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json"
+            "target_git_path_guess": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json",
+            "target_git_path": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -908,7 +976,11 @@
             "source_provision_id": "law:양곡관리법#JO0012",
             "reference_id": "admrul:농축산물시장접근물량양허관세추천및수입관리요령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json"
+            "target_git_path_guess": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json",
+            "target_git_path": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -927,7 +999,11 @@
             "source_provision_id": "law:양곡관리법#JO0012",
             "reference_id": "admrul:외화획득용원료수입및사후관리요령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "외화획득용 원료 수입 및 사후관리 요령/외화획득용 원료 수입 및 사후관리 요령.json"
+            "target_git_path_guess": "외화획득용 원료 수입 및 사후관리 요령/외화획득용 원료 수입 및 사후관리 요령.json",
+            "target_git_path": "외화획득용 원료 수입 및 사후관리 요령/외화획득용 원료 수입 및 사후관리 요령.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -946,7 +1022,9 @@
             "source_provision_id": "law:양곡관리법#JO0012",
             "reference_id": "law:양곡관리법시행령#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -965,7 +1043,9 @@
             "source_provision_id": "law:양곡관리법#JO0012",
             "reference_id": "law:양곡관리법시행령#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -986,7 +1066,9 @@
             "source_provision_id": "law:양곡관리법#JO0012",
             "reference_id": "admrul:외화획득용원료수입및사후관리요령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "외화획득용 원료 수입 및 사후관리 요령/외화획득용 원료 수입 및 사후관리 요령.json"
+            "target_git_path_guess": "외화획득용 원료 수입 및 사후관리 요령/외화획득용 원료 수입 및 사후관리 요령.json",
+            "target_git_path": "외화획득용 원료 수입 및 사후관리 요령/외화획득용 원료 수입 및 사후관리 요령.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1012,7 +1094,9 @@
             "source_provision_id": "law:양곡관리법#JO0012",
             "reference_id": "admrul:농축산물시장접근물량양허관세추천및수입관리요령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json"
+            "target_git_path_guess": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json",
+            "target_git_path": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1038,7 +1122,9 @@
             "source_provision_id": "law:양곡관리법#JO0012",
             "reference_id": "admrul:농축산물시장접근물량양허관세추천및수입관리요령#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json"
+            "target_git_path_guess": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json",
+            "target_git_path": "농축산물 시장접근물량 양허관세 추천 및 수입관리 요령/농축산물 시장접근물량 양허관세 추천 및 수입관리 요령.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -1088,7 +1174,9 @@
             "source_provision_id": "law:양곡관리법#JO0013_02",
             "reference_id": "law:양곡관리법시행규칙#JO0002_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1107,7 +1195,9 @@
             "source_provision_id": "law:양곡관리법#JO0013_02",
             "reference_id": "law:양곡관리법시행규칙#JO0002_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1126,7 +1216,9 @@
             "source_provision_id": "law:양곡관리법#JO0013_02",
             "reference_id": "law:양곡관리법시행규칙#JO0002_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1145,7 +1237,9 @@
             "source_provision_id": "law:양곡관리법#JO0013_02",
             "reference_id": "law:양곡관리법시행령#JO0014_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -1209,7 +1303,11 @@
             "source_provision_id": "law:양곡관리법#JO0016",
             "reference_id": "admrul:양곡수급안정대책수립시행등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "양곡수급안정대책 수립·시행 등에 관한 규정/양곡수급안정대책 수립·시행 등에 관한 규정.json"
+            "target_git_path_guess": "양곡수급안정대책 수립·시행 등에 관한 규정/양곡수급안정대책 수립·시행 등에 관한 규정.json",
+            "target_git_path": "양곡수급안정대책 수립·시행 등에 관한 규정/양곡수급안정대책 수립·시행 등에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1228,7 +1326,9 @@
             "source_provision_id": "law:양곡관리법#JO0016",
             "reference_id": "law:양곡관리법시행령#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1247,7 +1347,9 @@
             "source_provision_id": "law:양곡관리법#JO0016",
             "reference_id": "law:양곡관리법시행령#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1273,7 +1375,9 @@
             "source_provision_id": "law:양곡관리법#JO0016",
             "reference_id": "admrul:양곡수급안정대책수립시행등에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "양곡수급안정대책 수립·시행 등에 관한 규정/양곡수급안정대책 수립·시행 등에 관한 규정.json"
+            "target_git_path_guess": "양곡수급안정대책 수립·시행 등에 관한 규정/양곡수급안정대책 수립·시행 등에 관한 규정.json",
+            "target_git_path": "양곡수급안정대책 수립·시행 등에 관한 규정/양곡수급안정대책 수립·시행 등에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[전문개정 2009.4.1][제목개정 2020.1.29]",
@@ -1308,7 +1412,9 @@
             "source_provision_id": "law:양곡관리법#JO0016_02",
             "reference_id": "law:양곡관리법시행령#JO0016_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1327,7 +1433,9 @@
             "source_provision_id": "law:양곡관리법#JO0016_02",
             "reference_id": "law:양곡관리법시행령#JO0016_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.8.26][종전 제16조의2는 제16조의3으로 이동 <2025.8.26>]",
@@ -1362,7 +1470,9 @@
             "source_provision_id": "law:양곡관리법#JO0016_03",
             "reference_id": "law:양곡관리법시행령#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.1.29][제16조의2에서 이동 <2025.8.26>]",
@@ -1412,7 +1522,9 @@
             "source_provision_id": "law:양곡관리법#JO0017",
             "reference_id": "law:양곡관리법시행규칙#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.8.26]",
@@ -1461,7 +1573,9 @@
             "source_provision_id": "law:양곡관리법#JO0019",
             "reference_id": "law:양곡관리법시행규칙#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1480,7 +1594,9 @@
             "source_provision_id": "law:양곡관리법#JO0019",
             "reference_id": "law:양곡관리법시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1499,7 +1615,9 @@
             "source_provision_id": "law:양곡관리법#JO0019",
             "reference_id": "law:양곡관리법시행규칙#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -1534,7 +1652,9 @@
             "source_provision_id": "law:양곡관리법#JO0019_02",
             "reference_id": "law:양곡관리법시행규칙#JO0004_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2009.4.1]",
@@ -1569,7 +1689,9 @@
             "source_provision_id": "law:양곡관리법#JO0020",
             "reference_id": "law:양곡관리법시행령#JO0023",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -1604,7 +1726,9 @@
             "source_provision_id": "law:양곡관리법#JO0020_02",
             "reference_id": "law:양곡관리법시행규칙#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1623,7 +1747,9 @@
             "source_provision_id": "law:양곡관리법#JO0020_02",
             "reference_id": "law:양곡관리법시행규칙#JO0007_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -1658,7 +1784,9 @@
             "source_provision_id": "law:양곡관리법#JO0020_03",
             "reference_id": "law:양곡관리법시행규칙#JO0007_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -1693,7 +1821,9 @@
             "source_provision_id": "law:양곡관리법#JO0020_04",
             "reference_id": "law:양곡관리법시행규칙#JO0007_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2015.1.6]",
@@ -1728,7 +1858,9 @@
             "source_provision_id": "law:양곡관리법#JO0021",
             "reference_id": "law:양곡관리법시행규칙#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1747,7 +1879,9 @@
             "source_provision_id": "law:양곡관리법#JO0021",
             "reference_id": "law:양곡관리법시행규칙#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -1812,7 +1946,9 @@
             "source_provision_id": "law:양곡관리법#JO0022",
             "reference_id": "law:양곡관리법시행규칙#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1][제목개정 2025.8.26]",
@@ -1847,7 +1983,9 @@
             "source_provision_id": "law:양곡관리법#JO0022_02",
             "reference_id": "law:양곡관리법시행령#JO0023_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2025.8.26]",
@@ -1926,7 +2064,9 @@
             "source_provision_id": "law:양곡관리법#JO0025_02",
             "reference_id": "law:양곡관리법시행령#JO0030_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2009.4.1]",
@@ -1961,7 +2101,9 @@
             "source_provision_id": "law:양곡관리법#JO0025_03",
             "reference_id": "law:양곡관리법시행령#JO0030_04",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2009.4.1]",
@@ -2041,7 +2183,9 @@
             "source_provision_id": "law:양곡관리법#JO0026",
             "reference_id": "law:양곡관리법시행령#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -2076,7 +2220,9 @@
             "source_provision_id": "law:양곡관리법#JO0027",
             "reference_id": "law:양곡관리법시행령#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -2111,7 +2257,9 @@
             "source_provision_id": "law:양곡관리법#JO0027_02",
             "reference_id": "law:양곡관리법시행규칙#JO0010_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json"
+            "target_git_path_guess": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_git_path": "양곡관리법/시행규칙/양곡관리법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -2146,7 +2294,9 @@
             "source_provision_id": "law:양곡관리법#JO0027_03",
             "reference_id": "law:양곡관리법시행령#JO0032_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -2196,7 +2346,9 @@
             "source_provision_id": "law:양곡관리법#JO0029",
             "reference_id": "law:양곡관리법시행령#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2215,7 +2367,9 @@
             "source_provision_id": "law:양곡관리법#JO0029",
             "reference_id": "law:양곡관리법시행령#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",
@@ -2338,7 +2492,9 @@
             "source_provision_id": "law:양곡관리법#JO0036",
             "reference_id": "law:양곡관리법시행령#JO0035",
             "target_repo": "LAW",
-            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json"
+            "target_git_path_guess": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_git_path": "양곡관리법/시행령/양곡관리법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2009.4.1]",

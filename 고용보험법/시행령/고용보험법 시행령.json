@@ -300,7 +300,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0002",
             "reference_id": "admrul:한국표준산업분류#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "한국표준산업분류/한국표준산업분류.json"
+            "target_git_path_guess": "한국표준산업분류/한국표준산업분류.json",
+            "target_git_path": "한국표준산업분류/한국표준산업분류.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -326,7 +330,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0002",
             "reference_id": "admrul:한국표준산업분류#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "한국표준산업분류/한국표준산업분류.json"
+            "target_git_path_guess": "한국표준산업분류/한국표준산업분류.json",
+            "target_git_path": "한국표준산업분류/한국표준산업분류.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -360,7 +366,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0003",
             "reference_id": "law:고용보험법시행규칙#JO0001_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -395,7 +403,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0003_02",
             "reference_id": "law:고용보험법시행규칙#JO0001_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2008.9.18][제목개정 2013.11.20]",
@@ -430,7 +440,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0003_03",
             "reference_id": "law:고용보험법시행규칙#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -449,7 +461,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0003_03",
             "reference_id": "law:고용보험법시행규칙#JO0002_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -468,7 +482,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0003_03",
             "reference_id": "law:고용보험법시행규칙#JO0002_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2026.12.31][종전 제3조의3은 제3조의4로 이동 <2026.12.31>]",
@@ -520,7 +536,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0004",
             "reference_id": "law:고용보험법시행규칙#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -554,7 +572,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0005",
             "reference_id": "admrul:고용노동부공무직근로자운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json"
+            "target_git_path_guess": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json",
+            "target_git_path": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -573,7 +595,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0005",
             "reference_id": "admrul:고용노동부기간제근로자운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json"
+            "target_git_path_guess": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json",
+            "target_git_path": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -594,7 +620,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0005",
             "reference_id": "admrul:고용노동부공무직근로자운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json"
+            "target_git_path_guess": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json",
+            "target_git_path": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -615,7 +643,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0005",
             "reference_id": "admrul:고용노동부기간제근로자운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json"
+            "target_git_path_guess": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json",
+            "target_git_path": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -664,7 +694,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0006_02",
             "reference_id": "admrul:고용보험사업평가기관지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험사업 평가기관 지정 고시/고용보험사업 평가기관 지정 고시.json"
+            "target_git_path_guess": "고용보험사업 평가기관 지정 고시/고용보험사업 평가기관 지정 고시.json",
+            "target_git_path": "고용보험사업 평가기관 지정 고시/고용보험사업 평가기관 지정 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -684,7 +718,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0006_02",
             "reference_id": "admrul:고용보험사업평가기관지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험사업 평가기관 지정 고시/고용보험사업 평가기관 지정 고시.json"
+            "target_git_path_guess": "고용보험사업 평가기관 지정 고시/고용보험사업 평가기관 지정 고시.json",
+            "target_git_path": "고용보험사업 평가기관 지정 고시/고용보험사업 평가기관 지정 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "note": "[본조신설 2009.3.12]",
@@ -876,7 +914,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0017",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -895,7 +937,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0017",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -914,7 +960,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0017",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -940,7 +990,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0017",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -985,7 +1037,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0017",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1039,7 +1093,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0018",
             "reference_id": "admrul:고용위기지역지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용위기지역 지정 고시/고용위기지역 지정 고시.json"
+            "target_git_path_guess": "고용위기지역 지정 고시/고용위기지역 지정 고시.json",
+            "target_git_path": "고용위기지역 지정 고시/고용위기지역 지정 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1058,7 +1116,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0018",
             "reference_id": "admrul:택시운송업특별고용지원업종지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "택시운송업 특별고용지원 업종 지정 고시/택시운송업 특별고용지원 업종 지정 고시.json"
+            "target_git_path_guess": "택시운송업 특별고용지원 업종 지정 고시/택시운송업 특별고용지원 업종 지정 고시.json",
+            "target_git_path": "택시운송업 특별고용지원 업종 지정 고시/택시운송업 특별고용지원 업종 지정 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1077,7 +1139,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0018",
             "reference_id": "admrul:특별고용지원업종의지정기준등에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "특별고용지원 업종의 지정기준 등에 관한 고시/특별고용지원 업종의 지정기준 등에 관한 고시.json"
+            "target_git_path_guess": "특별고용지원 업종의 지정기준 등에 관한 고시/특별고용지원 업종의 지정기준 등에 관한 고시.json",
+            "target_git_path": "특별고용지원 업종의 지정기준 등에 관한 고시/특별고용지원 업종의 지정기준 등에 관한 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1103,7 +1169,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0018",
             "reference_id": "admrul:고용위기지역지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용위기지역 지정 고시/고용위기지역 지정 고시.json"
+            "target_git_path_guess": "고용위기지역 지정 고시/고용위기지역 지정 고시.json",
+            "target_git_path": "고용위기지역 지정 고시/고용위기지역 지정 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1149,7 +1217,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0018",
             "reference_id": "admrul:택시운송업특별고용지원업종지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "택시운송업 특별고용지원 업종 지정 고시/택시운송업 특별고용지원 업종 지정 고시.json"
+            "target_git_path_guess": "택시운송업 특별고용지원 업종 지정 고시/택시운송업 특별고용지원 업종 지정 고시.json",
+            "target_git_path": "택시운송업 특별고용지원 업종 지정 고시/택시운송업 특별고용지원 업종 지정 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1175,7 +1245,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0018",
             "reference_id": "admrul:특별고용지원업종의지정기준등에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "특별고용지원 업종의 지정기준 등에 관한 고시/특별고용지원 업종의 지정기준 등에 관한 고시.json"
+            "target_git_path_guess": "특별고용지원 업종의 지정기준 등에 관한 고시/특별고용지원 업종의 지정기준 등에 관한 고시.json",
+            "target_git_path": "특별고용지원 업종의 지정기준 등에 관한 고시/특별고용지원 업종의 지정기준 등에 관한 고시.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -1209,7 +1281,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0019",
             "reference_id": "admrul:고용유지조치에대한특별지원고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json"
+            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_git_path": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1228,7 +1304,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0019",
             "reference_id": "admrul:고용유지지원금신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1247,7 +1327,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0019",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1268,7 +1352,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0019",
             "reference_id": "admrul:고용유지조치에대한특별지원고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json"
+            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_git_path": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1294,7 +1380,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0019",
             "reference_id": "admrul:고용유지지원금신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1315,7 +1403,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0019",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -1349,7 +1439,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0020",
             "reference_id": "law:고용보험법시행규칙#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1368,7 +1460,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0020",
             "reference_id": "law:고용보험법시행규칙#JO0031",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2013.4.22]",
@@ -1403,7 +1497,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0020_02",
             "reference_id": "law:고용보험법시행규칙#JO0032_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2013.4.22]",
@@ -1438,7 +1534,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지조치에대한특별지원고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json"
+            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_git_path": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1457,7 +1557,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지지원금신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1476,7 +1580,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지지원금지원금액상한액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json"
+            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_git_path": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1495,7 +1603,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지조치에대한특별지원고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json"
+            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_git_path": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1514,7 +1626,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지지원금신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1533,7 +1649,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지지원금지원금액상한액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json"
+            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_git_path": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1554,7 +1674,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지조치에대한특별지원고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json"
+            "target_git_path_guess": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_git_path": "고용유지조치에 대한 특별 지원 고시/고용유지조치에 대한 특별 지원 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1580,7 +1702,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지지원금신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1606,7 +1730,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지지원금신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1632,7 +1758,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021",
             "reference_id": "admrul:고용유지지원금지원금액상한액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json"
+            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_git_path": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[제목개정 2013.4.22]",
@@ -1682,7 +1810,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_03",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1701,7 +1833,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_03",
             "reference_id": "admrul:고용유지지원금신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1720,7 +1856,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_03",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1739,7 +1879,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_03",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1758,7 +1902,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_03",
             "reference_id": "law:고용보험법시행규칙#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -1784,7 +1930,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_03",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1810,7 +1958,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_03",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1831,7 +1981,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_03",
             "reference_id": "admrul:고용유지지원금신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용유지지원금 신청 및 지급에 관한 규정/고용유지지원금 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -1857,7 +2009,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_03",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2013.4.22][제목개정 2026.5.6]",
@@ -1892,7 +2046,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_04",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1918,7 +2076,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0021_04",
             "reference_id": "admrul:무급휴업휴직고용유지지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json"
+            "target_git_path_guess": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_git_path": "무급휴업·휴직 고용유지지원금 지급규정/무급휴업·휴직 고용유지지원금 지급규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2013.4.22]",
@@ -1968,7 +2128,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0022_02",
             "reference_id": "admrul:고용유지를위한노사합의에대한지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지를 위한 노사합의에 대한 지원 규정/고용유지를 위한 노사합의에 대한 지원 규정.json"
+            "target_git_path_guess": "고용유지를 위한 노사합의에 대한 지원 규정/고용유지를 위한 노사합의에 대한 지원 규정.json",
+            "target_git_path": "고용유지를 위한 노사합의에 대한 지원 규정/고용유지를 위한 노사합의에 대한 지원 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1994,7 +2158,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0022_02",
             "reference_id": "admrul:고용유지를위한노사합의에대한지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지를 위한 노사합의에 대한 지원 규정/고용유지를 위한 노사합의에 대한 지원 규정.json"
+            "target_git_path_guess": "고용유지를 위한 노사합의에 대한 지원 규정/고용유지를 위한 노사합의에 대한 지원 규정.json",
+            "target_git_path": "고용유지를 위한 노사합의에 대한 지원 규정/고용유지를 위한 노사합의에 대한 지원 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2020.6.9]",
@@ -2043,7 +2209,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0024",
             "reference_id": "admrul:고용유지지원금지원금액상한액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json"
+            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_git_path": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2062,7 +2232,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0024",
             "reference_id": "admrul:고용위기지역지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용위기지역 지정 고시/고용위기지역 지정 고시.json"
+            "target_git_path_guess": "고용위기지역 지정 고시/고용위기지역 지정 고시.json",
+            "target_git_path": "고용위기지역 지정 고시/고용위기지역 지정 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2088,7 +2262,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0024",
             "reference_id": "admrul:고용유지지원금지원금액상한액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json"
+            "target_git_path_guess": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_git_path": "고용유지지원금 지원금액 상한액 고시/고용유지지원금 지원금액 상한액 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -2109,7 +2285,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0024",
             "reference_id": "admrul:고용위기지역지정고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용위기지역 지정 고시/고용위기지역 지정 고시.json"
+            "target_git_path_guess": "고용위기지역 지정 고시/고용위기지역 지정 고시.json",
+            "target_git_path": "고용위기지역 지정 고시/고용위기지역 지정 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -2128,7 +2306,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0024",
             "reference_id": "law:고용보험법시행규칙#JO0039",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2147,7 +2327,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0024",
             "reference_id": "law:고용보험법시행규칙#JO0040",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2166,7 +2348,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0024",
             "reference_id": "law:고용보험법시행규칙#JO0041",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2185,7 +2369,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0024",
             "reference_id": "law:고용보험법시행규칙#JO0077",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -2247,7 +2433,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2266,7 +2456,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2285,7 +2479,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2304,7 +2502,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2323,7 +2525,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2342,7 +2548,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2361,7 +2571,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2380,7 +2594,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "law:고용보험법시행규칙#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2406,7 +2622,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -2425,7 +2643,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "law:고용보험법시행규칙#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2451,7 +2671,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -2477,7 +2699,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -2496,7 +2720,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "law:고용보험법시행규칙#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2522,7 +2748,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -2541,7 +2769,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "law:고용보험법시행규칙#JO0044",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2567,7 +2797,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -2593,7 +2825,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -2612,7 +2846,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "law:고용보험법시행규칙#JO0045",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2631,7 +2867,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "law:고용보험법시행규칙#JO0077",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2657,7 +2895,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0026",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[전문개정 2010.12.31][제목개정 2016.12.30]",
@@ -2707,7 +2947,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0028",
             "reference_id": "admrul:임금피크제지원금액등고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json"
+            "target_git_path_guess": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json",
+            "target_git_path": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2727,7 +2971,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0028",
             "reference_id": "admrul:임금피크제지원금액등고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json"
+            "target_git_path_guess": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json",
+            "target_git_path": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2746,7 +2994,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0028",
             "reference_id": "law:고용보험법시행규칙#JO0049",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2765,7 +3015,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0028",
             "reference_id": "law:고용보험법시행규칙#JO0050",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2784,7 +3036,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0028",
             "reference_id": "law:고용보험법시행규칙#JO0077",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2010.12.31][대통령령 제25022호(2013.12.24) 제28조의 개정규정은 같은 법 부칙 제2조제2항의 규정에 의하여 다음 구분에 따라 유효함. 다만, 제1호 및 제2호에 따른 날까지 임금피크제 지원금 지급요건에 해당하게 된 근로자에 대한 지원금의 지급에 관하여는 유효기간이 지난 후에도 제28조의 개정규정을 적용한다.  1. 상시 300명 이상의 근로자를 사용하는 사업 또는 사업장, 「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관, 「지방공기업법」 제49조에 따른 지방공사 및 같은 법 제76조에 따른 지방공단: 2015년 12월 31일. 2. 상시 300명 미만의 근로자를 사용하는 사업 또는 사업장, 국가 및 지방자치단체: 2016년 12월 31일]",
@@ -2820,7 +3074,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0028_02",
             "reference_id": "admrul:임금피크제지원금액등고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json"
+            "target_git_path_guess": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json",
+            "target_git_path": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2839,7 +3097,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0028_02",
             "reference_id": "law:고용보험법시행규칙#JO0049",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -2859,7 +3119,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0028_02",
             "reference_id": "admrul:임금피크제지원금액등고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json"
+            "target_git_path_guess": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json",
+            "target_git_path": "임금피크제 지원금액등 고시/임금피크제 지원금액등 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2878,7 +3142,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0028_02",
             "reference_id": "law:고용보험법시행규칙#JO0050_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2015.12.4]",
@@ -2927,7 +3193,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0028_04",
             "reference_id": "admrul:고령자고용안정지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고령자 고용안정지원금 지급 규정/고령자 고용안정지원금 지급 규정.json"
+            "target_git_path_guess": "고령자 고용안정지원금 지급 규정/고령자 고용안정지원금 지급 규정.json",
+            "target_git_path": "고령자 고용안정지원금 지급 규정/고령자 고용안정지원금 지급 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -2982,7 +3252,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0028_05",
             "reference_id": "admrul:고령자고용안정지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고령자 고용안정지원금 지급 규정/고령자 고용안정지원금 지급 규정.json"
+            "target_git_path_guess": "고령자 고용안정지원금 지급 규정/고령자 고용안정지원금 지급 규정.json",
+            "target_git_path": "고령자 고용안정지원금 지급 규정/고령자 고용안정지원금 지급 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3001,7 +3275,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0028_05",
             "reference_id": "law:고용보험법시행규칙#JO0050_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3027,7 +3303,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0028_05",
             "reference_id": "admrul:고령자고용안정지원금지급규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고령자 고용안정지원금 지급 규정/고령자 고용안정지원금 지급 규정.json"
+            "target_git_path_guess": "고령자 고용안정지원금 지급 규정/고령자 고용안정지원금 지급 규정.json",
+            "target_git_path": "고령자 고용안정지원금 지급 규정/고령자 고용안정지원금 지급 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2021.12.31]",
@@ -3062,7 +3340,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3081,7 +3363,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3100,7 +3386,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3119,7 +3409,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3138,7 +3432,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3164,7 +3462,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -3190,7 +3490,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -3216,7 +3518,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -3242,7 +3546,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -3263,7 +3569,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -3282,7 +3590,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "law:고용보험법시행규칙#JO0051",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3301,7 +3611,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "law:고용보험법시행규칙#JO0052",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3320,7 +3632,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0029",
             "reference_id": "law:고용보험법시행규칙#JO0077",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[전문개정 2010.12.31][제목개정 2016.12.30]",
@@ -3439,7 +3753,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0035",
             "reference_id": "admrul:고용유지비용의대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json"
+            "target_git_path_guess": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json",
+            "target_git_path": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3465,7 +3783,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0035",
             "reference_id": "admrul:고용유지비용의대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json"
+            "target_git_path_guess": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json",
+            "target_git_path": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -3528,7 +3848,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0037",
             "reference_id": "admrul:사업주및장애인등에대한융자지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 및 장애인 등에 대한 융자·지원규정/사업주 및 장애인 등에 대한 융자·지원규정.json"
+            "target_git_path_guess": "사업주 및 장애인 등에 대한 융자·지원규정/사업주 및 장애인 등에 대한 융자·지원규정.json",
+            "target_git_path": "사업주 및 장애인 등에 대한 융자·지원규정/사업주 및 장애인 등에 대한 융자·지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3547,7 +3871,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0037",
             "reference_id": "admrul:직장어린이집등설치운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json"
+            "target_git_path_guess": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json",
+            "target_git_path": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3573,7 +3901,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0037",
             "reference_id": "admrul:사업주및장애인등에대한융자지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 및 장애인 등에 대한 융자·지원규정/사업주 및 장애인 등에 대한 융자·지원규정.json"
+            "target_git_path_guess": "사업주 및 장애인 등에 대한 융자·지원규정/사업주 및 장애인 등에 대한 융자·지원규정.json",
+            "target_git_path": "사업주 및 장애인 등에 대한 융자·지원규정/사업주 및 장애인 등에 대한 융자·지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -3599,7 +3929,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0037",
             "reference_id": "admrul:직장어린이집등설치운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json"
+            "target_git_path_guess": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json",
+            "target_git_path": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -3633,7 +3965,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0037_02",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3659,7 +3995,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0037_02",
             "reference_id": "admrul:고용창출장려금고용안정장려금의신청및지급에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json"
+            "target_git_path_guess": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_git_path": "고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정/고용창출장려금·고용안정장려금의 신청 및 지급에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2014.12.31][제목개정 2017.6.27]",
@@ -3694,7 +4032,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0037_03",
             "reference_id": "admrul:고용유지비용의대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json"
+            "target_git_path_guess": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json",
+            "target_git_path": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3720,7 +4062,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0037_03",
             "reference_id": "admrul:고용유지비용의대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json"
+            "target_git_path_guess": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json",
+            "target_git_path": "고용유지 비용의 대부 규정/고용유지 비용의 대부 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2020.6.9][제목개정 2021.12.31]",
@@ -3755,7 +4099,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0038",
             "reference_id": "admrul:고령자인재은행및중견전문인력고용지원센터운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고령자인재은행 및 중견전문인력 고용지원센터 운영규정/고령자인재은행 및 중견전문인력 고용지원센터 운영규정.json"
+            "target_git_path_guess": "고령자인재은행 및 중견전문인력 고용지원센터 운영규정/고령자인재은행 및 중견전문인력 고용지원센터 운영규정.json",
+            "target_git_path": "고령자인재은행 및 중견전문인력 고용지원센터 운영규정/고령자인재은행 및 중견전문인력 고용지원센터 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3774,7 +4122,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0038",
             "reference_id": "admrul:직장어린이집보육교사등인건비및우선지원대상기업운영비지원에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정/직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정.json"
+            "target_git_path_guess": "직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정/직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정.json",
+            "target_git_path": "직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정/직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3793,7 +4145,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0038",
             "reference_id": "admrul:직장어린이집등설치운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json"
+            "target_git_path_guess": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json",
+            "target_git_path": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3812,7 +4168,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0038",
             "reference_id": "law:고용보험법시행규칙#JO0058",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3833,7 +4191,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0038",
             "reference_id": "admrul:고령자인재은행및중견전문인력고용지원센터운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고령자인재은행 및 중견전문인력 고용지원센터 운영규정/고령자인재은행 및 중견전문인력 고용지원센터 운영규정.json"
+            "target_git_path_guess": "고령자인재은행 및 중견전문인력 고용지원센터 운영규정/고령자인재은행 및 중견전문인력 고용지원센터 운영규정.json",
+            "target_git_path": "고령자인재은행 및 중견전문인력 고용지원센터 운영규정/고령자인재은행 및 중견전문인력 고용지원센터 운영규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -3852,7 +4212,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0038",
             "reference_id": "law:고용보험법시행규칙#JO0059",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -3878,7 +4240,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0038",
             "reference_id": "admrul:직장어린이집보육교사등인건비및우선지원대상기업운영비지원에관한규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정/직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정.json"
+            "target_git_path_guess": "직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정/직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정.json",
+            "target_git_path": "직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정/직장어린이집 보육교사 등 인건비 및 우선지원 대상기업 운영비 지원에 관한 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -3904,7 +4268,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0038",
             "reference_id": "admrul:직장어린이집등설치운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json"
+            "target_git_path_guess": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json",
+            "target_git_path": "직장어린이집 등 설치·운영 규정/직장어린이집 등 설치·운영 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -3952,7 +4318,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0040",
             "reference_id": "admrul:지원금등의상호조정비율#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지원금 등의 상호조정 비율/지원금 등의 상호조정 비율.json"
+            "target_git_path_guess": "지원금 등의 상호조정 비율/지원금 등의 상호조정 비율.json",
+            "target_git_path": "지원금 등의 상호조정 비율/지원금 등의 상호조정 비율.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -3978,7 +4348,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0040",
             "reference_id": "admrul:지원금등의상호조정비율#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "지원금 등의 상호조정 비율/지원금 등의 상호조정 비율.json"
+            "target_git_path_guess": "지원금 등의 상호조정 비율/지원금 등의 상호조정 비율.json",
+            "target_git_path": "지원금 등의 상호조정 비율/지원금 등의 상호조정 비율.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[제목개정 2010.12.31]",
@@ -4028,7 +4400,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4047,7 +4423,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:일학습병행운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json"
+            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_git_path": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4066,7 +4446,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4085,7 +4469,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:일학습병행운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json"
+            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_git_path": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4104,7 +4492,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4123,7 +4515,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:일학습병행운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json"
+            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_git_path": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4142,7 +4538,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4161,7 +4561,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4180,7 +4584,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:일학습병행운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json"
+            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_git_path": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4199,7 +4607,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4218,7 +4630,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:일학습병행운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json"
+            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_git_path": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4237,7 +4653,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4256,7 +4676,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:일학습병행운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json"
+            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_git_path": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4275,7 +4699,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4294,7 +4722,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4313,7 +4745,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4339,7 +4775,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4365,7 +4803,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4391,7 +4831,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4417,7 +4859,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4443,7 +4887,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:일학습병행운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json"
+            "target_git_path_guess": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_git_path": "일학습병행 운영규정/일학습병행 운영규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4469,7 +4915,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4495,7 +4943,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4521,7 +4971,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4540,7 +4992,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0041",
             "reference_id": "law:고용보험법시행규칙#JO0060",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -4574,7 +5028,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0042",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4593,7 +5051,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0042",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4612,7 +5074,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0042",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4638,7 +5104,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0042",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4664,7 +5132,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0042",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -4698,7 +5168,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0043",
             "reference_id": "admrul:국민내일배움카드운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json"
+            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_git_path": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4717,7 +5191,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0043",
             "reference_id": "admrul:국민내일배움카드운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json"
+            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_git_path": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4736,7 +5214,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0043",
             "reference_id": "law:고용보험법시행규칙#JO0061",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -4762,7 +5242,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0043",
             "reference_id": "admrul:국민내일배움카드운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json"
+            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_git_path": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4788,7 +5270,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0043",
             "reference_id": "admrul:국민내일배움카드운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json"
+            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_git_path": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4807,7 +5291,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0043",
             "reference_id": "law:고용보험법시행규칙#JO0061",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2013.12.24]",
@@ -4856,7 +5342,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0045",
             "reference_id": "admrul:능력개발비용대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "능력개발비용대부규정/능력개발비용대부규정.json"
+            "target_git_path_guess": "능력개발비용대부규정/능력개발비용대부규정.json",
+            "target_git_path": "능력개발비용대부규정/능력개발비용대부규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4875,7 +5365,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0045",
             "reference_id": "admrul:능력개발비용대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "능력개발비용대부규정/능력개발비용대부규정.json"
+            "target_git_path_guess": "능력개발비용대부규정/능력개발비용대부규정.json",
+            "target_git_path": "능력개발비용대부규정/능력개발비용대부규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -4901,7 +5395,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0045",
             "reference_id": "admrul:능력개발비용대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "능력개발비용대부규정/능력개발비용대부규정.json"
+            "target_git_path_guess": "능력개발비용대부규정/능력개발비용대부규정.json",
+            "target_git_path": "능력개발비용대부규정/능력개발비용대부규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4922,7 +5418,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0045",
             "reference_id": "admrul:능력개발비용대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "능력개발비용대부규정/능력개발비용대부규정.json"
+            "target_git_path_guess": "능력개발비용대부규정/능력개발비용대부규정.json",
+            "target_git_path": "능력개발비용대부규정/능력개발비용대부규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -4941,7 +5439,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0045",
             "reference_id": "law:고용보험법시행규칙#JO0064",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -4989,7 +5489,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0047",
             "reference_id": "admrul:국민내일배움카드운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json"
+            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_git_path": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5015,7 +5519,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0047",
             "reference_id": "admrul:국민내일배움카드운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json"
+            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_git_path": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -5034,7 +5540,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0047",
             "reference_id": "law:고용보험법시행규칙#JO0069",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5053,7 +5561,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0047",
             "reference_id": "law:고용보험법시행규칙#JO0065",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5072,7 +5582,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0047",
             "reference_id": "law:고용보험법시행규칙#JO0066",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5091,7 +5603,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0047",
             "reference_id": "law:고용보험법시행규칙#JO0068",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2011.9.15]",
@@ -5126,7 +5640,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0047_02",
             "reference_id": "admrul:직업훈련생계비대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json"
+            "target_git_path_guess": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json",
+            "target_git_path": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5145,7 +5663,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0047_02",
             "reference_id": "admrul:직업훈련생계비대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json"
+            "target_git_path_guess": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json",
+            "target_git_path": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5171,7 +5693,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0047_02",
             "reference_id": "admrul:직업훈련생계비대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json"
+            "target_git_path_guess": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json",
+            "target_git_path": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -5197,7 +5721,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0047_02",
             "reference_id": "admrul:직업훈련생계비대부규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json"
+            "target_git_path_guess": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json",
+            "target_git_path": "직업훈련 생계비 대부 규정/직업훈련 생계비 대부 규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2009.3.12]",
@@ -5232,7 +5758,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0048",
             "reference_id": "law:고용보험법시행규칙#JO0070",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5251,7 +5779,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0048",
             "reference_id": "law:고용보험법시행규칙#JO0071",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -5285,7 +5815,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0049",
             "reference_id": "admrul:국민내일배움카드운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json"
+            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_git_path": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5311,7 +5845,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0049",
             "reference_id": "admrul:국민내일배움카드운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json"
+            "target_git_path_guess": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_git_path": "국민내일배움카드 운영규정/국민내일배움카드 운영규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -5359,7 +5895,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0051",
             "reference_id": "law:고용보험법시행규칙#JO0074",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -5378,7 +5916,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0051",
             "reference_id": "law:고용보험법시행규칙#JO0075",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -5412,7 +5952,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0052",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5431,7 +5975,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0052",
             "reference_id": "admrul:국가인적자원개발컨소시엄운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국가인적자원개발컨소시엄운영규정/국가인적자원개발컨소시엄운영규정.json"
+            "target_git_path_guess": "국가인적자원개발컨소시엄운영규정/국가인적자원개발컨소시엄운영규정.json",
+            "target_git_path": "국가인적자원개발컨소시엄운영규정/국가인적자원개발컨소시엄운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5450,7 +5998,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0052",
             "reference_id": "admrul:중소기업직업능력개발지원사업실시규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "중소기업 직업능력개발 지원사업 실시규정/중소기업 직업능력개발 지원사업 실시규정.json"
+            "target_git_path_guess": "중소기업 직업능력개발 지원사업 실시규정/중소기업 직업능력개발 지원사업 실시규정.json",
+            "target_git_path": "중소기업 직업능력개발 지원사업 실시규정/중소기업 직업능력개발 지원사업 실시규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5476,7 +6028,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0052",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -5502,7 +6056,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0052",
             "reference_id": "admrul:국가인적자원개발컨소시엄운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국가인적자원개발컨소시엄운영규정/국가인적자원개발컨소시엄운영규정.json"
+            "target_git_path_guess": "국가인적자원개발컨소시엄운영규정/국가인적자원개발컨소시엄운영규정.json",
+            "target_git_path": "국가인적자원개발컨소시엄운영규정/국가인적자원개발컨소시엄운영규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -5528,7 +6084,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0052",
             "reference_id": "admrul:중소기업직업능력개발지원사업실시규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "중소기업 직업능력개발 지원사업 실시규정/중소기업 직업능력개발 지원사업 실시규정.json"
+            "target_git_path_guess": "중소기업 직업능력개발 지원사업 실시규정/중소기업 직업능력개발 지원사업 실시규정.json",
+            "target_git_path": "중소기업 직업능력개발 지원사업 실시규정/중소기업 직업능력개발 지원사업 실시규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -5562,7 +6120,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0053",
             "reference_id": "law:고용보험법시행규칙#JO0076",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -5596,7 +6156,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0054",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5622,7 +6186,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0054",
             "reference_id": "admrul:사업주직업능력개발훈련지원규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json"
+            "target_git_path_guess": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_git_path": "사업주 직업능력개발훈련 지원규정/사업주 직업능력개발훈련 지원규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -5670,7 +6236,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0056",
             "reference_id": "admrul:고용안정사업지원금부정수급방지업무처리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용안정사업 지원금 부정수급 방지업무 처리규정/고용안정사업 지원금 부정수급 방지업무 처리규정.json"
+            "target_git_path_guess": "고용안정사업 지원금 부정수급 방지업무 처리규정/고용안정사업 지원금 부정수급 방지업무 처리규정.json",
+            "target_git_path": "고용안정사업 지원금 부정수급 방지업무 처리규정/고용안정사업 지원금 부정수급 방지업무 처리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5696,7 +6266,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0056",
             "reference_id": "admrul:고용안정사업지원금부정수급방지업무처리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용안정사업 지원금 부정수급 방지업무 처리규정/고용안정사업 지원금 부정수급 방지업무 처리규정.json"
+            "target_git_path_guess": "고용안정사업 지원금 부정수급 방지업무 처리규정/고용안정사업 지원금 부정수급 방지업무 처리규정.json",
+            "target_git_path": "고용안정사업 지원금 부정수급 방지업무 처리규정/고용안정사업 지원금 부정수급 방지업무 처리규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -5809,7 +6381,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0060",
             "reference_id": "admrul:고용보험료산정범위에속하는금품#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험료 산정범위에 속하는 금품/고용보험료 산정범위에 속하는 금품.json"
+            "target_git_path_guess": "고용보험료 산정범위에 속하는 금품/고용보험료 산정범위에 속하는 금품.json",
+            "target_git_path": "고용보험료 산정범위에 속하는 금품/고용보험료 산정범위에 속하는 금품.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -5828,7 +6402,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0060",
             "reference_id": "admrul:고용보험료산정범위에속하는금품#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험료 산정범위에 속하는 금품/고용보험료 산정범위에 속하는 금품.json"
+            "target_git_path_guess": "고용보험료 산정범위에 속하는 금품/고용보험료 산정범위에 속하는 금품.json",
+            "target_git_path": "고용보험료 산정범위에 속하는 금품/고용보험료 산정범위에 속하는 금품.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5847,7 +6425,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0060",
             "reference_id": "admrul:기준기간연장사유고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기준기간 연장사유 고시/기준기간 연장사유 고시.json"
+            "target_git_path_guess": "기준기간 연장사유 고시/기준기간 연장사유 고시.json",
+            "target_git_path": "기준기간 연장사유 고시/기준기간 연장사유 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -5873,7 +6455,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0060",
             "reference_id": "admrul:기준기간연장사유고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기준기간 연장사유 고시/기준기간 연장사유 고시.json"
+            "target_git_path_guess": "기준기간 연장사유 고시/기준기간 연장사유 고시.json",
+            "target_git_path": "기준기간 연장사유 고시/기준기간 연장사유 고시.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -5975,7 +6559,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0063",
             "reference_id": "law:고용보험법시행규칙#JO0087",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6037,7 +6623,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0066",
             "reference_id": "law:고용보험법시행규칙#JO0090",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6115,7 +6703,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0070",
             "reference_id": "law:고용보험법시행규칙#JO0092_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2012.1.13]",
@@ -6150,7 +6740,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0071",
             "reference_id": "law:고용보험법시행규칙#JO0093",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2012.1.13]",
@@ -6214,7 +6806,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0073",
             "reference_id": "admrul:개별연장급여수급요건중학업중인사람에대한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json"
+            "target_git_path_guess": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json",
+            "target_git_path": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -6233,7 +6829,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0073",
             "reference_id": "admrul:개별연장급여지급을위한임금및재산기준고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "개별연장급여 지급을 위한 임금 및 재산기준 고시/개별연장급여 지급을 위한 임금 및 재산기준 고시.json"
+            "target_git_path_guess": "개별연장급여 지급을 위한 임금 및 재산기준 고시/개별연장급여 지급을 위한 임금 및 재산기준 고시.json",
+            "target_git_path": "개별연장급여 지급을 위한 임금 및 재산기준 고시/개별연장급여 지급을 위한 임금 및 재산기준 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -6252,7 +6852,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0073",
             "reference_id": "admrul:개별연장급여수급요건중학업중인사람에대한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json"
+            "target_git_path_guess": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json",
+            "target_git_path": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -6278,7 +6882,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0073",
             "reference_id": "admrul:개별연장급여수급요건중학업중인사람에대한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json"
+            "target_git_path_guess": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json",
+            "target_git_path": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -6304,7 +6910,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0073",
             "reference_id": "admrul:개별연장급여지급을위한임금및재산기준고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "개별연장급여 지급을 위한 임금 및 재산기준 고시/개별연장급여 지급을 위한 임금 및 재산기준 고시.json"
+            "target_git_path_guess": "개별연장급여 지급을 위한 임금 및 재산기준 고시/개별연장급여 지급을 위한 임금 및 재산기준 고시.json",
+            "target_git_path": "개별연장급여 지급을 위한 임금 및 재산기준 고시/개별연장급여 지급을 위한 임금 및 재산기준 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -6325,7 +6933,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0073",
             "reference_id": "admrul:개별연장급여수급요건중학업중인사람에대한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json"
+            "target_git_path_guess": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json",
+            "target_git_path": "개별연장급여 수급요건 중 학업중인 사람에 대한 고시/개별연장급여 수급요건 중 학업중인 사람에 대한 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -6344,7 +6954,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0073",
             "reference_id": "law:고용보험법시행규칙#JO0095",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6363,7 +6975,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0073",
             "reference_id": "law:고용보험법시행규칙#JO0096",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6483,7 +7097,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0079",
             "reference_id": "law:고용보험법시행규칙#JO0103",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6546,7 +7162,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0081",
             "reference_id": "admrul:고용보험수사관집무규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험수사관 집무규정/고용보험수사관 집무규정.json"
+            "target_git_path_guess": "고용보험수사관 집무규정/고용보험수사관 집무규정.json",
+            "target_git_path": "고용보험수사관 집무규정/고용보험수사관 집무규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -6565,7 +7185,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0081",
             "reference_id": "admrul:고용보험수사관집무규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험수사관 집무규정/고용보험수사관 집무규정.json"
+            "target_git_path_guess": "고용보험수사관 집무규정/고용보험수사관 집무규정.json",
+            "target_git_path": "고용보험수사관 집무규정/고용보험수사관 집무규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -6586,7 +7210,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0081",
             "reference_id": "admrul:고용보험수사관집무규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험수사관 집무규정/고용보험수사관 집무규정.json"
+            "target_git_path_guess": "고용보험수사관 집무규정/고용보험수사관 집무규정.json",
+            "target_git_path": "고용보험수사관 집무규정/고용보험수사관 집무규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -6607,7 +7233,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0081",
             "reference_id": "admrul:고용보험수사관집무규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험수사관 집무규정/고용보험수사관 집무규정.json"
+            "target_git_path_guess": "고용보험수사관 집무규정/고용보험수사관 집무규정.json",
+            "target_git_path": "고용보험수사관 집무규정/고용보험수사관 집무규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -6669,7 +7297,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0084",
             "reference_id": "admrul:조기재취업수당지급제외대상에해당하는임금액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "조기재취업 수당 지급제외 대상에 해당하는 임금액 고시/조기재취업 수당 지급제외 대상에 해당하는 임금액 고시.json"
+            "target_git_path_guess": "조기재취업 수당 지급제외 대상에 해당하는 임금액 고시/조기재취업 수당 지급제외 대상에 해당하는 임금액 고시.json",
+            "target_git_path": "조기재취업 수당 지급제외 대상에 해당하는 임금액 고시/조기재취업 수당 지급제외 대상에 해당하는 임금액 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -6688,7 +7320,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0084",
             "reference_id": "law:고용보험법시행규칙#JO0109",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6707,7 +7341,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0084",
             "reference_id": "law:고용보험법시행규칙#JO0108",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6733,7 +7369,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0084",
             "reference_id": "admrul:조기재취업수당지급제외대상에해당하는임금액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "조기재취업 수당 지급제외 대상에 해당하는 임금액 고시/조기재취업 수당 지급제외 대상에 해당하는 임금액 고시.json"
+            "target_git_path_guess": "조기재취업 수당 지급제외 대상에 해당하는 임금액 고시/조기재취업 수당 지급제외 대상에 해당하는 임금액 고시.json",
+            "target_git_path": "조기재취업 수당 지급제외 대상에 해당하는 임금액 고시/조기재취업 수당 지급제외 대상에 해당하는 임금액 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -6752,7 +7390,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0084",
             "reference_id": "law:고용보험법시행규칙#JO0109",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6801,7 +7441,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0086",
             "reference_id": "law:고용보험법시행규칙#JO0109",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6849,7 +7491,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0088",
             "reference_id": "admrul:직업능력개발수당고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직업능력개발수당 고시/직업능력개발수당 고시.json"
+            "target_git_path_guess": "직업능력개발수당 고시/직업능력개발수당 고시.json",
+            "target_git_path": "직업능력개발수당 고시/직업능력개발수당 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -6875,7 +7521,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0088",
             "reference_id": "admrul:직업능력개발수당고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "직업능력개발수당 고시/직업능력개발수당 고시.json"
+            "target_git_path_guess": "직업능력개발수당 고시/직업능력개발수당 고시.json",
+            "target_git_path": "직업능력개발수당 고시/직업능력개발수당 고시.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -6894,7 +7542,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0088",
             "reference_id": "law:고용보험법시행규칙#JO0110",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6928,7 +7578,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0089",
             "reference_id": "law:고용보험법시행규칙#JO0111",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -6947,7 +7599,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0089",
             "reference_id": "law:고용보험법시행규칙#JO0112",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -6981,7 +7635,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0090",
             "reference_id": "law:고용보험법시행규칙#JO0114",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -7338,7 +7994,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_05",
             "reference_id": "law:고용보험법시행규칙#JO0125_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.12.8][종전 제104조의5는 제104조의11로 이동 <2020.12.8>]",
@@ -7373,7 +8031,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_06",
             "reference_id": "law:고용보험법시행규칙#JO0125_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -7392,7 +8052,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_06",
             "reference_id": "law:고용보험법시행규칙#JO0125_03",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2020.12.8]",
@@ -7443,7 +8105,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_08",
             "reference_id": "admrul:예술인의실업인정대상기간중발생한1일평균소득에서제외하는금액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "예술인의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시/예술인의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시.json"
+            "target_git_path_guess": "예술인의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시/예술인의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시.json",
+            "target_git_path": "예술인의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시/예술인의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "note": "[본조신설 2020.12.8]",
@@ -7490,7 +8156,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_09",
             "reference_id": "admrul:예술인의출산전후급여등의지급기간중소득허용금액에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "예술인의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시/예술인의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시.json"
+            "target_git_path_guess": "예술인의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시/예술인의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시.json",
+            "target_git_path": "예술인의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시/예술인의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -7509,7 +8179,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_09",
             "reference_id": "law:고용보험법시행규칙#JO0125_05",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -7529,7 +8201,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_09",
             "reference_id": "admrul:예술인출산전후급여등상한액및하한액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "예술인 출산전후급여등 상한액 및 하한액 고시/예술인 출산전후급여등 상한액 및 하한액 고시.json"
+            "target_git_path_guess": "예술인 출산전후급여등 상한액 및 하한액 고시/예술인 출산전후급여등 상한액 및 하한액 고시.json",
+            "target_git_path": "예술인 출산전후급여등 상한액 및 하한액 고시/예술인 출산전후급여등 상한액 및 하한액 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "note": "[본조신설 2020.12.8][제목개정 2022.12.6]",
@@ -7579,7 +8255,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_11",
             "reference_id": "admrul:제8차한국표준직업분류#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "제8차 한국표준직업분류/제8차 한국표준직업분류.json"
+            "target_git_path_guess": "제8차 한국표준직업분류/제8차 한국표준직업분류.json",
+            "target_git_path": "제8차 한국표준직업분류/제8차 한국표준직업분류.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -7618,7 +8298,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_11",
             "reference_id": "law:고용보험법시행규칙#JO0125_08",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2021.6.8][종전 제104조의11은 제104조의17로 이동 <2021.6.8>]",
@@ -7654,7 +8336,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_12",
             "reference_id": "law:고용보험법시행규칙#JO0125_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "delegation",
@@ -7673,7 +8357,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_12",
             "reference_id": "law:고용보험법시행규칙#JO0125_09",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[본조신설 2021.6.8]",
@@ -7738,7 +8424,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_15",
             "reference_id": "admrul:노무제공자의실업인정대상기간중발생한1일평균소득에서제외하는금액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시/노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시.json"
+            "target_git_path_guess": "노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시/노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액 고시.json",
+            "target_git_path": "노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서  제외하는 금액 고시/노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서  제외하는 금액 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -7764,7 +8454,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_15",
             "reference_id": "admrul:노무제공자의실업인정대상기간중발생한1일평균소득에서제외하는금액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서  제외하는 금액 고시/노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서  제외하는 금액 고시.json"
+            "target_git_path_guess": "노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서  제외하는 금액 고시/노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서  제외하는 금액 고시.json",
+            "target_git_path": "노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서  제외하는 금액 고시/노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서  제외하는 금액 고시.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2021.6.8][제104조의14에서 이동, 종전 제104조의15는 제104조의16으로 이동 <2021.12.31>]",
@@ -7811,7 +8503,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_16",
             "reference_id": "admrul:노무제공자의출산전후급여등의지급기간중소득허용금액에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "노무제공자의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시/노무제공자의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시.json"
+            "target_git_path_guess": "노무제공자의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시/노무제공자의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시.json",
+            "target_git_path": "노무제공자의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시/노무제공자의 출산전후급여등의 지급기간 중 소득허용금액에 관한 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -7831,7 +8527,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_16",
             "reference_id": "admrul:노무제공자출산전후급여등상한액및하한액고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "노무제공자 출산전후급여등 상한액 및 하한액 고시/노무제공자 출산전후급여등 상한액 및 하한액 고시.json"
+            "target_git_path_guess": "노무제공자 출산전후급여등 상한액 및 하한액 고시/노무제공자 출산전후급여등 상한액 및 하한액 고시.json",
+            "target_git_path": "노무제공자 출산전후급여등 상한액 및 하한액 고시/노무제공자 출산전후급여등 상한액 및 하한액 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "note": "[본조신설 2021.6.8][제목개정 2022.12.6][제104조의15에서 이동, 종전 제104조의16은 제104조의17로 이동 <2021.12.31>]",
@@ -7881,7 +8581,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_18",
             "reference_id": "admrul:고용노동부공무직근로자운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json"
+            "target_git_path_guess": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json",
+            "target_git_path": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -7900,7 +8604,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_18",
             "reference_id": "admrul:고용노동부기간제근로자운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json"
+            "target_git_path_guess": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json",
+            "target_git_path": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -7921,7 +8629,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_18",
             "reference_id": "admrul:고용노동부기간제근로자운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json"
+            "target_git_path_guess": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json",
+            "target_git_path": "고용노동부 기간제근로자 운영규정/고용노동부 기간제근로자 운영규정.json",
+            "target_source_repository": "ADMRUL"
           },
           {
             "relation_type": "delegation",
@@ -7942,7 +8652,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0104_18",
             "reference_id": "admrul:고용노동부공무직근로자운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json"
+            "target_git_path_guess": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json",
+            "target_git_path": "고용노동부 공무직근로자 운영규정/고용노동부 공무직근로자 운영규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2009.3.12][제104조의17에서 이동 <2021.12.31>]",
@@ -8176,7 +8888,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0119",
             "reference_id": "law:고용보험법시행규칙#JO0130",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "revision_type": "일부개정",
@@ -8239,7 +8953,11 @@
             "source_provision_id": "law:고용보험법시행령#JO0122",
             "reference_id": "admrul:고용보험심사관및고용보험심사위원회운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험심사관 및 고용보험심사위원회 운영규정/고용보험심사관 및 고용보험심사위원회 운영규정.json"
+            "target_git_path_guess": "고용보험심사관 및 고용보험심사위원회 운영규정/고용보험심사관 및 고용보험심사위원회 운영규정.json",
+            "target_git_path": "고용보험심사관 및 고용보험심사위원회 운영규정/고용보험심사관 및 고용보험심사위원회 운영규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -8265,7 +8983,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0122",
             "reference_id": "admrul:고용보험심사관및고용보험심사위원회운영규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "고용보험심사관 및 고용보험심사위원회 운영규정/고용보험심사관 및 고용보험심사위원회 운영규정.json"
+            "target_git_path_guess": "고용보험심사관 및 고용보험심사위원회 운영규정/고용보험심사관 및 고용보험심사위원회 운영규정.json",
+            "target_git_path": "고용보험심사관 및 고용보험심사위원회 운영규정/고용보험심사관 및 고용보험심사위원회 운영규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "revision_type": "일부개정",
@@ -8482,7 +9202,9 @@
             "source_provision_id": "law:고용보험법시행령#JO0136",
             "reference_id": "law:고용보험법시행규칙#JO0148",
             "target_repo": "LAW",
-            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json"
+            "target_git_path_guess": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_git_path": "고용보험법/시행규칙/고용보험법 시행규칙.json",
+            "target_source_repository": "LAW"
           }
         ],
         "note": "[제목개정 2008.4.30]",

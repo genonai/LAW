@@ -303,7 +303,11 @@
             "source_provision_id": "law:새마을금고법시행규칙#JO0011_03",
             "reference_id": "admrul:새마을금고감독기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "새마을금고 감독기준/새마을금고 감독기준.json"
+            "target_git_path_guess": "새마을금고 감독기준/새마을금고 감독기준.json",
+            "target_git_path": "새마을금고 감독기준/새마을금고 감독기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -324,7 +328,9 @@
             "source_provision_id": "law:새마을금고법시행규칙#JO0011_03",
             "reference_id": "admrul:새마을금고감독기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "새마을금고 감독기준/새마을금고 감독기준.json"
+            "target_git_path_guess": "새마을금고 감독기준/새마을금고 감독기준.json",
+            "target_git_path": "새마을금고 감독기준/새마을금고 감독기준.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2023.10.25][종전 제11조의3은 제11조의4로 이동 <2023.10.25>]",

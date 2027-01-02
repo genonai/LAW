@@ -392,7 +392,11 @@
             "source_provision_id": "law:건설산업기본법시행규칙#JO0013_04",
             "reference_id": "admrul:건설공사발주세부기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "건설공사 발주 세부기준/건설공사 발주 세부기준.json"
+            "target_git_path_guess": "건설공사 발주 세부기준/건설공사 발주 세부기준.json",
+            "target_git_path": "건설공사 발주 세부기준/건설공사 발주 세부기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -418,7 +422,9 @@
             "source_provision_id": "law:건설산업기본법시행규칙#JO0013_04",
             "reference_id": "admrul:건설공사발주세부기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "건설공사 발주 세부기준/건설공사 발주 세부기준.json"
+            "target_git_path_guess": "건설공사 발주 세부기준/건설공사 발주 세부기준.json",
+            "target_git_path": "건설공사 발주 세부기준/건설공사 발주 세부기준.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2020.10.7][시행일] 제13조의4의 개정규정은 다음 각 목의 구분에 따른 날가. 국가, 지방자치단체 또는 대통령령 제30423호 건설산업기본법 시행령 일부개정령 부칙 제2조에 따른 공공기관이 발주하는 공사: 2021년 1월 1일나. 가목 외의 자가 발주하는 공사: 2022년 1월 1일[시행일 : 2027.1.1] 제13조의4제1항제1호의 개정규정(법 제16조제1항제3호의 경우에 한정한다)[시행일 : 2027.1.1] 제13조의4제1항제2호의 개정규정(공사예정금액이 4억 3천만원 미만인 전문공사를 원도급 받는 경우에 한정한다)",
@@ -647,7 +653,11 @@
             "source_provision_id": "law:건설산업기본법시행규칙#JO0022",
             "reference_id": "admrul:해외건설공사기성실적확인규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "해외건설공사 기성실적 확인규정/해외건설공사 기성실적 확인규정.json"
+            "target_git_path_guess": "해외건설공사 기성실적 확인규정/해외건설공사 기성실적 확인규정.json",
+            "target_git_path": "해외건설공사 기성실적 확인규정/해외건설공사 기성실적 확인규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -673,7 +683,9 @@
             "source_provision_id": "law:건설산업기본법시행규칙#JO0022",
             "reference_id": "admrul:해외건설공사기성실적확인규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "해외건설공사 기성실적 확인규정/해외건설공사 기성실적 확인규정.json"
+            "target_git_path_guess": "해외건설공사 기성실적 확인규정/해외건설공사 기성실적 확인규정.json",
+            "target_git_path": "해외건설공사 기성실적 확인규정/해외건설공사 기성실적 확인규정.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[전문개정 1999.9.1]",
@@ -708,7 +720,11 @@
             "source_provision_id": "law:건설산업기본법시행규칙#JO0023",
             "reference_id": "admrul:건설업시공능력수시평가공시에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "건설업 시공능력 수시평가·공시에 관한 지침/건설업 시공능력 수시평가·공시에 관한 지침.json"
+            "target_git_path_guess": "건설업 시공능력 수시평가·공시에 관한 지침/건설업 시공능력 수시평가·공시에 관한 지침.json",
+            "target_git_path": "건설업 시공능력 수시평가·공시에 관한 지침/건설업 시공능력 수시평가·공시에 관한 지침.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -734,7 +750,9 @@
             "source_provision_id": "law:건설산업기본법시행규칙#JO0023",
             "reference_id": "admrul:건설업시공능력수시평가공시에관한지침#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "건설업 시공능력 수시평가·공시에 관한 지침/건설업 시공능력 수시평가·공시에 관한 지침.json"
+            "target_git_path_guess": "건설업 시공능력 수시평가·공시에 관한 지침/건설업 시공능력 수시평가·공시에 관한 지침.json",
+            "target_git_path": "건설업 시공능력 수시평가·공시에 관한 지침/건설업 시공능력 수시평가·공시에 관한 지침.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[전문개정 1999.9.1]",
@@ -977,9 +995,13 @@
             "resolve_method": "delegation",
             "is_current_target": false,
             "source_provision_id": "law:건설산업기본법시행규칙#JO0028",
-            "reference_id": "admrul:전자조달시스템등을통한공사대금의청구및지급등에관한고시#DOC",
+            "reference_id": "admrul:전자대금지급시스템을통한공사대금의청구및지급등에관한고시#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "전자조달시스템등을 통한 공사대금의 청구 및 지급 등에 관한 고시/전자조달시스템등을 통한 공사대금의 청구 및 지급 등에 관한 고시.json"
+            "target_git_path_guess": "전자조달시스템등을 통한 공사대금의 청구 및 지급 등에 관한 고시/전자조달시스템등을 통한 공사대금의 청구 및 지급 등에 관한 고시.json",
+            "target_git_path": "전자대금지급시스템을 통한 공사대금의 청구 및 지급 등에 관한 고시/전자대금지급시스템을 통한 공사대금의 청구 및 지급 등에 관한 고시.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "note": "[제목개정 2019.6.19]",
@@ -1196,7 +1218,11 @@
             "source_provision_id": "law:건설산업기본법시행규칙#JO0034_04",
             "reference_id": "admrul:건설기계대여대금지급보증서발급금액및업종별건설기계투입비율산정기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준/건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준.json"
+            "target_git_path_guess": "건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준/건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준.json",
+            "target_git_path": "건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준/건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "delegation",
@@ -1217,7 +1243,9 @@
             "source_provision_id": "law:건설산업기본법시행규칙#JO0034_04",
             "reference_id": "admrul:건설기계대여대금지급보증서발급금액및업종별건설기계투입비율산정기준#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준/건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준.json"
+            "target_git_path_guess": "건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준/건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준.json",
+            "target_git_path": "건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준/건설기계대여대금 지급보증서 발급금액 및 업종별 건설기계 투입비율 산정기준.json",
+            "target_source_repository": "ADMRUL"
           }
         ],
         "note": "[본조신설 2013.6.17]",
